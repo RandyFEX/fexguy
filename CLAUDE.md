@@ -1889,6 +1889,9 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   V1.24 (Randy, November 2026; preview): from 52rem Randy's heading is 26px
   (two lines) and his card's gaps are 6px, so the card keeps its height and his
   last button ends level with the orange buttons.
+  V1.25 (Randy, November 2026; preview): the call button ("Have Time to
+  Review Rates? / Touch Here to Call Me Now") comes first, then the save
+  button ("Busy Right Now? Touch / Here to Save My Phone Number").
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name
