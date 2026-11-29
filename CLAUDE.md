@@ -1866,6 +1866,13 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   (https://funeralfunds.com/randy/) and "Have Time to Talk Right Now? / Call
   Randy at 888-656-4648" (tel:+18886564648). The standalone number and the
   mailbox line are gone.
+  V1.18 (Randy, November 2026; preview): both carrier cards open with three
+  centered lines on the white card, "Verified Insurance Rate" (bold), "Lower
+  Rates May Be Available", "Based on Your ZIP Code" (no phone number); Randy's
+  buttons read "Busy Right Now? / Save My Number to Your Contacts" and "Have
+  Time to Talk? / Call Me at 888-656-4648". From 64rem each button line stays
+  on one line, scaled to the card width, so the cards end right after their
+  content.
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name
