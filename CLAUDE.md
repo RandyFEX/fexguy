@@ -1881,6 +1881,11 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   the premium and per month, the Approval Potential meter and, last, the
   orange "Mail Me a Policy to Review". The /get-rates/ cards are plain columns
   (no shared row grid); Randy's buttons follow his identity box directly.
+  V1.23 (Randy, November 2026; preview): the line above the /get-rates/ cards
+  reads "Call 888-656-4648 for the Lowest Rates Available in Your ZIP Code."
+  (countdown unchanged); Randy's buttons read "Busy Right Now? Touch / Here to
+  Save My Phone Number" (/randy/) and "Have Time to Review Rates? / Touch Here
+  to Call Me Now" (tel:+18886564648, no number shown).
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name
