@@ -46,7 +46,9 @@ export function validateDataset(product, dataset) {
     if (!Number.isInteger(r.issueAge) || r.issueAge < product.issueAges.min || r.issueAge > product.issueAges.max)
       problems.push(`age outside the product's issue ages: ${k}`);
     if (!['male', 'female'].includes(r.gender)) problems.push(`bad gender: ${k}`);
-    if (!product.tobaccoClasses.includes(r.tobacco)) problems.push(`tobacco class not used by this product: ${k}`);
+    const premierRec = product.premier && r.tobacco === 'premier';
+    if (premierRec && !product.premier.bands.includes(r.band)) problems.push(`Premier rate outside the Premier bands: ${k}`);
+    if (!premierRec && !product.tobaccoClasses.includes(r.tobacco)) problems.push(`tobacco class not used by this product: ${k}`);
     if (!/^\d+\.\d{2}$/.test(String(r.annualRatePer1000))) problems.push(`rate is not a 2-decimal string: ${k} = ${r.annualRatePer1000}`);
     else if (Number(r.annualRatePer1000) <= 0) problems.push(`rate is not positive: ${k}`);
   }
@@ -63,6 +65,13 @@ export function validateDataset(product, dataset) {
           if (b.min <= cap && !isUnconfirmed(product, b.band, age, gender, tobacco) && !seen.has(keyOf(age, gender, tobacco, b.band)))
             problems.push(`missing rate: age ${age}, ${gender}, ${tobacco}, band ${b.band}`);
       }
+  // V1.8: a product with a Premier class needs a Premier rate in each Premier band its ages can buy.
+  if (product.premier)
+    for (let age = product.issueAges.min; age <= product.issueAges.max; age++)
+      for (const gender of ['male', 'female'])
+        for (const b of product.bands.filter((x) => product.premier.bands.includes(x.band)))
+          if (b.min <= (ageMaxFace(product, age) ?? product.faceAmount.max) && !seen.has(keyOf(age, gender, 'premier', b.band)))
+            problems.push(`missing Premier rate: age ${age}, ${gender}, band ${b.band}`);
   if (product.printedPremiums) problems.push(...checkPrintedPremiums(product, dataset, seen));
   return problems;
 }
@@ -177,7 +186,14 @@ export function createEngine(datasets = {}) {
       if (band == null) return fail('coverage_out_of_range', `Coverage must be $${limits.min.toLocaleString('en-US')} to $${limits.max.toLocaleString('en-US')}.`, { ...base, limits });
       if (isUnconfirmed(product, band, age, tableGender, tobaccoClass)) return fail('rate_unconfirmed', 'This printed rate is awaiting carrier confirmation.', base);
     }
-    const rec = tables[productId].table.get(keyOf(age, tableGender, tobaccoClass, band));
+    // V1.8 (Randy): the best published class the collected answers allow. Transamerica
+    // Premier for no tobacco in the last 12 months (agent guide 07/26 decision chart:
+    // tobacco use >1 year = Premier), in the Premier bands ($10,000 and up), outside
+    // the states where Premier isn't offered; otherwise the Select class.
+    const pr = product.premier;
+    const usePremier = Boolean(pr && !input.tobacco && pr.bands.includes(band) && coverage >= pr.minFace && !(state && pr.excludedStates.includes(state)));
+    const rateClass = usePremier ? 'premier' : tobaccoClass;
+    const rec = tables[productId].table.get(keyOf(age, tableGender, rateClass, band));
     if (!rec) return fail('rate_missing', 'No rate for this combination.', base);
 
     const premium = monthlyPremium({
@@ -189,10 +205,11 @@ export function createEngine(datasets = {}) {
     return {
       ok: true,
       ...base,
+      ...(pr ? { rateClass: usePremier ? pr.label : input.tobacco ? 'Select Tobacco' : 'Select Nontobacco' } : {}),
       monthlyPremium: toFixed(premium, 2),
       monthlyPremiumCents: toCents(premium),
       inputs: { age, gender, tobacco: input.tobacco, coverage, state },
-      rate: { annualRatePer1000: rec.annualRatePer1000, gender: tableGender, tobacco: tobaccoClass, band, sourcePage: rec.sourcePage },
+      rate: { annualRatePer1000: rec.annualRatePer1000, gender: tableGender, tobacco: tobaccoClass, band, rateClass: usePremier ? 'premier' : tobaccoClass, sourcePage: rec.sourcePage },
       formula: { policyFee: product.policyFee, modalFactor: product.modalFactor, modalMode: product.modalMode, rounding: product.rounding },
       limits,
       stateRule: rule?.note ?? null,

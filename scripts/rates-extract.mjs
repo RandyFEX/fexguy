@@ -143,6 +143,8 @@ export function extractTransamericaCsv(csvPath) {
     'female|non-tobacco': col('Female Select Nonsmoker'), 'female|tobacco': col('Female Select Smoker'),
   };
   const [bandI, ageI, pageI] = [col('Band'), col('Age'), col('PDF Page')];
+  // V1.8: Premier columns (Bands 2-4 only; no tobacco split), stored as tobacco 'premier'.
+  const premierCols = { male: col('Male Premier'), female: col('Female Premier') };
   const records = [];
   for (const line of lines.slice(1)) {
     const f = line.split(',');
@@ -155,6 +157,12 @@ export function extractTransamericaCsv(csvPath) {
       if (!/^\d+\.\d{2}$/.test(v)) throw new Error(`Transamerica band ${band} age ${age} ${k}: "${v}" is not a printed rate`);
       records.push({ issueAge: age, gender, tobacco, band, annualRatePer1000: v, sourcePage: Number(f[pageI]) });
     }
+    if (product.premier.bands.includes(band))
+      for (const [gender, i] of Object.entries(premierCols)) {
+        const v = f[i].trim();
+        if (!/^\d+\.\d{2}$/.test(v)) throw new Error(`Transamerica band ${band} age ${age} ${gender} Premier: "${v}" is not a printed rate`);
+        records.push({ issueAge: age, gender, tobacco: 'premier', band, annualRatePer1000: v, sourcePage: Number(f[pageI]) });
+      }
   }
   records.sort((x, y) => x.band - y.band || x.issueAge - y.issueAge || x.gender.localeCompare(y.gender) || x.tobacco.localeCompare(y.tobacco));
   const dataset = {

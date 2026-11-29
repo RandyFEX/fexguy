@@ -212,3 +212,22 @@ test('extraction parsers read only the Preferred / Level Benefit columns', () =>
   ]);
   assert.throws(() => parseMooLevel('GRADED BENEFIT PLAN*\n 45 $1.10 $1.20 $1.30 $1.40'), /not the Level Benefit/);
 });
+
+// V1.8 (Randy, November 2026): Transamerica is priced at its best class for the answers
+// collected: Premier for no tobacco at $10,000+ (Bands 2-4), never at $5,000-$9,999,
+// for tobacco users or in California. TEST-ONLY made-up rates.
+test('V1.8 Transamerica: Premier where the answers, coverage and state allow it; Select otherwise', () => {
+  const p = PRODUCTS['transamerica-fe-express-select'];
+  const recs = [];
+  for (let a = p.issueAges.min; a <= p.issueAges.max; a++)
+    for (const gender of ['male', 'female'])
+      for (const tobacco of p.tobaccoClasses) recs.push({ issueAge: a, gender, tobacco, annualRatePer1000: tobacco === 'tobacco' ? '90.00' : '60.00', sourcePage: 1 });
+  const records = banded(p, recs).map((r) => (r.tobacco === 'premier' ? { ...r, annualRatePer1000: '40.00' } : r));
+  const e = createEngine({ [p.id]: { productId: p.id, records } });
+  const q = (o) => e.quote({ productId: p.id, age: 60, gender: 'male', tobacco: false, coverage: 10000, state: 'TX', ...o });
+  assert.equal(q({}).rateClass, 'Premier');
+  assert.equal(q({}).monthlyPremium, '38.01', '(40.00 x 10 + 42) x 0.0860');
+  assert.equal(q({ coverage: 5000 }).rateClass, 'Select Nontobacco', 'no Premier below $10,000');
+  assert.equal(q({ tobacco: true }).rateClass, 'Select Tobacco');
+  assert.equal(q({ state: 'CA' }).rateClass, 'Select Nontobacco', 'no Premier in California');
+});

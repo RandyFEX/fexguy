@@ -1818,6 +1818,15 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   card: Randy's call card (Not Finding the Rates You Want?, his photo, NPN
   17792459, Call for Lower Rates and the number 888-656-4648, Save My Contact
   Info linking https://funeralfunds.com/randy/, No obligation to purchase.).
+  V1.8 (Randy, November 2026; preview): the cards drop the generic "Popular
+  National Company" line (screen-reader heading "Rate option N" kept) and
+  show one line, "For state-specific rates, call 888-656-4648" (tel link; no
+  888-862-9456 on the cards); Request a Policy reads "Mail Me a Policy"
+  (same /apply/ action). Transamerica is priced at its best class for the
+  answers collected: Premier for no tobacco in the last 12 months at
+  $10,000+ (Bands 2-4; guide decision chart "Tobacco use >1 year: Premier";
+  not in CA, `premier` in products.js, records with tobacco 'premier'),
+  Select Nontobacco at $5,000-$9,999, Select Tobacco for tobacco users.
   Transamerica rates: product `transamerica-fe-express-select` (code
   FF-104; $42 fee, 0.0860 monthly, ages 18-85, face $5,000-$100,000 and
   $25,000 at 76-85, four face-amount bands, NY unavailable), extracted from

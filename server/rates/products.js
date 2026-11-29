@@ -144,7 +144,7 @@ export const PRODUCTS = {
     id: 'transamerica-fe-express-select',
     carrier: 'Transamerica Life Insurance Company',
     product: 'Transamerica FE Express Solution',
-    planClass: 'Select (Select Nonsmoker / Select Smoker)',
+    planClass: 'Premier or Select (best class the answers allow)',
     policyFee: '42',
     modalFactor: '0.0860',
     modalMode: 'Monthly',
@@ -164,6 +164,14 @@ export const PRODUCTS = {
       { band: 3, min: 25000, max: 49999 },
       { band: 4, min: 50000, max: 100000 },
     ],
+    // V1.8 (Randy, November 2026: the best published class for the answers
+    // collected, Premier wherever allowed). Agent guide 07/26: Premier rates
+    // exist only in Bands 2-4 (minimum $10,000, p.4 and pp.21-26); one Premier
+    // column per gender (no tobacco split); the p.10-14 decision chart gives
+    // "Tobacco use <1 year: Select Tobacco, >1 year: Premier", matching the
+    // funnel's 12-month tobacco question; Premier is not available in
+    // California (p.4 footnote 1). Premier records use tobacco 'premier'.
+    premier: { label: 'Premier', bands: [2, 3, 4], minFace: 10000, excludedStates: ['CA'] },
     // Knowledge base open issue T-002: Band 1 Male Select Smoker ages 80 and 82
     // are printed out of sequence (24.34 and 15.64 between 305.82 and 461.29).
     // Until Transamerica confirms them, those two cells are not quoted.
