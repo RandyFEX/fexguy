@@ -779,7 +779,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-randy__save { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; min-height: 3.75rem; padding: 0.5rem var(--space-2); font-size: 1.0625rem; line-height: 1.25; font-weight: 800; text-align: center; background: #173f35; border: 2px solid #173f35; color: #ffeb3b; border-radius: 0.625rem; text-decoration: none; text-wrap: balance; }
   .qf-randy__save:hover { background: #0f2d25; color: #ffeb3b; }
   /* V1.15: both buttons share one height (the taller one's). */
-  .qf-randy__actions { margin-top: auto; display: grid; grid-auto-rows: 1fr; gap: var(--space-2); }
+  .qf-randy__actions { margin-top: auto; display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; gap: var(--space-2); }
   .qf-randy__save { gap: 0.125rem; }
   /* V1.10: on desktop Randy's card is the tallest column; tighter photo and box spacing let its
      lines wrap less, so all three cards end close to their content. */
@@ -792,6 +792,13 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
     .qf-randy__photo { width: 3.5rem; height: 3.5rem; }
     .qf-randy__speak { font-size: 1rem; }
     .qf-randy__id { font-size: 0.8125rem; }
+  }
+  /* V1.15 follow-up (Randy's markup: no empty space under First Day Coverage): from 64rem each button
+     line stays on one line, scaled to the card width, so both buttons are two lines tall and all three
+     cards end right after their content. */
+  @media (min-width: 64rem) {
+    .qf-randy__save { font-size: min(1rem, calc((min((100vw - 163px) / 3, 283px) - 46px) / 18)); padding: 0.375rem 0.25rem; min-height: 3.25rem; }
+    .qf-randy__save > span { white-space: nowrap; }
   }
   .qf-card[data-state='pending'] .qf-card__amount, .qf-card[data-state='unavailable'] .qf-card__amount { font-size: 1.5rem; color: var(--color-text-muted); }
   .qf-card[data-fine] .qf-card__price { display: none; }
