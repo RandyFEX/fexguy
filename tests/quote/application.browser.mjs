@@ -129,7 +129,7 @@ for (const width of [390, 1280]) {
     walk(a, b, 'results');
     assert(!diffs.length, `differs: ${diffs.join(' ; ')}`);
     assert(a.cards.length === 3 && a.cards[2].cls.includes('qf-randy'), JSON.stringify(a.cards.map((c) => c.cls)));
-    assert(a.top.startsWith('Call 888-656-4648 for the Lowest Rates Available in Your ZIP Code.') && a.topHref === 'tel:+18886564648', a.top);
+    assert(a.top.startsWith("We'll Call You Shortly to Help You Find the Lowest Rates Available in Your ZIP Code.") && !a.topHref, a.top);
     assert(a.colors.verified.every((c) => c === 'rgb(194, 65, 12)') && a.colors.meter.every((c) => c === 'rgb(46, 125, 50)'), JSON.stringify(a.colors));
     assert(a.hiddenSave && a.coverage === '5000', JSON.stringify([a.hiddenSave, a.coverage]));
     if (width === 1280) assert(new Set(a.cards.map((c) => c.height)).size === 1 && new Set(a.bottoms).size === 1, JSON.stringify([a.cards.map((c) => c.height), a.bottoms]));

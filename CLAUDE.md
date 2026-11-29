@@ -1901,6 +1901,11 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   the High label's green (#2e7d32).
   V1.27 (Randy, November 2026; preview): "Verified Insurance Rate" uses the
   orange of the Mail Me a Policy to Review button (var(--color-cta)).
+  V1.28 (Randy, November 2026; preview): on /get-rates/ and /free-quote/ the
+  line above the cards reads "We'll Call You Shortly to Help You Find the
+  Lowest Rates Available in Your ZIP Code." (no phone number or yellow
+  highlight; "Rates viewable for" and the yellow countdown unchanged; /apply/
+  keeps its own line).
 - **Quote funnel synchronization V1.0 (Randy, November 2026):** /free-quote/
   and /get-rates/ show the same approved results (the /get-rates/ design from
   V1.5 to V1.27): both render QuoteFunnelPage.astro with the redesigned cards

@@ -742,8 +742,10 @@ if (root) {
     call.href = fbResults ? `tel:+1${funnelPhone.replace(/\D/g, '')}` : 'tel:8888629456';
     call.textContent = fbResults ? funnelPhone : '888-862-9456';
     call.className = 'qf-tel-mark';
-    // V1.23 (Randy): the /get-rates/ wording.
-    resultsTitle.replaceChildren('Call ', call, fbResults ? ' for the Lowest Rates Available in Your ZIP Code.' : ' for even lower-cost state-specific plans.');
+    // V1.28 (Randy): /get-rates/ and /free-quote/ show a plain line with no number or highlight;
+    // /apply/ keeps its call link.
+    if (fbResults) resultsTitle.replaceChildren("We'll Call You Shortly to Help You Find the Lowest Rates Available in Your ZIP Code.");
+    else resultsTitle.replaceChildren('Call ', call, ' for even lower-cost state-specific plans.');
     resultsTitle.classList.remove('visually-hidden');
     resultsLead.hidden = false;
     stopCountdown?.();
