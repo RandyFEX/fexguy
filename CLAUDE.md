@@ -1897,6 +1897,8 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   the Transamerica table added to rates:v1:production (the existing Aetna
   Preferred, Aetna Standard, Mutual of Omaha and Gerber tables kept as they
   were).
+  V1.26 (Randy, November 2026; preview): the "Approval Potential" label uses
+  the High label's green (#2e7d32).
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name
