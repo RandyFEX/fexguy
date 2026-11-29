@@ -1906,6 +1906,9 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   Lowest Rates Available in Your ZIP Code." (no phone number or yellow
   highlight; "Rates viewable for" and the yellow countdown unchanged; /apply/
   keeps its own line).
+  V1.29 (Randy, November 2026; preview): in that line only "We'll Call You
+  Shortly" carries the existing yellow highlight (the qf-tel-mark style, plain
+  text, no link); the rest stays on the normal background.
 - **Quote funnel synchronization V1.0 (Randy, November 2026):** /free-quote/
   and /get-rates/ show the same approved results (the /get-rates/ design from
   V1.5 to V1.27): both render QuoteFunnelPage.astro with the redesigned cards

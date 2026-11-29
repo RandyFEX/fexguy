@@ -744,7 +744,13 @@ if (root) {
     call.className = 'qf-tel-mark';
     // V1.28 (Randy): /get-rates/ and /free-quote/ show a plain line with no number or highlight;
     // /apply/ keeps its call link.
-    if (fbResults) resultsTitle.replaceChildren("We'll Call You Shortly to Help You Find the Lowest Rates Available in Your ZIP Code.");
+    // V1.29 (Randy): "We'll Call You Shortly" carries the existing yellow mark (plain text, no link).
+    if (fbResults) {
+      const mark = document.createElement('span');
+      mark.className = 'qf-tel-mark';
+      mark.textContent = "We'll Call You Shortly";
+      resultsTitle.replaceChildren(mark, ' to Help You Find the Lowest Rates Available in Your ZIP Code.');
+    }
     else resultsTitle.replaceChildren('Call ', call, ' for even lower-cost state-specific plans.');
     resultsTitle.classList.remove('visually-hidden');
     resultsLead.hidden = false;
