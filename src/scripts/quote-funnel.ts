@@ -737,7 +737,8 @@ if (root) {
     // Randy (November 2026, wording V1.1): the number is a call link. V1.10: /get-rates/
     // results use the funnel's campaign number (data-funnel-phone), every other page keeps 888-862-9456.
     const call = document.createElement('a');
-    const fbResults = root!.dataset.funnel === 'get-rates' && !applyPage;
+    // Funnel synchronization V1.0: /free-quote/ uses the same results line as /get-rates/.
+    const fbResults = !applyPage;
     call.href = fbResults ? `tel:+1${funnelPhone.replace(/\D/g, '')}` : 'tel:8888629456';
     call.textContent = fbResults ? funnelPhone : '888-862-9456';
     call.className = 'qf-tel-mark';

@@ -1901,6 +1901,16 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   the High label's green (#2e7d32).
   V1.27 (Randy, November 2026; preview): "Verified Insurance Rate" uses the
   orange of the Mail Me a Policy to Review button (var(--color-cta)).
+- **Quote funnel synchronization V1.0 (Randy, November 2026):** /free-quote/
+  and /get-rates/ show the same approved results (the /get-rates/ design from
+  V1.5 to V1.27): both render QuoteFunnelPage.astro with the redesigned cards
+  and Randy's card (`fb = !apply`), the same results line with 888-656-4648,
+  and the same pricing pool (`categoriesFor` returns FACEBOOK_CATEGORIES for
+  every funnel: the two lowest of Transamerica, Mutual of Omaha and Aetna;
+  no Gerber card). Only attribution differs by route: the `funnel` id, CRM
+  source and tag, Lead Source, Original Funnel URL and GA4 page path.
+  /apply/ keeps its own cards behind the questionnaire. Any future results
+  change in QuoteFunnelPage applies to both routes.
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name

@@ -58,7 +58,11 @@ const { title, robots, canonical, headMeta, jsonLd, funnel, apply = false } = As
 // by price by the server) with an Approval Potential meter, Call Now and
 // Request a Policy, and a third card for calling Randy (no Gerber card). The
 // website funnel (/free-quote/, /apply/) is unchanged.
-const fb = funnel === 'get-rates' && !apply;
+// Funnel synchronization V1.0 (Randy, November 2026): /free-quote/ shows the same
+// approved /get-rates/ results (cards, Randy's card, pricing pool); only the
+// route's attribution (funnel id, CRM source, original funnel URL) differs.
+// /apply/ keeps its own cards behind the questionnaire.
+const fb = !apply;
 const priceCards = fb ? cards.slice(0, 2) : cards;
 // Randy's National Producer Number, as published on /licenses/.
 const CARD_URL = 'https://funeralfunds.com/randy/';

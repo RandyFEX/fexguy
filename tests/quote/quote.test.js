@@ -274,7 +274,7 @@ test('free repricing after the submission', async () => {
   for (const q of [{ age: 55, gender: 'male', tobacco: true, coverage: 5000 }, { age: 80, gender: 'female', tobacco: false, coverage: 25000 }, { age: 85, gender: 'male', tobacco: false, coverage: 12000 }]) {
     const r = await c.price(q);
     assert.equal(r.http, 200);
-    assert.equal(r.body.categories.length, 3);
+    assert.equal(r.body.categories.length, 2, 'Funnel synchronization V1.0: both quote funnels show the two lowest of the shared pool');
   }
 });
 
@@ -282,7 +282,7 @@ test('evidence: consent, verification, quote, source and client recorded; surviv
   const c = client(PREVIEW);
   const start = await c.call(startBody());
   const id = start.body.lead;
-  const apply = await c.call({ action: 'apply', category: 'guaranteed-acceptance', quote: { age: 70, gender: 'female', tobacco: false, coverage: 10000 } });
+  const apply = await c.call({ action: 'apply', category: 'lowest-preferred', quote: { age: 70, gender: 'female', tobacco: false, coverage: 10000 } });
   assert.equal(apply.body.status, 'ok');
   assert.equal(apply.body.saved, true);
   // A forged price in the request is ignored: the server re-prices.
@@ -298,7 +298,7 @@ test('evidence: consent, verification, quote, source and client recorded; surviv
   assert.equal(r.client.userAgent, 'TestAgent/1.0');
   assert.ok(r.client.ip);
   assert.deepEqual(r.quoteAtSubmission, { age: 70, gender: 'female', tobacco: false, coverage: 10000 });
-  assert.equal(r.applications[0].category, 'Guaranteed Acceptance Rate');
+  assert.equal(r.applications[0].category, 'Lowest Competitive Preferred Rate');
   assert.equal(r.applications[0].monthlyPremium, apply.body.monthlyPremium);
   const types = (await c.store.events(id)).map((e) => e.type);
   assert.deepEqual(types, ['contact-submitted', 'lead-accepted', 'apply-now']);
@@ -398,15 +398,13 @@ test('intake map: Aetna -> its 22 verified questions; Gerber guaranteed issue; M
   assert.equal((await intakePlan(redis.store, PREVIEW, 'FF-103')).reason, 'no-question-set');
 });
 
-test('Apply Now on Guaranteed Acceptance (Gerber): no health questions, application interest recorded', async () => {
+test('Funnel synchronization V1.0: no quote funnel offers the Guaranteed Acceptance (Gerber) card any more; Apply Now on it is refused', async () => {
   const c = await verifiedClient();
+  const priced = (await c.price({ age: 70, gender: 'female', tobacco: false, coverage: 10000 })).body.categories;
+  assert.deepEqual(priced.map((x) => x.id), ['lowest-preferred', 'average-standard']);
   const apply = await c.call({ action: 'apply', category: 'guaranteed-acceptance', quote: { age: 70, gender: 'female', tobacco: false, coverage: 10000 } });
-  assert.deepEqual(apply.body.intake, { mode: 'none', reason: 'guaranteed-issue' });
-  const next = await c.call({ action: 'intake-next', category: 'guaranteed-acceptance' });
-  assert.deepEqual([next.body.status, next.body.reason], ['done', 'guaranteed-issue']);
-  const r = await c.store.getLead(c.lead);
-  assert.equal(r.applications[0].attribution[0], 'FF-201');
-  assert.equal(r.intakes['guaranteed-acceptance'].status, 'no-questions');
+  assert.notEqual(apply.body.status, 'ok');
+  assert.equal(((await c.store.getLead(c.lead)).applications ?? []).length, 0);
 });
 
 test('V3.9 Apply Now on each competitive card records that card\'s own product (ranked by premium); Mutual of Omaha has no question set', async () => {
@@ -414,7 +412,8 @@ test('V3.9 Apply Now on each competitive card records that card\'s own product (
   const quote = { age: 70, gender: 'female', tobacco: false, coverage: 10000 };
   const priced = (await c.price(quote)).body.categories;
   const codes = Object.fromEntries(priced.map((x) => [x.id, x.attribution[0]]));
-  assert.deepEqual(new Set([codes['lowest-preferred'], codes['average-standard']]), new Set(['FF-103', 'FF-102']));
+  // Funnel synchronization V1.0: the two lowest of Transamerica (FF-104), Mutual of Omaha (FF-102) and Aetna (FF-103).
+  assert.ok([codes['lowest-preferred'], codes['average-standard']].every((x) => ['FF-104', 'FF-102', 'FF-103'].includes(x)), JSON.stringify(codes));
   const first = await c.call({ action: 'apply', category: 'lowest-preferred', quote });
   assert.equal(first.body.status, 'ok');
   assert.equal(first.body.category, 'Lowest Competitive Preferred Rate');
@@ -423,8 +422,8 @@ test('V3.9 Apply Now on each competitive card records that card\'s own product (
   const apps = (await c.store.getLead(c.lead)).applications;
   assert.deepEqual(apps.map((a) => a.attribution[0]), [codes['lowest-preferred'], codes['average-standard']]);
   assert.ok(Number(apps[0].monthlyPremium) <= Number(apps[1].monthlyPremium), 'lowest first');
-  const mooCard = codes['lowest-preferred'] === 'FF-102' ? 'lowest-preferred' : 'average-standard';
-  assert.equal((await c.call({ action: 'intake-next', category: mooCard })).body.reason, 'no-question-set');
+  const mooCard = Object.keys(codes).find((k) => codes[k] === 'FF-102');
+  if (mooCard) assert.equal((await c.call({ action: 'intake-next', category: mooCard })).body.reason, 'no-question-set');
 });
 
 test('carrier questions one at a time; answers kept; a declining YES stops and flags without ending the lead', async () => {
@@ -509,11 +508,11 @@ test('V4.2: no intended-use question: a submission without it is accepted, a str
   const start = await c.call(startBody());
   assert.equal(start.http, 200);
   assert.equal((await client(PREVIEW).call(startBody({ intendedUse: 'vacation' }))).http, 200, 'an old page sending the field still works');
-  const apply = await c.call({ action: 'apply', category: 'guaranteed-acceptance', quote: { age: 70, gender: 'female', tobacco: false, coverage: 10000 } });
+  const apply = await c.call({ action: 'apply', category: 'lowest-preferred', quote: { age: 70, gender: 'female', tobacco: false, coverage: 10000 } });
   assert.equal(apply.body.status, 'ok');
-  await c.call({ action: 'intake-next', category: 'guaranteed-acceptance' });
+  await c.call({ action: 'intake-next', category: 'lowest-preferred' });
   const r = await c.store.getLead(start.body.lead);
-  assert.ok(!('intendedUse' in r) && !('intendedUse' in r.applications[0]) && !('intendedUse' in r.intakes['guaranteed-acceptance']), JSON.stringify(r).slice(0, 200));
+  assert.ok(!('intendedUse' in r) && !('intendedUse' in r.applications[0]) && !('intendedUse' in (r.intakes?.['lowest-preferred'] ?? {})), JSON.stringify(r).slice(0, 200));
   // The pricing endpoint only accepts the four rating inputs.
   assert.equal((await c.price({ age: 65, gender: 'male', tobacco: false, coverage: 10000, intendedUse: 'burial' })).http, 400);
 });
@@ -521,16 +520,17 @@ test('V4.2: no intended-use question: a submission without it is accepted, a str
 test('Call to Get Approved tap (v3.7): verified session only, server price and official product name recorded, no completed call claimed', async () => {
   const c = await verifiedClient();
   const quote = { age: 70, gender: 'female', tobacco: false, coverage: 10000 };
-  const ok = await c.call({ action: 'call-click', category: 'guaranteed-acceptance', quote, quoteRef: 'abcDEF1234567890', monthlyPremium: '0.01' });
+  const ok = await c.call({ action: 'call-click', category: 'lowest-preferred', quote, quoteRef: 'abcDEF1234567890', monthlyPremium: '0.01' });
   assert.equal(ok.http, 200);
   const r = await c.store.getLead(c.lead);
   const click = r.callClicks[0];
-  assert.deepEqual([click.carrier, click.product, click.categoryId, click.coverage, click.quoteRef], ['Gerber Life', 'Guaranteed Life', 'guaranteed-acceptance', 10000, 'abcDEF1234567890']);
+  assert.deepEqual([click.categoryId, click.coverage, click.quoteRef], ['lowest-preferred', 10000, 'abcDEF1234567890']);
+  assert.ok(['Transamerica', 'Mutual of Omaha', 'Aetna'].includes(click.carrier) && click.product, JSON.stringify(click));
   assert.match(click.monthlyPremium, /^\d+\.\d{2}$/);
   assert.notEqual(click.monthlyPremium, '0.01', 'the browser price is never trusted');
   assert.ok(click.at && !('callCompleted' in click) && !('approved' in click));
   assert.equal((await c.store.events(c.lead)).filter((e) => e.type === 'call-click').length, 1);
-  assert.equal((await client(PREVIEW).call({ action: 'call-click', category: 'guaranteed-acceptance', quote })).http, 401, 'needs a verified session');
+  assert.equal((await client(PREVIEW).call({ action: 'call-click', category: 'lowest-preferred', quote })).http, 401, 'needs a verified session');
   assert.equal((await c.call({ action: 'call-click', category: 'nope', quote })).http, 400);
 });
 
@@ -558,9 +558,9 @@ test('v5.8: the article-sidebar entry is stored with the lead and is saved with 
   const start = await c.call(startBody({ source }));
   const rec = await c.store.getLead(start.body.lead);
   assert.deepEqual({ ...rec.source }, source);
-  const apply = await c.call({ action: 'apply', category: 'guaranteed-acceptance', quote: { age: 70, gender: 'female', tobacco: false, coverage: 10000 } });
+  const apply = await c.call({ action: 'apply', category: 'lowest-preferred', quote: { age: 70, gender: 'female', tobacco: false, coverage: 10000 } });
   assert.equal(apply.body.saved, true);
-  assert.equal((await c.store.getLead(start.body.lead)).applications[0].categoryId, 'guaranteed-acceptance');
+  assert.equal((await c.store.getLead(start.body.lead)).applications[0].categoryId, 'lowest-preferred');
   // Unknown entry types, genders and non-URL origins are dropped, never stored.
   const bad = await client(PREVIEW).call(startBody({ source: { entryType: 'popup', entryGender: 'x', originUrl: 'javascript:alert(1)', originTitle: 'T' } }));
   const badRec = await c.store.getLead(bad.body.lead);

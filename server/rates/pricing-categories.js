@@ -83,8 +83,10 @@ export const FACEBOOK_CATEGORIES = [
   { id: 'lowest-preferred', label: 'Lowest Competitive Preferred Rate', rule: 'ranked', rank: 0, products: FACEBOOK_COMPETITIVE_PRODUCTS },
   { id: 'average-standard', label: 'Second Competitive Preferred Rate', rule: 'ranked', rank: 1, products: FACEBOOK_COMPETITIVE_PRODUCTS },
 ];
-/** The categories a funnel shows (anything but "get-rates" is the website funnel). @param {unknown} funnel */
-export const categoriesFor = (funnel) => (funnel === 'get-rates' ? FACEBOOK_CATEGORIES : CATEGORIES);
+/** The categories a funnel shows. Funnel synchronization V1.0 (Randy, November 2026): /free-quote/
+ *  and /get-rates/ price the same pool and show the same two cards; the funnel id stays for
+ *  attribution only. CATEGORIES (with Gerber) is kept for reference but no longer shown. @param {unknown} _funnel */
+export const categoriesFor = (_funnel) => FACEBOOK_CATEGORIES;
 
 const UNAVAILABLE = {
   age_out_of_range: 'Not available at this age.',
@@ -119,10 +121,11 @@ export function meanCents(cents) {
  * @param {{ age: number, gender: 'male' | 'female', tobacco: boolean, coverage: number } | { age: number, gender: 'male' | 'female', tobacco: boolean, premium: string }} input
  * @param {unknown} [funnel] the lead's funnel ("get-rates" = Facebook categories)
  */
+/** `funnel` is the quote page id, or (tests) an explicit category list such as CATEGORIES. */
 export function priceCategories(engine, input, funnel = 'free-quote') {
   if ('premium' in input) return premiumCategories(engine, /** @type {any} */ (input), funnel);
   const applicant = { ...input, state: REFERENCE_STATE };
-  return categoriesFor(funnel).map((cat) => {
+  return (Array.isArray(funnel) ? funnel : categoriesFor(funnel)).map((cat) => {
     const averaged = cat.rule === 'average' && cat.products.length >= MIN_AVERAGE_PRODUCTS;
     const label = averaged ? cat.averageLabel ?? cat.label : cat.label;
     const base = { id: cat.id, label, attribution: [], carriers: [] };
@@ -188,7 +191,7 @@ export function premiumCategories(engine, input, funnel = 'free-quote') {
   };
   /** @param {any} q */
   const result = (q) => ({ status: 'ok', coverage: q.inputs.coverage, monthlyPremiumCents: q.monthlyPremiumCents, monthlyPremium: q.monthlyPremium, attribution: [code(q.productId)], carriers: [display(code(q.productId))] });
-  return categoriesFor(funnel).map((cat) => {
+  return (Array.isArray(funnel) ? funnel : categoriesFor(funnel)).map((cat) => {
     const base = { id: cat.id, label: cat.label, attribution: [], carriers: [], premium: input.premium };
     if (cat.products.length === 0) return { ...base, status: 'pending', message: 'Rates for this category are being added.' };
     const quotes = cat.products.map((productId) => engine.coverageForPremium({ ...applicant, productId }));
