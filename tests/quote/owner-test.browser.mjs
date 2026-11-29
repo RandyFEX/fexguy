@@ -9,6 +9,7 @@
 import { createRequire } from 'node:module';
 import { startFunnelServer, OWNER_TEST_PASSWORD } from './funnel-server.mjs';
 import { PRODUCTS } from '../../server/rates/products.js';
+import { banded } from '../rates/banded-fixture.js';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const datasets = {};
@@ -18,6 +19,13 @@ for (const [id, rate] of [['aetna-accendo-preferred', '50.00'], ['moo-living-pro
   for (let a = p.issueAges.min; a <= p.issueAges.max; a++)
     for (const gender of ['male', 'female']) for (const tobacco of p.tobaccoClasses) records.push({ issueAge: a, gender, tobacco, annualRatePer1000: rate });
   datasets[id] = { productId: id, records };
+}
+// V1.5: TEST-ONLY flat Transamerica rates (one per face-amount band) for /get-rates/.
+{
+  const p = PRODUCTS['transamerica-fe-express-select'];
+  const records = [];
+  for (let a = p.issueAges.min; a <= p.issueAges.max; a++) for (const gender of ['male', 'female']) for (const tobacco of p.tobaccoClasses) records.push({ issueAge: a, gender, tobacco, annualRatePer1000: '45.00' });
+  datasets[p.id] = { productId: p.id, records: banded(p, records) };
 }
 const srv = await startFunnelServer({ production: true, ownerTest: true, videoIntro: true, datasets });
 const browser = await chromium.launch();
@@ -83,12 +91,17 @@ for (const path of ['/get-rates/', '/free-quote/']) {
     assert((await keys('qe:owner-test:lead:*')).length === testBefore + 1, 'test record in the owner-test store');
     assert(analytics.length === 0, `analytics requests: ${analytics.join(' ')}`);
     // SAVE THIS QUOTE TO YOUR PHONE: the personalized vCard downloads with the coverage on screen ($15,000); no Agent CRM.
-    const [dl] = await Promise.all([page.waitForEvent('download', { timeout: 8000 }), page.click('[data-qf-save]')]);
-    const vcf = (await (await import('node:fs/promises')).readFile(await dl.path(), 'utf8')).replace(/\r\n /g, '');
-    assert(/^BEGIN:VCARD/.test(vcf) && /FN:Randy VanderVaate/.test(vcf) && /NOTE:Funeral Funds quote for Owner\\nQuote date: .*\\nCoverage: \$15\\,000/.test(vcf), 'vCard note');
+    // V1.5: /get-rates/ shows Call Now and Request a Policy; SAVE THIS QUOTE stays on /free-quote/.
+    let saved = 'not on this page';
+    if (path === '/free-quote/') {
+      const [dl] = await Promise.all([page.waitForEvent('download', { timeout: 8000 }), page.click('[data-qf-save]')]);
+      saved = dl.suggestedFilename();
+      const vcf = (await (await import('node:fs/promises')).readFile(await dl.path(), 'utf8')).replace(/\r\n /g, '');
+      assert(/^BEGIN:VCARD/.test(vcf) && /FN:Randy VanderVaate/.test(vcf) && /NOTE:Funeral Funds quote for Owner\\nQuote date: .*\\nCoverage: \$15\\,000/.test(vcf), 'vCard note');
+    }
     assert(srv.crm.calls.length === crmBefore, `Agent CRM calls after download: ${srv.crm.calls.length - crmBefore}`);
     await ctx.close();
-    return `video ${video ? 'opened' : 'not shown'}; ${shown.amounts.length} prices; vCard ${dl.suggestedFilename()}`;
+    return `video ${video ? 'opened' : 'not shown'}; ${shown.amounts.length} prices; vCard ${saved}`;
   });
 }
 

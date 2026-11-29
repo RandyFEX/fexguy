@@ -7,6 +7,7 @@ import { toFixed } from '../../server/rates/decimal.js';
 import { PRODUCTS } from '../../server/rates/products.js';
 import { AGES, CATEGORIES, COMPETITIVE_PRODUCTS, meanCents, priceCategories } from '../../server/rates/pricing-categories.js';
 import { allowedOrigin, handlePriceExplorer, LIMITS, parseInput } from '../../server/rates/public-pricing.js';
+import { banded } from './banded-fixture.js';
 
 function fake(id) {
   const p = PRODUCTS[id];
@@ -15,6 +16,7 @@ function fake(id) {
     for (const gender of ['male', 'female'])
       for (const tobacco of p.tobaccoClasses)
         records.push({ issueAge: age, gender, tobacco, annualRatePer1000: (age + (gender === 'male' ? 0.37 : 0.53) + (tobacco === 'tobacco' ? 9 : 0) + (id.startsWith('moo') ? 3.11 : 0)).toFixed(2), sourcePage: 1 });
+  if (p.bands) records.splice(0, records.length, ...banded(p, records));
   const ds = { productId: id, extractedAt: 't', sourceSha256: 't', records };
   if (p.printedPremiums)
     ds.printedPremiums = records.flatMap((r) => p.printedPremiums.coverage.map((coverage) => ({
@@ -188,4 +190,23 @@ test('real tables: Gerber benchmark shows in the Guaranteed Acceptance card', { 
   const e = createEngine(real);
   assert.equal(byId(priceCategories(e, input({ age: 60 })))['guaranteed-acceptance'].monthlyPremium, '63.89');
   assert.equal(byId(priceCategories(e, input({ age: 60, gender: 'female' })))['guaranteed-acceptance'].monthlyPremium, '51.06');
+});
+
+// Quote results V1.6 (Randy, November 2026): /get-rates/ prices Transamerica, Mutual of
+// Omaha and Aetna and shows the two lowest premiums (the highest is left out); no Gerber
+// card; /free-quote/ keeps its three categories.
+test('V1.6 /get-rates/: the two lowest of Transamerica, Mutual of Omaha and Aetna; the highest left out; no Gerber', () => {
+  const names = (cats) => cats.map((c) => c.carriers[0]?.carrier);
+  const fb = priceCategories(engine, input(), 'get-rates');
+  assert.deepEqual(fb.map((c) => c.id), ['lowest-preferred', 'average-standard']);
+  assert.ok(fb[0].monthlyPremiumCents <= fb[1].monthlyPremiumCents, 'lower price first');
+  const all = ['transamerica-fe-express-select', 'moo-living-promise-level', 'aetna-accendo-preferred'].map((productId) => engine.quote({ ...input(), state: 'TX', productId })).sort((a, b) => a.monthlyPremiumCents - b.monthlyPremiumCents);
+  assert.deepEqual(fb.map((c) => c.monthlyPremium), [all[0].monthlyPremium, all[1].monthlyPremium], 'the two lowest of the three');
+  assert.ok(!names(fb).includes('Gerber Life'));
+  assert.equal(priceCategories(engine, input()).length, 3, '/free-quote/ keeps three cards');
+  // A fake engine where prices cross as the age changes: the selection and order follow the prices.
+  const price = { 'transamerica-fe-express-select': (a) => (a < 70 ? 1000 : 3000), 'moo-living-promise-level': () => 2000, 'aetna-accendo-preferred': (a) => (a < 70 ? 2500 : 1500) };
+  const swap = { quote: (i) => { const cents = price[i.productId]?.(i.age) ?? 9999; return { ok: true, productId: i.productId, monthlyPremiumCents: cents, monthlyPremium: (cents / 100).toFixed(2) }; } };
+  assert.deepEqual(names(priceCategories(swap, input({ age: 60 }), 'get-rates')), ['Transamerica', 'Mutual of Omaha']);
+  assert.deepEqual(names(priceCategories(swap, input({ age: 75 }), 'get-rates')), ['Aetna', 'Mutual of Omaha']);
 });

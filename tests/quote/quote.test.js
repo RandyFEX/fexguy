@@ -29,6 +29,7 @@ function fakeEngine() {
       for (const gender of ['male', 'female'])
         for (const tobacco of p.tobaccoClasses)
           records.push({ issueAge: age, gender, tobacco, annualRatePer1000: (age + 0.41 + (tobacco === 'tobacco' ? 7 : 0)).toFixed(2), sourcePage: 1 });
+    if (p.bands) records.splice(0, records.length, ...banded(p, records));
     ds[id] = { productId: id, extractedAt: 't', sourceSha256: 't', records };
     if (p.printedPremiums)
       ds[id].printedPremiums = records.flatMap((r) => p.printedPremiums.coverage.map((coverage) => ({ issueAge: r.issueAge, gender: r.gender, coverage, sourcePage: 1, monthlyPremium: toFixed(monthlyPremium({ coverage, annualRatePer1000: r.annualRatePer1000, policyFee: p.policyFee, modalFactor: p.modalFactor }), 2) })));
@@ -361,6 +362,7 @@ test('preview and production records never mix', async () => {
 // ---- Quote System v2.5: Apply Now -> carrier-specific health questions ----
 import { config as hqsConfig } from '../../server/health-search/config.generated.js';
 import { intakePlan, INTAKE_CARRIER } from '../../server/quote/intake.js';
+import { banded } from '../rates/banded-fixture.js';
 
 function fakeAetnaQuestions() {
   const concept = hqsConfig.concepts[0].id;

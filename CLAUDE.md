@@ -1801,6 +1801,102 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   (display only; CARRIER_DISPLAY keeps "2-Year Waiting Period" for records
   and the vCard). APPLY NOW - 10 EASY QUESTIONS text is the GET 3 RATES NOW
   banner yellow (#ffeb3b, QuoteBox.astro); SAVE keeps white.
+- **Quote results conversion redesign V1.5 (Randy, November 2026; live on
+  production since V1.25, Randy's "go live" of November 29, 2026, with the
+  Transamerica table added to rates:v1:production):** /get-rates/ only (fb in
+  QuoteFunnelPage.astro; /free-quote/ and /apply/ unchanged). Two price
+  cards, Transamerica FE Express Solution (Select class) and Mutual of Omaha
+  Living Promise Level (V1.6, Randy: Transamerica, Mutual of Omaha and Aetna
+  Preferred are all priced and only the two lowest premiums are shown),
+  ranked by premium (`FACEBOOK_CATEGORIES` in
+  server/rates/pricing-categories.js; the lead's `funnel` picks the cards in
+  the pricing API, Apply, call taps, vCard and Agent CRM), no Gerber card.
+  Each carrier card: an Approval Potential meter (five green of six
+  segments, "High"; qualitative, no numbers), an orange Call Now
+  (tel:+18886564648), Request a Policy (the former APPLY NOW button, same
+  /apply/ action), and "Call Randy now to get an actual policy in your
+  mailbox to review."; SAVE THIS QUOTE stays in the markup, hidden. Third
+  card: Randy's call card (Not Finding the Rates You Want?, his photo, NPN
+  17792459, Call for Lower Rates and the number 888-656-4648, Save My Contact
+  Info linking https://funeralfunds.com/randy/, No obligation to purchase.).
+  V1.8 (Randy, November 2026; preview): the cards drop the generic "Popular
+  National Company" line (screen-reader heading "Rate option N" kept) and
+  show one line, "For state-specific rates, call 888-656-4648" (tel link; no
+  888-862-9456 on the cards); Request a Policy reads "Mail Me a Policy"
+  (same /apply/ action). Transamerica is priced at its best class for the
+  answers collected: Premier for no tobacco in the last 12 months at
+  $10,000+ (Bands 2-4; guide decision chart "Tobacco use >1 year: Premier";
+  not in CA, `premier` in products.js, records with tobacco 'premier'),
+  Select Nontobacco at $5,000-$9,999, Select Tobacco for tobacco users.
+  Transamerica rates: product `transamerica-fe-express-select` (code
+  FF-104; $42 fee, 0.0860 monthly, ages 18-85, face $5,000-$100,000 and
+  $25,000 at 76-85, four face-amount bands, NY unavailable), extracted from
+  the private knowledge base CSV with `npm run rates:extract --
+  --transamerica-csv <csv>` (agent guide 07/26 pp.19-27; the p.27 example
+  reproduces to the cent). The two Band 1 Male Select Smoker cells at ages
+  80 and 82 that the guide prints out of sequence (knowledge base T-002) are
+  never quoted (`unconfirmedRates`). Published to rates:v1:preview only;
+  production needs `npm run rates:publish -- --confirm-production` with
+  Randy's approval.
+  V1.10 (Randy, November 2026; preview, replaces V1.9): each carrier card
+  reads, top to bottom, the green state-rates box, logo, plan, premium, per
+  month, the meter, ONE orange "Mail Me a Policy to Review" button that dials
+  888-656-4648 (no longer the /apply/ action; Call Now and the card mailbox
+  line removed), then the First Day Coverage line. Randy's card drops the NPN,
+  Call for Lower Rates and "No obligation to purchase." (it keeps the number,
+  Save My Contact Info and the mailbox line at the bottom). The results top
+  line on /get-rates/ reads 888-656-4648 (tel:+18886564648); other pages keep
+  888-862-9456. Desktop cards span 8 subgrid rows.
+  V1.11 (Randy, November 2026; preview, replaces V1.10): the green box reads
+  "For best rates in your ZIP code, / call 888-656-4648". Randy's card reads
+  "Not Finding the Rates You Want?", "Funeral Funds often has state-specific
+  insurance plans available at lower cost.", his photo with "Randy
+  VanderVaate" / "Owner of Funeral Funds" / "Licensed Insurance Agent", the
+  clickable 888-656-4648, the green button "1. Save Randy's Info to Your
+  Phone" (https://funeralfunds.com/randy/) and "2. Call Randy to get an actual
+  policy in your mailbox to review." (a tel:+18886564648 link in the mailbox
+  line style).
+  V1.15 (Randy, November 2026; preview, replaces V1.14): the carrier cards'
+  state-rates line and First Day Coverage line sit directly on the white card
+  (no green panels), so the orange button stands out. Randy's card has the
+  carrier cards' dark green border on a #F0F7F2 fill; its copy reads "Let
+  Funeral Funds compare 20+ insurance companies to find the lowest rates
+  available in your ZIP code based on your age and health."; under his
+  identity box two equal dark green buttons with yellow (#ffeb3b) two-line
+  text: "Busy Right Now? / Save Randy to Your Phone Contacts"
+  (https://funeralfunds.com/randy/) and "Have Time to Talk Right Now? / Call
+  Randy at 888-656-4648" (tel:+18886564648). The standalone number and the
+  mailbox line are gone.
+  V1.18 (Randy, November 2026; preview): both carrier cards open with three
+  centered lines on the white card, "Verified Insurance Rate" (bold), "Lower
+  Rates May Be Available", "Based on Your ZIP Code" (no phone number); Randy's
+  buttons read "Busy Right Now? / Save My Number to Your Contacts" and "Have
+  Time to Talk? / Call Me at 888-656-4648". From 64rem each button line stays
+  on one line, scaled to the card width, so the cards end right after their
+  content.
+  V1.21 (Randy, November 2026; preview, replaces V1.20): each carrier card
+  reads, top to bottom, a compact yellow (#ffeb3b) bubble with "Lower Rates May
+  Be Available / Based on Your ZIP Code" in dark green, "First Day Coverage -
+  $X" right under it in the same size and weight on the white card, the logo,
+  "Verified Insurance Rate" (the product name stays for screen readers only),
+  the premium and per month, the Approval Potential meter and, last, the
+  orange "Mail Me a Policy to Review". The /get-rates/ cards are plain columns
+  (no shared row grid); Randy's buttons follow his identity box directly.
+  V1.23 (Randy, November 2026; preview): the line above the /get-rates/ cards
+  reads "Call 888-656-4648 for the Lowest Rates Available in Your ZIP Code."
+  (countdown unchanged); Randy's buttons read "Busy Right Now? Touch / Here to
+  Save My Phone Number" (/randy/) and "Have Time to Review Rates? / Touch Here
+  to Call Me Now" (tel:+18886564648, no number shown).
+  V1.24 (Randy, November 2026; preview): from 52rem Randy's heading is 26px
+  (two lines) and his card's gaps are 6px, so the card keeps its height and his
+  last button ends level with the orange buttons.
+  V1.25 (Randy, November 2026; preview): the call button ("Have Time to
+  Review Rates? / Touch Here to Call Me Now") comes first, then the save
+  button ("Busy Right Now? Touch / Here to Save My Phone Number").
+  Went live November 29, 2026 (Randy: "go live with it"): PR #232 merged and
+  the Transamerica table added to rates:v1:production (the existing Aetna
+  Preferred, Aetna Standard, Mutual of Omaha and Gerber tables kept as they
+  were).
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name

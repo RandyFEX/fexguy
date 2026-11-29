@@ -29,6 +29,8 @@ export const ATTRIBUTION_CODES = {
   'aetna-accendo-preferred': 'FF-103',
   'moo-living-promise-level': 'FF-102',
   'gerber-guaranteed-life': 'FF-201',
+  // V1.5 (Randy, November 2026): /get-rates/ only.
+  'transamerica-fe-express-select': 'FF-104',
 };
 /** Carrier and plan names shown only to a verified visitor (never before verification). */
 export const CARRIER_DISPLAY = {
@@ -40,6 +42,8 @@ export const CARRIER_DISPLAY = {
   'FF-102': { carrier: 'Mutual of Omaha', plan: 'Living Promise', timing: 'First Day Coverage', logo: '/images/carriers/mutual-of-omaha-logo.jpg' },
   // subtitle (v3.8): the card's consumer-facing line when it differs from the
   // official product name, which stays in plan for records and analytics.
+  // V1.5: Transamerica FE Express Solution, Select class (first-day level benefit; guide 07/26).
+  'FF-104': { carrier: 'Transamerica', plan: 'FE Express Solution', timing: 'First Day Coverage', logo: '/images/carriers/wall/transamerica.svg' },
   'FF-201': { carrier: 'Gerber Life', plan: 'Guaranteed Life', subtitle: 'No Health Questions', timing: '2-Year Waiting Period', logo: '/images/carriers/gerber-life-logo.png' },
 };
 /** @typedef {{ carrier: string, plan: string, subtitle?: string, timing: string, logo: string | null }} CarrierDisplay */
@@ -67,10 +71,26 @@ export const CATEGORIES = [
   { id: 'guaranteed-acceptance', label: 'Guaranteed Acceptance Rate', rule: 'guaranteed', products: ['gerber-guaranteed-life'] },
 ];
 
+/** Quote results V1.6 (Randy, November 2026; replaces V1.5's carrier list):
+ *  the Facebook funnel (/get-rates/) prices Transamerica, Mutual of Omaha and
+ *  Aetna (all first-day, level-benefit plans) for every quote and shows only
+ *  the two lowest monthly premiums (same ranked rule and category ids as the
+ *  first two cards; the highest-priced carrier is left out; no carrier is
+ *  favored). No Gerber card; the third card is Randy's call card (no price). */
+export const FACEBOOK_COMPETITIVE_PRODUCTS = ['transamerica-fe-express-select', 'moo-living-promise-level', 'aetna-accendo-preferred'];
+/** @type {Category[]} */
+export const FACEBOOK_CATEGORIES = [
+  { id: 'lowest-preferred', label: 'Lowest Competitive Preferred Rate', rule: 'ranked', rank: 0, products: FACEBOOK_COMPETITIVE_PRODUCTS },
+  { id: 'average-standard', label: 'Second Competitive Preferred Rate', rule: 'ranked', rank: 1, products: FACEBOOK_COMPETITIVE_PRODUCTS },
+];
+/** The categories a funnel shows (anything but "get-rates" is the website funnel). @param {unknown} funnel */
+export const categoriesFor = (funnel) => (funnel === 'get-rates' ? FACEBOOK_CATEGORIES : CATEGORIES);
+
 const UNAVAILABLE = {
   age_out_of_range: 'Not available at this age.',
   coverage_out_of_range: 'Not available for this coverage amount.',
   unavailable_in_state: 'Not available in this state.',
+  rate_unconfirmed: 'Not available for these choices.',
   // V4.29 Desired Premium (the product's existing face-amount limits).
   premium_too_low: "This premium is below this plan's minimum.",
   premium_above_maximum: "This premium is above this plan's maximum coverage.",
@@ -97,11 +117,12 @@ export function meanCents(cents) {
  * Quotes every category for one applicant (Texas reference pricing).
  * @param {{ quote: (i: any) => any }} engine
  * @param {{ age: number, gender: 'male' | 'female', tobacco: boolean, coverage: number } | { age: number, gender: 'male' | 'female', tobacco: boolean, premium: string }} input
+ * @param {unknown} [funnel] the lead's funnel ("get-rates" = Facebook categories)
  */
-export function priceCategories(engine, input) {
-  if ('premium' in input) return premiumCategories(engine, /** @type {any} */ (input));
+export function priceCategories(engine, input, funnel = 'free-quote') {
+  if ('premium' in input) return premiumCategories(engine, /** @type {any} */ (input), funnel);
   const applicant = { ...input, state: REFERENCE_STATE };
-  return CATEGORIES.map((cat) => {
+  return categoriesFor(funnel).map((cat) => {
     const averaged = cat.rule === 'average' && cat.products.length >= MIN_AVERAGE_PRODUCTS;
     const label = averaged ? cat.averageLabel ?? cat.label : cat.label;
     const base = { id: cat.id, label, attribution: [], carriers: [] };
@@ -155,8 +176,9 @@ export function priceCategories(engine, input) {
  * exact premium for that coverage.
  * @param {{ coverageForPremium: (i: any) => any }} engine
  * @param {{ age: number, gender: 'male' | 'female', tobacco: boolean, premium: string }} input
+ * @param {unknown} [funnel]
  */
-export function premiumCategories(engine, input) {
+export function premiumCategories(engine, input, funnel = 'free-quote') {
   const applicant = { age: input.age, gender: input.gender, tobacco: input.tobacco, premium: input.premium, state: REFERENCE_STATE };
   /** @param {any[]} quotes */
   const unavailable = (quotes) => {
@@ -166,7 +188,7 @@ export function premiumCategories(engine, input) {
   };
   /** @param {any} q */
   const result = (q) => ({ status: 'ok', coverage: q.inputs.coverage, monthlyPremiumCents: q.monthlyPremiumCents, monthlyPremium: q.monthlyPremium, attribution: [code(q.productId)], carriers: [display(code(q.productId))] });
-  return CATEGORIES.map((cat) => {
+  return categoriesFor(funnel).map((cat) => {
     const base = { id: cat.id, label: cat.label, attribution: [], carriers: [], premium: input.premium };
     if (cat.products.length === 0) return { ...base, status: 'pending', message: 'Rates for this category are being added.' };
     const quotes = cat.products.map((productId) => engine.coverageForPremium({ ...applicant, productId }));

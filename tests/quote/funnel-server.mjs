@@ -113,6 +113,8 @@ export async function startFunnelServer({ production = false, videoIntro = false
         store: redis.store, getEngine, unlimited: () => owner === 'valid',
         isVerified: async (x) => (await verifiedLead(x, env, q))?.leadId ?? false,
         onPriced: async (id, input) => { const rec = await q.getLead(id); await q.putLead(id, { ...rec, lastQuote: input }); },
+        // V1.5: as api/price-explorer.js: the lead's funnel picks its cards.
+        funnelOf: async (id) => (await q.getLead(id))?.funnel ?? null,
       }));
     }
     let p = join(DIST, decodeURIComponent(url.pathname));

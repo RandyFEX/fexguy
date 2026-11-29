@@ -130,6 +130,72 @@ export const PRODUCTS = {
       { age: 60, gender: 'female', coverage: 10000, monthly: '51.06' },
     ],
   },
+  // Quote results conversion redesign V1.5 (Randy, November 2026): Transamerica
+  // replaces Aetna on /get-rates/. Source: the private knowledge base
+  // (RandyFEX/funeral-funds-insurance-knowledge-base) pricing record
+  // transamerica-fe-express-solution-rates-07-26, from the FE Express Solution
+  // agent guide 07/26 (3247945R11): rate charts pp.19-26, policy fee and modal
+  // factor p.4 and p.27, calculation example p.27 (male 55, $15,000, Select
+  // Nonsmoker, monthly = $77.95). Rates differ by face-amount band. The
+  // funnel prices the Select class (Select Nonsmoker / Select Smoker); the
+  // Premier class (no tobacco split, $10,000 minimum, not in California) is
+  // not used.
+  'transamerica-fe-express-select': {
+    id: 'transamerica-fe-express-select',
+    carrier: 'Transamerica Life Insurance Company',
+    product: 'Transamerica FE Express Solution',
+    planClass: 'Premier or Select (best class the answers allow)',
+    policyFee: '42',
+    modalFactor: '0.0860',
+    modalMode: 'Monthly',
+    rounding: 'nearest cent (half up)',
+    issueAges: { min: 18, max: 85 },
+    tobaccoClasses: ['non-tobacco', 'tobacco'],
+    faceAmount: {
+      min: 5000, max: 100000, increment: null, verified: true,
+      source: 'Agent guide 07/26 p.4: minimum $5,000; maximum ages 18-75 $100,000, ages 76-85 $25,000',
+    },
+    // Agent guide p.4: maximum face amount by issue age.
+    faceAmountByAge: [{ minAge: 76, maxAge: 85, max: 25000 }],
+    // Agent guide pp.19-26: the annual rate per $1,000 depends on the face-amount band.
+    bands: [
+      { band: 1, min: 5000, max: 9999 },
+      { band: 2, min: 10000, max: 24999 },
+      { band: 3, min: 25000, max: 49999 },
+      { band: 4, min: 50000, max: 100000 },
+    ],
+    // V1.8 (Randy, November 2026: the best published class for the answers
+    // collected, Premier wherever allowed). Agent guide 07/26: Premier rates
+    // exist only in Bands 2-4 (minimum $10,000, p.4 and pp.21-26); one Premier
+    // column per gender (no tobacco split); the p.10-14 decision chart gives
+    // "Tobacco use <1 year: Select Tobacco, >1 year: Premier", matching the
+    // funnel's 12-month tobacco question; Premier is not available in
+    // California (p.4 footnote 1). Premier records use tobacco 'premier'.
+    premier: { label: 'Premier', bands: [2, 3, 4], minFace: 10000, excludedStates: ['CA'] },
+    // Knowledge base open issue T-002: Band 1 Male Select Smoker ages 80 and 82
+    // are printed out of sequence (24.34 and 15.64 between 305.82 and 461.29).
+    // Until Transamerica confirms them, those two cells are not quoted.
+    unconfirmedRates: [
+      { band: 1, age: 80, gender: 'male', tobacco: 'tobacco' },
+      { band: 1, age: 82, gender: 'male', tobacco: 'tobacco' },
+    ],
+    availability: {
+      verified: false,
+      note: 'Agent guide 07/26 excludes GU, NY, PR and VI; the 08/24 materials also excluded CA and PA (knowledge base open issue T-003).',
+    },
+    stateRules: {
+      NY: { unavailable: true, note: 'Not available in New York (agent guide 07/26 p.4).' },
+    },
+    source: {
+      document: 'Transamerica_FE_Express_Solution_Agent_Guide.pdf (07/26, 3247945R11)',
+      form: '3247945R11',
+      effective: null,
+      ratePage: 19,
+      termsPage: 4,
+      verification: 'Knowledge base pricing record transamerica-fe-express-solution-rates-07-26: 262/262 rate rows checked against the guide; the p.27 example reproduces to the cent.',
+    },
+    benchmarks: [{ age: 55, gender: 'male', tobacco: false, coverage: 15000, monthly: '77.95' }],
+  },
 };
 
 /** The coverage amounts Randy listed for generated premium tables. Used as

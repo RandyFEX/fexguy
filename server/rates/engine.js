@@ -24,7 +24,14 @@ export function loadDatasets(dir = PRIVATE_DIR) {
   return out;
 }
 
-const keyOf = (age, gender, tobacco) => `${age}|${gender}|${tobacco}`;
+const keyOf = (age, gender, tobacco, band = null) => `${age}|${gender}|${tobacco}${band == null ? '' : `|b${band}`}`;
+
+/** V1.5: the maximum face amount at an issue age (agent-guide limits by age), or null. */
+const ageMaxFace = (product, age) => (product.faceAmountByAge ?? []).find((r) => age >= r.minAge && age <= r.maxAge)?.max ?? null;
+/** V1.5: the face-amount band a coverage falls in (banded products only). */
+const bandFor = (product, coverage) => (product.bands ?? []).find((b) => coverage >= b.min && coverage <= b.max) ?? null;
+const isUnconfirmed = (product, band, age, gender, tobacco) =>
+  (product.unconfirmedRates ?? []).some((u) => u.band === band && u.age === age && u.gender === gender && u.tobacco === tobacco);
 
 /** Check a dataset is complete and well formed for its product. Returns a list of problems. */
 export function validateDataset(product, dataset) {
@@ -32,20 +39,39 @@ export function validateDataset(product, dataset) {
   if (!dataset || dataset.productId !== product.id) return [`dataset is not for ${product.id}`];
   const seen = new Map();
   for (const r of dataset.records ?? []) {
-    const k = keyOf(r.issueAge, r.gender, r.tobacco);
+    if (product.bands && !product.bands.some((b) => b.band === r.band)) problems.push(`unknown band: ${r.band}`);
+    const k = keyOf(r.issueAge, r.gender, r.tobacco, product.bands ? r.band : null);
     if (seen.has(k)) problems.push(`duplicate record ${k}`);
     seen.set(k, r);
     if (!Number.isInteger(r.issueAge) || r.issueAge < product.issueAges.min || r.issueAge > product.issueAges.max)
       problems.push(`age outside the product's issue ages: ${k}`);
     if (!['male', 'female'].includes(r.gender)) problems.push(`bad gender: ${k}`);
-    if (!product.tobaccoClasses.includes(r.tobacco)) problems.push(`tobacco class not used by this product: ${k}`);
+    const premierRec = product.premier && r.tobacco === 'premier';
+    if (premierRec && !product.premier.bands.includes(r.band)) problems.push(`Premier rate outside the Premier bands: ${k}`);
+    if (!premierRec && !product.tobaccoClasses.includes(r.tobacco)) problems.push(`tobacco class not used by this product: ${k}`);
     if (!/^\d+\.\d{2}$/.test(String(r.annualRatePer1000))) problems.push(`rate is not a 2-decimal string: ${k} = ${r.annualRatePer1000}`);
     else if (Number(r.annualRatePer1000) <= 0) problems.push(`rate is not positive: ${k}`);
   }
   for (let age = product.issueAges.min; age <= product.issueAges.max; age++)
     for (const gender of ['male', 'female'])
-      for (const tobacco of product.tobaccoClasses)
-        if (!seen.has(keyOf(age, gender, tobacco))) problems.push(`missing rate: age ${age}, ${gender}, ${tobacco}`);
+      for (const tobacco of product.tobaccoClasses) {
+        if (!product.bands) {
+          if (!seen.has(keyOf(age, gender, tobacco))) problems.push(`missing rate: age ${age}, ${gender}, ${tobacco}`);
+          continue;
+        }
+        // Banded: every band the age can buy (its face limit) needs a rate, except the declared unconfirmed cells.
+        const cap = ageMaxFace(product, age) ?? product.faceAmount.max;
+        for (const b of product.bands)
+          if (b.min <= cap && !isUnconfirmed(product, b.band, age, gender, tobacco) && !seen.has(keyOf(age, gender, tobacco, b.band)))
+            problems.push(`missing rate: age ${age}, ${gender}, ${tobacco}, band ${b.band}`);
+      }
+  // V1.8: a product with a Premier class needs a Premier rate in each Premier band its ages can buy.
+  if (product.premier)
+    for (let age = product.issueAges.min; age <= product.issueAges.max; age++)
+      for (const gender of ['male', 'female'])
+        for (const b of product.bands.filter((x) => product.premier.bands.includes(x.band)))
+          if (b.min <= (ageMaxFace(product, age) ?? product.faceAmount.max) && !seen.has(keyOf(age, gender, 'premier', b.band)))
+            problems.push(`missing Premier rate: age ${age}, ${gender}, band ${b.band}`);
   if (product.printedPremiums) problems.push(...checkPrintedPremiums(product, dataset, seen));
   return problems;
 }
@@ -99,19 +125,20 @@ export function createEngine(datasets = {}) {
       loadProblems[id] = problems;
       continue;
     }
-    const table = new Map(ds.records.map((r) => [keyOf(r.issueAge, r.gender, r.tobacco), r]));
+    const table = new Map(ds.records.map((r) => [keyOf(r.issueAge, r.gender, r.tobacco, product.bands ? r.band : null), r]));
     tables[id] = { table, meta: { extractedAt: ds.extractedAt, sourceSha256: ds.sourceSha256 } };
   }
 
   const fail = (reason, message, extra = {}) => ({ ok: false, reason, message, ...extra });
 
   /** Face-amount limits that apply, and where they come from. */
-  function limitsFor(product, state) {
+  function limitsFor(product, state, age = null) {
     const rule = state ? product.stateRules[state] : null;
     const increment = product.faceAmount.increment ?? null;
     if (rule?.faceAmount) return { ...rule.faceAmount, increment, verified: true, basis: `carrier (${state})` };
+    const byAge = Number.isInteger(age) ? ageMaxFace(product, age) : null;
     if (product.faceAmount.min != null)
-      return { min: product.faceAmount.min, max: product.faceAmount.max, increment, verified: product.faceAmount.verified !== false, basis: 'carrier' };
+      return { min: product.faceAmount.min, max: byAge ?? product.faceAmount.max, increment, verified: product.faceAmount.verified !== false, basis: byAge ? `carrier (ages ${age})` : 'carrier' };
     return { min: WORKING_COVERAGE.min, max: WORKING_COVERAGE.max, increment: null, verified: false, basis: 'working range (carrier limits not in the supplied source)' };
   }
 
@@ -137,7 +164,7 @@ export function createEngine(datasets = {}) {
     if (!['male', 'female'].includes(gender)) return fail('invalid_gender', 'Gender must be "male" or "female".', base);
     if (typeof input.tobacco !== 'boolean') return fail('invalid_tobacco', 'Tobacco must be true or false.', base);
     if (!Number.isInteger(coverage) || coverage <= 0) return fail('invalid_coverage', 'Coverage must be a whole-dollar amount.', base);
-    const limits = limitsFor(product, state);
+    const limits = limitsFor(product, state, age);
     // V4.29 (Randy): a Desired Premium may buy less than the product's minimum; it is still shown.
     if ((coverage < limits.min && input.belowMinimumOk !== true) || coverage > limits.max)
       return fail(
@@ -151,7 +178,22 @@ export function createEngine(datasets = {}) {
     // table's gender.
     const tobaccoClass = product.tobaccoClasses.includes('any') ? 'any' : input.tobacco ? 'tobacco' : 'non-tobacco';
     const tableGender = rule?.genderTable ?? gender;
-    const rec = tables[productId].table.get(keyOf(age, tableGender, tobaccoClass));
+    // V1.5 banded products: the rate comes from the coverage's band; never quoted
+    // below the first band or from an unconfirmed printed rate.
+    let band = null;
+    if (product.bands) {
+      band = bandFor(product, coverage)?.band ?? null;
+      if (band == null) return fail('coverage_out_of_range', `Coverage must be $${limits.min.toLocaleString('en-US')} to $${limits.max.toLocaleString('en-US')}.`, { ...base, limits });
+      if (isUnconfirmed(product, band, age, tableGender, tobaccoClass)) return fail('rate_unconfirmed', 'This printed rate is awaiting carrier confirmation.', base);
+    }
+    // V1.8 (Randy): the best published class the collected answers allow. Transamerica
+    // Premier for no tobacco in the last 12 months (agent guide 07/26 decision chart:
+    // tobacco use >1 year = Premier), in the Premier bands ($10,000 and up), outside
+    // the states where Premier isn't offered; otherwise the Select class.
+    const pr = product.premier;
+    const usePremier = Boolean(pr && !input.tobacco && pr.bands.includes(band) && coverage >= pr.minFace && !(state && pr.excludedStates.includes(state)));
+    const rateClass = usePremier ? 'premier' : tobaccoClass;
+    const rec = tables[productId].table.get(keyOf(age, tableGender, rateClass, band));
     if (!rec) return fail('rate_missing', 'No rate for this combination.', base);
 
     const premium = monthlyPremium({
@@ -163,10 +205,11 @@ export function createEngine(datasets = {}) {
     return {
       ok: true,
       ...base,
+      ...(pr ? { rateClass: usePremier ? pr.label : input.tobacco ? 'Select Tobacco' : 'Select Nontobacco' } : {}),
       monthlyPremium: toFixed(premium, 2),
       monthlyPremiumCents: toCents(premium),
       inputs: { age, gender, tobacco: input.tobacco, coverage, state },
-      rate: { annualRatePer1000: rec.annualRatePer1000, gender: tableGender, tobacco: tobaccoClass, sourcePage: rec.sourcePage },
+      rate: { annualRatePer1000: rec.annualRatePer1000, gender: tableGender, tobacco: tobaccoClass, band, rateClass: usePremier ? 'premier' : tobaccoClass, sourcePage: rec.sourcePage },
       formula: { policyFee: product.policyFee, modalFactor: product.modalFactor, modalMode: product.modalMode, rounding: product.rounding },
       limits,
       stateRule: rule?.note ?? null,
@@ -187,7 +230,8 @@ export function createEngine(datasets = {}) {
     const product = PRODUCTS[input?.productId];
     if (!product) return fail('unknown_product', `No product "${input?.productId}".`);
     const state = input.state == null || input.state === '' ? null : String(input.state).toUpperCase();
-    const limits = limitsFor(product, state && STATES.includes(state) ? state : null);
+    const limits = limitsFor(product, state && STATES.includes(state) ? state : null, Number.isInteger(input.age) ? input.age : null);
+    if (product.bands) return bandedCoverageForPremium(product, input, limits);
     // Validates everything but the amount (rates loaded, state, age, gender, tobacco).
     const probe = quote({ ...input, coverage: limits.min });
     if (!probe.ok) return probe;
@@ -205,6 +249,42 @@ export function createEngine(datasets = {}) {
     if (c < 1) return fail('premium_too_low', 'This premium is below this plan\'s minimum.', base);
     if (c > limits.max) return fail('premium_above_maximum', 'This premium is above this plan\'s maximum coverage.', base);
     return quote({ ...input, coverage: c, belowMinimumOk: true });
+  }
+
+  /**
+   * V1.5: Desired Premium for a banded product. Each band has its own rate, so
+   * the largest whole-dollar coverage within each band (and the age's face
+   * limits) whose exact premium fits is found, highest band first. Nothing
+   * below the first band is quoted (no rate exists there).
+   */
+  function bandedCoverageForPremium(product, input, limits) {
+    const probe = quote({ ...input, coverage: limits.min });
+    if (!probe.ok && probe.reason !== 'rate_unconfirmed') return probe;
+    let target;
+    try { target = dec(input.premium); } catch { target = null; }
+    if (!target || cmp(target, dec('0')) <= 0) return fail('invalid_premium', 'Enter a monthly premium.', { productId: product.id });
+    const base = { productId: product.id, carrier: product.carrier, product: product.product, rateClass: product.planClass, limits };
+    let overMax = false;
+    for (const b of [...product.bands].reverse()) {
+      const lo = Math.max(b.min, limits.min);
+      const hi = Math.min(b.max, limits.max);
+      if (lo > hi) continue;
+      const q = quote({ ...input, coverage: lo });
+      if (!q.ok) continue;
+      const parts = { annualRatePer1000: q.rate.annualRatePer1000, policyFee: product.policyFee, modalFactor: product.modalFactor };
+      const fits = (c) => cmp(monthlyPremium({ ...parts, coverage: c }), target) <= 0;
+      if (!fits(lo)) continue;
+      // The premium rises with coverage inside a band: binary search the largest fit.
+      let a = lo, z = hi + 1;
+      while (z - a > 1) { const m = Math.floor((a + z) / 2); if (fits(m)) a = m; else z = m; }
+      if (a === hi && b.max >= limits.max && hi === limits.max) {
+        // Fits even at the maximum: check whether one more dollar would exceed the plan.
+        overMax = fits(hi) && cmp(monthlyPremium({ ...parts, coverage: hi + 1 }), target) <= 0;
+        if (overMax) return fail('premium_above_maximum', 'This premium is above this plan\'s maximum coverage.', base);
+      }
+      return quote({ ...input, coverage: a });
+    }
+    return fail('premium_too_low', 'This premium is below this plan\'s minimum.', base);
   }
 
   /** Quote several products for one applicant; unavailable ones keep their reason. No ranking or tier is assigned here. */

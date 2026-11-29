@@ -17,6 +17,7 @@ import { CONSENT_VERSION } from '../../server/quote/consent.js';
 import { handlePriceExplorer } from '../../server/rates/public-pricing.js';
 import { TEST_LEAD_TTL_MS, TEST_NAMESPACE, loginCookies, ownerTestState } from '../../server/quote/owner-test.js';
 import { handleTestPage } from '../../server/quote/test-page.js';
+import { banded } from '../rates/banded-fixture.js';
 
 let redis;
 before(async () => { redis = await startRedis(); });
@@ -30,6 +31,7 @@ function fakeEngine() {
       for (const gender of ['male', 'female'])
         for (const tobacco of p.tobaccoClasses)
           records.push({ issueAge: age, gender, tobacco, annualRatePer1000: (age + 0.41 + (tobacco === 'tobacco' ? 7 : 0)).toFixed(2), sourcePage: 1 });
+    if (p.bands) records.splice(0, records.length, ...banded(p, records));
     ds[id] = { productId: id, extractedAt: 't', sourceSha256: 't', records };
     if (p.printedPremiums)
       ds[id].printedPremiums = records.flatMap((r) => p.printedPremiums.coverage.map((coverage) => ({ issueAge: r.issueAge, gender: r.gender, coverage, sourcePage: 1, monthlyPremium: toFixed(monthlyPremium({ coverage, annualRatePer1000: r.annualRatePer1000, policyFee: p.policyFee, modalFactor: p.modalFactor }), 2) })));
@@ -74,7 +76,7 @@ function browser(env, { testCookies = '', header = false } = {}) {
     const owner = ownerTestState(req, env, Date.now());
     if (owner === 'invalid') return { http: 403 };
     const q = owner === 'valid' ? testStore : store;
-    const res = await handlePriceExplorer(req, env, { store: redis.store, getEngine: async () => ({ engine }), isVerified: async (r) => (await verifiedLead(r, env, q))?.leadId ?? false, unlimited: () => owner === 'valid' });
+    const res = await handlePriceExplorer(req, env, { store: redis.store, getEngine: async () => ({ engine }), isVerified: async (r) => (await verifiedLead(r, env, q))?.leadId ?? false, funnelOf: async (id) => (await q.getLead(id))?.funnel ?? null, unlimited: () => owner === 'valid' });
     return { http: res.status, body: await res.json() };
   };
   const start = (phone = '2148675309') => call({ action: 'start', firstName: 'Owner Check', phone, state: 'Texas', quote: { age: 65, gender: 'male', tobacco: false, coverage: 10000 }, consentVersion: CONSENT_VERSION, funnel: 'get-rates' });
@@ -101,9 +103,10 @@ test('a signed-in owner runs the real production funnel in test mode: rates show
   assert.ok(ttl > 0 && ttl <= TEST_LEAD_TTL_MS, 'test records expire on their own');
   const p = await b.price();
   assert.equal(p.http, 200);
-  assert.equal(p.body.categories.length, 3, 'the actual rate calculation');
+  // V1.5: /get-rates/ prices two cards (Transamerica and Mutual of Omaha); /free-quote/ keeps three.
+  assert.equal(p.body.categories.length, 2, 'the actual rate calculation');
   assert.equal((await b.call({ action: 'session' })).body.testMode, true);
-  assert.equal((await b.call({ action: 'apply', category: 'guaranteed-acceptance', quote: { age: 65, gender: 'male', tobacco: false, coverage: 10000 } })).body.testMode, true);
+  assert.equal((await b.call({ action: 'apply', category: 'lowest-preferred', quote: { age: 65, gender: 'male', tobacco: false, coverage: 10000 } })).body.testMode, true);
   assert.equal((await b.call({ action: 'end-session' })).body.status, 'ended');
   assert.deepEqual(b.crm.calls, []);
 });

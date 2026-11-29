@@ -53,6 +53,15 @@ const TOTAL = 5;
 // differ.
 interface Props { title: string; robots: string; canonical: string; headMeta: HeadMeta[]; jsonLd?: string[]; funnel: 'free-quote' | 'get-rates'; apply?: boolean }
 const { title, robots, canonical, headMeta, jsonLd, funnel, apply = false } = Astro.props;
+// Quote results conversion redesign V1.5 (Randy, November 2026; preview): the
+// Facebook funnel (/get-rates/) shows Transamerica and Mutual of Omaha (ranked
+// by price by the server) with an Approval Potential meter, Call Now and
+// Request a Policy, and a third card for calling Randy (no Gerber card). The
+// website funnel (/free-quote/, /apply/) is unchanged.
+const fb = funnel === 'get-rates' && !apply;
+const priceCards = fb ? cards.slice(0, 2) : cards;
+// Randy's National Producer Number, as published on /licenses/.
+const CARD_URL = 'https://funeralfunds.com/randy/';
 ---
 
 <BaseLayout
@@ -224,8 +233,8 @@ const { title, robots, canonical, headMeta, jsonLd, funnel, apply = false } = As
           </div>
           <button class="btn qf-btn-cta qf-restart" type="button" data-qf-restart hidden>Start New Quote</button>
           <p class="visually-hidden" role="status" aria-live="polite" data-qf-live></p>
-          <div class="qf-cards">
-            {cards.map((c, i) => (
+          <div class={fb ? 'qf-cards qf-cards--fb' : 'qf-cards'}>
+            {!fb && priceCards.map((c, i) => (
               <article class="qf-card" data-qf-card={c.id} data-state="locked">
                 <div class="qf-card__logo" data-qf-logo><span class="qf-blur qf-logo-stand" aria-hidden="true">{LOGO_STAND_INS[i]}</span></div>
                 <div class="qf-card__cat"><h3 class="qf-card__label">{c.label}</h3><p class="qf-card__sub"><span class="qf-card__sub-line">For lower state-specific rates,</span> <span class="qf-card__sub-line">Call <a href="tel:8888629456">888-862-9456</a></span></p></div>
@@ -235,13 +244,62 @@ const { title, robots, canonical, headMeta, jsonLd, funnel, apply = false } = As
                   <span class="qf-card__per">per month</span>
                 </p>
                 <!-- V1.4 (Randy, November 2026): directly under the premium, APPLY NOW - 10 EASY QUESTIONS first (every card opens the same questionnaire, step 9), then SAVE THIS QUOTE TO YOUR PHONE (server/quote/vcard.js), then the coverage line. -->
-                <button class="btn qf-card__call qf-card__save qf-card__apply-q" type="button" data-qf-apply-q disabled>APPLY NOW - 10 EASY QUESTIONS</button>
-                <button class="btn qf-card__call qf-card__save" type="button" data-qf-save disabled>SAVE THIS QUOTE TO YOUR PHONE</button>
+                  <>
+                    <button class="btn qf-card__call qf-card__save qf-card__apply-q" type="button" data-qf-apply-q disabled>APPLY NOW - 10 EASY QUESTIONS</button>
+                    <button class="btn qf-card__call qf-card__save" type="button" data-qf-save disabled>SAVE THIS QUOTE TO YOUR PHONE</button>
+                  </>
                 <p class="qf-card__save-status" role="status" aria-live="polite" data-qf-save-status></p>
                 <p class="qf-card__timing" data-qf-timing hidden></p>
                 <p class="qf-card__note" data-qf-note></p>
               </article>
             ))}
+            {/* V1.20 (Randy, November 2026): the /get-rates/ carrier cards, top to bottom: the three-line group
+                (Lower Rates May Be Available / Based on Your ZIP Code / First Day Coverage - $X, one style), the
+                logo, "Verified Insurance Rate" (the product name stays for screen readers only), the premium, the
+                Approval Potential meter and, last, the orange call button. The hidden apply and save buttons stay
+                only because the page script expects them in every card. */}
+            {fb && priceCards.map((c, i) => (
+              <article class="qf-card qf-card--fb" data-qf-card={c.id} data-state="locked">
+                <h3 class="qf-card__label visually-hidden">{`Rate option ${i + 1}`}</h3>
+                <div class="qf-card__top"><p class="qf-card__zip"><span>Lower Rates May Be Available</span><span>Based on Your ZIP Code</span></p><p class="qf-card__timing" data-qf-timing hidden></p></div>
+                <div class="qf-card__logo" data-qf-logo><span class="qf-blur qf-logo-stand" aria-hidden="true">{LOGO_STAND_INS[i]}</span></div>
+                <p class="qf-card__plan visually-hidden" data-qf-plan><span class="qf-blur" aria-hidden="true">{PLAN_STAND_INS[i]}</span></p>
+                <p class="qf-card__verified">Verified Insurance Rate</p>
+                <p class="qf-card__price">
+                  <span class="qf-card__amount" data-qf-amount><span class="qf-blur" aria-hidden="true">{['$38.47', '$52.19', '$71.36'][i]}</span><span class="visually-hidden">Loading price</span></span>
+                  <span class="qf-card__per">per month</span>
+                </p>
+                <p class="qf-card__note" data-qf-note></p>
+                <div class="qf-meter">
+                  <p class="qf-meter__title">Approval Potential</p>
+                  <span class="qf-meter__bar" aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
+                  <p class="qf-meter__level">High</p>
+                </div>
+                <a class="btn qf-card__call qf-card__mail" href={phone.href}>Mail Me a Policy to Review</a>
+                <button type="button" data-qf-apply-q disabled hidden>Mail Me a Policy</button>
+                <button class="btn qf-card__call qf-card__save" type="button" data-qf-save disabled hidden>SAVE THIS QUOTE TO YOUR PHONE</button>
+                <p class="qf-card__save-status" role="status" aria-live="polite" data-qf-save-status></p>
+              </article>
+            ))}
+            {fb && (
+              <article class="qf-card qf-randy" aria-labelledby="qf-randy-title">
+                <h3 class="qf-randy__title" id="qf-randy-title">Not Finding the Rates You Want?</h3>
+                <p class="qf-randy__copy">Let Funeral Funds compare 20+ insurance companies to find the lowest rates available in your ZIP code based on your age and health.</p>
+                <div class="qf-randy__who">
+                  <img class="qf-randy__photo" src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png" alt="Randy VanderVaate" width="500" height="500" loading="lazy" decoding="async" />
+                  <div class="qf-randy__id">
+                    <p class="qf-randy__speak">Randy VanderVaate</p>
+                    <p>Owner of Funeral Funds</p>
+                    <p>Licensed Insurance Agent</p>
+                  </div>
+                </div>
+                {/* V1.15: two dark green buttons with yellow two-line text; V1.25: call first, then save Randy's contact. */}
+                <div class="qf-randy__actions">
+                  <a class="btn qf-randy__save" href={phone.href}><span>Have Time to Review Rates?</span><span>Touch Here to Call Me Now</span></a>
+                  <a class="btn qf-randy__save" href={CARD_URL}><span>Busy Right Now? Touch</span><span>Here to Save My Phone Number</span></a>
+                </div>
+              </article>
+            )}
           </div>
           <!-- v1.3: slow or failed price loading (never silent placeholders); Try Again repeats only the price request. -->
           <div class="qf-retry" data-qf-retry-box hidden>
@@ -694,6 +752,65 @@ const { title, robots, canonical, headMeta, jsonLd, funnel, apply = false } = As
   .qf-card__save-status { margin: 0; font-size: 0.875rem; line-height: 1.35; text-align: center; color: var(--color-text); }
   .qf-card__save-status:empty { display: none; }
   .qf-card__apply:not([data-ready]) .qf-card__apply-icon { display: none; }
+  /* V1.5 (/get-rates/): Approval Potential meter, Call Now (primary), Request a Policy (secondary), mailbox line, Randy's card. */
+  .qf-meter { display: grid; justify-items: center; gap: 0.25rem; }
+  .qf-meter p { margin: 0; }
+  .qf-meter__title { font-size: 0.9375rem; font-weight: 800; color: #1c2b26; line-height: 1.2; }
+  .qf-meter__bar { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; width: min(100%, 13rem); }
+  .qf-meter__bar > span { height: 0.625rem; border-radius: 3px; background: #2e7d32; }
+  .qf-meter__bar > span:last-child { background: #d7dbd9; }
+  .qf-meter__level { font-size: 1rem; font-weight: 800; color: #2e7d32; line-height: 1.2; }
+  /* V1.10: the carrier cards' one button (a call link); its text is shorter than the 11.4-character fit formula assumes, so it keeps 1.125rem. */
+  .qf-card .qf-card__mail { font-size: min(1.125rem, calc((100vw - 124px) / 15)); }
+  @media (min-width: 52rem) { .qf-card .qf-card__mail { font-size: min(1.125rem, calc((min((100vw - 163px) / 3, 283px) - 40px) / 15)); } }
+  /* V1.20 (Randy, November 2026): /get-rates/ cards are plain columns (no shared row grid): the grid
+     still gives all three the same height, and each carrier card ends with its orange button. */
+  @media (min-width: 52rem) { .qf-cards--fb { grid-template-rows: none; } .qf-cards--fb > .qf-card { grid-row: auto; } }
+  .qf-card--fb { display: flex; flex-direction: column; gap: var(--space-2); }
+  .qf-card--fb .qf-card__top { display: flex; flex-direction: column; font-size: 0.9375rem; font-weight: 600; line-height: 1.3; color: #1c2b26; }
+  /* V1.21: the two ZIP code lines in one compact yellow bubble (dark green text); First Day Coverage directly under it. */
+  .qf-card--fb .qf-card__zip { margin: 0; display: flex; flex-direction: column; padding: 0.25rem 0.5rem; border-radius: 0.5rem; background: #ffeb3b; color: #173f35; line-height: 1.25; }
+  .qf-card--fb .qf-card__top .qf-card__timing { display: block; margin: 0.25rem 0 0; min-height: 0; padding: 0; background: none; border-radius: 0; font: inherit; color: inherit; white-space: normal; }
+  .qf-card--fb .qf-card__top .qf-card__timing[hidden] { display: block; visibility: hidden; }
+  .qf-card--fb .qf-card__logo { height: 4rem; }
+  .qf-card--fb .qf-card__verified { margin: 0 0 -0.25rem; font-size: 1rem; font-weight: 800; line-height: 1.2; color: #1c2b26; }
+  .qf-card--fb .qf-card__mail { margin-top: auto; }
+  /* V1.15: the carrier cards' dark green border (unchanged from .qf-card) on a pale green fill. */
+  .qf-randy { background: #f0f7f2; display: flex; flex-direction: column; gap: var(--space-2); }
+  @media (min-width: 52rem) { .qf-randy { display: flex; grid-row: span 9; } }
+  .qf-randy p { margin: 0; }
+  .qf-randy__title { margin: 0; font-size: 1.375rem; line-height: 1.2; font-weight: 800; color: #173f35; text-wrap: balance; }
+  .qf-randy__copy { font-size: 1rem; line-height: 1.4; color: var(--color-text); text-wrap: pretty; }
+  .qf-randy__who { display: flex; align-items: center; gap: var(--space-3); text-align: left; background: #fff; border: 1px solid #e3ece0; border-radius: 0.625rem; padding: var(--space-2) var(--space-3); }
+  .qf-randy__photo { flex: none; width: 4.5rem; height: 4.5rem; border-radius: 50%; object-fit: cover; }
+  .qf-randy__id { min-width: 0; font-size: 0.875rem; line-height: 1.35; color: var(--color-text); }
+  .qf-randy__speak { font-size: 1.0625rem; font-weight: 800; color: #173f35; line-height: 1.25; }
+  .qf-randy__save { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; min-height: 3.75rem; padding: 0.5rem var(--space-2); font-size: 1.0625rem; line-height: 1.25; font-weight: 800; text-align: center; background: #173f35; border: 2px solid #173f35; color: #ffeb3b; border-radius: 0.625rem; text-decoration: none; text-wrap: balance; }
+  .qf-randy__save:hover { background: #0f2d25; color: #ffeb3b; }
+  /* V1.15: both buttons share one height (the taller one's). */
+  .qf-randy__actions { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; gap: var(--space-2); }
+  .qf-randy__save { gap: 0.125rem; }
+  /* V1.10: on desktop Randy's card is the tallest column; tighter photo and box spacing let its
+     lines wrap less, so all three cards end close to their content. */
+  @media (min-width: 52rem) {
+    .qf-randy { gap: 0.375rem; }
+    .qf-randy__actions { margin-top: auto; }
+    .qf-randy__save { font-size: 1rem; padding-inline: 0.5rem; }
+    /* V1.24 (Randy): a larger two-line heading; the card keeps its height and its last button ends level with the orange buttons. */
+    .qf-randy__title { font-size: 1.625rem; line-height: 1.15; }
+    .qf-randy__copy { font-size: 0.9375rem; line-height: 1.35; }
+    .qf-randy__who { gap: var(--space-2); padding: var(--space-2); }
+    .qf-randy__photo { width: 3.5rem; height: 3.5rem; }
+    .qf-randy__speak { font-size: 1rem; }
+    .qf-randy__id { font-size: 0.8125rem; }
+  }
+  /* V1.15 follow-up (Randy's markup: no empty space under First Day Coverage): from 64rem each button
+     line stays on one line, scaled to the card width, so both buttons are two lines tall and all three
+     cards end right after their content. */
+  @media (min-width: 64rem) {
+    .qf-randy__save { font-size: min(1rem, calc((min((100vw - 163px) / 3, 283px) - 46px) / 16.4)); padding: 0.375rem 0.25rem; min-height: 3.25rem; }
+    .qf-randy__save > span { white-space: nowrap; }
+  }
   .qf-card[data-state='pending'] .qf-card__amount, .qf-card[data-state='unavailable'] .qf-card__amount { font-size: 1.5rem; color: var(--color-text-muted); }
   .qf-card[data-fine] .qf-card__price { display: none; }
   .qf-card[data-fine] .qf-card__note { font-size: 0.75rem; line-height: 1.35; }
