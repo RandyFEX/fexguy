@@ -1805,7 +1805,9 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   ONLY, not approved for production):** /get-rates/ only (fb in
   QuoteFunnelPage.astro; /free-quote/ and /apply/ unchanged). Two price
   cards, Transamerica FE Express Solution (Select class) and Mutual of Omaha
-  Living Promise Level, ranked by premium (`FACEBOOK_CATEGORIES` in
+  Living Promise Level (V1.6, Randy: Transamerica, Mutual of Omaha and Aetna
+  Preferred are all priced and only the two lowest premiums are shown),
+  ranked by premium (`FACEBOOK_CATEGORIES` in
   server/rates/pricing-categories.js; the lead's `funnel` picks the cards in
   the pricing API, Apply, call taps, vCard and Agent CRM), no Gerber card.
   Each carrier card: an Approval Potential meter (five green of six

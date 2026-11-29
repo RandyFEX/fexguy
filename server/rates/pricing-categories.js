@@ -71,11 +71,13 @@ export const CATEGORIES = [
   { id: 'guaranteed-acceptance', label: 'Guaranteed Acceptance Rate', rule: 'guaranteed', products: ['gerber-guaranteed-life'] },
 ];
 
-/** Quote results conversion redesign V1.5 (Randy, November 2026): the
- *  Facebook funnel (/get-rates/) shows Transamerica and Mutual of Omaha,
- *  ranked by premium (same rule and category ids as the first two cards),
- *  and no Gerber card; its third card is Randy's call card (no price). */
-export const FACEBOOK_COMPETITIVE_PRODUCTS = ['moo-living-promise-level', 'transamerica-fe-express-select'];
+/** Quote results V1.6 (Randy, November 2026; replaces V1.5's carrier list):
+ *  the Facebook funnel (/get-rates/) prices Transamerica, Mutual of Omaha and
+ *  Aetna (all first-day, level-benefit plans) for every quote and shows only
+ *  the two lowest monthly premiums (same ranked rule and category ids as the
+ *  first two cards; the highest-priced carrier is left out; no carrier is
+ *  favored). No Gerber card; the third card is Randy's call card (no price). */
+export const FACEBOOK_COMPETITIVE_PRODUCTS = ['transamerica-fe-express-select', 'moo-living-promise-level', 'aetna-accendo-preferred'];
 /** @type {Category[]} */
 export const FACEBOOK_CATEGORIES = [
   { id: 'lowest-preferred', label: 'Lowest Competitive Preferred Rate', rule: 'ranked', rank: 0, products: FACEBOOK_COMPETITIVE_PRODUCTS },

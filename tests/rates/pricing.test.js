@@ -192,21 +192,21 @@ test('real tables: Gerber benchmark shows in the Guaranteed Acceptance card', { 
   assert.equal(byId(priceCategories(e, input({ age: 60, gender: 'female' })))['guaranteed-acceptance'].monthlyPremium, '51.06');
 });
 
-// Quote results conversion redesign V1.5 (Randy, November 2026): /get-rates/ ranks
-// Transamerica and Mutual of Omaha by premium (they swap places as prices cross);
-// no Gerber card; /free-quote/ keeps its three categories.
-test('V1.5 /get-rates/: Transamerica and Mutual of Omaha ranked by premium, no Gerber; /free-quote/ unchanged', () => {
+// Quote results V1.6 (Randy, November 2026): /get-rates/ prices Transamerica, Mutual of
+// Omaha and Aetna and shows the two lowest premiums (the highest is left out); no Gerber
+// card; /free-quote/ keeps its three categories.
+test('V1.6 /get-rates/: the two lowest of Transamerica, Mutual of Omaha and Aetna; the highest left out; no Gerber', () => {
+  const names = (cats) => cats.map((c) => c.carriers[0]?.carrier);
   const fb = priceCategories(engine, input(), 'get-rates');
   assert.deepEqual(fb.map((c) => c.id), ['lowest-preferred', 'average-standard']);
-  const names = (cats) => cats.map((c) => c.carriers[0]?.carrier);
-  assert.deepEqual([...names(fb)].sort(), ['Mutual of Omaha', 'Transamerica']);
   assert.ok(fb[0].monthlyPremiumCents <= fb[1].monthlyPremiumCents, 'lower price first');
+  const all = ['transamerica-fe-express-select', 'moo-living-promise-level', 'aetna-accendo-preferred'].map((productId) => engine.quote({ ...input(), state: 'TX', productId })).sort((a, b) => a.monthlyPremiumCents - b.monthlyPremiumCents);
+  assert.deepEqual(fb.map((c) => c.monthlyPremium), [all[0].monthlyPremium, all[1].monthlyPremium], 'the two lowest of the three');
+  assert.ok(!names(fb).includes('Gerber Life'));
   assert.equal(priceCategories(engine, input()).length, 3, '/free-quote/ keeps three cards');
-  // A fake engine where the cheaper carrier changes with age: the cards swap.
-  const swap = { quote: (i) => {
-    const cents = i.productId === 'transamerica-fe-express-select' ? (i.age < 70 ? 1000 : 3000) : 2000;
-    return { ok: true, productId: i.productId, monthlyPremiumCents: cents, monthlyPremium: (cents / 100).toFixed(2) };
-  } };
+  // A fake engine where prices cross as the age changes: the selection and order follow the prices.
+  const price = { 'transamerica-fe-express-select': (a) => (a < 70 ? 1000 : 3000), 'moo-living-promise-level': () => 2000, 'aetna-accendo-preferred': (a) => (a < 70 ? 2500 : 1500) };
+  const swap = { quote: (i) => { const cents = price[i.productId]?.(i.age) ?? 9999; return { ok: true, productId: i.productId, monthlyPremiumCents: cents, monthlyPremium: (cents / 100).toFixed(2) }; } };
   assert.deepEqual(names(priceCategories(swap, input({ age: 60 }), 'get-rates')), ['Transamerica', 'Mutual of Omaha']);
-  assert.deepEqual(names(priceCategories(swap, input({ age: 75 }), 'get-rates')), ['Mutual of Omaha', 'Transamerica']);
+  assert.deepEqual(names(priceCategories(swap, input({ age: 75 }), 'get-rates')), ['Aetna', 'Mutual of Omaha']);
 });
