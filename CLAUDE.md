@@ -1801,8 +1801,9 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   (display only; CARRIER_DISPLAY keeps "2-Year Waiting Period" for records
   and the vCard). APPLY NOW - 10 EASY QUESTIONS text is the GET 3 RATES NOW
   banner yellow (#ffeb3b, QuoteBox.astro); SAVE keeps white.
-- **Quote results conversion redesign V1.5 (Randy, November 2026; PREVIEW
-  ONLY, not approved for production):** /get-rates/ only (fb in
+- **Quote results conversion redesign V1.5 (Randy, November 2026; live on
+  production since V1.25, Randy's "go live" of November 29, 2026, with the
+  Transamerica table added to rates:v1:production):** /get-rates/ only (fb in
   QuoteFunnelPage.astro; /free-quote/ and /apply/ unchanged). Two price
   cards, Transamerica FE Express Solution (Select class) and Mutual of Omaha
   Living Promise Level (V1.6, Randy: Transamerica, Mutual of Omaha and Aetna
@@ -1892,6 +1893,10 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   V1.25 (Randy, November 2026; preview): the call button ("Have Time to
   Review Rates? / Touch Here to Call Me Now") comes first, then the save
   button ("Busy Right Now? Touch / Here to Save My Phone Number").
+  Went live November 29, 2026 (Randy: "go live with it"): PR #232 merged and
+  the Transamerica table added to rates:v1:production (the existing Aetna
+  Preferred, Aetna Standard, Mutual of Omaha and Gerber tables kept as they
+  were).
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name
