@@ -54,6 +54,9 @@ const assert = (c, m) => {
 };
 let ip = 40;
 
+// V1.10: /get-rates/ cards no longer show the apply button (their one button calls Randy); it stays
+// hidden in the markup, so the questionnaire paths are still exercised through its click handler.
+const clickApply = (page, sel) => page.$eval(sel, (b) => b.click());
 async function toRates({ owner = false, phone = '214-867-5320', width = 390, funnel = 'get-rates' } = {}) {
   const ctx = await browser.newContext({ viewport: { width, height: 900 }, extraHTTPHeaders: { 'x-real-ip': `198.51.100.${ip++}` } });
   const page = await ctx.newPage();
@@ -72,7 +75,7 @@ async function toRates({ owner = false, phone = '214-867-5320', width = 390, fun
   await page.fill('#qf-first', 'Pat Applicant');
   await page.fill('#qf-phone', phone);
   await page.click('[data-qf-submit]');
-  await page.waitForSelector('[data-qf-card="lowest-preferred"] [data-qf-apply-q]:not([disabled])', { timeout: 10000 });
+  await page.waitForSelector('[data-qf-card="lowest-preferred"] [data-qf-apply-q]:not([disabled])', { timeout: 10000, state: 'attached' });
   await page.keyboard.press('Escape');
   return { ctx, page };
 }
@@ -92,7 +95,7 @@ await check('V1.4: in every card, under the premium, APPLY NOW - 10 EASY QUESTIO
   const cards = await page.$$eval('[data-qf-card]', (cs) => cs.map((c) => { const p = c.querySelector('.qf-card__price').getBoundingClientRect(); const s = c.querySelector('[data-qf-save]').getBoundingClientRect(); const a = c.querySelector('[data-qf-apply-q]').getBoundingClientRect(); const tm = c.querySelector('[data-qf-timing]'); const t = tm.getBoundingClientRect(); return { text: c.querySelector('[data-qf-apply-q]').textContent.trim(), order: p.bottom <= a.top && a.bottom <= s.top && (tm.hidden || s.bottom <= t.top), sameWidth: Math.abs(a.width - s.width) < 1 }; }));
   assert(cards.length === 3 && cards.every((c) => c.text === 'APPLY NOW - 10 EASY QUESTIONS' && c.order && c.sameWidth), JSON.stringify(cards));
   for (const id of ['lowest-preferred', 'average-standard']) {
-    await page.click(`[data-qf-card="${id}"] [data-qf-apply-q]`);
+    await clickApply(page, `[data-qf-card="${id}"] [data-qf-apply-q]`);
     await page.waitForSelector('[data-qa]:not([hidden])');
     assert((await page.textContent('#qa-title')).trim() === '10 Easy Questions', 'heading');
     await page.click('[data-qa-back]');
@@ -103,7 +106,7 @@ await check('V1.4: in every card, under the premium, APPLY NOW - 10 EASY QUESTIO
 
 await check('exact questions and answer order; nothing preselected; multiple choices; None of the above stands alone; exact feedback; progress; completion', async () => {
   const { ctx, page } = await toRates({ phone: '214-867-5321' });
-  await page.click('[data-qf-card="lowest-preferred"] [data-qf-apply-q]');
+  await clickApply(page, '[data-qf-card="lowest-preferred"] [data-qf-apply-q]');
   await page.waitForSelector('[data-qa]:not([hidden])');
   const shown = await page.$$eval('[data-qa-q]', (fs) => fs.map((f) => ({ prompt: f.querySelector('.qa-prompt').textContent.trim(), options: [...f.querySelectorAll('.qa-opt span')].map((s) => s.textContent.trim()), checked: f.querySelectorAll('input:checked').length })));
   assert(shown.length === 10 && shown[0].prompt === '1. What Is Your Height And Weight?', shown[0].prompt);
@@ -151,7 +154,7 @@ await check('production: the Comments field (not Notes) gets the summary at lead
   // V1.5: this /get-rates/ lead's cards are Mutual of Omaha and Transamerica (TEST-ONLY tables).
   assert(pre.join('\n') === '70 | Female | TX | Non-tobacco\n$5,000 Coverage\nMutual of Omaha: $21.00/mo\nTransamerica: $22.96/mo\nPrefers mornings', JSON.stringify(pre));
   const before = srv.crm.calls.length;
-  await page.click('[data-qf-card="average-standard"] [data-qf-apply-q]');
+  await clickApply(page, '[data-qf-card="average-standard"] [data-qf-apply-q]');
   await page.waitForSelector('[data-qa]:not([hidden])');
   await answerAll(page);
   await page.click('[data-qa-submit]');
@@ -201,7 +204,7 @@ await check('V1.5 /test/: quote -> three rates -> APPLY NOW opens the 10 questio
     }
     return route.continue();
   });
-  await Promise.all([page.waitForURL(/\/apply\/$/, { waitUntil: 'commit' }), page.click('[data-qf-card="lowest-preferred"] [data-qf-apply-q]')]);
+  await Promise.all([page.waitForURL(/\/apply\/$/, { waitUntil: 'commit' }), clickApply(page, '[data-qf-card="lowest-preferred"] [data-qf-apply-q]')]);
   await page.waitForLoadState('domcontentloaded');
   const early = await page.evaluate(() => ({ q1: getComputedStyle(document.querySelector('[data-step="1"]')).display, qa: getComputedStyle(document.querySelector('[data-qa]')).display }));
   assert(early.q1 === 'none' && early.qa !== 'none', `on arrival: ${JSON.stringify(early)}`);
@@ -225,7 +228,7 @@ await check('/apply/ (V1.0): APPLY NOW opens /apply/ with no query string and th
   await page.waitForFunction(() => document.querySelector('.qf-adjust input[name="coverage"][value="15000"]')?.checked);
   await page.waitForTimeout(800);
   const before = srv.crm.calls.length;
-  await Promise.all([page.waitForURL(/\/apply\/$/), page.click('[data-qf-card="lowest-preferred"] [data-qf-apply-q]')]);
+  await Promise.all([page.waitForURL(/\/apply\/$/), clickApply(page, '[data-qf-card="lowest-preferred"] [data-qf-apply-q]')]);
   await page.waitForSelector('[data-qa]:not([hidden])');
   assert(new URL(page.url()).search === '', page.url());
   await answerAll(page);
@@ -269,7 +272,7 @@ await check('/apply/ visited directly without a quote: the quote form first, the
 for (const width of [390, 1280]) {
   await check(`V1.7 (${width}px): selected conditions pale green (V2.4), pale green bold None of the above (also unselected), exact feedback, "in the last 2 years", SUBMIT MY ANSWERS after the last question`, async () => {
     const { ctx, page } = await toRates({ owner: true, phone: `214-867-53${width === 390 ? 30 : 31}`, width });
-    await page.click('[data-qf-card="lowest-preferred"] [data-qf-apply-q]');
+    await clickApply(page, '[data-qf-card="lowest-preferred"] [data-qf-apply-q]');
     await page.waitForSelector('[data-qa]:not([hidden])');
     const st = (v) => page.$eval(`[data-qa-q="q2"] .qa-opt:has(input[value="${v}"])`, (l) => ({ bg: getComputedStyle(l).backgroundColor, w: getComputedStyle(l).fontWeight }));
     const white = (await st('arthritis')).bg;
@@ -297,7 +300,7 @@ for (const [funnel, width] of [['get-rates', 390], ['free-quote', 1280]]) {
   await check(`V1.9 (/${funnel}/, ${width}px): /apply/ shows the carried-over name, phone, gender, age, state, tobacco and coverage above the first question`, async () => {
     const digits = width === 390 ? '40' : '41';
     const { ctx, page } = await toRates({ owner: true, phone: `214-867-55${digits}`, width, funnel });
-    await page.click('[data-qf-card="lowest-preferred"] [data-qf-apply-q]');
+    await clickApply(page, '[data-qf-card="lowest-preferred"] [data-qf-apply-q]');
     await page.waitForSelector('[data-qa]:not([hidden])');
     await page.waitForFunction(() => document.querySelector('[data-qa-sum="name"]')?.textContent);
     const sum = await page.$$eval('[data-qa-sum]', (d) => Object.fromEntries(d.map((e) => [e.dataset.qaSum, e.textContent])));
@@ -336,7 +339,7 @@ for (const width of [390, 1280]) {
     await page.fill('#qf-first', 'Pat Applicant');
     await page.fill('#qf-phone', `214-867-57${width === 390 ? 10 : 11}`);
     await page.click('[data-qf-submit]');
-    await page.waitForSelector('[data-qf-card="guaranteed-acceptance"] [data-qf-apply-q]:not([disabled])', { timeout: 10000 });
+    await page.waitForSelector('[data-qf-card="guaranteed-acceptance"] [data-qf-apply-q]:not([disabled])', { timeout: 10000, state: 'attached' });
     await page.keyboard.press('Escape');
     const r = await page.evaluate(() => {
       const top = document.querySelector('.qf-results-top');
@@ -368,7 +371,7 @@ for (const width of [390, 1280]) {
 for (const [funnel, width] of [['get-rates', 390], ['free-quote', 1280]]) {
   await check(`V2.4 (/${funnel}/, ${width}px, /test/): green headers, yellow feedback, synced counters (also after a deselect), confirmation, then /about/; a failed submit shows no confirmation`, async () => {
     const { ctx, page } = await toRates({ owner: true, phone: `214-867-58${width === 390 ? 10 : 11}`, width, funnel });
-    await page.click('[data-qf-card="lowest-preferred"] [data-qf-apply-q]');
+    await clickApply(page, '[data-qf-card="lowest-preferred"] [data-qf-apply-q]');
     await page.waitForSelector('[data-qa]:not([hidden])');
     const heads = await page.$$eval('[data-qa-q] legend', (ls) => ls.map((l) => ({ t: l.textContent.trim(), bg: getComputedStyle(l).backgroundColor, c: getComputedStyle(l.querySelector('.qa-prompt')).color, w: Math.round(l.getBoundingClientRect().width), r: getComputedStyle(l).borderTopLeftRadius })));
     const optW = await page.$eval('[data-qa-q="q2"] .qa-opt', (o) => Math.round(o.getBoundingClientRect().width));
@@ -412,7 +415,7 @@ for (const [funnel, width] of [['get-rates', 390], ['free-quote', 1280]]) {
 
 await check('V2.5: question 7 reads "7. Have You Ever Had Cancer Or Received Cancer Treatment?" with its four options; the selected cancer answers reach the saved summary', async () => {
   const { ctx, page } = await toRates({ owner: true, phone: '214-867-5910' });
-  await page.click('[data-qf-card="lowest-preferred"] [data-qf-apply-q]');
+  await clickApply(page, '[data-qf-card="lowest-preferred"] [data-qf-apply-q]');
   await page.waitForSelector('[data-qa]:not([hidden])');
   const q7 = await page.$eval('[data-qa-q="q7"]', (f) => ({ head: f.querySelector('legend').textContent.trim(), opts: [...f.querySelectorAll('.qa-opt span')].map((s) => s.textContent.trim()) }));
   assert(q7.head === '7. Have You Ever Had Cancer Or Received Cancer Treatment?' && q7.opts.join('|') === 'Cancer More Than 2 Years Ago|Cancer In The Last 2 Years|Currently Have Cancer|None of the above', JSON.stringify(q7));
@@ -442,7 +445,7 @@ await check('V1.9 (/free-quote/, mock CRM): State "TX", note "Lead Source: Websi
   const ff2 = funnelField(srv.crm.calls, 'https://funeralfunds.com/free-quote/');
   assert(ff2 === true, `free-quote original_funnel_url: ${ff2}`);
   const before = srv.crm.calls.length;
-  await page.click('[data-qf-card="lowest-preferred"] [data-qf-apply-q]');
+  await clickApply(page, '[data-qf-card="lowest-preferred"] [data-qf-apply-q]');
   await page.waitForSelector('[data-qa]:not([hidden])');
   await page.selectOption('[data-qa-feet]', '5');
   await page.selectOption('[data-qa-inches]', '6');
