@@ -90,15 +90,8 @@ for (const path of ['/get-rates/', '/free-quote/']) {
     assert((await keys('qe:production:lead:*')).length === prodBefore, 'production lead record created');
     assert((await keys('qe:owner-test:lead:*')).length === testBefore + 1, 'test record in the owner-test store');
     assert(analytics.length === 0, `analytics requests: ${analytics.join(' ')}`);
-    // SAVE THIS QUOTE TO YOUR PHONE: the personalized vCard downloads with the coverage on screen ($15,000); no Agent CRM.
-    // V1.5: /get-rates/ shows Call Now and Request a Policy; SAVE THIS QUOTE stays on /free-quote/.
-    let saved = 'not on this page';
-    if (path === '/free-quote/') {
-      const [dl] = await Promise.all([page.waitForEvent('download', { timeout: 8000 }), page.click('[data-qf-save]')]);
-      saved = dl.suggestedFilename();
-      const vcf = (await (await import('node:fs/promises')).readFile(await dl.path(), 'utf8')).replace(/\r\n /g, '');
-      assert(/^BEGIN:VCARD/.test(vcf) && /FN:Randy VanderVaate/.test(vcf) && /NOTE:Funeral Funds quote for Owner\\nQuote date: .*\\nCoverage: \$15\\,000/.test(vcf), 'vCard note');
-    }
+    // Funnel synchronization V1.0: both routes hide SAVE THIS QUOTE (the vCard is tested in tests/quote/vcard.test.js).
+    const saved = 'not shown';
     assert(srv.crm.calls.length === crmBefore, `Agent CRM calls after download: ${srv.crm.calls.length - crmBefore}`);
     await ctx.close();
     return `video ${video ? 'opened' : 'not shown'}; ${shown.amounts.length} prices; vCard ${saved}`;
@@ -130,11 +123,9 @@ await check('an ordinary visitor is unchanged: the submission reaches Agent CRM 
   await page.waitForFunction(() => [...document.querySelectorAll('[data-qf-card]')].some((c) => c.dataset.state === 'ok'), null, { timeout: 10000 });
   assert(srv.crm.calls.slice(crmBefore).some((c) => c.url.endsWith('/contacts/upsert')), 'Agent CRM upsert');
   assert(await page.evaluate(() => document.querySelector('[data-qf-test]').hidden), 'no TEST MODE note');
-  // SAVE THIS QUOTE TO YOUR PHONE: two downloads, one "Quote Downloaded" tag on the existing contact.
-  await page.keyboard.press('Escape');
-  for (let i = 0; i < 2; i++) await Promise.all([page.waitForEvent('download', { timeout: 8000 }), page.click('[data-qf-save]')]);
-  const tags = srv.crm.calls.slice(crmBefore).filter((c) => c.url.endsWith('/tags') && c.body?.tags?.includes('Quote Downloaded'));
-  assert(tags.length === 1, `Quote Downloaded tag calls: ${tags.length}`);
+  // Funnel synchronization V1.0: /free-quote/ shows the /get-rates/ cards, so SAVE THIS QUOTE stays hidden there
+  // too (the vCard and its Quote Downloaded tag are covered by tests/quote/vcard.test.js).
+  assert(await page.evaluate(() => [...document.querySelectorAll('[data-qf-save]')].every((b) => b.hidden)), 'SAVE THIS QUOTE hidden');
   await ctx.close();
 });
 

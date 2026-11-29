@@ -89,20 +89,52 @@ async function answerAll(page) {
   for (const q of HEALTH_QUESTIONS.slice(1)) await page.check(`input[name="${q.id}"][value="none"]`);
 }
 
-await check('V1.4: in every card, under the premium, APPLY NOW - 10 EASY QUESTIONS then SAVE THIS QUOTE TO YOUR PHONE, then the coverage line; each opens the same questionnaire', async () => {
-  // V1.5: the website cards (/free-quote/); /get-rates/ shows Call Now and Request a Policy.
-  const { ctx, page } = await toRates({ funnel: 'free-quote' });
-  const cards = await page.$$eval('[data-qf-card]', (cs) => cs.map((c) => { const p = c.querySelector('.qf-card__price').getBoundingClientRect(); const s = c.querySelector('[data-qf-save]').getBoundingClientRect(); const a = c.querySelector('[data-qf-apply-q]').getBoundingClientRect(); const tm = c.querySelector('[data-qf-timing]'); const t = tm.getBoundingClientRect(); return { text: c.querySelector('[data-qf-apply-q]').textContent.trim(), order: p.bottom <= a.top && a.bottom <= s.top && (tm.hidden || s.bottom <= t.top), sameWidth: Math.abs(a.width - s.width) < 1 }; }));
-  assert(cards.length === 3 && cards.every((c) => c.text === 'APPLY NOW - 10 EASY QUESTIONS' && c.order && c.sameWidth), JSON.stringify(cards));
-  for (const id of ['lowest-preferred', 'average-standard']) {
-    await clickApply(page, `[data-qf-card="${id}"] [data-qf-apply-q]`);
-    await page.waitForSelector('[data-qa]:not([hidden])');
-    assert((await page.textContent('#qa-title')).trim() === '10 Easy Questions', 'heading');
-    await page.click('[data-qa-back]');
-    await page.waitForSelector('[data-step="7"]:not([hidden])');
-  }
-  await ctx.close();
+// Funnel synchronization V1.0 (Randy, November 2026): /free-quote/ and /get-rates/ show identical results.
+const resultsSnapshot = (page) => page.evaluate(() => {
+  const txt = (e) => (e ? e.innerText.replace(/\s+/g, ' ').trim() : null);
+  const vis = (e) => e.getBoundingClientRect().height > 0 && getComputedStyle(e).visibility !== 'hidden' && !e.classList.contains('visually-hidden');
+  const cards = [...document.querySelectorAll('.qf-cards > article')];
+  return {
+    top: txt(document.querySelector('.qf-results-top')).replace(/\d+:\d\d$/, 'M:SS'),
+    topHref: document.querySelector('.qf-tel-mark')?.getAttribute('href'),
+    cards: cards.map((c) => ({ cls: c.className.replace(/astro-\S+/g, '').trim(), parts: [...c.children].filter(vis).map((k) => txt(k)), height: Math.round(c.getBoundingClientRect().height), links: [...c.querySelectorAll('a')].filter(vis).map((x) => x.getAttribute('href')) })),
+    colors: {
+      verified: [...document.querySelectorAll('.qf-card__verified')].map((e) => getComputedStyle(e).color),
+      meter: [...document.querySelectorAll('.qf-meter__title')].map((e) => getComputedStyle(e).color),
+      zip: [...document.querySelectorAll('.qf-card__zip')].map((e) => getComputedStyle(e).backgroundColor),
+      mail: [...document.querySelectorAll('.qf-card__mail')].map((e) => getComputedStyle(e).backgroundColor),
+    },
+    bottoms: [...document.querySelectorAll('.qf-card__mail, .qf-randy__save:last-child')].map((b) => Math.round(b.getBoundingClientRect().bottom)),
+    hiddenSave: [...document.querySelectorAll('[data-qf-save]')].every((b) => b.hidden),
+    coverage: document.querySelector('.qf-adjust input[name="coverage"]:checked')?.value,
+    controls: [...document.querySelectorAll('.qf-adjust legend, .qf-adjust label')].map((e) => txt(e)).filter(Boolean).join('|'),
+  };
 });
+for (const width of [390, 1280]) {
+  await check(`Funnel sync V1.0 (${width}px): /free-quote/ results match /get-rates/ exactly (cards, colors, Randy card, links, sizes, controls)`, async () => {
+    const snaps = {};
+    for (const funnel of ['get-rates', 'free-quote']) {
+      const { ctx, page } = await toRates({ funnel, width, owner: true, phone: `214-867-58${width === 390 ? 1 : 2}${funnel === 'get-rates' ? 1 : 2}` });
+      await page.waitForTimeout(1500); // the results fade in; compare after it settles
+      snaps[funnel] = await resultsSnapshot(page);
+      await page.screenshot({ path: `/tmp/claude-0/sync-${funnel}-${width}.png`, fullPage: true });
+      await ctx.close();
+    }
+    const a = snaps['get-rates'], b = snaps['free-quote'];
+    const diffs = [];
+    const walk = (x, y, at) => {
+      if (x && y && typeof x === 'object' && typeof y === 'object') { for (const k of new Set([...Object.keys(x), ...Object.keys(y)])) walk(x[k], y[k], `${at}.${k}`); return; }
+      if (JSON.stringify(x) !== JSON.stringify(y)) diffs.push(`${at}: ${JSON.stringify(x)} vs ${JSON.stringify(y)}`);
+    };
+    walk(a, b, 'results');
+    assert(!diffs.length, `differs: ${diffs.join(' ; ')}`);
+    assert(a.cards.length === 3 && a.cards[2].cls.includes('qf-randy'), JSON.stringify(a.cards.map((c) => c.cls)));
+    assert(a.top.startsWith('Call 888-656-4648 for the Lowest Rates Available in Your ZIP Code.') && a.topHref === 'tel:+18886564648', a.top);
+    assert(a.colors.verified.every((c) => c === 'rgb(194, 65, 12)') && a.colors.meter.every((c) => c === 'rgb(46, 125, 50)'), JSON.stringify(a.colors));
+    assert(a.hiddenSave && a.coverage === '5000', JSON.stringify([a.hiddenSave, a.coverage]));
+    if (width === 1280) assert(new Set(a.cards.map((c) => c.height)).size === 1 && new Set(a.bottoms).size === 1, JSON.stringify([a.cards.map((c) => c.height), a.bottoms]));
+  });
+}
 
 await check('exact questions and answer order; nothing preselected; multiple choices; None of the above stands alone; exact feedback; progress; completion', async () => {
   const { ctx, page } = await toRates({ phone: '214-867-5321' });
@@ -186,7 +218,7 @@ await check('an ordinary visitor to /randy/ sees the normal card (no confirmatio
   const page = await ctx.newPage();
   await page.goto(`${srv.base}/randy/`);
   const s = await page.evaluate(() => ({ received: getComputedStyle(document.querySelector('.rc-received')).display, call: [...document.querySelectorAll('[data-card-action="call"] span')].filter((x) => getComputedStyle(x).display !== 'none').map((x) => x.textContent.trim()).join('|') }));
-  assert(s.received === 'none' && s.call === 'Call Randy|888-862-9456', JSON.stringify(s));
+  assert(s.received === 'none' && s.call === 'Contact Randy Directly|888-862-9456', JSON.stringify(s)); // contact page V1.2
   await ctx.close();
 });
 
@@ -315,58 +347,6 @@ for (const [funnel, width] of [['get-rates', 390], ['free-quote', 1280]]) {
   });
 }
 
-for (const width of [390, 1280]) {
-  await check(`Results layout V1.1 (${width}px): compact top line with the yellow number, symmetric card content, yellow APPLY NOW text, white SAVE text, no icons, "2-Year Wait Plan"`, async () => {
-    const ctx = await browser.newContext({ viewport: { width, height: 900 }, extraHTTPHeaders: { 'x-real-ip': `198.51.100.${ip++}` } });
-    const page = await ctx.newPage();
-    // Gerber has no TEST-ONLY rates here: the price response gets a Gerber card (display data only).
-    await page.route('**/api/price-explorer/', async (route) => {
-      const res = await route.fetch();
-      const body = await res.json();
-      const g = body.categories?.find((c) => c.id === 'guaranteed-acceptance');
-      if (g) Object.assign(g, { status: 'ok', monthlyPremium: '35.18', monthlyPremiumCents: 3518, carriers: [{ carrier: 'Gerber Life', plan: 'Guaranteed Life', subtitle: 'No Health Questions', timing: '2-Year Waiting Period', logo: '/images/carriers/gerber-life-logo.png' }], attribution: ['FF-201'] });
-      await route.fulfill({ response: res, json: body });
-    });
-    await page.goto(`${srv.base}/test/`);
-    await page.fill('input[name="password"]', OWNER_TEST_PASSWORD);
-    await page.click('button[type="submit"]');
-    await page.waitForSelector('a[href="/get-rates/"]');
-    await page.goto(`${srv.base}/free-quote/`); // V1.5: website cards (/get-rates/ has the V1.5 cards)
-    for (const sel of ['[data-pick="gender"][data-value="female"]', '[data-pick="age"][data-value="70"]', '[data-pick="tobacco"][data-value="no"]']) await page.click(sel);
-    await page.selectOption('[data-qf-state]', 'Texas');
-    await page.waitForSelector('[data-step="6"]:not([hidden])');
-    await page.waitForTimeout(300);
-    await page.fill('#qf-first', 'Pat Applicant');
-    await page.fill('#qf-phone', `214-867-57${width === 390 ? 10 : 11}`);
-    await page.click('[data-qf-submit]');
-    await page.waitForSelector('[data-qf-card="guaranteed-acceptance"] [data-qf-apply-q]:not([disabled])', { timeout: 10000, state: 'attached' });
-    await page.keyboard.press('Escape');
-    const r = await page.evaluate(() => {
-      const top = document.querySelector('.qf-results-top');
-      const lh = parseFloat(getComputedStyle(top).lineHeight);
-      const tel = top.querySelector('a[href="tel:8888629456"]');
-      const cards = [...document.querySelectorAll('[data-qf-card]')].map((c) => {
-        const cb = c.getBoundingClientRect(), cs = getComputedStyle(c);
-        const L = cb.left + parseFloat(cs.borderLeftWidth) + parseFloat(cs.paddingLeft), R = cb.right - parseFloat(cs.borderRightWidth) - parseFloat(cs.paddingRight);
-        const gaps = ['.qf-card__cat', '[data-qf-apply-q]', '[data-qf-save]', '[data-qf-timing]'].map((s) => { const b = c.querySelector(s).getBoundingClientRect(); return [Math.round(b.left - L), Math.round(R - b.right)]; });
-        return { gaps, timing: c.querySelector('[data-qf-timing]').textContent, svg: c.querySelectorAll('[data-qf-timing] svg').length, apply: getComputedStyle(c.querySelector('[data-qf-apply-q]')).color, save: getComputedStyle(c.querySelector('[data-qf-save]')).color };
-      });
-      return { text: top.textContent.replace(/\s+/g, ' ').trim(), lines: Math.round(top.getBoundingClientRect().height / lh), telBg: tel && getComputedStyle(tel).backgroundColor, countBg: getComputedStyle(top.querySelector('[data-qf-countdown]')).backgroundColor, cards };
-    });
-    assert(/^Call 888-862-9456 for even lower-cost state-specific plans\. Rates viewable for \d+:\d\d$/.test(r.text) && !/30\+/.test(r.text), r.text);
-    assert(r.lines <= (width === 390 ? 2 : 1), `lines ${r.lines}`);
-    assert(r.telBg === 'rgb(255, 235, 59)' && r.countBg === 'rgb(255, 235, 59)', JSON.stringify([r.telBg, r.countBg]));
-    for (const c of r.cards) {
-      assert(c.gaps.every(([l, rt]) => l === 0 && rt === 0), JSON.stringify(c.gaps));
-      assert(c.svg === 0 && c.apply === 'rgb(255, 235, 59)' && c.save === 'rgb(255, 255, 255)', JSON.stringify(c));
-    }
-    assert(r.cards.map((c) => c.timing).join('|') === 'First Day Coverage - $5,000|First Day Coverage - $5,000|2-Year Wait Plan - $5,000', r.cards.map((c) => c.timing).join('|'));
-    await page.click('.qf-adjust input[name="coverage"][value="15000"]', { force: true }).catch(() => page.check('.qf-adjust input[name="coverage"][value="15000"]', { force: true }));
-    await page.waitForFunction(() => document.querySelector('[data-qf-card="guaranteed-acceptance"] [data-qf-timing]')?.textContent === '2-Year Wait Plan - $15,000');
-    await page.screenshot({ path: `/tmp/claude-0/layout11-${width}.png` });
-    await ctx.close();
-  });
-}
 
 for (const [funnel, width] of [['get-rates', 390], ['free-quote', 1280]]) {
   await check(`V2.4 (/${funnel}/, ${width}px, /test/): green headers, yellow feedback, synced counters (also after a deselect), confirmation, then /about/; a failed submit shows no confirmation`, async () => {
