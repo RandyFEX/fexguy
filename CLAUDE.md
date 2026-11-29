@@ -1886,6 +1886,9 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   (countdown unchanged); Randy's buttons read "Busy Right Now? Touch / Here to
   Save My Phone Number" (/randy/) and "Have Time to Review Rates? / Touch Here
   to Call Me Now" (tel:+18886564648, no number shown).
+  V1.24 (Randy, November 2026; preview): from 52rem Randy's heading is 26px
+  (two lines) and his card's gaps are 6px, so the card keeps its height and his
+  last button ends level with the orange buttons.
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name

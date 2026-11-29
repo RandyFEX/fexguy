@@ -793,9 +793,11 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   /* V1.10: on desktop Randy's card is the tallest column; tighter photo and box spacing let its
      lines wrap less, so all three cards end close to their content. */
   @media (min-width: 52rem) {
-    .qf-randy { gap: 0.625rem; }
+    .qf-randy { gap: 0.375rem; }
+    .qf-randy__actions { margin-top: auto; }
     .qf-randy__save { font-size: 1rem; padding-inline: 0.5rem; }
-    .qf-randy__title { font-size: 1.25rem; }
+    /* V1.24 (Randy): a larger two-line heading; the card keeps its height and its last button ends level with the orange buttons. */
+    .qf-randy__title { font-size: 1.625rem; line-height: 1.15; }
     .qf-randy__copy { font-size: 0.9375rem; line-height: 1.35; }
     .qf-randy__who { gap: var(--space-2); padding: var(--space-2); }
     .qf-randy__photo { width: 3.5rem; height: 3.5rem; }
