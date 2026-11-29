@@ -61,7 +61,6 @@ const { title, robots, canonical, headMeta, jsonLd, funnel, apply = false } = As
 const fb = funnel === 'get-rates' && !apply;
 const priceCards = fb ? cards.slice(0, 2) : cards;
 // Randy's National Producer Number, as published on /licenses/.
-const NPN = '17792459';
 const MAILBOX_LINE = 'Call Randy now to get an actual policy in your mailbox to review.';
 const CARD_URL = 'https://funeralfunds.com/randy/';
 ---
@@ -235,14 +234,14 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
           </div>
           <button class="btn qf-btn-cta qf-restart" type="button" data-qf-restart hidden>Start New Quote</button>
           <p class="visually-hidden" role="status" aria-live="polite" data-qf-live></p>
-          <div class="qf-cards">
+          <div class={fb ? 'qf-cards qf-cards--fb' : 'qf-cards'}>
             {priceCards.map((c, i) => (
               <article class="qf-card" data-qf-card={c.id} data-state="locked">
-                <div class="qf-card__logo" data-qf-logo><span class="qf-blur qf-logo-stand" aria-hidden="true">{LOGO_STAND_INS[i]}</span></div>
-                {fb ? (
-                  /* V1.8 (Randy): no generic "Popular National Company" line (its heading stays for screen readers); one state-rates line with the funnel number only. */
+                {fb && (
                   <div class="qf-card__cat"><h3 class="qf-card__label visually-hidden">{`Rate option ${i + 1}`}</h3><p class="qf-card__sub qf-card__sub--fb">For state-specific rates, call <a href={phone.href}>{phone.display}</a></p></div>
-                ) : (
+                )}
+                <div class="qf-card__logo" data-qf-logo><span class="qf-blur qf-logo-stand" aria-hidden="true">{LOGO_STAND_INS[i]}</span></div>
+                {!fb && (
                   <div class="qf-card__cat"><h3 class="qf-card__label">{c.label}</h3><p class="qf-card__sub"><span class="qf-card__sub-line">For lower state-specific rates,</span> <span class="qf-card__sub-line">Call <a href="tel:8888629456">888-862-9456</a></span></p></div>
                 )}
                 <p class="qf-card__plan" data-qf-plan><span class="qf-blur" aria-hidden="true">{PLAN_STAND_INS[i]}</span></p>
@@ -259,15 +258,11 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                       <span class="qf-meter__bar" aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
                       <p class="qf-meter__level">High</p>
                     </div>
-                    <a class="btn qf-card__call qf-card__callnow" href={phone.href}>
-                      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" /></svg>
-                      Call Now
-                    </a>
-                    {/* Mail Me a Policy (V1.8; was Request a Policy) is the former APPLY NOW button: same action (the 10 Easy Questions at /apply/). */}
-                    <button class="btn qf-card__request" type="button" data-qf-apply-q disabled>Mail Me a Policy</button>
-                    {/* SAVE THIS QUOTE stays in the page for the script, not shown on /get-rates/ (Randy's card offers Save My Contact Info). */}
+                    {/* V1.10: one orange button that calls 888-656-4648 (Call Now and the mailbox line removed).
+                        The hidden apply and save buttons stay only because the page script expects them in every card. */}
+                    <a class="btn qf-card__call qf-card__mail" href={phone.href}>Mail Me a Policy to Review</a>
+                    <button type="button" data-qf-apply-q disabled hidden>Mail Me a Policy</button>
                     <button class="btn qf-card__call qf-card__save" type="button" data-qf-save disabled hidden>SAVE THIS QUOTE TO YOUR PHONE</button>
-                    <p class="qf-card__mailbox">{MAILBOX_LINE}</p>
                   </>
                 ) : (
                   <>
@@ -290,13 +285,10 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                     <p class="qf-randy__speak">Speak Directly With Randy</p>
                     <p>Owner of Funeral Funds</p>
                     <p>Licensed Independent Insurance Agent</p>
-                    <p>National Producer Number: {NPN}</p>
                   </div>
                 </div>
-                <a class="btn qf-card__call qf-randy__call" href={phone.href}>Call for Lower Rates</a>
                 <a class="qf-randy__number" href={phone.href}>{phone.display}</a>
                 <a class="btn qf-randy__save" href={CARD_URL}>Save My Contact Info</a>
-                <p class="qf-randy__fine">No obligation to purchase.</p>
                 <p class="qf-card__mailbox">{MAILBOX_LINE}</p>
               </article>
             )}
@@ -760,10 +752,11 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-meter__bar > span { height: 0.625rem; border-radius: 3px; background: #2e7d32; }
   .qf-meter__bar > span:last-child { background: #d7dbd9; }
   .qf-meter__level { font-size: 1rem; font-weight: 800; color: #2e7d32; line-height: 1.2; }
-  .qf-card .qf-card__callnow { font-size: 1.25rem; min-height: 3.25rem; }
-  .qf-card__request { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 2.75rem; padding: 0 var(--space-2); font-size: 1.0625rem; font-weight: 800; background: #fff; border: 2px solid #173f35; color: #173f35; border-radius: 0.625rem; cursor: pointer; }
-  .qf-card__request:hover:not(:disabled) { background: #e3ece0; }
-  .qf-card__request:disabled { border-color: #d7dbd9; color: #4b524e; cursor: not-allowed; }
+  /* V1.10: the carrier cards' one button (a call link); its text is shorter than the 11.4-character fit formula assumes, so it keeps 1.125rem. */
+  .qf-card .qf-card__mail { font-size: min(1.125rem, calc((100vw - 124px) / 15)); }
+  @media (min-width: 52rem) { .qf-card .qf-card__mail { font-size: min(1.125rem, calc((min((100vw - 163px) / 3, 283px) - 40px) / 15)); } }
+  /* V1.10: the /get-rates/ cards have 8 rows (state box, logo, plan, price, meter, button, timing, note), not 9. */
+  @media (min-width: 52rem) { .qf-cards--fb { grid-template-rows: repeat(8, auto); } .qf-cards--fb .qf-card, .qf-cards--fb .qf-randy { grid-row: span 8; } }
   .qf-card__sub--fb { margin: 0; font-size: 0.9375rem; text-wrap: balance; }
   .qf-card__sub--fb a { white-space: nowrap; }
   .qf-card__mailbox { margin: 0; font-size: 0.9375rem; line-height: 1.35; font-weight: 600; color: #1c2b26; text-wrap: balance; }
@@ -776,12 +769,21 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-randy__photo { flex: none; width: 4.5rem; height: 4.5rem; border-radius: 50%; object-fit: cover; }
   .qf-randy__id { min-width: 0; font-size: 0.875rem; line-height: 1.35; color: var(--color-text); }
   .qf-randy__speak { font-size: 1.0625rem; font-weight: 800; color: #173f35; line-height: 1.25; }
-  .qf-randy .qf-randy__call { margin-top: auto; font-size: 1.25rem; min-height: 3.25rem; }
-  .qf-randy__number { display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap-target); font-size: 1.5rem; font-weight: 800; color: #173f35; text-decoration: none; white-space: nowrap; }
+  .qf-randy__number { margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap-target); font-size: 1.5rem; font-weight: 800; color: #173f35; text-decoration: none; white-space: nowrap; }
   .qf-randy__number:hover { text-decoration: underline; }
   .qf-randy__save { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 2.75rem; font-size: 1.0625rem; font-weight: 800; background: #173f35; border: 2px solid #173f35; color: #fff; border-radius: 0.625rem; text-decoration: none; }
   .qf-randy__save:hover { background: #0f2d25; color: #fff; }
-  .qf-randy__fine { font-size: 0.875rem; color: #5b6560; }
+  /* V1.10: on desktop Randy's card is the tallest column; tighter photo and box spacing let its
+     lines wrap less, so all three cards end close to their content. */
+  @media (min-width: 52rem) {
+    .qf-randy { gap: 0.625rem; }
+    .qf-randy__title { font-size: 1.25rem; }
+    .qf-randy__copy { font-size: 0.9375rem; line-height: 1.35; }
+    .qf-randy__who { gap: var(--space-2); padding: var(--space-2); }
+    .qf-randy__photo { width: 3.5rem; height: 3.5rem; }
+    .qf-randy__speak { font-size: 1rem; }
+    .qf-randy__id { font-size: 0.8125rem; }
+  }
   .qf-card[data-state='pending'] .qf-card__amount, .qf-card[data-state='unavailable'] .qf-card__amount { font-size: 1.5rem; color: var(--color-text-muted); }
   .qf-card[data-fine] .qf-card__price { display: none; }
   .qf-card[data-fine] .qf-card__note { font-size: 0.75rem; line-height: 1.35; }

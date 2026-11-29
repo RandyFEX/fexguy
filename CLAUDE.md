@@ -1837,6 +1837,15 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   never quoted (`unconfirmedRates`). Published to rates:v1:preview only;
   production needs `npm run rates:publish -- --confirm-production` with
   Randy's approval.
+  V1.10 (Randy, November 2026; preview, replaces V1.9): each carrier card
+  reads, top to bottom, the green state-rates box, logo, plan, premium, per
+  month, the meter, ONE orange "Mail Me a Policy to Review" button that dials
+  888-656-4648 (no longer the /apply/ action; Call Now and the card mailbox
+  line removed), then the First Day Coverage line. Randy's card drops the NPN,
+  Call for Lower Rates and "No obligation to purchase." (it keeps the number,
+  Save My Contact Info and the mailbox line at the bottom). The results top
+  line on /get-rates/ reads 888-656-4648 (tel:+18886564648); other pages keep
+  888-862-9456. Desktop cards span 8 subgrid rows.
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name

@@ -734,10 +734,12 @@ if (root) {
     testBanner.hidden = !test;
     adjust.hidden = false;
     refNote.hidden = false;
-    // Randy (November 2026, wording V1.1): the number is a call link.
+    // Randy (November 2026, wording V1.1): the number is a call link. V1.10: /get-rates/
+    // results use the funnel's campaign number (data-funnel-phone), every other page keeps 888-862-9456.
     const call = document.createElement('a');
-    call.href = 'tel:8888629456';
-    call.textContent = '888-862-9456';
+    const fbResults = root!.dataset.funnel === 'get-rates' && !applyPage;
+    call.href = fbResults ? `tel:+1${funnelPhone.replace(/\D/g, '')}` : 'tel:8888629456';
+    call.textContent = fbResults ? funnelPhone : '888-862-9456';
     call.className = 'qf-tel-mark';
     resultsTitle.replaceChildren('Call ', call, ' for even lower-cost state-specific plans.');
     resultsTitle.classList.remove('visually-hidden');
