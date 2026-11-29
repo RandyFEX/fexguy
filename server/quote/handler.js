@@ -231,13 +231,13 @@ export async function handleQuote(request, env, deps) {
         const loaded = deps.getEngine ? await deps.getEngine().catch(() => null) : null;
         /** @type {any[]} */
         let rates = [];
-        try { rates = loaded ? priceCategories(loaded.engine, quote) : []; } catch {}
+        try { rates = loaded ? priceCategories(loaded.engine, quote, record.funnel) : []; } catch {}
         // The lowest displayed monthly rate for $10,000, saved on the contact for
         // GoHighLevel's first text (server/quote/crm.js RATE_FIELD_KEY).
         /** @type {string | null} */
         let lowest10k = null;
         try {
-          const at10k = loaded ? priceCategories(loaded.engine, { ...quote, coverage: RATE_FIELD_COVERAGE }).filter((c) => c.status === 'ok' && c.monthlyPremium) : [];
+          const at10k = loaded ? priceCategories(loaded.engine, { ...quote, coverage: RATE_FIELD_COVERAGE }, record.funnel).filter((c) => c.status === 'ok' && c.monthlyPremium) : [];
           lowest10k = at10k.sort((a, b) => (a.monthlyPremiumCents ?? 0) - (b.monthlyPremiumCents ?? 0))[0]?.monthlyPremium ?? null;
         } catch {}
         /** @type {{ sent: boolean, ok?: boolean, step?: string, status?: number, contactId?: string, isNew?: boolean, error?: string, rateField?: number | string | null, customFields?: string | null }} */
@@ -313,7 +313,8 @@ export async function handleQuote(request, env, deps) {
       const loaded = deps.getEngine ? await deps.getEngine().catch(() => null) : null;
       if (!loaded) return json(503, { status: 'unavailable', message: 'Prices are not available right now.' });
       // Re-priced on the server: the browser's displayed price is never trusted.
-      const priced = priceCategories(loaded.engine, quote).find((c) => c.id === category.id);
+      // V1.5: priced with the lead's own funnel's categories (/get-rates/: Transamerica and Mutual of Omaha).
+      const priced = priceCategories(loaded.engine, quote, (await store.getLead(v.leadId))?.funnel).find((c) => c.id === category.id);
       if (!priced || priced.status !== 'ok') return json(409, { status: 'unavailable', message: 'This price is not available for these choices.' });
       const record = await store.getLead(v.leadId);
       if (!record) return json(401, { status: 'verify-required' });
@@ -340,7 +341,8 @@ export async function handleQuote(request, env, deps) {
       if (await store.limit([{ key: `call:h:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 30, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
       const loaded = deps.getEngine ? await deps.getEngine().catch(() => null) : null;
       if (!loaded) return json(503, { status: 'unavailable' });
-      const priced = priceCategories(loaded.engine, quote).find((c) => c.id === category.id);
+      // V1.5: priced with the lead's own funnel's categories (/get-rates/: Transamerica and Mutual of Omaha).
+      const priced = priceCategories(loaded.engine, quote, (await store.getLead(v.leadId))?.funnel).find((c) => c.id === category.id);
       if (!priced || priced.status !== 'ok') return json(409, { status: 'unavailable' });
       const record = await store.getLead(v.leadId);
       if (!record) return json(401, { status: 'verify-required' });
@@ -439,7 +441,7 @@ export async function handleQuote(request, env, deps) {
       if (await store.limit([{ key: `vcard:h:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 20, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
       const loaded = deps.getEngine ? await deps.getEngine().catch(() => null) : null;
       if (!loaded) return json(503, { status: 'unavailable' });
-      const categories = priceCategories(loaded.engine, quote);
+      const categories = priceCategories(loaded.engine, quote, (await store.getLead(v.leadId))?.funnel);
       const lines = quoteLines(quote, categories);
       if (!lines.length) return json(409, { status: 'unavailable' });
       const record = await store.getLead(v.leadId);
@@ -474,7 +476,7 @@ export async function handleQuote(request, env, deps) {
       if (!record.application) {
         const loaded = deps.getEngine ? await deps.getEngine().catch(() => null) : null;
         if (!loaded) return json(503, { status: 'unavailable', message: `Please try again, or call ${FUNNEL_PHONE}.` });
-        const categories = priceCategories(loaded.engine, quote);
+        const categories = priceCategories(loaded.engine, quote, record.funnel);
         const rateLines = quoteLines(quote, categories);
         record.application = { at: iso, quote, rateLines, answers, answerLines: applicationLines(answers), comments: commentsSummary(record, quote, commentRates(categories), answers), crm: { delivered: false } };
         await store.putLead(v.leadId, record);

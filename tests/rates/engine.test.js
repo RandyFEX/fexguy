@@ -6,6 +6,7 @@ import { dec, round, toFixed } from '../../server/rates/decimal.js';
 import { createEngine, monthlyPremium, validateDataset } from '../../server/rates/engine.js';
 import { PRODUCTS } from '../../server/rates/products.js';
 import { parseAetnaPreferred, parseMooLevel } from '../../scripts/rates-extract.mjs';
+import { banded } from './banded-fixture.js';
 
 /** A complete fake dataset: rate = age + offset, so every value is distinct. */
 function fakeDataset(id, offsets = { 'male|non-tobacco': 0.17, 'male|tobacco': 0.29, 'female|non-tobacco': 0.31, 'female|tobacco': 0.43, 'male|any': 0.57, 'female|any': 0.61 }) {
@@ -15,6 +16,7 @@ function fakeDataset(id, offsets = { 'male|non-tobacco': 0.17, 'male|tobacco': 0
     for (const gender of ['male', 'female'])
       for (const tobacco of p.tobaccoClasses)
         records.push({ issueAge: age, gender, tobacco, annualRatePer1000: (age + offsets[`${gender}|${tobacco}`]).toFixed(2), sourcePage: 1 });
+  if (p.bands) records.splice(0, records.length, ...banded(p, records));
   const ds = { productId: id, extractedAt: 'test', sourceSha256: 'test', records };
   // A product whose card prints premiums needs them, consistent with its rates.
   if (p.printedPremiums)
@@ -37,6 +39,8 @@ test('formula terms are exactly Randy\'s verified fees and modal factors', () =>
       'aetna-accendo-preferred': ['40', '0.0875', 40, 89],
       'moo-living-promise-level': ['36', '0.089', 45, 85],
       'gerber-guaranteed-life': ['11', '0.083334', 50, 80],
+      // V1.5: Transamerica FE Express Solution (agent guide 07/26 p.4 and p.27).
+      'transamerica-fe-express-select': ['42', '0.0860', 18, 85],
     },
   );
   assert.equal(PRODUCTS['aetna-accendo-preferred'].planClass, 'Preferred');
@@ -185,6 +189,7 @@ test('quoteMany returns each product in order with its own status and no tier', 
     ['aetna-accendo-preferred', true],
     ['moo-living-promise-level', true],
     ['gerber-guaranteed-life', false],
+    ['transamerica-fe-express-select', true],
   ]);
   assert.ok(res.every((r) => !('tier' in r)));
 });

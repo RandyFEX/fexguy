@@ -9,6 +9,7 @@ import { createRequire } from 'node:module';
 import { startFunnelServer, OWNER_TEST_PASSWORD } from './funnel-server.mjs';
 import { PRODUCTS } from '../../server/rates/products.js';
 import { HEALTH_QUESTIONS, FEEDBACK } from '../../server/quote/application.js';
+import { banded } from '../rates/banded-fixture.js';
 const headerCase = (t) => t.replace(/(^|\s)(\S)/g, (_m, sp, ch) => sp + ch.toUpperCase());
 const SUCCESS = "Great News! I've Received Your Answers. I'll Review Your Information To Find Your Best Coverage Options. Randy Funeral Funds";
 // V2.1: the latest upsert carries original_funnel_url, and it comes before the quote tag call.
@@ -29,6 +30,13 @@ for (const [id, rate] of [['aetna-accendo-preferred', '50.00'], ['moo-living-pro
   const records = [];
   for (let a = p.issueAges.min; a <= p.issueAges.max; a++) for (const gender of ['male', 'female']) for (const tobacco of p.tobaccoClasses) records.push({ issueAge: a, gender, tobacco, annualRatePer1000: rate });
   datasets[id] = { productId: id, records };
+}
+// V1.5: TEST-ONLY flat Transamerica rates (one per face-amount band) for /get-rates/.
+{
+  const p = PRODUCTS['transamerica-fe-express-select'];
+  const records = [];
+  for (let a = p.issueAges.min; a <= p.issueAges.max; a++) for (const gender of ['male', 'female']) for (const tobacco of p.tobaccoClasses) records.push({ issueAge: a, gender, tobacco, annualRatePer1000: '45.00' });
+  datasets[p.id] = { productId: p.id, records: banded(p, records) };
 }
 const srv = await startFunnelServer({ production: true, ownerTest: true, datasets });
 const browser = await chromium.launch();
@@ -79,7 +87,8 @@ async function answerAll(page) {
 }
 
 await check('V1.4: in every card, under the premium, APPLY NOW - 10 EASY QUESTIONS then SAVE THIS QUOTE TO YOUR PHONE, then the coverage line; each opens the same questionnaire', async () => {
-  const { ctx, page } = await toRates();
+  // V1.5: the website cards (/free-quote/); /get-rates/ shows Call Now and Request a Policy.
+  const { ctx, page } = await toRates({ funnel: 'free-quote' });
   const cards = await page.$$eval('[data-qf-card]', (cs) => cs.map((c) => { const p = c.querySelector('.qf-card__price').getBoundingClientRect(); const s = c.querySelector('[data-qf-save]').getBoundingClientRect(); const a = c.querySelector('[data-qf-apply-q]').getBoundingClientRect(); const tm = c.querySelector('[data-qf-timing]'); const t = tm.getBoundingClientRect(); return { text: c.querySelector('[data-qf-apply-q]').textContent.trim(), order: p.bottom <= a.top && a.bottom <= s.top && (tm.hidden || s.bottom <= t.top), sameWidth: Math.abs(a.width - s.width) < 1 }; }));
   assert(cards.length === 3 && cards.every((c) => c.text === 'APPLY NOW - 10 EASY QUESTIONS' && c.order && c.sameWidth), JSON.stringify(cards));
   for (const id of ['lowest-preferred', 'average-standard']) {
@@ -139,8 +148,8 @@ await check('production: the Comments field (not Notes) gets the summary at lead
   assert(upsert.body.state === 'TX' && note.body.body.includes('Lead Source: Facebook\nURL: https://funeralfunds.com/get-rates/'), JSON.stringify([upsert.body.state, note.body.body.slice(0, 160)]));
   const ff1 = funnelField(srv.crm.calls, 'https://funeralfunds.com/get-rates/');
   assert(ff1 === true, `get-rates original_funnel_url: ${ff1}`);
-  // TEST-ONLY tables price Mutual of Omaha and Aetna (shown as CVS); Gerber has none here.
-  assert(pre.join('\n') === '70 | Female | TX | Non-tobacco\n$5,000 Coverage\nMutual of Omaha: $21.00/mo\nCVS: $25.38/mo\nPrefers mornings', JSON.stringify(pre));
+  // V1.5: this /get-rates/ lead's cards are Mutual of Omaha and Transamerica (TEST-ONLY tables).
+  assert(pre.join('\n') === '70 | Female | TX | Non-tobacco\n$5,000 Coverage\nMutual of Omaha: $21.00/mo\nTransamerica: $22.96/mo\nPrefers mornings', JSON.stringify(pre));
   const before = srv.crm.calls.length;
   await page.click('[data-qf-card="average-standard"] [data-qf-apply-q]');
   await page.waitForSelector('[data-qa]:not([hidden])');
@@ -319,7 +328,7 @@ for (const width of [390, 1280]) {
     await page.fill('input[name="password"]', OWNER_TEST_PASSWORD);
     await page.click('button[type="submit"]');
     await page.waitForSelector('a[href="/get-rates/"]');
-    await page.goto(`${srv.base}/get-rates/`);
+    await page.goto(`${srv.base}/free-quote/`); // V1.5: website cards (/get-rates/ has the V1.5 cards)
     for (const sel of ['[data-pick="gender"][data-value="female"]', '[data-pick="age"][data-value="70"]', '[data-pick="tobacco"][data-value="no"]']) await page.click(sel);
     await page.selectOption('[data-qf-state]', 'Texas');
     await page.waitForSelector('[data-step="6"]:not([hidden])');

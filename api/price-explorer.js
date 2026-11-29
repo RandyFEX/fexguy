@@ -41,7 +41,9 @@ export async function POST(request) {
     const record = await q.getLead(leadId);
     if (record) await q.putLead(leadId, { ...record, lastQuote: input, lastQuoteAt: new Date().toISOString() });
   };
-  return handlePriceExplorer(request, process.env, { store, getEngine, isVerified, onPriced, unlimited: () => owner === 'valid' });
+  // V1.5: the lead's funnel ("get-rates" shows the Facebook cards).
+  const funnelOf = async (leadId) => (await q.getLead(leadId))?.funnel ?? null;
+  return handlePriceExplorer(request, process.env, { store, getEngine, isVerified, onPriced, funnelOf, unlimited: () => owner === 'valid' });
 }
 
 export async function GET(request) {

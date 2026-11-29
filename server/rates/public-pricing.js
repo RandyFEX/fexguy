@@ -84,7 +84,7 @@ export function parsePricingInput(b) {
 
 /**
  * @typedef {{ eval(script: string, keys: string[], args: (string | number)[]): Promise<unknown> }} LimitStore
- * @typedef {{ store: LimitStore | null, getEngine?: () => Promise<{ engine: any, publishedAt: string } | null>, isVerified?: (request: Request) => Promise<unknown>, onPriced?: (verified: unknown, input: any) => Promise<unknown>, now?: () => number }} Deps
+ * @typedef {{ store: LimitStore | null, funnelOf?: (verified: unknown) => Promise<unknown>, getEngine?: () => Promise<{ engine: any, publishedAt: string } | null>, isVerified?: (request: Request) => Promise<unknown>, onPriced?: (verified: unknown, input: any) => Promise<unknown>, now?: () => number }} Deps
  * @param {Request} request @param {Record<string, string | undefined>} env @param {Deps} deps
  */
 export async function handlePriceExplorer(request, env, deps) {
@@ -123,7 +123,9 @@ export async function handlePriceExplorer(request, env, deps) {
 
   const loaded = deps.getEngine ? await deps.getEngine().catch(() => null) : null;
   if (!loaded) return json(503, { status: 'unavailable', message: 'Prices are not available right now.' });
-  const categories = priceCategories(loaded.engine, input);
+  // V1.5: the lead's funnel picks its cards (/get-rates/: Transamerica and Mutual of Omaha).
+  const funnel = deps.funnelOf ? await deps.funnelOf(verified).catch(() => null) : null;
+  const categories = priceCategories(loaded.engine, input, funnel);
   // Keep the verified lead's current quote selections up to date (best effort).
   if (deps.onPriced) await deps.onPriced(verified, input).catch(() => {});
   return json(200, { status: 'ok', state: 'TX', inputs: input, categories });

@@ -7,6 +7,7 @@
 //   npm run rates:extract -- --aetna "2026 AETNA ACCENDO RATE GUIDE.pdf" \
 //                           --moo "2026 MOO LIVING PROMISE UNDERWRITING - RATE GUIDE.pdf" \
 //                           --gerber "2026 GERBER RATE CARD.pdf"
+//   npm run rates:extract -- --transamerica-csv <knowledge base>/carriers/transamerica/pricing/transamerica-fe-express-solution-annual-rates-07-26.csv
 //
 // Needs pdftotext (poppler-utils). The PDFs are producer-only material:
 // keep them outside the repository (this repository is public).
@@ -125,6 +126,51 @@ export const GERBER_DERIVATION =
   'ROUND(((coverage / 1000 x rate) + 11) x 0.083334, 2) reproduces all five printed premiums ($5,000-$25,000) for that ' +
   'issue age and gender. printedPremiums holds the card values exactly as printed.';
 
+/** V1.5 (Randy, November 2026): Transamerica FE Express Solution, Select
+ *  class, from the private knowledge base's verified rate CSV
+ *  (carriers/transamerica/pricing/transamerica-fe-express-solution-annual-rates-07-26.csv,
+ *  checked row by row against agent guide 07/26 pp.19-26). The CSV keeps the
+ *  carrier's own columns; only Select Nonsmoker and Select Smoker are taken.
+ *  The two cells the knowledge base flags as printed out of sequence (open
+ *  issue T-002, product unconfirmedRates) are left out. */
+export function extractTransamericaCsv(csvPath) {
+  const product = PRODUCTS['transamerica-fe-express-select'];
+  const lines = readFileSync(csvPath, 'utf8').trim().split(/\r?\n/);
+  const head = lines[0].split(',');
+  const col = (name) => { const i = head.indexOf(name); if (i < 0) throw new Error(`CSV column missing: ${name}`); return i; };
+  const cols = {
+    'male|non-tobacco': col('Male Select Nonsmoker'), 'male|tobacco': col('Male Select Smoker'),
+    'female|non-tobacco': col('Female Select Nonsmoker'), 'female|tobacco': col('Female Select Smoker'),
+  };
+  const [bandI, ageI, pageI] = [col('Band'), col('Age'), col('PDF Page')];
+  const records = [];
+  for (const line of lines.slice(1)) {
+    const f = line.split(',');
+    const band = Number(f[bandI]);
+    const age = Number(f[ageI]);
+    for (const [k, i] of Object.entries(cols)) {
+      const [gender, tobacco] = k.split('|');
+      if (product.unconfirmedRates.some((u) => u.band === band && u.age === age && u.gender === gender && u.tobacco === tobacco)) continue;
+      const v = f[i].trim();
+      if (!/^\d+\.\d{2}$/.test(v)) throw new Error(`Transamerica band ${band} age ${age} ${k}: "${v}" is not a printed rate`);
+      records.push({ issueAge: age, gender, tobacco, band, annualRatePer1000: v, sourcePage: Number(f[pageI]) });
+    }
+  }
+  records.sort((x, y) => x.band - y.band || x.issueAge - y.issueAge || x.gender.localeCompare(y.gender) || x.tobacco.localeCompare(y.tobacco));
+  const dataset = {
+    fexguyRateData: true,
+    productId: product.id,
+    sourceDocument: product.source.document,
+    sourcePage: product.source.ratePage,
+    sourceSha256: sha256(csvPath),
+    extractedAt: new Date().toISOString(),
+    records,
+  };
+  const problems = validateDataset(product, dataset);
+  if (problems.length) throw new Error(`${product.id}: ${problems.length} problems\n  ${problems.slice(0, 20).join('\n  ')}`);
+  return dataset;
+}
+
 const EXTRACTORS = {
   aetna: { productId: 'aetna-accendo-preferred', page: 2, parse: parseAetnaPreferred },
   moo: { productId: 'moo-living-promise-level', page: 3, parse: parseMooLevel },
@@ -156,6 +202,13 @@ export function extract(key, pdf) {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const keys = Object.keys(EXTRACTORS).filter((k) => args[k]);
+  if (args['transamerica-csv']) {
+    mkdirSync(PRIVATE_DIR, { recursive: true });
+    const ds = extractTransamericaCsv(args['transamerica-csv']);
+    writeFileSync(new URL(`${ds.productId}.json`, PRIVATE_DIR), JSON.stringify(ds, null, 2) + '\n');
+    console.log(`${ds.productId}: ${ds.records.length} rates (sha256 ${ds.sourceSha256.slice(0, 12)})`);
+  }
+  if (!keys.length && args['transamerica-csv']) process.exit(0);
   if (!keys.length) {
     console.error('Usage: npm run rates:extract -- --aetna <pdf> --moo <pdf> --gerber <pdf>');
     process.exit(1);

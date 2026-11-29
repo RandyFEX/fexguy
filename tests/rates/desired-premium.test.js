@@ -8,6 +8,7 @@ import { toFixed } from '../../server/rates/decimal.js';
 import { PRODUCTS } from '../../server/rates/products.js';
 import { AGES, priceCategories, parsePremium } from '../../server/rates/pricing-categories.js';
 import { handlePriceExplorer, parseInput, parsePricingInput } from '../../server/rates/public-pricing.js';
+import { banded } from './banded-fixture.js';
 
 function fake(id) {
   const p = PRODUCTS[id];
@@ -16,6 +17,7 @@ function fake(id) {
     for (const gender of ['male', 'female'])
       for (const tobacco of p.tobaccoClasses)
         records.push({ issueAge: age, gender, tobacco, annualRatePer1000: (age + (gender === 'male' ? 0.37 : 0.53) + (tobacco === 'tobacco' ? 9 : 0) + (id.startsWith('moo') ? 3.11 : 0)).toFixed(2), sourcePage: 1 });
+  if (p.bands) records.splice(0, records.length, ...banded(p, records));
   const ds = { productId: id, extractedAt: 't', sourceSha256: 't', records };
   if (p.printedPremiums)
     ds.printedPremiums = records.flatMap((r) => p.printedPremiums.coverage.map((coverage) => ({

@@ -16,6 +16,7 @@ import { CONSENT_VERSION } from '../../server/quote/consent.js';
 import { handleVcardDownload, personalizeVcard, masterVcard } from '../../server/quote/vcard.js';
 import { QUOTE_DOWNLOADED_TAG } from '../../server/quote/crm.js';
 import { TEST_LEAD_TTL_MS, TEST_NAMESPACE, loginCookies } from '../../server/quote/owner-test.js';
+import { banded } from '../rates/banded-fixture.js';
 
 let redis;
 before(async () => { redis = await startRedis(); });
@@ -28,6 +29,7 @@ function fakeEngine() {
     for (let age = p.issueAges.min; age <= p.issueAges.max; age++)
       for (const gender of ['male', 'female'])
         for (const tobacco of p.tobaccoClasses) records.push({ issueAge: age, gender, tobacco, annualRatePer1000: (age + 0.41 + (tobacco === 'tobacco' ? 7 : 0)).toFixed(2), sourcePage: 1 });
+    if (p.bands) records.splice(0, records.length, ...banded(p, records));
     ds[id] = { productId: id, extractedAt: 't', sourceSha256: 't', records };
     if (p.printedPremiums)
       ds[id].printedPremiums = records.flatMap((r) => p.printedPremiums.coverage.map((coverage) => ({ issueAge: r.issueAge, gender: r.gender, coverage, sourcePage: 1, monthlyPremium: toFixed(monthlyPremium({ coverage, annualRatePer1000: r.annualRatePer1000, policyFee: p.policyFee, modalFactor: p.modalFactor }), 2) })));
@@ -103,8 +105,9 @@ test('production: the vCard carries the displayed quote; the first download upda
   const text = note(await res.text());
   assert.match(text, /^Funeral Funds quote for Pat\nQuote date: [A-Z][a-z]+ \d{1,2}, \d{4}\nCoverage: \$15,000\n/);
   assert.match(text, /Mutual of Omaha: \$\d+\.\d\d\/month/);
-  assert.match(text, /Aetna: \$\d+\.\d\d\/month/);
-  assert.match(text, /Gerber Life: \$\d+\.\d\d\/month \(2-year waiting period\)/);
+  // V1.5: /get-rates/ (this lead's funnel) shows Transamerica and Mutual of Omaha, no Gerber card.
+  assert.match(text, /Transamerica: \$\d+\.\d\d\/month/);
+  assert.doesNotMatch(text, /Aetna|Gerber/);
   assert.match(text, /Call Randy directly at 888-862-9456 for possibly lower-cost options available in your state\.\nLife insurance\nBurial insurance\nCremation insurance\nFinal expense insurance\nFuneral insurance$/);
   assert.doesNotMatch(text, /Smith|Texas|214|68|female/i, 'no unnecessary personal data');
   const after = crmCalls(b).slice(deliveryCalls);

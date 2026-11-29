@@ -8,6 +8,7 @@ import { toFixed } from '../../server/rates/decimal.js';
 import { PRODUCTS } from '../../server/rates/products.js';
 import { buildRatePayload, clearRateCache, loadRateEngine, ratesKey, CACHE_MS } from '../../server/rates/rate-store.js';
 import { handleRateQuote } from '../../server/rates/handler.js';
+import { banded } from './banded-fixture.js';
 
 const KEY = 'k'.repeat(40);
 const ENV = { RATE_ENGINE_API_KEY: KEY, VERCEL_ENV: 'preview' };
@@ -19,6 +20,7 @@ function fake(id) {
     for (const gender of ['male', 'female'])
       for (const tobacco of p.tobaccoClasses)
         records.push({ issueAge: age, gender, tobacco, annualRatePer1000: (age + (gender === 'male' ? 0.37 : 0.53) + (tobacco === 'tobacco' ? 9 : 0)).toFixed(2), sourcePage: 1 });
+  if (p.bands) records.splice(0, records.length, ...banded(p, records));
   const ds = { fexguyRateData: true, productId: id, extractedAt: 'test', sourceSha256: 'f'.repeat(64), records };
   if (p.printedPremiums)
     ds.printedPremiums = records.flatMap((r) => p.printedPremiums.coverage.map((coverage) => ({
@@ -58,7 +60,7 @@ test('store: a published payload loads; previews never read the production key',
   const store = memoryStore({ 'rates:v1:preview': JSON.stringify(payload), 'hqs:questions:preview': 'untouched' });
   const loaded = await loadRateEngine(store, { VERCEL_ENV: 'preview' });
   assert.equal(loaded.publishedAt, '2026-11-03T00:00:00.000Z');
-  assert.deepEqual(Object.values(loaded.engine.status()), ['loaded', 'loaded', 'loaded']);
+  assert.deepEqual(Object.values(loaded.engine.status()), ['loaded', 'loaded', 'loaded', 'loaded']);
   assert.deepEqual(store.reads, ['rates:v1:preview']);
   assert.equal(store.data.get('hqs:questions:preview'), 'untouched');
   clearRateCache();
@@ -77,7 +79,7 @@ test('store: fails closed on missing, corrupt or invalid data; caches for 5 minu
   all['gerber-guaranteed-life'].printedPremiums[0].monthlyPremium = '0.01';
   const store = memoryStore({ 'rates:v1:preview': JSON.stringify({ format: 'fexguy-rates-1', publishedAt: 'x', datasets: all }) });
   const loaded = await loadRateEngine(store, ENV, 1000);
-  assert.deepEqual(loaded.engine.status(), { 'aetna-accendo-preferred': 'loaded', 'moo-living-promise-level': 'loaded', 'gerber-guaranteed-life': 'invalid' });
+  assert.deepEqual(loaded.engine.status(), { 'aetna-accendo-preferred': 'loaded', 'moo-living-promise-level': 'loaded', 'gerber-guaranteed-life': 'invalid', 'transamerica-fe-express-select': 'loaded' });
   await loadRateEngine(store, ENV, 1000 + CACHE_MS - 1);
   assert.equal(store.reads.length, 1, 'cached');
   await loadRateEngine(store, ENV, 1000 + CACHE_MS);

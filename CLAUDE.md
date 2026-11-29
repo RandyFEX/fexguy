@@ -1801,6 +1801,31 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   (display only; CARRIER_DISPLAY keeps "2-Year Waiting Period" for records
   and the vCard). APPLY NOW - 10 EASY QUESTIONS text is the GET 3 RATES NOW
   banner yellow (#ffeb3b, QuoteBox.astro); SAVE keeps white.
+- **Quote results conversion redesign V1.5 (Randy, November 2026; PREVIEW
+  ONLY, not approved for production):** /get-rates/ only (fb in
+  QuoteFunnelPage.astro; /free-quote/ and /apply/ unchanged). Two price
+  cards, Transamerica FE Express Solution (Select class) and Mutual of Omaha
+  Living Promise Level, ranked by premium (`FACEBOOK_CATEGORIES` in
+  server/rates/pricing-categories.js; the lead's `funnel` picks the cards in
+  the pricing API, Apply, call taps, vCard and Agent CRM), no Gerber card.
+  Each carrier card: an Approval Potential meter (five green of six
+  segments, "High"; qualitative, no numbers), an orange Call Now
+  (tel:+18886564648), Request a Policy (the former APPLY NOW button, same
+  /apply/ action), and "Call Randy now to get an actual policy in your
+  mailbox to review."; SAVE THIS QUOTE stays in the markup, hidden. Third
+  card: Randy's call card (Not Finding the Rates You Want?, his photo, NPN
+  17792459, Call for Lower Rates and the number 888-656-4648, Save My Contact
+  Info linking https://funeralfunds.com/randy/, No obligation to purchase.).
+  Transamerica rates: product `transamerica-fe-express-select` (code
+  FF-104; $42 fee, 0.0860 monthly, ages 18-85, face $5,000-$100,000 and
+  $25,000 at 76-85, four face-amount bands, NY unavailable), extracted from
+  the private knowledge base CSV with `npm run rates:extract --
+  --transamerica-csv <csv>` (agent guide 07/26 pp.19-27; the p.27 example
+  reproduces to the cent). The two Band 1 Male Select Smoker cells at ages
+  80 and 82 that the guide prints out of sequence (knowledge base T-002) are
+  never quoted (`unconfirmedRates`). Published to rates:v1:preview only;
+  production needs `npm run rates:publish -- --confirm-production` with
+  Randy's approval.
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name
