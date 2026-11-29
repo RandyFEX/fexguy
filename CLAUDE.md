@@ -1855,6 +1855,17 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   Phone" (https://funeralfunds.com/randy/) and "2. Call Randy to get an actual
   policy in your mailbox to review." (a tel:+18886564648 link in the mailbox
   line style).
+  V1.15 (Randy, November 2026; preview, replaces V1.14): the carrier cards'
+  state-rates line and First Day Coverage line sit directly on the white card
+  (no green panels), so the orange button stands out. Randy's card has the
+  carrier cards' dark green border on a #F0F7F2 fill; its copy reads "Let
+  Funeral Funds compare 20+ insurance companies to find the lowest rates
+  available in your ZIP code based on your age and health."; under his
+  identity box two equal dark green buttons with yellow (#ffeb3b) two-line
+  text: "Busy Right Now? / Save Randy to Your Phone Contacts"
+  (https://funeralfunds.com/randy/) and "Have Time to Talk Right Now? / Call
+  Randy at 888-656-4648" (tel:+18886564648). The standalone number and the
+  mailbox line are gone.
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name

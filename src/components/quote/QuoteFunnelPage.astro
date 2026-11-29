@@ -61,7 +61,6 @@ const { title, robots, canonical, headMeta, jsonLd, funnel, apply = false } = As
 const fb = funnel === 'get-rates' && !apply;
 const priceCards = fb ? cards.slice(0, 2) : cards;
 // Randy's National Producer Number, as published on /licenses/.
-const MAILBOX_LINE = '2. Call Randy to get an actual policy in your mailbox to review.';
 const CARD_URL = 'https://funeralfunds.com/randy/';
 ---
 
@@ -278,7 +277,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             {fb && (
               <article class="qf-card qf-randy" aria-labelledby="qf-randy-title">
                 <h3 class="qf-randy__title" id="qf-randy-title">Not Finding the Rates You Want?</h3>
-                <p class="qf-randy__copy">Funeral Funds often has state-specific insurance plans available at lower cost.</p>
+                <p class="qf-randy__copy">Let Funeral Funds compare 20+ insurance companies to find the lowest rates available in your ZIP code based on your age and health.</p>
                 <div class="qf-randy__who">
                   <img class="qf-randy__photo" src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png" alt="Randy VanderVaate" width="500" height="500" loading="lazy" decoding="async" />
                   <div class="qf-randy__id">
@@ -287,9 +286,11 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                     <p>Licensed Insurance Agent</p>
                   </div>
                 </div>
-                <a class="qf-randy__number" href={phone.href}>{phone.display}</a>
-                <a class="btn qf-randy__save" href={CARD_URL}>1. Save Randy&apos;s Info to Your Phone</a>
-                <p class="qf-card__mailbox"><a class="qf-randy__mailcall" href={phone.href}>{MAILBOX_LINE}</a></p>
+                {/* V1.15: two dark green buttons with yellow two-line text: save Randy's contact (primary), then call. */}
+                <div class="qf-randy__actions">
+                  <a class="btn qf-randy__save" href={CARD_URL}><span>Busy Right Now?</span><span>Save Randy to Your Phone Contacts</span></a>
+                  <a class="btn qf-randy__save" href={phone.href}><span>Have Time to Talk Right Now?</span><span>Call Randy at {phone.display}</span></a>
+                </div>
               </article>
             )}
           </div>
@@ -760,12 +761,13 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-card__sub--fb { margin: 0; font-size: 0.9375rem; text-wrap: balance; }
   .qf-card__sub--fb a { white-space: nowrap; }
   /* V1.11: "For best rates in your ZIP code," stays one line; the box gives it more width and the text scales only if a card is too narrow. */
-  .qf-card__cat:has(.qf-card__sub--fb) { padding-inline: 0.5rem; }
+  .qf-card__cat:has(.qf-card__sub--fb) { padding-inline: 0.5rem; background: none; }
+  /* V1.15: on /get-rates/ the coverage line sits on the white card (no green panel). */
+  .qf-cards--fb .qf-card__timing { background: none; }
   .qf-card__sub--fb { font-size: min(0.9375rem, calc((100vw - 104px) / 15.6)); }
   @media (min-width: 52rem) { .qf-card__sub--fb { font-size: min(0.9375rem, calc((min((100vw - 163px) / 3, 283px) - 48px) / 15.6)); } }
-  .qf-card__mailbox { margin: 0; font-size: 0.9375rem; line-height: 1.35; font-weight: 600; color: #1c2b26; text-wrap: balance; }
-  .qf-randy__mailcall { color: inherit; text-decoration: underline; }
-  .qf-randy { border-color: var(--color-cta); border-top-color: var(--color-cta); background: #fffaf3; display: flex; flex-direction: column; gap: var(--space-2); }
+  /* V1.15: the carrier cards' dark green border (unchanged from .qf-card) on a pale green fill. */
+  .qf-randy { background: #f0f7f2; display: flex; flex-direction: column; gap: var(--space-2); }
   @media (min-width: 52rem) { .qf-randy { display: flex; grid-row: span 9; } }
   .qf-randy p { margin: 0; }
   .qf-randy__title { margin: 0; font-size: 1.375rem; line-height: 1.2; font-weight: 800; color: #173f35; text-wrap: balance; }
@@ -774,15 +776,16 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-randy__photo { flex: none; width: 4.5rem; height: 4.5rem; border-radius: 50%; object-fit: cover; }
   .qf-randy__id { min-width: 0; font-size: 0.875rem; line-height: 1.35; color: var(--color-text); }
   .qf-randy__speak { font-size: 1.0625rem; font-weight: 800; color: #173f35; line-height: 1.25; }
-  .qf-randy__number { margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap-target); font-size: 1.5rem; font-weight: 800; color: #173f35; text-decoration: none; white-space: nowrap; }
-  .qf-randy__number:hover { text-decoration: underline; }
-  .qf-randy__save { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 2.75rem; font-size: 1.0625rem; font-weight: 800; background: #173f35; border: 2px solid #173f35; color: #fff; border-radius: 0.625rem; text-decoration: none; }
-  .qf-randy__save:hover { background: #0f2d25; color: #fff; }
+  .qf-randy__save { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; min-height: 3.75rem; padding: 0.5rem var(--space-2); font-size: 1.0625rem; line-height: 1.25; font-weight: 800; text-align: center; background: #173f35; border: 2px solid #173f35; color: #ffeb3b; border-radius: 0.625rem; text-decoration: none; text-wrap: balance; }
+  .qf-randy__save:hover { background: #0f2d25; color: #ffeb3b; }
+  /* V1.15: both buttons share one height (the taller one's). */
+  .qf-randy__actions { margin-top: auto; display: grid; grid-auto-rows: 1fr; gap: var(--space-2); }
+  .qf-randy__save { gap: 0.125rem; }
   /* V1.10: on desktop Randy's card is the tallest column; tighter photo and box spacing let its
      lines wrap less, so all three cards end close to their content. */
   @media (min-width: 52rem) {
-    .qf-randy { gap: 0.625rem; justify-content: space-between; }
-    .qf-randy .qf-randy__number { margin-top: 0; }
+    .qf-randy { gap: 0.625rem; }
+    .qf-randy__save { font-size: 1rem; padding-inline: 0.5rem; }
     .qf-randy__title { font-size: 1.25rem; }
     .qf-randy__copy { font-size: 0.9375rem; line-height: 1.35; }
     .qf-randy__who { gap: var(--space-2); padding: var(--space-2); }
