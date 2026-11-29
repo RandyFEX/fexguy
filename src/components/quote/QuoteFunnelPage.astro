@@ -61,7 +61,7 @@ const { title, robots, canonical, headMeta, jsonLd, funnel, apply = false } = As
 const fb = funnel === 'get-rates' && !apply;
 const priceCards = fb ? cards.slice(0, 2) : cards;
 // Randy's National Producer Number, as published on /licenses/.
-const MAILBOX_LINE = 'Call Randy now to get an actual policy in your mailbox to review.';
+const MAILBOX_LINE = '2. Call Randy to get an actual policy in your mailbox to review.';
 const CARD_URL = 'https://funeralfunds.com/randy/';
 ---
 
@@ -238,7 +238,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             {priceCards.map((c, i) => (
               <article class="qf-card" data-qf-card={c.id} data-state="locked">
                 {fb && (
-                  <div class="qf-card__cat"><h3 class="qf-card__label visually-hidden">{`Rate option ${i + 1}`}</h3><p class="qf-card__sub qf-card__sub--fb">For state-specific rates, call <a href={phone.href}>{phone.display}</a></p></div>
+                  <div class="qf-card__cat"><h3 class="qf-card__label visually-hidden">{`Rate option ${i + 1}`}</h3><p class="qf-card__sub qf-card__sub--fb"><span class="qf-card__sub-line">For best rates in your ZIP code,</span> <span class="qf-card__sub-line">call <a href={phone.href}>{phone.display}</a></span></p></div>
                 )}
                 <div class="qf-card__logo" data-qf-logo><span class="qf-blur qf-logo-stand" aria-hidden="true">{LOGO_STAND_INS[i]}</span></div>
                 {!fb && (
@@ -278,18 +278,18 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             {fb && (
               <article class="qf-card qf-randy" aria-labelledby="qf-randy-title">
                 <h3 class="qf-randy__title" id="qf-randy-title">Not Finding the Rates You Want?</h3>
-                <p class="qf-randy__copy">We have access to additional state-specific insurance plans that may provide the same coverage at a lower monthly cost.</p>
+                <p class="qf-randy__copy">Funeral Funds often has state-specific insurance plans available at lower cost.</p>
                 <div class="qf-randy__who">
                   <img class="qf-randy__photo" src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png" alt="Randy VanderVaate" width="500" height="500" loading="lazy" decoding="async" />
                   <div class="qf-randy__id">
-                    <p class="qf-randy__speak">Speak Directly With Randy</p>
+                    <p class="qf-randy__speak">Randy VanderVaate</p>
                     <p>Owner of Funeral Funds</p>
-                    <p>Licensed Independent Insurance Agent</p>
+                    <p>Licensed Insurance Agent</p>
                   </div>
                 </div>
                 <a class="qf-randy__number" href={phone.href}>{phone.display}</a>
-                <a class="btn qf-randy__save" href={CARD_URL}>Save My Contact Info</a>
-                <p class="qf-card__mailbox">{MAILBOX_LINE}</p>
+                <a class="btn qf-randy__save" href={CARD_URL}>1. Save Randy&apos;s Info to Your Phone</a>
+                <p class="qf-card__mailbox"><a class="qf-randy__mailcall" href={phone.href}>{MAILBOX_LINE}</a></p>
               </article>
             )}
           </div>
@@ -759,7 +759,12 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   @media (min-width: 52rem) { .qf-cards--fb { grid-template-rows: repeat(8, auto); } .qf-cards--fb .qf-card, .qf-cards--fb .qf-randy { grid-row: span 8; } }
   .qf-card__sub--fb { margin: 0; font-size: 0.9375rem; text-wrap: balance; }
   .qf-card__sub--fb a { white-space: nowrap; }
+  /* V1.11: "For best rates in your ZIP code," stays one line; the box gives it more width and the text scales only if a card is too narrow. */
+  .qf-card__cat:has(.qf-card__sub--fb) { padding-inline: 0.5rem; }
+  .qf-card__sub--fb { font-size: min(0.9375rem, calc((100vw - 104px) / 15.6)); }
+  @media (min-width: 52rem) { .qf-card__sub--fb { font-size: min(0.9375rem, calc((min((100vw - 163px) / 3, 283px) - 48px) / 15.6)); } }
   .qf-card__mailbox { margin: 0; font-size: 0.9375rem; line-height: 1.35; font-weight: 600; color: #1c2b26; text-wrap: balance; }
+  .qf-randy__mailcall { color: inherit; text-decoration: underline; }
   .qf-randy { border-color: var(--color-cta); border-top-color: var(--color-cta); background: #fffaf3; display: flex; flex-direction: column; gap: var(--space-2); }
   @media (min-width: 52rem) { .qf-randy { display: flex; grid-row: span 9; } }
   .qf-randy p { margin: 0; }
@@ -776,7 +781,8 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   /* V1.10: on desktop Randy's card is the tallest column; tighter photo and box spacing let its
      lines wrap less, so all three cards end close to their content. */
   @media (min-width: 52rem) {
-    .qf-randy { gap: 0.625rem; }
+    .qf-randy { gap: 0.625rem; justify-content: space-between; }
+    .qf-randy .qf-randy__number { margin-top: 0; }
     .qf-randy__title { font-size: 1.25rem; }
     .qf-randy__copy { font-size: 0.9375rem; line-height: 1.35; }
     .qf-randy__who { gap: var(--space-2); padding: var(--space-2); }

@@ -1846,6 +1846,15 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   Save My Contact Info and the mailbox line at the bottom). The results top
   line on /get-rates/ reads 888-656-4648 (tel:+18886564648); other pages keep
   888-862-9456. Desktop cards span 8 subgrid rows.
+  V1.11 (Randy, November 2026; preview, replaces V1.10): the green box reads
+  "For best rates in your ZIP code, / call 888-656-4648". Randy's card reads
+  "Not Finding the Rates You Want?", "Funeral Funds often has state-specific
+  insurance plans available at lower cost.", his photo with "Randy
+  VanderVaate" / "Owner of Funeral Funds" / "Licensed Insurance Agent", the
+  clickable 888-656-4648, the green button "1. Save Randy's Info to Your
+  Phone" (https://funeralfunds.com/randy/) and "2. Call Randy to get an actual
+  policy in your mailbox to review." (a tel:+18886564648 link in the mailbox
+  line style).
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name
