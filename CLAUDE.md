@@ -1873,6 +1873,14 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   Time to Talk? / Call Me at 888-656-4648". From 64rem each button line stays
   on one line, scaled to the card width, so the cards end right after their
   content.
+  V1.21 (Randy, November 2026; preview, replaces V1.20): each carrier card
+  reads, top to bottom, a compact yellow (#ffeb3b) bubble with "Lower Rates May
+  Be Available / Based on Your ZIP Code" in dark green, "First Day Coverage -
+  $X" right under it in the same size and weight on the white card, the logo,
+  "Verified Insurance Rate" (the product name stays for screen readers only),
+  the premium and per month, the Approval Potential meter and, last, the
+  orange "Mail Me a Policy to Review". The /get-rates/ cards are plain columns
+  (no shared row grid); Randy's buttons follow his identity box directly.
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name
