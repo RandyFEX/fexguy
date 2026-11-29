@@ -1940,6 +1940,13 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   are gone; a single row of exactly ten orange downward arrows sits directly
   above the save button, spread across its width and bouncing in unison
   (CSS only, transform, static under prefers-reduced-motion).
+- **Contact page V1.1 (Randy, November 2026):** the orange save button on
+  /randy/ reads "Click Here to Save Randy's Info to Your Phone" (large, bold)
+  over "Then Tap Create New Contact or Save on Your Phone." (slightly
+  smaller), both inside the button; the separate help line under it is gone.
+  V1.2 (Randy, November 2026): the green call button reads "Contact Randy
+  Directly" over the larger 888-862-9456 (Randy kept the main number; it still
+  dials tel:8888629456).
 
 - **Card V1.1 (Randy, November 2026):** /randy/ shows, in order, "Randy
   VanderVaate", "Owner & Licensed Life Insurance Agent", "Funeral Funds",

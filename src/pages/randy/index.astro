@@ -26,7 +26,7 @@ const icons = {
 // Card V1.1 (Randy, November 2026): call, Website, Share This Card (no
 // text-message or email actions). vCard refinements V1.0: the call button reads Call Randy.
 const actions = [
-  { key: 'call', label: 'Call Randy', href: card.phone.href },
+  { key: 'call', label: 'Contact Randy Directly', href: card.phone.href }, // Contact page V1.2 (Randy, November 2026)
   { key: 'web', label: 'Website', href: card.website.href },
 ] as { key: keyof typeof icons; label: string; href: string }[];
 const trackName: Record<string, string> = { call: 'call', web: 'website' };
@@ -68,10 +68,10 @@ const trackName: Record<string, string> = { call: 'call', web: 'website' };
       <div class="rc-arrows" aria-hidden="true" data-card-normal>{Array.from({ length: 10 }, () => <span><svg viewBox="0 0 24 24"><path d="M12 4v15m0 0l-6-6m6 6l6-6" /></svg></span>)}</div>
       <a class="rc-save" href={card.vcfPath} download={card.vcfFilename} data-card-save>
         <svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26"><path d={icons.save} /></svg>
-        <span data-card-normal>Save Randy's Info To Your Phone</span>
+        {/* Contact page V1.1 (Randy, November 2026): both instructions inside the button; the separate line under it is gone. */}
+        <span class="rc-save__text" data-card-normal><span class="rc-save__main">Click Here to Save Randy's Info to Your Phone</span><span class="rc-save__sub">Then Tap Create New Contact or Save on Your Phone.</span></span>
         <span data-card-post>SAVE MY CONTACT INFORMATION</span>
       </a>
-      <p class="rc-save__help">Then tap <strong>Create New Contact</strong> or <strong>Save</strong>.</p>
 
       <picture class="rc-photo">
         <source type="image/avif" srcset={card.photo.avif} />
@@ -328,10 +328,25 @@ const trackName: Record<string, string> = { call: 'call', web: 'website' };
   .rc-dept {
     margin-top: 0.75rem;
   }
-  .rc-save__help {
-    margin: 0.5rem 0 1.5rem;
-    font-size: 1.0625rem;
-    color: var(--color-text-muted);
+  /* Contact page V1.1: the first line large and bold, the second slightly smaller; the button keeps the old help line's space below it. */
+  .rc-save {
+    margin-bottom: 1.5rem;
+  }
+  .rc-save__text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    text-align: center;
+  }
+  .rc-save__main {
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+  .rc-save__sub {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.3;
   }
   .rc-btn__num {
     font-size: 1.375rem;
