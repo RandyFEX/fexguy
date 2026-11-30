@@ -108,9 +108,10 @@ export function crmNote(record, rates = []) {
  * @param {typeof fetch} [fetchImpl]
  * @param {string | null} [lowest10k] the lowest displayed monthly rate for $10,000 ("32.87"), saved on the contact for GoHighLevel's text
  * @param {string | null} [comments] the Comments summary (server/quote/comments.js), written before the tag
+ * @param {{ coverage: number, monthlyPremium: string } | null} [displayed] the coverage and lowest premium the visitor first sees (CRM coverage sync V1.0)
  * @returns {Promise<{ sent: boolean, ok?: boolean, step?: string, status?: number, contactId?: string, isNew?: boolean, error?: string, rateField?: number | string | null, customFields?: string | null, commentsField?: string | null }>}
  */
-export async function sendLeadToCrm(env, record, rates = [], fetchImpl = fetch, lowest10k = null, comments = null) {
+export async function sendLeadToCrm(env, record, rates = [], fetchImpl = fetch, lowest10k = null, comments = null, displayed = null) {
   const token = env.AGENT_CRM_TOKEN ?? '';
   const locationId = env.AGENT_CRM_LOCATION_ID ?? '';
   if (!token || !locationId) return { sent: false };
@@ -131,7 +132,7 @@ export async function sendLeadToCrm(env, record, rates = [], fetchImpl = fetch, 
     // V4.36: coverage_amount and monthly_premium ride on the upsert itself, so
     // they are on the contact before any workflow runs. If GoHighLevel refuses
     // them, the upsert is repeated without them (the lead is never lost).
-    const quoteFields = quoteCustomFields(lowest10k, record.quoteAtSubmission, funnelUrl(record));
+    const quoteFields = quoteCustomFields(lowest10k, record.quoteAtSubmission, funnelUrl(record), displayed);
     let up = await call('/contacts/upsert', quoteFields ? { ...crmContact(record, locationId), customFields: quoteFields } : crmContact(record, locationId));
     // V4.41: whether Agent CRM accepted the custom fields (logged on the lead's events).
     /** @type {string | null} */
@@ -195,21 +196,74 @@ export const PREMIUM_FIELD_KEY = 'monthly_premium';
 // sent with the same key convention ("age", "gender"; "35", "Male"/"Female").
 export const AGE_FIELD_KEY = 'age';
 export const GENDER_FIELD_KEY = 'gender';
-/** @param {string | null} lowest10k @param {any} [quote] the quote at submission */
 /** V2.1: Randy's Single Line contact field "Original Funnel URL" (created in Agent CRM). */
 export const FUNNEL_URL_FIELD_KEY = 'original_funnel_url';
-export function quoteCustomFields(lowest10k, quote = {}, entryUrl = null) {
+/**
+ * CRM coverage synchronization V1.0 (Randy, November 2026): coverage_amount and
+ * monthly_premium carry the quote the visitor actually sees (the $5,000 start,
+ * then each later adjustment), never a fixed $10,000. lowest_10k_rate keeps its
+ * own meaning (always the $10,000 rate).
+ * @param {string | null} lowest10k @param {any} [quote] the quote at submission @param {string | null} [entryUrl]
+ * @param {{ coverage: number, monthlyPremium: string } | null} [displayed]
+ */
+export function quoteCustomFields(lowest10k, quote = {}, entryUrl = null, displayed = null) {
   const q = quote ?? {};
   const fields = [];
   // V2.1 (Randy, November 2026): his "Original Funnel URL" field, for {{contact.original_funnel_url}}.
   if (entryUrl) fields.push({ key: FUNNEL_URL_FIELD_KEY, field_value: entryUrl });
   if (Number.isInteger(q.age)) fields.push({ key: AGE_FIELD_KEY, field_value: String(q.age) });
   if (q.gender === 'male' || q.gender === 'female') fields.push({ key: GENDER_FIELD_KEY, field_value: q.gender === 'female' ? 'Female' : 'Male' });
-  if (lowest10k) {
-    fields.push({ key: COVERAGE_FIELD_KEY, field_value: String(RATE_FIELD_COVERAGE) });
-    fields.push({ key: PREMIUM_FIELD_KEY, field_value: lowest10k });
-  }
+  if (displayed) fields.push(...coverageFields(displayed));
   return fields.length ? fields : null;
+}
+
+/** @param {{ coverage: number, monthlyPremium: string }} d */
+export const coverageFields = (d) => [
+  { key: COVERAGE_FIELD_KEY, field_value: String(d.coverage) },
+  { key: PREMIUM_FIELD_KEY, field_value: d.monthlyPremium },
+];
+
+/**
+ * The coverage and premium of the first card the visitor sees: with a coverage
+ * amount, the lowest premium for it; with a Desired Premium, the most coverage
+ * that premium buys (and that card's exact premium).
+ * @param {any} quote @param {any[]} categories
+ * @returns {{ coverage: number, monthlyPremium: string } | null}
+ */
+export function displayedCoverage(quote, categories) {
+  const ok = (categories ?? []).filter((c) => c.status === 'ok' && c.monthlyPremium);
+  if (!ok.length) return null;
+  if (quote?.premium) {
+    const best = ok.filter((c) => Number.isInteger(c.coverage)).sort((a, b) => b.coverage - a.coverage)[0];
+    return best ? { coverage: best.coverage, monthlyPremium: best.monthlyPremium } : null;
+  }
+  if (!Number.isInteger(quote?.coverage)) return null;
+  const low = [...ok].sort((a, b) => (a.monthlyPremiumCents ?? 0) - (b.monthlyPremiumCents ?? 0))[0];
+  return { coverage: quote.coverage, monthlyPremium: low.monthlyPremium };
+}
+
+/**
+ * CRM coverage synchronization V1.0: a later coverage change updates only the
+ * two quote fields on the lead's EXISTING contact (PUT /contacts/:id). No
+ * upsert, tag, note, workflow trigger or other field.
+ * @param {Record<string, string | undefined>} env @param {string} contactId
+ * @param {{ coverage: number, monthlyPremium: string }} d @param {typeof fetch} [fetchImpl]
+ * @returns {Promise<{ sent: boolean, ok?: boolean, status?: number, error?: string }>}
+ */
+export async function sendCoverageToCrm(env, contactId, d, fetchImpl = fetch) {
+  const token = env.AGENT_CRM_TOKEN ?? '';
+  if (!token || !env.AGENT_CRM_LOCATION_ID || !contactId) return { sent: false };
+  try {
+    const res = await fetchImpl(`${API}/contacts/${encodeURIComponent(contactId)}`, {
+      method: 'PUT',
+      headers: { authorization: `Bearer ${token}`, version: '2021-07-28', 'content-type': 'application/json', accept: 'application/json' },
+      body: JSON.stringify({ customFields: coverageFields(d) }),
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    });
+    return { sent: true, ok: res.ok, status: res.status };
+  } catch (e) {
+    return { sent: true, ok: false, error: e instanceof Error ? e.name : 'error' };
+  }
 }
 
 // Personalized quote vCard (Randy, November 2026; server/quote/vcard.js): the

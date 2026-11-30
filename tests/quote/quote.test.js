@@ -820,3 +820,67 @@ test('preview journey (?preview=journey): previews skip the per-IP and per-phone
   for (let i = 0; i <= SUBMIT_LIMITS.ipHour; i++) last = await p.call(startBody({ previewJourney: true }), { origin: PO.origin });
   assert.equal(last.http, 429, 'production keeps its limits');
 });
+
+// CRM coverage synchronization V1.0 (Randy, November 2026).
+const lowestAt = (q) => priceCategories(engine, q).filter((x) => x.status === 'ok').sort((a, b) => a.monthlyPremiumCents - b.monthlyPremiumCents)[0].monthlyPremium;
+const fieldsOf = (body) => Object.fromEntries((body.customFields ?? []).map((f) => [f.key, f.field_value]));
+
+test('CRM coverage sync V1.0: the $5,000 start reaches the contact as $5,000 with its own lowest premium (lowest_10k_rate keeps the $10,000 rate)', async () => {
+  const quote = { age: 70, gender: 'female', tobacco: false, coverage: 5000 };
+  const crm = fakeCrm();
+  const c = client(PROD, { fetchImpl: crm.fetchImpl });
+  const start = await c.call(startBody({ quote }), PO);
+  assert.equal(start.http, 200, JSON.stringify(start.body));
+  const up = fieldsOf(crm.calls.find((x) => x.url.endsWith('/contacts/upsert')).body);
+  assert.equal(up.coverage_amount, '5000');
+  assert.equal(up.monthly_premium, lowestAt(quote));
+  assert.notEqual(up.monthly_premium, lowestAt({ ...quote, coverage: 10000 }));
+  const rateField = crm.calls.find((x) => x.url.endsWith('/contacts/c123') && fieldsOf(x.body)[RATE_FIELD_KEY]);
+  assert.equal(fieldsOf(rateField.body)[RATE_FIELD_KEY], lowestAt({ ...quote, coverage: 10000 }), 'the $10,000 field keeps its meaning');
+});
+
+test('CRM coverage sync V1.0: later changes update only coverage_amount and monthly_premium on the same contact; unchanged, older and test-mode requests send nothing', async () => {
+  const q5 = { age: 70, gender: 'female', tobacco: false, coverage: 5000 };
+  const crm = fakeCrm();
+  const c = client(PROD, { fetchImpl: crm.fetchImpl });
+  const start = await c.call(startBody({ quote: q5 }), PO);
+  assert.equal(start.http, 200);
+  const before = crm.calls.length;
+  const sync = (quote, seq) => c.call({ action: 'coverage-sync', quote, seq }, PO);
+  // The first render repeats the submitted quote: no Agent CRM call.
+  assert.equal((await sync(q5, 1)).body.skipped, 'unchanged');
+  assert.equal(crm.calls.length, before);
+  const puts = () => crm.calls.slice(before);
+  for (const [cov, seq] of [[15000, 2], [20000, 3], [10000, 4]]) {
+    const r = await sync({ ...q5, coverage: cov }, seq);
+    assert.equal(r.body.synced, true, JSON.stringify(r.body));
+    const last = puts().at(-1);
+    assert.equal(last.url, 'https://services.leadconnectorhq.com/contacts/c123', 'the existing contact');
+    assert.deepEqual(fieldsOf(last.body), { coverage_amount: String(cov), monthly_premium: lowestAt({ ...q5, coverage: cov }) });
+    assert.deepEqual(Object.keys(last.body), ['customFields'], 'no name, phone, tags or other fields');
+  }
+  // An older request arriving late never overwrites the newer selection.
+  assert.equal((await sync({ ...q5, coverage: 25000 }, 3)).body.skipped, 'stale');
+  assert.equal(puts().length, 3);
+  const rec = await c.store.getLead(start.body.lead);
+  assert.equal(rec.coverageSync.coverage, 10000);
+  // Desired Premium: the most coverage that premium buys, with that card's premium.
+  const pr = await sync({ age: 70, gender: 'female', tobacco: false, premium: '50.00' }, 5);
+  assert.equal(pr.body.synced, true);
+  const cats = priceCategories(engine, { age: 70, gender: 'female', tobacco: false, premium: '50.00' }).filter((x) => x.status === 'ok');
+  const best = cats.sort((a, b) => b.coverage - a.coverage)[0];
+  assert.deepEqual(fieldsOf(puts().at(-1).body), { coverage_amount: String(best.coverage), monthly_premium: best.monthlyPremium });
+  // Never an upsert, tag, note or second lead.
+  assert.ok(puts().every((x) => !/upsert|tags|notes/.test(x.url)));
+  assert.equal(puts().length, 4);
+  // Test mode (previews, /test/): nothing is sent; the would-be fields are returned.
+  const tcrm = fakeCrm();
+  const t = client(PREVIEW, { fetchImpl: tcrm.fetchImpl });
+  assert.equal((await t.call(startBody({ quote: q5 }))).http, 200);
+  const tr = await t.call({ action: 'coverage-sync', quote: { ...q5, coverage: 15000 }, seq: 2 });
+  assert.equal(tr.body.testMode, true);
+  assert.equal(tr.body.fields.coverage_amount, '15000');
+  assert.equal(tcrm.calls.length, 0, 'no Agent CRM request in test mode');
+  // No session: refused.
+  assert.equal((await c.call({ action: 'coverage-sync', quote: q5, seq: 9 }, { ...PO, withCookie: false })).http, 401);
+});
