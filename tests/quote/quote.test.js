@@ -885,11 +885,11 @@ test('CRM coverage sync V1.0: later changes update only coverage_amount and mont
   assert.equal((await c.call({ action: 'coverage-sync', quote: q5, seq: 9 }, { ...PO, withCookie: false })).http, 401);
 });
 
-test('Form order V1.0: the email address is required, validated and sent to the native Agent CRM email field', async () => {
+test('Form order V1.0: the email address is required (new form), validated and sent to the native Agent CRM email field', async () => {
   const crm = fakeCrm();
   const c = client(PROD, { fetchImpl: crm.fetchImpl });
   for (const bad of ['', 'nope', 'a@b', 'x y@z.com']) {
-    const r = await c.call({ ...startBody(), email: bad }, PO);
+    const r = await c.call({ ...startBody(), givenName: 'Mary', lastName: 'Smith', email: bad }, PO);
     assert.equal(r.http, 400, bad);
     assert.equal(r.body.field, 'email');
   }

@@ -160,9 +160,11 @@ export async function handleQuote(request, env, deps) {
       const quote = parseInput(body.quote);
       if (!isValidName(firstName)) return json(400, { status: 'bad-request', field: 'name', message: 'Please enter your name.' });
       if (!phone) return json(400, { status: 'bad-request', field: 'phone', message: 'Please enter a valid 10-digit US mobile number.' });
-      // Form order V1.0 (Randy, November 2026): a required email address, sent to Agent CRM's native email field.
+      // CRM contact integration V1.0 (Randy, November 2026): the email address goes to Agent CRM's
+      // native email field. Required from the form that sends separate first and last names;
+      // optional (checked when present) for the older single-name form.
       const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : '';
-      if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json(400, { status: 'bad-request', field: 'email', message: 'Please enter a valid email address.' });
+      if ((givenName || email) && (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) return json(400, { status: 'bad-request', field: 'email', message: 'Please enter a valid email address.' });
       if (!state) return bad('Please choose your state.');
       if (!quote) return bad();
       // V3.8: no checkbox. Clicking SEE MY RATES under the disclosure is the
@@ -197,7 +199,7 @@ export async function handleQuote(request, env, deps) {
         firstName,
         ...(givenName ? { givenName, lastName } : {}),
         phone,
-        email,
+        ...(email ? { email } : {}),
         state,
         submittedAt: iso,
         consent: {
