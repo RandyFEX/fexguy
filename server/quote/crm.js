@@ -52,10 +52,13 @@ export function crmContact(record, locationId) {
   // the rest (last name with any suffix, e.g. "Smith Jr."). A first name alone
   // (V1.1) sends no last name (empty values are never sent).
   const full = String(record.firstName ?? '').trim().replace(/\s+/g, ' ');
-  const [first, ...rest] = full.split(' ');
+  const [first0, ...rest0] = full.split(' ');
+  // Contact form V1.1: the separate first and last names, when the lead has them.
+  const first = record.givenName || first0;
+  const rest = record.givenName ? [record.lastName ?? ''] : rest0;
   // V1.9 (Randy, November 2026): the native State field gets the two-letter postal code
   // (the format in GoHighLevel's contact API examples, e.g. "TX").
-  return compact({ locationId, name: full, firstName: first, lastName: rest.join(' '), phone: record.phone, state: STATE_ABBR[record.state] ?? record.state, source: crmSource(record) });
+  return compact({ locationId, name: full, firstName: first, lastName: rest.join(' '), phone: record.phone, email: record.email, state: STATE_ABBR[record.state] ?? record.state, source: crmSource(record) });
 }
 
 /**
