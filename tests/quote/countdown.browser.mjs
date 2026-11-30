@@ -40,7 +40,7 @@ async function verified(opts) {
   for (const s of ['[data-pick="gender"][data-value="male"]', '[data-pick="age"][data-value="60"]', '[data-pick="tobacco"][data-value="no"]']) await page.click(s);
   await page.selectOption('[data-qf-state]', 'Texas');
   await page.fill('#qf-first', 'Test Visitor');
-  await page.fill('#qf-phone', '214-867-5309');
+  await page.fill('#qf-phone', '214-867-5309'); await page.fill('#qf-email', 'pat@example.com');
   await page.click('[data-qf-contact] button[type="submit"]');
   await page.waitForSelector('[data-step="7"]:not([hidden])');
   await ready(page);

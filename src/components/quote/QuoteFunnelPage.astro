@@ -172,35 +172,6 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
              left, "Why Funeral Funds?" right from 48rem; stacked on phones),
              then "Your Contact Information", the summary and the form. -->
         <section class="qf-step" data-step="6" aria-labelledby="qf-s6" hidden>
-          <div class="qf-trust">
-            <div class="qf-agent">
-              <img
-                class="qf-agent__photo"
-                src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png"
-                alt="Randy VanderVaate, founder of Funeral Funds"
-                width="500"
-                height="500"
-                loading="lazy"
-                decoding="async"
-              />
-              <div class="qf-agent__text">
-                <p class="qf-agent__name">Randy VanderVaate</p>
-                <p class="qf-agent__role">Independent Life Insurance Broker</p>
-                <p class="qf-agent__intro">Funeral Funds isn’t a call center. When you call, you’ll deal directly with Randy. As a senior himself, Randy understands what matters most to people planning for their families. You’ll have the same agent helping you with your policy for life.</p>
-                <p class="qf-agent__tagline">5-Star Service + Affordable Rates.</p>
-              </div>
-            </div>
-            <aside class="qf-why" aria-labelledby="qf-why-title">
-              <h2 class="qf-why__title" id="qf-why-title">Why Choose Funeral Funds</h2>
-              <ul class="qf-why__list" role="list">
-                <li>Independent insurance agent</li>
-                <li>Compare multiple insurance companies</li>
-                <li>Professional assistance with your coverage</li>
-                <li>Easy to Add More Coverage Later if Needed</li>
-                <li>Direct Contact: <a href={phone.href} data-qf-direct-call>{phone.display}</a></li>
-              </ul>
-            </aside>
-          </div>
           <h2 class="qf-q qf-q--contact visually-hidden" id="qf-s6" tabindex="-1">Your Contact Information</h2>
           <dl class="qf-summary" aria-label="Your selections" data-qf-summary>
             <div><dt>Gender</dt><dd data-qf-sum="gender"></dd></div>
@@ -220,12 +191,37 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
               <input class="qf-input" id="qf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" required aria-describedby="qf-phone-error" />
               <p class="qf-error" id="qf-phone-error" hidden></p>
             </div>
+            <div class="qf-field">
+              <label class="qf-label" for="qf-email">Email Address</label>
+              <input class="qf-input" id="qf-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="254" required aria-describedby="qf-email-error" />
+              <p class="qf-error" id="qf-email-error" hidden></p>
+            </div>
             <button class="btn qf-continue qf-btn-cta" type="submit" aria-describedby="qf-disclosure" data-qf-submit>SEE MY RATES INSTANTLY</button>
             <!-- V3.8 (Randy, November 2026): no checkbox; clicking the button under this disclosure is the consent. -->
             <p class="qf-disclosure" id="qf-disclosure" data-qf-disclosure>{consentBefore}<a href="/privacy-policy/" target="_blank" rel="noopener">{CONSENT_LINK_TEXT}<span class="visually-hidden"> (opens in a new tab)</span></a>{consentAfter}</p>
             <p class="qf-status" role="status" aria-live="polite" tabindex="-1" data-qf-contact-status></p>
             <p class="qf-reassure"><strong>Our Promise:</strong> No Spam Calls. No Junk Mail.</p>
           </form>
+          <!-- Form order V1.0 (Randy, November 2026): the form first, then Randy's credibility section (Why Choose Funeral Funds removed). -->
+          <div class="qf-trust">
+            <div class="qf-agent">
+              <img
+                class="qf-agent__photo"
+                src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png"
+                alt="Randy VanderVaate, founder of Funeral Funds"
+                width="500"
+                height="500"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="qf-agent__text">
+                <p class="qf-agent__name">Randy VanderVaate</p>
+                <p class="qf-agent__role">Independent Life Insurance Broker</p>
+                <p class="qf-agent__intro">Funeral Funds isn’t a call center. When you call, you’ll deal directly with Randy. As a senior himself, Randy understands what matters most to people planning for their families. You’ll have the same agent helping you with your policy for life.</p>
+                <p class="qf-agent__tagline">5-Star Service + Affordable Rates.</p>
+              </div>
+            </div>
+          </div>
         </section>
 
         <!-- Step 7: the pricing screen (shown once the lead is accepted; the cards load in place) -->
@@ -520,9 +516,9 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   /* V3.7 contact step: a compact trust section (Randy left, "Why Funeral Funds?"
      right from 48rem; stacked on phones), then the heading, the summary and a
      narrower form. */
-  .qf-trust { display: grid; gap: var(--space-3); max-width: 52rem; margin: 0 auto var(--space-4); }
+  .qf-trust { display: grid; gap: var(--space-3); max-width: 52rem; margin: var(--space-4) auto 0; }
   /* V4.10: Randy's panel is centered against the benefits box (stretch + centered flex) so the two columns balance. */
-  @media (min-width: 48rem) { .qf-trust { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--space-4); align-items: stretch; } }
+  
   /* Phones: the photo sits beside the name and role; the paragraph and service line run full width below. */
   .qf-agent { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--space-3); align-items: center; min-width: 0; }
   .qf-agent__text { display: contents; }

@@ -180,7 +180,7 @@ await check('V3.8 consent: no checkbox; the disclosure sits directly under SEE M
   assert(starts === 0, 'the link submitted the form');
   // V1.1: an empty name is refused (nothing sent).
   await page.fill('#qf-first', '');
-  await page.fill('#qf-phone', '214-867-5315');
+  await page.fill('#qf-phone', '214-867-5315'); await page.fill('#qf-email', 'pat@example.com');
   await page.click('[data-qf-submit]');
   assert((await page.textContent('#qf-first-error')).trim() === 'Please enter your name.' && starts === 0, 'name validation');
   await page.fill('#qf-first', 'Ruth Ann Baker-Smith Jr.');
@@ -203,11 +203,11 @@ await check('SEE MY RATES: validates, then (production) delivers to Agent CRM an
   await page.click('[data-qf-submit]');
   assert((await page.textContent('#qf-first-error')).trim() === 'Please enter your name.' && (await page.evaluate(() => document.activeElement?.id)) === 'qf-first', 'name validation');
   await page.fill('#qf-first', 'Dorothy Hale');
-  await page.fill('#qf-phone', '214-555-0123');
+  await page.fill('#qf-phone', '214-555-0123'); await page.fill('#qf-email', 'pat@example.com');
   await page.click('[data-qf-submit]');
   assert((await page.textContent('#qf-phone-error')).includes('10-digit'), 'phone validation');
   assert(srv.crm.calls.length === before, 'an invalid form reached the server');
-  await page.fill('#qf-phone', '(214) 867-5312');
+  await page.fill('#qf-phone', '(214) 867-5312'); await page.fill('#qf-email', 'pat@example.com');
   // Double tap: one submission only.
   let starts = 0;
   page.on('request', (r) => { if (r.url().endsWith('/api/quote/') && /"action":"start"/.test(r.postData() ?? '')) starts++; });
@@ -240,7 +240,7 @@ await check('SEE MY RATES: validates, then (production) delivers to Agent CRM an
 await check('texting option on the Ready to Apply page: quote_text_click (QR code on a computer), no personal data', async () => {
   const { ctx, page, logs } = await open({ viewport: { width: 1280, height: 900 } });
   await page.fill('#qf-first', 'Walter Gray');
-  await page.fill('#qf-phone', '214-867-5313');
+  await page.fill('#qf-phone', '214-867-5313'); await page.fill('#qf-email', 'pat@example.com');
   await page.click('[data-qf-submit]');
   await page.waitForFunction(() => document.querySelector('[data-qf-card="lowest-preferred"]')?.dataset.state === 'ok', null, { timeout: 8000 });
   await page.waitForTimeout(400);
@@ -263,7 +263,7 @@ for (const [label, opts] of [['desktop', { viewport: { width: 1280, height: 900 
   await check(`V4.29 ${label}: Desired Premium first; $50 and $75 show each carrier's coverage; invalid input shows no new result; a preset restores premiums; handoffs carry the card's coverage`, async () => {
     const { ctx, page } = await open(opts);
     await page.fill('#qf-first', 'Ruth Baker');
-    await page.fill('#qf-phone', `(214) 867-${String(5400 + ip).slice(-4)}`);
+    await page.fill('#qf-phone', `(214) 867-${String(5400 + ip).slice(-4)}`); await page.fill('#qf-email', 'pat@example.com');
     await page.click('[data-qf-submit]');
     const allOk = () => page.waitForFunction(() => ['lowest-preferred', 'average-standard', 'guaranteed-acceptance'].every((c) => document.querySelector(`[data-qf-card="${c}"]`)?.dataset.state === 'ok'), null, { timeout: 8000 });
     await allOk();
@@ -345,7 +345,7 @@ await check('V4.31: the results open at $10,000 with $10,000 selected (no covera
   await page.selectOption('[data-qf-state]', 'Texas');
   await page.waitForSelector('[data-step="6"]:not([hidden])');
   await page.fill('#qf-first', 'Walter Grant');
-  await page.fill('#qf-phone', '(214) 867-5390');
+  await page.fill('#qf-phone', '(214) 867-5390'); await page.fill('#qf-email', 'pat@example.com');
   await page.click('[data-qf-submit]');
   const want = priceCategories(premiumEngine, { age: 61, gender: 'male', tobacco: false, coverage: 10000 });
   await page.waitForFunction((w) => w.every((c) => document.querySelector(`[data-qf-card="${c.id}"] [data-qf-amount]`)?.textContent.trim() === c.amount), want.map((c) => ({ id: c.id, amount: `$${c.monthlyPremium}` })), { timeout: 8000 });
@@ -360,7 +360,7 @@ await check('V4.31: the results open at $10,000 with $10,000 selected (no covera
 await check('Agent CRM down: a recoverable error, every input kept, no cards, no conversion; the retry delivers the same saved lead (no duplicate)', async () => {
   const { ctx, page } = await open({ viewport: { width: 1280, height: 900 } });
   await page.fill('#qf-first', 'Harold Moss');
-  await page.fill('#qf-phone', '214-867-5314');
+  await page.fill('#qf-phone', '214-867-5314'); await page.fill('#qf-email', 'pat@example.com');
   srv.crm.down = true;
   await page.click('[data-qf-submit]');
   await page.waitForFunction(() => document.querySelector('[data-qf-contact-status]').classList.contains('is-error'), null, { timeout: 8000 });

@@ -210,6 +210,7 @@ if (root) {
   const contactForm = $<HTMLFormElement>('[data-qf-contact]');
   const firstInput = $<HTMLInputElement>('#qf-first');
   const phoneInput = $<HTMLInputElement>('#qf-phone');
+  const emailInput = $<HTMLInputElement>('#qf-email');
   const submitBtn = $<HTMLButtonElement>('[data-qf-submit]');
   const contactStatus = $('[data-qf-contact-status]');
   const fieldError = (input: HTMLInputElement, message: string) => {
@@ -239,8 +240,13 @@ if (root) {
     const nameOk = isValidName(firstName);
     fieldError(firstInput, nameOk ? '' : 'Please enter your name.');
     fieldError(phoneInput, phoneOk(phoneInput.value) ? '' : 'Please enter a 10-digit US mobile number.');
+    // Form order V1.0: a required email address (the browser's own email check).
+    const email = emailInput.value.trim();
+    const emailOk = email !== '' && emailInput.checkValidity();
+    fieldError(emailInput, emailOk ? '' : 'Please enter a valid email address.');
     if (!nameOk) return firstInput.focus();
     if (!phoneOk(phoneInput.value)) return phoneInput.focus();
+    if (!emailOk) return emailInput.focus();
     const quote = quoteReady();
     if (!quote || !answers.state) return show(1);
     track('quote_contact_submit');
@@ -250,7 +256,7 @@ if (root) {
     submitBtn.disabled = true;
     setStatus(contactStatus, 'Getting your rates…');
     const { http, body } = await api({
-      action: 'start', firstName, phone: phoneInput.value.trim(), state: answers.state, quote,
+      action: 'start', firstName, phone: phoneInput.value.trim(), email, state: answers.state, quote,
       consentVersion: root!.dataset.consentVersion,
       // V4.42: which quote page this is (/free-quote/ or /get-rates/); the server validates it.
       funnel: root!.dataset.funnel,
@@ -263,6 +269,11 @@ if (root) {
     submitBtn.disabled = false;
     if (http !== 200 || body.status !== 'verified') {
       // Nothing is lost: the answers and both fields stay as typed.
+      if (body.field === 'email') {
+        setStatus(contactStatus, '');
+        fieldError(emailInput, body.message ?? 'Please enter a valid email address.');
+        return emailInput.focus();
+      }
       if (body.field === 'phone' || body.field === 'name') {
         const input = body.field === 'phone' ? phoneInput : firstInput;
         setStatus(contactStatus, '');

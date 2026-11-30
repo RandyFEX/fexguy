@@ -60,7 +60,7 @@ async function toContact(page) {
   await page.waitForSelector('[data-step="6"]:not([hidden])');
   await page.waitForTimeout(400);
   await page.fill('#qf-first', 'Owner Test');
-  await page.fill('#qf-phone', '214-867-5309');
+  await page.fill('#qf-phone', '214-867-5309'); await page.fill('#qf-email', 'pat@example.com');
 }
 
 for (const path of ['/get-rates/', '/free-quote/']) {
@@ -118,7 +118,7 @@ await check('an ordinary visitor is unchanged: the submission reaches Agent CRM 
   const crmBefore = srv.crm.calls.length;
   await page.goto(`${srv.base}/free-quote/`);
   await toContact(page);
-  await page.fill('#qf-phone', '214-867-5310');
+  await page.fill('#qf-phone', '214-867-5310'); await page.fill('#qf-email', 'pat@example.com');
   await page.click('[data-qf-submit]');
   await page.waitForFunction(() => [...document.querySelectorAll('[data-qf-card]')].some((c) => c.dataset.state === 'ok'), null, { timeout: 10000 });
   assert(srv.crm.calls.slice(crmBefore).some((c) => c.url.endsWith('/contacts/upsert')), 'Agent CRM upsert');

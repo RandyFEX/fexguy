@@ -1935,6 +1935,13 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   and hides the prices at 10 minutes, but is never shown on these pages. At
   00:00:00 the quote expires (prices hidden, Start New Quote). Test:
   tests/quote/quote-expiry.browser.mjs.
+- **Contact form order V1.0 (Randy, November 2026; preview):** on /get-rates/ and
+  /free-quote/ the contact step shows the summary, then the form (Your Name, Mobile
+  Phone Number, a required Email Address with the browser's email check and email
+  keyboard, SEE MY RATES INSTANTLY, the disclosure, Our Promise), then Randy's
+  credibility section unchanged. "Why Choose Funeral Funds" is removed. The server
+  requires and validates the email (lowercased, stored as `email` on the lead) and
+  sends it to Agent CRM's native email field on the contact upsert.
 - **Quote funnel synchronization V1.0 (Randy, November 2026):** /free-quote/
   and /get-rates/ show the same approved results (the /get-rates/ design from
   V1.5 to V1.27): both render QuoteFunnelPage.astro with the redesigned cards

@@ -86,7 +86,7 @@ function client(env, { fetchImpl, ip = `10.0.0.${++ipCounter}`, now, visit = `vi
 let phoneN = 2000;
 const nextPhone = () => `(214) 77${String(phoneN++).slice(-1)}-${String(1000 + phoneN).slice(-4)}`;
 const startBody = (o = {}) => ({
-  action: 'start', firstName: 'Mary Smith', phone: nextPhone(), state: 'Ohio', consentVersion: CONSENT_VERSION,
+  action: 'start', email: 'pat@example.com', firstName: 'Mary Smith', phone: nextPhone(), state: 'Ohio', consentVersion: CONSENT_VERSION,
   quote: { age: 70, gender: 'female', tobacco: false, coverage: 10000 },
   source: { page: '/free-quote/', utmSource: 'google', utmCampaign: 'fall' }, ...o,
 });
@@ -129,7 +129,7 @@ test('V3.3: SEE MY RATES saves the lead, delivers it to Agent CRM (upsert, tag, 
   assert.equal(crm.calls[0].headers.version, '2021-07-28');
   const rec = await c.store.getLead(start.body.lead);
   const lowest10k = priceCategories(engine, { ...rec.quoteAtSubmission, coverage: 10000 }).filter((x) => x.status === 'ok').sort((a, b) => a.monthlyPremiumCents - b.monthlyPremiumCents)[0].monthlyPremium;
-  assert.deepEqual(crm.calls[0].body, { locationId: 'loc123', name: 'Mary Ann Smith', firstName: 'Mary', lastName: 'Ann Smith', phone: rec.phone, state: 'OH', source: 'Funeral Funds Website Quote', customFields: [{ key: 'original_funnel_url', field_value: 'https://funeralfunds.com/free-quote/' }, { key: 'age', field_value: '70' }, { key: 'gender', field_value: 'Female' }, { key: 'coverage_amount', field_value: '10000' }, { key: 'monthly_premium', field_value: lowest10k }] });
+  assert.deepEqual(crm.calls[0].body, { locationId: 'loc123', name: 'Mary Ann Smith', firstName: 'Mary', lastName: 'Ann Smith', phone: rec.phone, email: 'pat@example.com', state: 'OH', source: 'Funeral Funds Website Quote', customFields: [{ key: 'original_funnel_url', field_value: 'https://funeralfunds.com/free-quote/' }, { key: 'age', field_value: '70' }, { key: 'gender', field_value: 'Female' }, { key: 'coverage_amount', field_value: '10000' }, { key: 'monthly_premium', field_value: lowest10k }] });
   assert.deepEqual(crm.calls[2].body, { tags: ['Funeral Funds - Website Quote'] });
   assert.equal((await c.store.events(start.body.lead)).find((e) => e.type === 'crm-delivered').customFields, 'accepted');
   const note = crm.calls[3].body.body;
@@ -883,4 +883,18 @@ test('CRM coverage sync V1.0: later changes update only coverage_amount and mont
   assert.equal(tcrm.calls.length, 0, 'no Agent CRM request in test mode');
   // No session: refused.
   assert.equal((await c.call({ action: 'coverage-sync', quote: q5, seq: 9 }, { ...PO, withCookie: false })).http, 401);
+});
+
+test('Form order V1.0: the email address is required, validated and sent to the native Agent CRM email field', async () => {
+  const crm = fakeCrm();
+  const c = client(PROD, { fetchImpl: crm.fetchImpl });
+  for (const bad of ['', 'nope', 'a@b', 'x y@z.com']) {
+    const r = await c.call({ ...startBody(), email: bad }, PO);
+    assert.equal(r.http, 400, bad);
+    assert.equal(r.body.field, 'email');
+  }
+  const ok = await c.call({ ...startBody(), email: ' Pat.Smith@Example.COM ' }, PO);
+  assert.equal(ok.http, 200, JSON.stringify(ok.body));
+  assert.equal(crm.calls.find((x) => x.url.endsWith('/contacts/upsert')).body.email, 'pat.smith@example.com');
+  assert.equal((await c.store.getLead(ok.body.lead)).email, 'pat.smith@example.com');
 });

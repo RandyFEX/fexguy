@@ -55,7 +55,7 @@ export function crmContact(record, locationId) {
   const [first, ...rest] = full.split(' ');
   // V1.9 (Randy, November 2026): the native State field gets the two-letter postal code
   // (the format in GoHighLevel's contact API examples, e.g. "TX").
-  return compact({ locationId, name: full, firstName: first, lastName: rest.join(' '), phone: record.phone, state: STATE_ABBR[record.state] ?? record.state, source: crmSource(record) });
+  return compact({ locationId, name: full, firstName: first, lastName: rest.join(' '), phone: record.phone, email: record.email, state: STATE_ABBR[record.state] ?? record.state, source: crmSource(record) });
 }
 
 /**

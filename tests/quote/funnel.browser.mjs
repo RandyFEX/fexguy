@@ -82,7 +82,7 @@ async function walk(page, phone, who = NAMES[phone === PHONES.mobile ? 'mobile' 
   await page.click('[data-pick="tobacco"][data-value="no"]');
   await page.selectOption('[data-qf-state]', 'Ohio');
   await page.fill('#qf-first', who);
-  await page.fill('#qf-phone', phone);
+  await page.fill('#qf-phone', phone); await page.fill('#qf-email', 'pat@example.com');
   await page.click('[data-qf-contact] button[type="submit"]');
 }
 /** V3.3: SEE MY RATES (walk) opens the rates at once; wait for the cards. */
@@ -236,7 +236,7 @@ for (const [name, opts] of [['mobile', devices['iPhone 13']], ['desktop', { view
     assert((await page.getAttribute('[data-qf-disclosure] a', 'href')) === '/privacy-policy/', 'privacy link');
     assert((await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)) <= 0, 'horizontal scroll');
     await page.fill('#qf-first', NAMES[name]);
-    await page.fill('#qf-phone', PHONES[name]);
+    await page.fill('#qf-phone', PHONES[name]); await page.fill('#qf-email', 'pat@example.com');
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.waitForTimeout(400);
     await shot(page, `v35-${name}-3-contact.png`);
@@ -668,7 +668,7 @@ await check('SEE MY RATES works with autofill punctuation (390px and 1440px), re
     // A number the server would refuse is caught on the contact step, with its field.
     await walk(page, '214-555-0123', 'Sms Test');
     assert(await page.isVisible('#qf-phone') && /10-digit/.test(await page.textContent('#qf-phone-error')), `${w}: refused number not caught on the contact step`);
-    await page.fill('#qf-phone', typed);
+    await page.fill('#qf-phone', typed); await page.fill('#qf-email', 'pat@example.com');
     await page.click('[data-qf-contact] button[type="submit"]');
     await page.waitForFunction(() => ['lowest-preferred', 'average-standard', 'guaranteed-acceptance'].every((c) => document.querySelector(`[data-qf-card="${c}"]`)?.getAttribute('data-state') === 'ok'), null, { timeout: 8000 });
     // Returning visitor (reload): prices stay open, nothing asked again.
