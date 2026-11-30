@@ -556,8 +556,46 @@ if (root) {
       }),
     );
   }
+  // CRM coverage synchronization V1.0 (Randy, November 2026): the coverage the
+  // visitor settles on is sent to the server 1.5 s after the last change, one
+  // request at a time (only the newest waiting quote is kept), with an
+  // increasing `seq` the server uses to ignore older requests. It never blocks
+  // or delays the prices; a failure is simply dropped (the next change resends).
+  const SYNC_DELAY_MS = 1500;
+  let syncTimer = 0;
+  let syncSent = '';
+  let syncSeq = 0;
+  let syncBusy = false;
+  let syncNext: PriceQuote | null = null;
+  function scheduleCoverageSync(quote: PriceQuote) {
+    window.clearTimeout(syncTimer);
+    syncTimer = window.setTimeout(() => {
+      syncNext = quote;
+      void flushCoverageSync();
+    }, SYNC_DELAY_MS);
+  }
+  async function flushCoverageSync() {
+    if (syncBusy || !syncNext) return;
+    const quote = syncNext;
+    syncNext = null;
+    const k = JSON.stringify(quote);
+    if (k === syncSent) return;
+    syncBusy = true;
+    try {
+      syncSeq = Math.max(Date.now(), syncSeq + 1);
+      const r = await api({ action: 'coverage-sync', quote, seq: syncSeq });
+      if (r.http === 200) syncSent = k;
+    } catch {
+      // Dropped: the quote experience never waits on this.
+    } finally {
+      syncBusy = false;
+      if (syncNext) void flushCoverageSync();
+    }
+  }
   function render(quote: PriceQuote, categories: Category[]) {
     shown = { quote, categories };
+    // The first quote shown is already on the contact; the server skips an unchanged one without an Agent CRM call.
+    scheduleCoverageSync(quote);
     for (const cat of categories) {
       const el = cards.get(cat.id);
       if (el) setCard(el, cat, cat.status, cat.status === 'ok' ? '' : cat.message ?? '');

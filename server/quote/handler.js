@@ -23,7 +23,7 @@ import { createHmac, randomUUID } from 'node:crypto';
 import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSIONS } from './consent.js';
 import { firstNameOf, isValidName } from './name.js';
 import { toE164US } from './phone.js';
-import { APPLICATION_TAG, FUNNEL_URL_FIELD_KEY, RATE_FIELD_COVERAGE, crmContact, crmSource, funnelSource, funnelUrl, sendApplicationToCrm, sendLeadToCrm } from './crm.js';
+import { APPLICATION_TAG, COVERAGE_FIELD_KEY, FUNNEL_URL_FIELD_KEY, PREMIUM_FIELD_KEY, RATE_FIELD_COVERAGE, crmContact, crmSource, displayedCoverage, funnelSource, funnelUrl, sendApplicationToCrm, sendCoverageToCrm, sendLeadToCrm } from './crm.js';
 import { SESSION_MS, clearCookie, newSid, readCookie, sessionKey, setCookie, sign, unsign, verifiedLead, visitHash, visitOf } from './session.js';
 import { allowedOrigin, parseInput, parsePricingInput } from '../rates/public-pricing.js';
 import { CATEGORIES, priceCategories } from '../rates/pricing-categories.js';
@@ -243,7 +243,10 @@ export async function handleQuote(request, env, deps) {
         /** @type {{ sent: boolean, ok?: boolean, step?: string, status?: number, contactId?: string, isNew?: boolean, error?: string, rateField?: number | string | null, customFields?: string | null }} */
         // V1.4: the compact Comments summary (server/quote/comments.js).
         const comments = rates.length ? commentsSummary(record, quote, commentRates(rates)) : null;
-        const crm = await sendLeadToCrm(env, record, rates, deps.fetchImpl, lowest10k, comments).catch(() => ({ sent: true, ok: false, error: 'error' }));
+        // CRM coverage sync V1.0: coverage_amount / monthly_premium are the quote the visitor sees ($5,000 start).
+        const displayed = displayedCoverage(quote, rates);
+        const crm = await sendLeadToCrm(env, record, rates, deps.fetchImpl, lowest10k, comments, displayed).catch(() => ({ sent: true, ok: false, error: 'error' }));
+        if (displayed) record.coverageSync = { ...displayed, seq: 0, at: iso, delivered: crm.sent && crm.ok === true };
         const delivered = crm.sent && crm.ok === true;
         await store.event(leadId, { at: iso, type: delivered ? 'crm-delivered' : crm.sent ? 'crm-delivery-failed' : 'crm-not-configured', step: crm.step ?? null, status: crm.status ?? null, contactId: crm.contactId ?? null, isNew: crm.isNew ?? null, error: crm.error ?? null, lowest10k, rateField: crm.rateField ?? null, customFields: crm.customFields ?? null, commentsField: /** @type {any} */ (crm).commentsField ?? null }).catch(() => {});
         // V1.9: each CRM step's outcome in the runtime logs (no name, phone or answers).
@@ -492,6 +495,49 @@ export async function handleQuote(request, env, deps) {
       await store.putLead(v.leadId, record);
       if (!delivered) return json(502, { status: 'delivery-failed', message: `We saved your answers but couldn't send them just now. Please tap SUBMIT MY ANSWERS again, or call ${FUNNEL_PHONE}.` });
       return json(200, { status: 'ok', saved: true, testMode: false });
+    }
+
+    // CRM coverage synchronization V1.0 (Randy, November 2026): after a
+    // coverage (or Desired Premium) change on the results, the page sends the
+    // displayed quote (debounced, one request at a time, with an increasing
+    // `seq`). The server re-prices it, ignores an older or unchanged one, and
+    // (production only) updates coverage_amount and monthly_premium on the
+    // lead's EXISTING contact. Never an upsert, tag, note or conversion; test
+    // mode (previews, /test/) sends nothing and returns what it would send.
+    case 'coverage-sync': {
+      const v = await verifiedLead(request, env, store, now);
+      if (!v) return json(401, { status: 'verify-required' });
+      const quote = parsePricingInput(body.quote);
+      const seq = Number.isSafeInteger(body.seq) && body.seq > 0 ? body.seq : null;
+      if (!quote || !seq) return bad();
+      if (await store.limit([{ key: `cov:h:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 120, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
+      const record = await store.getLead(v.leadId);
+      if (!record) return json(401, { status: 'verify-required' });
+      const prev = record.coverageSync ?? null;
+      if (prev && prev.seq >= seq) return json(200, { status: 'ok', skipped: 'stale' });
+      const loaded = deps.getEngine ? await deps.getEngine().catch(() => null) : null;
+      if (!loaded) return json(503, { status: 'unavailable' });
+      const d = displayedCoverage(quote, priceCategories(loaded.engine, quote, record.funnel));
+      if (!d) return json(409, { status: 'unavailable' });
+      const live = !test && record.mode !== 'test' && record.mode !== 'preview-sample';
+      const fields = { [COVERAGE_FIELD_KEY]: String(d.coverage), [PREMIUM_FIELD_KEY]: d.monthlyPremium };
+      const same = prev && prev.coverage === d.coverage && prev.monthlyPremium === d.monthlyPremium && (prev.delivered || !live);
+      if (same) {
+        record.coverageSync = { ...prev, seq };
+        await store.putLead(v.leadId, record);
+        return json(200, { status: 'ok', skipped: 'unchanged', fields, ...(!live ? { testMode: true } : {}) });
+      }
+      /** @type {{ sent: boolean, ok?: boolean, status?: number, error?: string }} */
+      let crm = { sent: false };
+      if (live && record.crm?.contactId) crm = await sendCoverageToCrm(env, record.crm.contactId, d, deps.fetchImpl);
+      // A newer request may have finished while this one waited on Agent CRM: never overwrite it.
+      const latest = (await store.getLead(v.leadId)) ?? record;
+      if ((latest.coverageSync?.seq ?? 0) >= seq) return json(200, { status: 'ok', skipped: 'stale' });
+      latest.coverageSync = { ...d, seq, at: iso, delivered: crm.sent && crm.ok === true };
+      await store.putLead(v.leadId, latest);
+      await store.event(v.leadId, { at: iso, type: live ? (crm.ok ? 'crm-coverage-updated' : crm.sent ? 'crm-coverage-failed' : 'crm-coverage-skipped') : 'coverage-sync-test', ...d, status: crm.status ?? null, error: crm.error ?? null }).catch(() => {});
+      if (live) console.log(JSON.stringify({ event: 'quote-crm', type: crm.ok ? 'crm-coverage-updated' : crm.sent ? 'crm-coverage-failed' : 'crm-coverage-skipped', funnel: record.funnel, status: crm.status ?? null }));
+      return json(200, { status: 'ok', synced: live && crm.ok === true, fields, ...(!live ? { testMode: true, crmPreview: { contact: 'existing contact (none in test mode)', newContact: false, tag: false, note: false, fields } } : {}) });
     }
 
     // Start New Quote: end this visit's verified session. The lead's

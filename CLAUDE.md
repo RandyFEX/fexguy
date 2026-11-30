@@ -1774,6 +1774,19 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   convention; the fallback is unchanged). The crm-delivered event logs
   `customFields` ("accepted", or "refused-<status>" when the retry without
   them was used).
+  **CRM coverage synchronization V1.0 (Randy, November 2026; supersedes the
+  V4.36 "$10,000" values):** `coverage_amount` and `monthly_premium` carry
+  the quote the visitor actually sees: at SEE MY RATES the submitted coverage
+  (the $5,000 start) and the lowest premium for it (`displayedCoverage` in
+  server/quote/crm.js; with a Desired Premium, the most coverage it buys and
+  that card's premium). `lowest_10k_rate` keeps its meaning (always the
+  $10,000 rate). Later results-page coverage changes are sent 1.5 s after the
+  last change, one request at a time with an increasing `seq`
+  (src/scripts/quote-funnel.ts); POST /api/quote/ action `coverage-sync`
+  re-prices on the server, ignores older or unchanged requests, and on
+  production only PUTs those two fields on the lead's existing contact
+  (`sendCoverageToCrm`; no upsert, tag, note, workflow or conversion). Test
+  mode sends nothing. Test: tests/quote/coverage-sync.browser.mjs.
   Under the Mobile Phone Number field (Randy, November 2026): "We’ll text
   your rate for $10,000. Adjust that rate by clicking SEE MY RATES." in the
   disclosure's supporting-text style (#qf-phone-note, in the phone input's
