@@ -205,10 +205,11 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
               </div>
             </div>
             <button class="btn qf-continue qf-btn-cta" type="submit" aria-describedby="qf-disclosure" data-qf-submit>SEE MY RATES INSTANTLY</button>
+            <!-- Contact form V1.2 (Randy, November 2026): directly under the button, above the consent text. -->
+            <p class="qf-reassure qf-reassure--tight">No spam calls, no junk mail, just affordable rates.</p>
             <!-- V3.8 (Randy, November 2026): no checkbox; clicking the button under this disclosure is the consent. -->
             <p class="qf-disclosure" id="qf-disclosure" data-qf-disclosure>{consentBefore}<a href="/privacy-policy/" target="_blank" rel="noopener">{CONSENT_LINK_TEXT}<span class="visually-hidden"> (opens in a new tab)</span></a>{consentAfter}</p>
             <p class="qf-status" role="status" aria-live="polite" tabindex="-1" data-qf-contact-status></p>
-            <p class="qf-reassure"><strong>Our Promise:</strong> No Spam Calls. No Junk Mail.</p>
           </form>
           <!-- Form order V1.0 (Randy, November 2026): the form first, then Randy's credibility section (Why Choose Funeral Funds removed). -->
           <div class="qf-trust">
@@ -226,7 +227,6 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                 <p class="qf-agent__name">Randy VanderVaate</p>
                 <p class="qf-agent__role">Independent Life Insurance Broker</p>
                 <p class="qf-agent__intro">Funeral Funds isn’t a call center. When you call, you’ll deal directly with Randy. As a senior himself, Randy understands what matters most to people planning for their families. You’ll have the same agent helping you with your policy for life.</p>
-                <p class="qf-agent__tagline">5-Star Service + Affordable Rates.</p>
               </div>
             </div>
           </div>
@@ -595,6 +595,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-summary dd { margin: 0; font-size: 1.0625rem; font-weight: 800; color: #173f35; white-space: nowrap; }
   @media (max-width: 29.99rem) { .qf-summary > div { padding-inline: 0.25rem; } .qf-summary dd { font-size: 0.875rem; } }
   .qf-reassure { margin: 0; text-align: center; font-weight: 700; font-size: 1.0625rem; line-height: 1.3; color: #173f35; }
+  .qf-form--contact .qf-reassure--tight { margin-top: calc(-1 * var(--space-2)); margin-bottom: calc(-1 * var(--space-2)); }
   /* Primary orange conversion buttons (v4.1): exactly the homepage GET A
      QUOTE tokens (--color-cta #c2410c, --color-on-cta white, 5.18:1) with
      its hover (brightness 0.9): See My Instant Quotes, Text Me a Code,
