@@ -59,7 +59,7 @@ async function toContact(page) {
   await page.selectOption('[data-qf-state]', 'Texas');
   await page.waitForSelector('[data-step="6"]:not([hidden])');
   await page.waitForTimeout(400);
-  await page.fill('#qf-first', 'Owner Test');
+  await page.fill('#qf-first', 'Owner Test'); await page.fill('#qf-last', 'Tester');
   await page.fill('#qf-phone', '214-867-5309'); await page.fill('#qf-email', 'pat@example.com');
 }
 

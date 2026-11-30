@@ -72,7 +72,7 @@ async function toRates({ owner = false, phone = '214-867-5320', width = 390, fun
   await page.selectOption('[data-qf-state]', 'Texas');
   await page.waitForSelector('[data-step="6"]:not([hidden])');
   await page.waitForTimeout(300);
-  await page.fill('#qf-first', 'Pat Applicant');
+  await page.fill('#qf-first', 'Pat Applicant'); await page.fill('#qf-last', 'Tester');
   await page.fill('#qf-phone', phone); await page.fill('#qf-email', 'pat@example.com');
   await page.click('[data-qf-submit]');
   await page.waitForSelector('[data-qf-card="lowest-preferred"] [data-qf-apply-q]:not([disabled])', { timeout: 10000, state: 'attached' });
@@ -283,7 +283,7 @@ await check('/apply/ visited directly without a quote: the quote form first, the
   await page.selectOption('[data-qf-state]', 'Texas');
   await page.waitForSelector('[data-step="6"]:not([hidden])');
   await page.waitForTimeout(300);
-  await page.fill('#qf-first', 'Direct Applicant');
+  await page.fill('#qf-first', 'Direct Applicant'); await page.fill('#qf-last', 'Tester');
   await page.fill('#qf-phone', '214-867-5325'); await page.fill('#qf-email', 'pat@example.com');
   await page.click('[data-qf-submit]');
   await page.waitForSelector('[data-qa]:not([hidden])', { timeout: 10000 });

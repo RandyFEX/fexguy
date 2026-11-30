@@ -48,7 +48,7 @@ async function finish(page, phone) {
   await page.click('[data-pick="age"][data-value="60"]');
   await page.click('[data-pick="tobacco"][data-value="no"]');
   await page.selectOption('[data-qf-state]', 'Ohio');
-  await page.fill('#qf-first', 'Mary Smith');
+  await page.fill('#qf-first', 'Mary Smith'); await page.fill('#qf-last', 'Tester');
   await page.fill('#qf-phone', phone); await page.fill('#qf-email', 'pat@example.com');
   await page.click('[data-qf-contact] button[type="submit"]');
   await page.waitForFunction(() => [...document.querySelectorAll('.qf-card')].every((c) => c.dataset.state === 'ok'), null, { timeout: 8000 });

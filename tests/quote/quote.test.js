@@ -898,3 +898,15 @@ test('Form order V1.0: the email address is required, validated and sent to the 
   assert.equal(crm.calls.find((x) => x.url.endsWith('/contacts/upsert')).body.email, 'pat.smith@example.com');
   assert.equal((await c.store.getLead(ok.body.lead)).email, 'pat.smith@example.com');
 });
+
+test('Contact form V1.1: separate first and last names reach the native Agent CRM first/last name fields; the full name is kept', async () => {
+  const crm = fakeCrm();
+  const c = client(PROD, { fetchImpl: crm.fetchImpl });
+  assert.equal((await c.call({ ...startBody(), firstName: 'Mary', givenName: 'Mary', lastName: '' }, PO)).body.field, 'name');
+  const ok = await c.call({ ...startBody(), firstName: 'Mary Ann Van Dyke', givenName: 'Mary Ann', lastName: 'Van Dyke', email: 'mary@example.com' }, PO);
+  assert.equal(ok.http, 200, JSON.stringify(ok.body));
+  const up = crm.calls.find((x) => x.url.endsWith('/contacts/upsert')).body;
+  assert.deepEqual([up.name, up.firstName, up.lastName, up.email, up.phone.startsWith('+1')], ['Mary Ann Van Dyke', 'Mary Ann', 'Van Dyke', 'mary@example.com', true]);
+  const rec = await c.store.getLead(ok.body.lead);
+  assert.deepEqual([rec.firstName, rec.givenName, rec.lastName], ['Mary Ann Van Dyke', 'Mary Ann', 'Van Dyke']);
+});

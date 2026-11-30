@@ -209,6 +209,7 @@ if (root) {
   const funnelPhone = root.dataset.funnelPhone || lead.phone.display;
   const contactForm = $<HTMLFormElement>('[data-qf-contact]');
   const firstInput = $<HTMLInputElement>('#qf-first');
+  const lastInput = $<HTMLInputElement>('#qf-last');
   const phoneInput = $<HTMLInputElement>('#qf-phone');
   const emailInput = $<HTMLInputElement>('#qf-email');
   const submitBtn = $<HTMLButtonElement>('[data-qf-submit]');
@@ -236,15 +237,23 @@ if (root) {
   contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (submitting) return;
-    const firstName = firstInput.value.trim().replace(/\s+/g, ' ');
-    const nameOk = isValidName(firstName);
-    fieldError(firstInput, nameOk ? '' : 'Please enter your name.');
+    // Contact form V1.1: separate first and last names (each required); the full name keeps
+    // travelling as `firstName` for everything downstream that uses it.
+    const givenName = firstInput.value.trim().replace(/\s+/g, ' ');
+    const lastName = lastInput.value.trim().replace(/\s+/g, ' ');
+    const firstOk = isValidName(givenName);
+    const lastOk = isValidName(lastName);
+    const firstName = `${givenName} ${lastName}`.trim();
+    const nameOk = firstOk && lastOk;
+    fieldError(firstInput, firstOk ? '' : 'Please enter your first name.');
+    fieldError(lastInput, lastOk ? '' : 'Please enter your last name.');
     fieldError(phoneInput, phoneOk(phoneInput.value) ? '' : 'Please enter a 10-digit US mobile number.');
     // Form order V1.0: a required email address (the browser's own email check).
     const email = emailInput.value.trim();
     const emailOk = email !== '' && emailInput.checkValidity();
     fieldError(emailInput, emailOk ? '' : 'Please enter a valid email address.');
-    if (!nameOk) return firstInput.focus();
+    if (!firstOk) return firstInput.focus();
+    if (!lastOk) return lastInput.focus();
     if (!phoneOk(phoneInput.value)) return phoneInput.focus();
     if (!emailOk) return emailInput.focus();
     const quote = quoteReady();
@@ -256,7 +265,7 @@ if (root) {
     submitBtn.disabled = true;
     setStatus(contactStatus, 'Getting your rates…');
     const { http, body } = await api({
-      action: 'start', firstName, phone: phoneInput.value.trim(), email, state: answers.state, quote,
+      action: 'start', firstName, givenName, lastName, phone: phoneInput.value.trim(), email, state: answers.state, quote,
       consentVersion: root!.dataset.consentVersion,
       // V4.42: which quote page this is (/free-quote/ or /get-rates/); the server validates it.
       funnel: root!.dataset.funnel,

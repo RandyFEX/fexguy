@@ -1942,6 +1942,11 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   credibility section unchanged. "Why Choose Funeral Funds" is removed. The server
   requires and validates the email (lowercased, stored as `email` on the lead) and
   sends it to Agent CRM's native email field on the contact upsert.
+  Contact form V1.1 (Randy, November 2026; preview): First Name | Last Name,
+  then Email Address | Mobile Number, two columns (Email and Mobile stack under
+  21.5rem). The page sends `givenName` and `lastName` (each required) plus the
+  full name in `firstName` (kept for everything downstream); Agent CRM gets them
+  as its native firstName/lastName, with `name` the full name.
 - **Quote funnel synchronization V1.0 (Randy, November 2026):** /free-quote/
   and /get-rates/ show the same approved results (the /get-rates/ design from
   V1.5 to V1.27): both render QuoteFunnelPage.astro with the redesigned cards

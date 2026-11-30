@@ -151,6 +151,10 @@ export async function handleQuote(request, env, deps) {
     case 'start': {
       // V3.7: one name field ("Your Name" since V1.1; server/quote/name.js), stored as typed in `firstName`.
       const firstName = clean(body.firstName, 60).replace(/\s+/g, ' ');
+      // Contact form V1.1: separate first and last names when the page sends them (the full name stays in `firstName`).
+      const givenName = clean(body.givenName, 30).replace(/\s+/g, ' ');
+      const lastName = clean(body.lastName, 30).replace(/\s+/g, ' ');
+      if ((givenName || lastName) && (!isValidName(givenName) || !isValidName(lastName))) return json(400, { status: 'bad-request', field: 'name', message: 'Please enter your first and last name.' });
       const phone = toE164US(body.phone);
       const state = typeof body.state === 'string' && US_STATES.includes(body.state) ? body.state : null;
       const quote = parseInput(body.quote);
@@ -191,6 +195,7 @@ export async function handleQuote(request, env, deps) {
         mode: test ? 'test' : 'direct',
         ...(ownerTest ? { ownerTest: true } : {}),
         firstName,
+        ...(givenName ? { givenName, lastName } : {}),
         phone,
         email,
         state,

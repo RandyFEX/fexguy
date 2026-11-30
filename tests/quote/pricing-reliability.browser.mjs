@@ -63,7 +63,7 @@ async function toContact(page) {
   for (const s of ['[data-pick="gender"][data-value="female"]', '[data-pick="age"][data-value="68"]', '[data-pick="tobacco"][data-value="no"]']) await page.click(s);
   await page.selectOption('[data-qf-state]', 'Texas');
   await page.waitForSelector('[data-step="6"]:not([hidden])');
-  await page.fill('#qf-first', 'Pat');
+  await page.fill('#qf-first', 'Pat'); await page.fill('#qf-last', 'Tester');
   await page.fill('#qf-phone', nextPhone()); await page.fill('#qf-email', 'pat@example.com');
 }
 const cardState = (page) =>
@@ -181,7 +181,7 @@ await check('two tabs: Start New Quote in an older tab while the new quote plays
   for (const s of ['[data-pick="gender"][data-value="male"]', '[data-pick="age"][data-value="70"]', '[data-pick="tobacco"][data-value="no"]']) await b.click(s);
   await b.selectOption('[data-qf-state]', 'Texas');
   await b.waitForSelector('[data-step="6"]:not([hidden])');
-  await b.fill('#qf-first', 'Pat');
+  await b.fill('#qf-first', 'Pat'); await b.fill('#qf-last', 'Tester');
   await b.fill('#qf-phone', nextPhone()); await b.fill('#qf-email', 'pat@example.com');
   await b.click('[data-qf-submit]');
   await b.waitForSelector('[data-qv]:not([hidden])', { timeout: 10000 });

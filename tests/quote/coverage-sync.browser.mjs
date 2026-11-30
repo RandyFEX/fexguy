@@ -57,7 +57,7 @@ async function toRates({ funnel, owner = false, phone }) {
   await page.selectOption('[data-qf-state]', 'Texas');
   await page.waitForSelector('[data-step="6"]:not([hidden])');
   await page.waitForTimeout(300);
-  await page.fill('#qf-first', 'Pat Coverage');
+  await page.fill('#qf-first', 'Pat Coverage'); await page.fill('#qf-last', 'Tester');
   await page.fill('#qf-phone', phone); await page.fill('#qf-email', 'pat@example.com');
   await page.click('[data-qf-submit]');
   await page.waitForSelector('[data-qf-card="lowest-preferred"] [data-qf-apply-q]:not([disabled])', { timeout: 10000, state: 'attached' });

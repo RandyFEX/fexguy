@@ -81,7 +81,7 @@ async function walk(page, phone, who = NAMES[phone === PHONES.mobile ? 'mobile' 
   await page.click('[data-pick="age"][data-value="60"]');
   await page.click('[data-pick="tobacco"][data-value="no"]');
   await page.selectOption('[data-qf-state]', 'Ohio');
-  await page.fill('#qf-first', who);
+  await page.fill('#qf-first', who); await page.fill('#qf-last', 'Tester');
   await page.fill('#qf-phone', phone); await page.fill('#qf-email', 'pat@example.com');
   await page.click('[data-qf-contact] button[type="submit"]');
 }
@@ -235,7 +235,7 @@ for (const [name, opts] of [['mobile', devices['iPhone 13']], ['desktop', { view
     assert((await page.textContent('[data-qf-disclosure]')).trim() === 'By clicking "see my rates", you agree to our Privacy Policy (opens in a new tab) and consent to receive phone calls and SMS text messages from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.', 'disclosure text');
     assert((await page.getAttribute('[data-qf-disclosure] a', 'href')) === '/privacy-policy/', 'privacy link');
     assert((await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)) <= 0, 'horizontal scroll');
-    await page.fill('#qf-first', NAMES[name]);
+    await page.fill('#qf-first', NAMES[name]); await page.fill('#qf-last', 'Tester');
     await page.fill('#qf-phone', PHONES[name]); await page.fill('#qf-email', 'pat@example.com');
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.waitForTimeout(400);

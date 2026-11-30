@@ -50,7 +50,7 @@ async function toRates(funnel, width) {
   for (const s of ['[data-pick="gender"][data-value="female"]', '[data-pick="age"][data-value="70"]', '[data-pick="tobacco"][data-value="no"]']) await page.click(s);
   await page.selectOption('[data-qf-state]', 'Texas');
   await page.waitForSelector('[data-step="6"]:not([hidden])');
-  await page.fill('#qf-first', 'Pat Expiry');
+  await page.fill('#qf-first', 'Pat Expiry'); await page.fill('#qf-last', 'Tester');
   await page.fill('#qf-phone', `214-867-${5400 + ip}`); await page.fill('#qf-email', 'pat@example.com');
   await page.screenshot({ path: `/tmp/claude-0/form-${funnel}-${width}.png`, fullPage: true });
   await page.click('[data-qf-submit]');

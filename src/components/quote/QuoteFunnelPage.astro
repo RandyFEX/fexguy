@@ -181,20 +181,28 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             <div><dt>Coverage</dt><dd data-qf-sum="coverage"></dd></div>
           </dl>
           <form class="qf-form qf-form--contact" data-qf-contact novalidate>
-            <div class="qf-field">
-              <label class="qf-label" for="qf-first">Your Name</label>
-              <input class="qf-input" id="qf-first" name="firstName" type="text" autocomplete="name" maxlength="60" required aria-describedby="qf-first-error" />
-              <p class="qf-error" id="qf-first-error" hidden></p>
-            </div>
-            <div class="qf-field">
-              <label class="qf-label" for="qf-phone">Mobile Phone Number</label>
-              <input class="qf-input" id="qf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" required aria-describedby="qf-phone-error" />
-              <p class="qf-error" id="qf-phone-error" hidden></p>
-            </div>
-            <div class="qf-field">
-              <label class="qf-label" for="qf-email">Email Address</label>
-              <input class="qf-input" id="qf-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="254" required aria-describedby="qf-email-error" />
-              <p class="qf-error" id="qf-email-error" hidden></p>
+            <!-- Contact form V1.1 (Randy, November 2026): First Name | Last Name, then Email Address | Mobile Number. -->
+            <div class="qf-grid">
+              <div class="qf-field">
+                <label class="qf-label" for="qf-first">First Name</label>
+                <input class="qf-input" id="qf-first" name="firstName" type="text" autocomplete="given-name" maxlength="30" required aria-describedby="qf-first-error" />
+                <p class="qf-error" id="qf-first-error" hidden></p>
+              </div>
+              <div class="qf-field">
+                <label class="qf-label" for="qf-last">Last Name</label>
+                <input class="qf-input" id="qf-last" name="lastName" type="text" autocomplete="family-name" maxlength="30" required aria-describedby="qf-last-error" />
+                <p class="qf-error" id="qf-last-error" hidden></p>
+              </div>
+              <div class="qf-field">
+                <label class="qf-label" for="qf-email">Email Address</label>
+                <input class="qf-input" id="qf-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="254" required aria-describedby="qf-email-error" />
+                <p class="qf-error" id="qf-email-error" hidden></p>
+              </div>
+              <div class="qf-field">
+                <label class="qf-label" for="qf-phone">Mobile Number</label>
+                <input class="qf-input" id="qf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" required aria-describedby="qf-phone-error" />
+                <p class="qf-error" id="qf-phone-error" hidden></p>
+              </div>
             </div>
             <button class="btn qf-continue qf-btn-cta" type="submit" aria-describedby="qf-disclosure" data-qf-submit>SEE MY RATES INSTANTLY</button>
             <!-- V3.8 (Randy, November 2026): no checkbox; clicking the button under this disclosure is the consent. -->
@@ -556,6 +564,10 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-form--contact .qf-field { gap: 0.25rem; }
   .qf-form--contact .qf-label { margin-bottom: 0; }
   .qf-form--contact .qf-input { min-height: 3.125rem; }
+  /* Contact form V1.1: two compact columns; Email and Mobile stack only on very narrow screens. */
+  .qf-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-2) 0.625rem; }
+  .qf-grid .qf-input { width: 100%; min-width: 0; padding-inline: 0.625rem; }
+  @media (max-width: 21.5rem) { .qf-grid > .qf-field:nth-child(n + 3) { grid-column: 1 / -1; } }
   /* V3.8: the consent disclosure directly under SEE MY RATES: smaller muted gray, still legible. */
   .qf-disclosure { margin: calc(-1 * var(--space-2)) 0 0; font-size: 0.875rem; line-height: 1.4; color: #5b6560; text-align: center; text-wrap: pretty; }
   .qf-disclosure a { color: inherit; font-weight: 700; text-decoration: underline; }
