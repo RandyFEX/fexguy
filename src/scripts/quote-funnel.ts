@@ -761,6 +761,35 @@ if (root) {
     }
     restart.hidden = false;
   }
+  // Quote expiration V1.0 (Randy, November 2026): every [data-qf-quote-cd] shows the same
+  // 24-hour countdown, to the server's fixed quote expiry (accessExpiresAt: 24 hours after the
+  // unlock, never renewed by a refresh or a return visit). At 00:00:00 the quote has expired:
+  // its prices are hidden and Start New Quote requests refreshed rates. Independent of the
+  // 10-minute viewing timer above.
+  let quoteTick = 0;
+  const hms = (ms: number) => {
+    const t = Math.max(0, Math.ceil(ms / 1000));
+    const p = (n: number) => String(n).padStart(2, '0');
+    return `${p(Math.floor(t / 3600))}:${p(Math.floor((t % 3600) / 60))}:${p(t % 60)}`;
+  };
+  function startQuoteCountdown() {
+    window.clearInterval(quoteTick);
+    if (!accessExpiresAt) return;
+    const tick = () => {
+      const left = accessExpiresAt - Date.now();
+      const text = hms(left);
+      root!.querySelectorAll<HTMLElement>('[data-qf-quote-cd]').forEach((el) => {
+        if (el.textContent !== text) el.textContent = text;
+      });
+      if (left <= 0) {
+        window.clearInterval(quoteTick);
+        pricing.dataset.quoteExpired = 'true';
+        expireResults();
+      }
+    };
+    tick();
+    quoteTick = window.setInterval(tick, 1000);
+  }
   restart.addEventListener('click', () => {
     restart.disabled = true;
     void restartQuote(leadId);
@@ -780,20 +809,22 @@ if (root) {
     call.href = fbResults ? `tel:+1${funnelPhone.replace(/\D/g, '')}` : 'tel:8888629456';
     call.textContent = fbResults ? funnelPhone : '888-862-9456';
     call.className = 'qf-tel-mark';
-    // V1.28 (Randy): /get-rates/ and /free-quote/ show a plain line with no number or highlight;
-    // /apply/ keeps its call link.
-    // V1.29 (Randy): "We'll Call You Shortly" carries the existing yellow mark (plain text, no link).
+    // Quote expiration V1.0 (Randy, November 2026): /get-rates/ and /free-quote/ read "Call
+    // 888-656-4648 to Qualify for These Rates Within <24-hour countdown>"; /apply/ keeps its own line.
     if (fbResults) {
-      const mark = document.createElement('span');
-      mark.className = 'qf-tel-mark';
-      mark.textContent = "We'll Call You Shortly";
-      resultsTitle.replaceChildren(mark, ' to Help You Find the Lowest Rates Available in Your ZIP Code.');
+      const cd = document.createElement('span');
+      cd.className = 'qf-cd';
+      cd.setAttribute('role', 'timer');
+      cd.dataset.qfQuoteCd = '';
+      resultsTitle.replaceChildren('Call ', call, ' to Qualify for These Rates Within ', cd);
     }
     else resultsTitle.replaceChildren('Call ', call, ' for even lower-cost state-specific plans.');
     resultsTitle.classList.remove('visually-hidden');
-    resultsLead.hidden = false;
+    // The 10-minute viewing timer keeps running unchanged but is never shown on these pages.
+    resultsLead.hidden = fbResults;
     stopCountdown?.();
     stopCountdown = runCountdown(countdown, offerExpiresAt('results'), expireResults);
+    if (fbResults) startQuoteCountdown();
     // V1.5: on /apply/ with the questions open, the rates load behind them (no jump to the results).
     if (applyPage && current === 9) {
       fillAdjust(quote);

@@ -1922,6 +1922,19 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   V1.29 (Randy, November 2026; preview): in that line only "We'll Call You
   Shortly" carries the existing yellow highlight (the qf-tel-mark style, plain
   text, no link); the rest stays on the normal background.
+- **Quote expiration V1.0 (Randy, November 2026; preview):** /get-rates/ and
+  /free-quote/ show four synchronized 24-hour countdowns (HH:MM:SS, site
+  yellow #ffeb3b, bold dark green numbers) to the server's fixed quote expiry
+  (SESSION_MS, now 24 hours after the unlock; was 12): the top line "Call
+  888-656-4648 to Qualify for These Rates Within <countdown>", each carrier
+  card's yellow box "Quote Expires In / <countdown>", and Randy's first green
+  button ("Call Before / Quote Expires" + countdown). His second button reads
+  "Busy Right Now? / Save My Contact Info" with a yellow SAVE NOW inset (the
+  whole button stays the /randy/ link). The orange buttons read "Request a
+  Policy to Review" (same tel: link). The 10-minute viewing timer still runs
+  and hides the prices at 10 minutes, but is never shown on these pages. At
+  00:00:00 the quote expires (prices hidden, Start New Quote). Test:
+  tests/quote/quote-expiry.browser.mjs.
 - **Quote funnel synchronization V1.0 (Randy, November 2026):** /free-quote/
   and /get-rates/ show the same approved results (the /get-rates/ design from
   V1.5 to V1.27): both render QuoteFunnelPage.astro with the redesigned cards
