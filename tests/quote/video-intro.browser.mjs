@@ -139,8 +139,8 @@ async function open({ breakVideo = false, delay = 6000, blockSound = false, stal
   for (const s of ['[data-pick="gender"][data-value="female"]', '[data-pick="age"][data-value="68"]', '[data-pick="tobacco"][data-value="no"]']) await page.click(s);
   await page.selectOption('[data-qf-state]', 'Texas');
   await page.waitForSelector('[data-step="6"]:not([hidden])');
-  await page.fill('#qf-first', 'Pat Smith');
-  await page.fill('#qf-phone', '214-867-5315');
+  await page.fill('#qf-first', 'Pat Smith'); await page.fill('#qf-last', 'Tester');
+  await page.fill('#qf-phone', '214-867-5315'); await page.fill('#qf-email', 'pat@example.com');
   return { ctx, page };
 }
 const names = (page) => page.evaluate(() => window.__ev.filter((d) => d.name.startsWith('quote_video_')).map((d) => d.name));

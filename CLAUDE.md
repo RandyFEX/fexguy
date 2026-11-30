@@ -1921,6 +1921,49 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   the High label's green (#2e7d32).
   V1.27 (Randy, November 2026; preview): "Verified Insurance Rate" uses the
   orange of the Mail Me a Policy to Review button (var(--color-cta)).
+  V1.28 (Randy, November 2026; preview): on /get-rates/ and /free-quote/ the
+  line above the cards reads "We'll Call You Shortly to Help You Find the
+  Lowest Rates Available in Your ZIP Code." (no phone number or yellow
+  highlight; "Rates viewable for" and the yellow countdown unchanged; /apply/
+  keeps its own line).
+  V1.29 (Randy, November 2026; preview): in that line only "We'll Call You
+  Shortly" carries the existing yellow highlight (the qf-tel-mark style, plain
+  text, no link); the rest stays on the normal background.
+- **Quote expiration V1.0 (Randy, November 2026; preview):** /get-rates/ and
+  /free-quote/ show four synchronized 24-hour countdowns (HH:MM:SS, site
+  yellow #ffeb3b, bold dark green numbers) to the server's fixed quote expiry
+  (SESSION_MS, now 24 hours after the unlock; was 12): the top line "Call
+  888-656-4648 to Qualify for These Rates Within <countdown>", each carrier
+  card's yellow box "Quote Expires In / <countdown>", and Randy's first green
+  button ("Call Before / Quote Expires" + countdown). His second button reads
+  "Busy Right Now? / Save My Contact Info" with a yellow SAVE NOW inset (the
+  whole button stays the /randy/ link). The orange buttons read "Request a
+  Policy to Review" (same tel: link). The 10-minute viewing timer still runs
+  and hides the prices at 10 minutes, but is never shown on these pages. At
+  00:00:00 the quote expires (prices hidden, Start New Quote). Test:
+  tests/quote/quote-expiry.browser.mjs.
+- **Contact form order V1.0 (Randy, November 2026; preview):** on /get-rates/ and
+  /free-quote/ the contact step shows the summary, then the form (Your Name, Mobile
+  Phone Number, a required Email Address with the browser's email check and email
+  keyboard, SEE MY RATES INSTANTLY, the disclosure, Our Promise), then Randy's
+  credibility section unchanged. "Why Choose Funeral Funds" is removed. The server
+  requires and validates the email (lowercased, stored as `email` on the lead) and
+  sends it to Agent CRM's native email field on the contact upsert.
+  Contact form V1.1 (Randy, November 2026; preview): First Name | Last Name,
+  then Email Address | Mobile Number, two columns (Email and Mobile stack under
+  21.5rem). The page sends `givenName` and `lastName` (each required) plus the
+  full name in `firstName` (kept for everything downstream); Agent CRM gets them
+  as its native firstName/lastName, with `name` the full name.
+- **Quote funnel synchronization V1.0 (Randy, November 2026):** /free-quote/
+  and /get-rates/ show the same approved results (the /get-rates/ design from
+  V1.5 to V1.27): both render QuoteFunnelPage.astro with the redesigned cards
+  and Randy's card (`fb = !apply`), the same results line with 888-656-4648,
+  and the same pricing pool (`categoriesFor` returns FACEBOOK_CATEGORIES for
+  every funnel: the two lowest of Transamerica, Mutual of Omaha and Aetna;
+  no Gerber card). Only attribution differs by route: the `funnel` id, CRM
+  source and tag, Lead Source, Original Funnel URL and GA4 page path.
+  /apply/ keeps its own cards behind the questionnaire. Any future results
+  change in QuoteFunnelPage applies to both routes.
 - **Your Name (Randy, November 2026, V1.1; replaces the V3.7 Full Name
   rule):** the contact step's name field reads "Your Name", stays required
   and accepts any nonempty name, a first name alone ("Randy") or a full name

@@ -24,7 +24,9 @@
 import { createHash, createHmac, randomBytes, timingSafeEqual } from 'node:crypto';
 
 export const COOKIE = 'ff_qs';
-export const SESSION_MS = 12 * 60 * 60 * 1000;
+// Quote expiration V1.0 (Randy, November 2026): a saved quote now lasts 24 hours
+// from the unlock (was 12), the end shown by the results page's 24-hour countdowns.
+export const SESSION_MS = 24 * 60 * 60 * 1000;
 export const VISIT_HEADER = 'x-quote-visit';
 const VISIT_RE = /^[A-Za-z0-9_-]{16,64}$/;
 

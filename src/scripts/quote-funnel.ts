@@ -209,7 +209,9 @@ if (root) {
   const funnelPhone = root.dataset.funnelPhone || lead.phone.display;
   const contactForm = $<HTMLFormElement>('[data-qf-contact]');
   const firstInput = $<HTMLInputElement>('#qf-first');
+  const lastInput = $<HTMLInputElement>('#qf-last');
   const phoneInput = $<HTMLInputElement>('#qf-phone');
+  const emailInput = $<HTMLInputElement>('#qf-email');
   const submitBtn = $<HTMLButtonElement>('[data-qf-submit]');
   const contactStatus = $('[data-qf-contact-status]');
   const fieldError = (input: HTMLInputElement, message: string) => {
@@ -235,12 +237,25 @@ if (root) {
   contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (submitting) return;
-    const firstName = firstInput.value.trim().replace(/\s+/g, ' ');
-    const nameOk = isValidName(firstName);
-    fieldError(firstInput, nameOk ? '' : 'Please enter your name.');
+    // Contact form V1.1: separate first and last names (each required); the full name keeps
+    // travelling as `firstName` for everything downstream that uses it.
+    const givenName = firstInput.value.trim().replace(/\s+/g, ' ');
+    const lastName = lastInput.value.trim().replace(/\s+/g, ' ');
+    const firstOk = isValidName(givenName);
+    const lastOk = isValidName(lastName);
+    const firstName = `${givenName} ${lastName}`.trim();
+    const nameOk = firstOk && lastOk;
+    fieldError(firstInput, firstOk ? '' : 'Please enter your first name.');
+    fieldError(lastInput, lastOk ? '' : 'Please enter your last name.');
     fieldError(phoneInput, phoneOk(phoneInput.value) ? '' : 'Please enter a 10-digit US mobile number.');
-    if (!nameOk) return firstInput.focus();
+    // Form order V1.0: a required email address (the browser's own email check).
+    const email = emailInput.value.trim();
+    const emailOk = email !== '' && emailInput.checkValidity();
+    fieldError(emailInput, emailOk ? '' : 'Please enter a valid email address.');
+    if (!firstOk) return firstInput.focus();
+    if (!lastOk) return lastInput.focus();
     if (!phoneOk(phoneInput.value)) return phoneInput.focus();
+    if (!emailOk) return emailInput.focus();
     const quote = quoteReady();
     if (!quote || !answers.state) return show(1);
     track('quote_contact_submit');
@@ -250,7 +265,7 @@ if (root) {
     submitBtn.disabled = true;
     setStatus(contactStatus, 'Getting your rates…');
     const { http, body } = await api({
-      action: 'start', firstName, phone: phoneInput.value.trim(), state: answers.state, quote,
+      action: 'start', firstName, givenName, lastName, phone: phoneInput.value.trim(), email, state: answers.state, quote,
       consentVersion: root!.dataset.consentVersion,
       // V4.42: which quote page this is (/free-quote/ or /get-rates/); the server validates it.
       funnel: root!.dataset.funnel,
@@ -263,6 +278,11 @@ if (root) {
     submitBtn.disabled = false;
     if (http !== 200 || body.status !== 'verified') {
       // Nothing is lost: the answers and both fields stay as typed.
+      if (body.field === 'email') {
+        setStatus(contactStatus, '');
+        fieldError(emailInput, body.message ?? 'Please enter a valid email address.');
+        return emailInput.focus();
+      }
       if (body.field === 'phone' || body.field === 'name') {
         const input = body.field === 'phone' ? phoneInput : firstInput;
         setStatus(contactStatus, '');
@@ -761,6 +781,35 @@ if (root) {
     }
     restart.hidden = false;
   }
+  // Quote expiration V1.0 (Randy, November 2026): every [data-qf-quote-cd] shows the same
+  // 24-hour countdown, to the server's fixed quote expiry (accessExpiresAt: 24 hours after the
+  // unlock, never renewed by a refresh or a return visit). At 00:00:00 the quote has expired:
+  // its prices are hidden and Start New Quote requests refreshed rates. Independent of the
+  // 10-minute viewing timer above.
+  let quoteTick = 0;
+  const hms = (ms: number) => {
+    const t = Math.max(0, Math.ceil(ms / 1000));
+    const p = (n: number) => String(n).padStart(2, '0');
+    return `${p(Math.floor(t / 3600))}:${p(Math.floor((t % 3600) / 60))}:${p(t % 60)}`;
+  };
+  function startQuoteCountdown() {
+    window.clearInterval(quoteTick);
+    if (!accessExpiresAt) return;
+    const tick = () => {
+      const left = accessExpiresAt - Date.now();
+      const text = hms(left);
+      root!.querySelectorAll<HTMLElement>('[data-qf-quote-cd]').forEach((el) => {
+        if (el.textContent !== text) el.textContent = text;
+      });
+      if (left <= 0) {
+        window.clearInterval(quoteTick);
+        pricing.dataset.quoteExpired = 'true';
+        expireResults();
+      }
+    };
+    tick();
+    quoteTick = window.setInterval(tick, 1000);
+  }
   restart.addEventListener('click', () => {
     restart.disabled = true;
     void restartQuote(leadId);
@@ -775,16 +824,27 @@ if (root) {
     // Randy (November 2026, wording V1.1): the number is a call link. V1.10: /get-rates/
     // results use the funnel's campaign number (data-funnel-phone), every other page keeps 888-862-9456.
     const call = document.createElement('a');
-    const fbResults = root!.dataset.funnel === 'get-rates' && !applyPage;
+    // Funnel synchronization V1.0: /free-quote/ uses the same results line as /get-rates/.
+    const fbResults = !applyPage;
     call.href = fbResults ? `tel:+1${funnelPhone.replace(/\D/g, '')}` : 'tel:8888629456';
     call.textContent = fbResults ? funnelPhone : '888-862-9456';
     call.className = 'qf-tel-mark';
-    // V1.23 (Randy): the /get-rates/ wording.
-    resultsTitle.replaceChildren('Call ', call, fbResults ? ' for the Lowest Rates Available in Your ZIP Code.' : ' for even lower-cost state-specific plans.');
+    // Quote expiration V1.0 (Randy, November 2026): /get-rates/ and /free-quote/ read "Call
+    // 888-656-4648 to Qualify for These Rates Within <24-hour countdown>"; /apply/ keeps its own line.
+    if (fbResults) {
+      const cd = document.createElement('span');
+      cd.className = 'qf-cd';
+      cd.setAttribute('role', 'timer');
+      cd.dataset.qfQuoteCd = '';
+      resultsTitle.replaceChildren('Call ', call, ' to Qualify for These Rates Within ', cd);
+    }
+    else resultsTitle.replaceChildren('Call ', call, ' for even lower-cost state-specific plans.');
     resultsTitle.classList.remove('visually-hidden');
-    resultsLead.hidden = false;
+    // The 10-minute viewing timer keeps running unchanged but is never shown on these pages.
+    resultsLead.hidden = fbResults;
     stopCountdown?.();
     stopCountdown = runCountdown(countdown, offerExpiresAt('results'), expireResults);
+    if (fbResults) startQuoteCountdown();
     // V1.5: on /apply/ with the questions open, the rates load behind them (no jump to the results).
     if (applyPage && current === 9) {
       fillAdjust(quote);

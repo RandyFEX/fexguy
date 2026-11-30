@@ -56,7 +56,8 @@ for (const [name, engine] of [['made-up rates', fakeEngine], ['real tables', rea
 test('categories: competitive cards ranked by coverage (most first); each carries coverage, premium and the exact cost', () => {
   const i = { age: 65, gender: 'male', tobacco: false, premium: '50.00' };
   const cats = priceCategories(fakeEngine, i);
-  assert.deepEqual(cats.map((c) => c.id), ['lowest-preferred', 'average-standard', 'guaranteed-acceptance']);
+  // Funnel synchronization V1.0: both quote funnels show the two shared cards.
+  assert.deepEqual(cats.map((c) => c.id), ['lowest-preferred', 'average-standard']);
   for (const c of cats) {
     assert.equal(c.status, 'ok');
     assert.equal(c.premium, '50.00');

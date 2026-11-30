@@ -63,8 +63,8 @@ async function toContact(page) {
   for (const s of ['[data-pick="gender"][data-value="female"]', '[data-pick="age"][data-value="68"]', '[data-pick="tobacco"][data-value="no"]']) await page.click(s);
   await page.selectOption('[data-qf-state]', 'Texas');
   await page.waitForSelector('[data-step="6"]:not([hidden])');
-  await page.fill('#qf-first', 'Pat');
-  await page.fill('#qf-phone', nextPhone());
+  await page.fill('#qf-first', 'Pat'); await page.fill('#qf-last', 'Tester');
+  await page.fill('#qf-phone', nextPhone()); await page.fill('#qf-email', 'pat@example.com');
 }
 const cardState = (page) =>
   page.evaluate(() => ({
@@ -161,7 +161,7 @@ await check('two tabs: Start New Quote in an older tab while the new quote plays
   // Tab A: an earlier quote, still open.
   const a = await ctx.newPage();
   await toContact(a);
-  await a.fill('#qf-phone', nextPhone());
+  await a.fill('#qf-phone', nextPhone()); await a.fill('#qf-email', 'pat@example.com');
   await a.click('[data-qf-submit]');
   await waitPriced(a);
   await closeVideo(a);
@@ -181,8 +181,8 @@ await check('two tabs: Start New Quote in an older tab while the new quote plays
   for (const s of ['[data-pick="gender"][data-value="male"]', '[data-pick="age"][data-value="70"]', '[data-pick="tobacco"][data-value="no"]']) await b.click(s);
   await b.selectOption('[data-qf-state]', 'Texas');
   await b.waitForSelector('[data-step="6"]:not([hidden])');
-  await b.fill('#qf-first', 'Pat');
-  await b.fill('#qf-phone', nextPhone());
+  await b.fill('#qf-first', 'Pat'); await b.fill('#qf-last', 'Tester');
+  await b.fill('#qf-phone', nextPhone()); await b.fill('#qf-email', 'pat@example.com');
   await b.click('[data-qf-submit]');
   await b.waitForSelector('[data-qv]:not([hidden])', { timeout: 10000 });
   // Meanwhile tab A presses Start New Quote on its older quote.
@@ -216,7 +216,7 @@ await check('two tabs: another tab submits a newer quote (replacing the shared c
   await b.addInitScript(() => { if (!sessionStorage.getItem('t')) { sessionStorage.setItem('t', '1'); localStorage.clear(); } });
   await b.route('**/api/quote/', (r) => (JSON.parse(r.request().postData() ?? '{}').action === 'session' ? r.fulfill({ json: { status: 'not-verified' } }) : r.continue()));
   await toContact(b);
-  await b.fill('#qf-phone', nextPhone());
+  await b.fill('#qf-phone', nextPhone()); await b.fill('#qf-email', 'pat@example.com');
   await b.click('[data-qf-submit]');
   await waitPriced(b);
   const leads = await leadCount();

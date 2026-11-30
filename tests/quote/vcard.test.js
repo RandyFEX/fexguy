@@ -61,7 +61,7 @@ function browser(env, { owner = false } = {}) {
     return { http: res.status, body: await res.json() };
   };
   const download = (url, c = cookie()) => handleVcardDownload(new Request(`https://x.test${url}`, { headers: { cookie: c } }), env, { store, fetchImpl, master: testMaster() });
-  const start = () => call({ action: 'start', firstName: 'Pat Smith', phone: `21486753${String(20 + n).slice(-2)}`, state: 'Texas', quote: { age: 68, gender: 'female', tobacco: false, coverage: 10000 }, consentVersion: CONSENT_VERSION, funnel: 'get-rates' });
+  const start = () => call({ action: 'start', email: 'pat@example.com', firstName: 'Pat Smith', phone: `21486753${String(20 + n).slice(-2)}`, state: 'Texas', quote: { age: 68, gender: 'female', tobacco: false, coverage: 10000 }, consentVersion: CONSENT_VERSION, funnel: 'get-rates' });
   return { call, download, start, calls, store, cookie };
 }
 const crmCalls = (b) => b.calls.filter((c) => /\/contacts\//.test(c.url));
