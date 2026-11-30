@@ -236,7 +236,7 @@ test('pricing gate: no session, forged, tampered or expired tokens get no prices
   assert.equal(ok.body.status, 'verified');
   assert.equal(ok.body.leadConversion, false, 'preview test mode never counts a lead');
   assert.match(ok.setCookie, /HttpOnly; Secure; SameSite=Strict/);
-  assert.match(ok.setCookie, /Max-Age=86400;/, '24-hour quote access from the unlock');
+  assert.match(ok.setCookie, /Max-Age=259200;/, '72-hour quote access from the unlock');
   assert.equal(typeof ok.body.expiresAt, 'number');
   assert.equal((await c.price()).http, 200, 'verified session gets prices');
   // Tampered payload (another lead id) fails the signature.
