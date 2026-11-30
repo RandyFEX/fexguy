@@ -910,3 +910,33 @@ test('Contact form V1.1: separate first and last names reach the native Agent CR
   const rec = await c.store.getLead(ok.body.lead);
   assert.deepEqual([rec.firstName, rec.givenName, rec.lastName], ['Mary Ann Van Dyke', 'Mary Ann', 'Van Dyke']);
 });
+
+// CRM contact integration V1.0 (Randy, November 2026): separate first name, last name and email
+// go to Agent CRM's native firstName, lastName and email on the contact upsert (before the tag).
+test('CRM contact integration V1.0: firstName, lastName and email reach the native contact fields on the upsert, before the tag', async () => {
+  for (const funnel of ['get-rates', 'free-quote']) {
+    const crm = fakeCrm();
+    const c = client(PROD, { fetchImpl: crm.fetchImpl });
+    const ok = await c.call({ ...startBody(), funnel, firstName: 'Mary Ann Van Dyke', givenName: 'Mary Ann', lastName: 'Van Dyke', email: ' Mary@Example.COM ' }, PO);
+    assert.equal(ok.http, 200, JSON.stringify(ok.body));
+    const upAt = crm.calls.findIndex((x) => x.url.endsWith('/contacts/upsert'));
+    const tagAt = crm.calls.findIndex((x) => x.url.endsWith('/tags'));
+    const up = crm.calls[upAt].body;
+    assert.ok(upAt >= 0 && tagAt > upAt, 'the fields are on the contact before the tag');
+    assert.equal(crm.calls.filter((x) => x.url.endsWith('/contacts/upsert')).length, 1, 'one contact');
+    assert.deepEqual([up.name, up.firstName, up.lastName, up.email, up.phone.startsWith('+1'), up.state], ['Mary Ann Van Dyke', 'Mary Ann', 'Van Dyke', 'mary@example.com', true, 'OH']);
+    assert.ok(up.customFields.some((f) => f.key === 'original_funnel_url' && f.field_value.endsWith(`/${funnel}/`)), 'existing custom fields kept');
+    assert.ok(['coverage_amount', 'monthly_premium', 'age', 'gender'].every((k) => up.customFields.some((f) => f.key === k)));
+  }
+  // The new form must send a valid email and both names.
+  const c = client(PROD, { fetchImpl: fakeCrm().fetchImpl });
+  assert.equal((await c.call({ ...startBody(), givenName: 'Mary', lastName: 'Smith', email: 'nope' }, PO)).body.field, 'email');
+  assert.equal((await c.call({ ...startBody(), givenName: 'Mary', lastName: '', email: 'm@example.com' }, PO)).body.field, 'name');
+  // The current single-name form (no email) keeps working; no empty email is sent.
+  const crm = fakeCrm();
+  const old = client(PROD, { fetchImpl: crm.fetchImpl });
+  const r = await old.call({ ...startBody(), firstName: 'Mary Ann Smith', email: undefined }, PO);
+  assert.equal(r.http, 200);
+  const up = crm.calls.find((x) => x.url.endsWith('/contacts/upsert')).body;
+  assert.deepEqual([up.firstName, up.lastName, 'email' in up], ['Mary', 'Ann Smith', false]);
+});

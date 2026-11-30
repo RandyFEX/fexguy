@@ -1787,6 +1787,13 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   production only PUTs those two fields on the lead's existing contact
   (`sendCoverageToCrm`; no upsert, tag, note, workflow or conversion). Test
   mode sends nothing. Test: tests/quote/coverage-sync.browser.mjs.
+  **CRM contact integration V1.0 (Randy, November 2026):** the start action
+  accepts optional `givenName`, `lastName` and `email` (validated; email
+  lowercased) and the contact upsert sends them as Agent CRM's native
+  `firstName`, `lastName` and `email` (with `name` the full name), before the
+  quote tag; empty values are never sent. A page that sends `givenName` must
+  also send a valid email and last name; the single-name form (no email)
+  still works and keeps its first/last split.
   Under the Mobile Phone Number field (Randy, November 2026): "We’ll text
   your rate for $10,000. Adjust that rate by clicking SEE MY RATES." in the
   disclosure's supporting-text style (#qf-phone-note, in the phone input's
