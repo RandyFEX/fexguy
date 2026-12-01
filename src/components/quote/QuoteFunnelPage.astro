@@ -269,7 +269,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             {fb && priceCards.map((c, i) => (
               <article class="qf-card qf-card--fb" data-qf-card={c.id} data-state="locked">
                 <h3 class="qf-card__label visually-hidden">{`Rate option ${i + 1}`}</h3>
-                <div class="qf-card__top"><p class="qf-card__zip"><span>Quote Expires In</span><span class="qf-cd qf-cd--card" role="timer" data-qf-quote-cd>24:00:00</span></p><p class="qf-card__timing" data-qf-timing hidden></p></div>
+                <div class="qf-card__top"><p class="qf-card__zip"><span data-qf-quote-cd-label>Quote expires in 3 days</span><span class="qf-cd qf-cd--card" role="timer" data-qf-quote-cd>72:00:00</span></p><p class="qf-card__timing" data-qf-timing hidden></p></div>
                 <div class="qf-card__logo" data-qf-logo><span class="qf-blur qf-logo-stand" aria-hidden="true">{LOGO_STAND_INS[i]}</span></div>
                 <p class="qf-card__plan visually-hidden" data-qf-plan><span class="qf-blur" aria-hidden="true">{PLAN_STAND_INS[i]}</span></p>
                 <p class="qf-card__verified">Verified Insurance Rate</p>
@@ -304,7 +304,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                 {/* V1.15: two dark green buttons with yellow two-line text; V1.25: call first, then save Randy's contact. */}
                 <div class="qf-randy__actions">
                   {/* Quote expiration V1.0 (Randy): two columns in each button; the yellow parts are visual only (the whole button is the link). */}
-                  <a class="btn qf-randy__save qf-randy__duo" href={phone.href}><span class="qf-randy__lines"><span>Call Before</span><span>Quote Expires</span></span><span class="qf-cd qf-cd--btn" role="timer" data-qf-quote-cd>24:00:00</span></a>
+                  <a class="btn qf-randy__save qf-randy__duo" href={phone.href}><span class="qf-randy__lines"><span>Call Before</span><span>Quote Expires</span></span><span class="qf-cd qf-cd--btn" role="timer" data-qf-quote-cd>72:00:00</span></a>
                   <a class="btn qf-randy__save qf-randy__duo" href={CARD_URL}><span class="qf-randy__lines"><span>Busy Right Now?</span><span>Save My Contact Info</span></span><span class="qf-randy__inset">SAVE NOW</span></a>
                 </div>
               </article>

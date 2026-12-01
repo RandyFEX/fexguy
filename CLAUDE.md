@@ -1942,6 +1942,16 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   and hides the prices at 10 minutes, but is never shown on these pages. At
   00:00:00 the quote expires (prices hidden, Start New Quote). Test:
   tests/quote/quote-expiry.browser.mjs.
+- **Quote expiration V2.0 (Randy, November 2026; supersedes the 24 hours above):** online
+  quote access on /get-rates/ and /free-quote/ lasts 72 hours from the first successful
+  quote submission (SESSION_MS in server/quote/session.js; the cookie Max-Age and the
+  handoff MAX_AGE_MS match), fixed at that time and never restarted by a refresh or a
+  return visit, including after the browser is closed (no new lead, CRM contact or
+  conversion). Each carrier card's yellow box reads "Quote expires in N days" (3 at
+  first) over the HH:MM:SS countdown (hours above 24 allowed), and "Quote expires in:"
+  under 24 hours. The hidden 10-minute timer still runs on these pages but no longer
+  hides the prices; only the 72-hour expiry does (/apply/ unchanged). Lead records are
+  kept; the expiry applies to online quote access, not carrier premiums.
 - **Contact form order V1.0 (Randy, November 2026; preview):** on /get-rates/ and
   /free-quote/ the contact step shows the summary, then the form (Your Name, Mobile
   Phone Number, a required Email Address with the browser's email check and email

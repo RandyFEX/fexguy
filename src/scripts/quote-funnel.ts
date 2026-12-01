@@ -787,6 +787,7 @@ if (root) {
   // its prices are hidden and Start New Quote requests refreshed rates. Independent of the
   // 10-minute viewing timer above.
   let quoteTick = 0;
+  const DAY_MS = 24 * 60 * 60 * 1000;
   const hms = (ms: number) => {
     const t = Math.max(0, Math.ceil(ms / 1000));
     const p = (n: number) => String(n).padStart(2, '0');
@@ -800,6 +801,13 @@ if (root) {
       const text = hms(left);
       root!.querySelectorAll<HTMLElement>('[data-qf-quote-cd]').forEach((el) => {
         if (el.textContent !== text) el.textContent = text;
+      });
+      // Quote expiration V2.0: the card heading follows the time left ("Quote expires in 3 days"
+      // at the start; "Quote expires in:" under 24 hours).
+      const days = Math.ceil(left / DAY_MS);
+      const label = left >= DAY_MS ? `Quote expires in ${days} day${days === 1 ? '' : 's'}` : 'Quote expires in:';
+      root!.querySelectorAll<HTMLElement>('[data-qf-quote-cd-label]').forEach((el) => {
+        if (el.textContent !== label) el.textContent = label;
       });
       if (left <= 0) {
         window.clearInterval(quoteTick);
@@ -843,7 +851,9 @@ if (root) {
     // The 10-minute viewing timer keeps running unchanged but is never shown on these pages.
     resultsLead.hidden = fbResults;
     stopCountdown?.();
-    stopCountdown = runCountdown(countdown, offerExpiresAt('results'), expireResults);
+    // Quote expiration V2.0: on /get-rates/ and /free-quote/ the hidden 10-minute timer still runs
+    // but no longer hides the prices; the 72-hour quote expiry does.
+    stopCountdown = runCountdown(countdown, offerExpiresAt('results'), fbResults ? () => {} : expireResults);
     if (fbResults) startQuoteCountdown();
     // V1.5: on /apply/ with the questions open, the rates load behind them (no jump to the results).
     if (applyPage && current === 9) {
