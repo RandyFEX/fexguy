@@ -31,6 +31,15 @@ const previewKind = previewRequest();
 const preview = previewKind === 'results' || previewKind === 'video' ? startPreviewVisit() : null;
 // ?preview=journey: a fresh visit (this browser's quote storage cleared) at the first question.
 const previewJourney = previewKind === 'journey' ? (startPreviewVisit(), true) : false;
+// Owner test fresh start (Randy, November 2026): in owner test mode (signed in at /test/),
+// opening /get-rates/ or /free-quote/ always starts a brand-new quote at the first question
+// (this browser's quote storage cleared: new visit, video plays again, fresh 72-hour expiry).
+// A refresh of the page keeps the current quote. Real visitors are unchanged.
+const ownerFresh =
+  !preview && !previewJourney && location.pathname !== '/apply/' && /(?:^|;\s*)ff_tm_ui=1(?:;|$)/.test(document.cookie) &&
+  (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined)?.type !== 'reload'
+    ? (startPreviewVisit(), true)
+    : false;
 
 // The session's traffic source (first landing, UTM, ad click) is kept for
 // /facebook/'s phone number and the lead record (src/scripts/lead-source.ts).
@@ -952,6 +961,10 @@ if (root) {
         if (previewKind === 'video') intro.openPreview(() => resultsTitle.focus({ preventScroll: true }));
         return;
       }
+    }
+    if (ownerFresh) {
+      if (!preselect && current === 1) show(1, false);
+      return;
     }
     let { http, body } = await api({ action: 'session' });
     // V1.5: from APPLY NOW, a network error or server hiccup is retried; only a
