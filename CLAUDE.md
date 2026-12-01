@@ -2311,6 +2311,12 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
 - The current funnel has no SMS verification step (V3.3) and no coverage
   question (V4.31), so test mode has no test code; it mirrors whatever the
   production funnel does.
+- **Fresh start in test mode (Randy, November 2026):** signed in at /test/, opening
+  /get-rates/ or /free-quote/ (any navigation but a refresh) always starts a brand-new
+  quote at the first question: the browser's quote storage is cleared (new visit, so the
+  video plays again and the new quote gets a fresh 72-hour expiry) and the saved session
+  is not reopened (`ownerFresh` in src/scripts/quote-funnel.ts). A refresh keeps the
+  current quote. Real visitors still return to their saved quote; /apply/ is unchanged.
 - **Every future quote funnel change must keep owner test mode working**:
   any new server action, store, outbound integration (CRM, SMS, email,
   webhooks) or tracking call must respect it (use the request's store, gate
