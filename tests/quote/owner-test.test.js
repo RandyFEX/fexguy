@@ -179,3 +179,26 @@ test('/test/: 404 without a password; wrong password refused; right password sig
   for (let i = 0; i < 11; i++) last = await post(PROD, 'password=wrong', ORIGIN, { limit });
   assert.equal(last.status, 429);
 });
+
+test('/test/ DBGA synthetic test lead: only signed in, with DBGA_TEST_LEAD=allow and the box ticked; once per value', async () => {
+  const env = { ...PROD, DBGA_API_USER: 'u', DBGA_API_KEY: 'k', DBGA_TEST_LEAD: 'allow' };
+  const sent = [];
+  const fetchImpl = async (url, init) => { sent.push(new URLSearchParams(String(init.body))); return Response.json({ success: 'S Lead UID synth123' }); };
+  const flags = new Set();
+  const once = async (id, what) => (flags.has(`${id}:${what}`) ? false : (flags.add(`${id}:${what}`), true));
+  const req = (cookie, body) => handleTestPage(new Request('https://funeralfunds.com/test/', { method: 'POST', headers: { origin: ORIGIN, 'content-type': 'application/x-www-form-urlencoded', cookie }, body }), env, { once, fetchImpl });
+  const hub = await (await handleTestPage(new Request('https://funeralfunds.com/test/', { headers: { cookie: signIn(env) } }), env)).text();
+  assert.match(hub, /Send One Test Lead to DBGA/);
+  assert.equal((await req('', 'action=dbga-test&confirm=yes')).status, 403);
+  assert.equal((await req(signIn(env), 'action=dbga-test')).status, 400);
+  const ok = await req(signIn(env), 'action=dbga-test&confirm=yes');
+  assert.equal(ok.status, 200);
+  assert.match(await ok.text(), /delivered.*synth123/s);
+  assert.equal(sent.length, 1);
+  assert.equal(sent[0].get('first_name'), 'TEST');
+  assert.ok(!sent[0].has('mobile') && !sent[0].has('phone'));
+  assert.equal((await req(signIn(env), 'action=dbga-test&confirm=yes')).status, 409);
+  assert.equal(sent.length, 1);
+  const off = await (await handleTestPage(new Request('https://funeralfunds.com/test/', { headers: { cookie: signIn(PROD) } }), PROD)).text();
+  assert.doesNotMatch(off, /DBGA/);
+});

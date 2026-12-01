@@ -11,6 +11,7 @@
 //       action=logout sign out
 // See server/quote/owner-test.js for how test mode works.
 import { createHmac } from 'node:crypto';
+import { dbgaConfigured, postToDbga, syntheticTestFields } from './dbga.js';
 import { TEST_DAYS, loginCookies, logoutCookies, passwordMatches, signedIn, testPassword } from './owner-test.js';
 import { allowedOrigin } from '../rates/public-pricing.js';
 
@@ -77,7 +78,22 @@ ${error ? `<p class="err" role="alert">${error}</p>` : ''}
 </form>`,
   );
 
-const hubPage = () =>
+/**
+ * DBGA synthetic test lead (Randy, November 2026): shown only while DBGA_TEST_LEAD starts with
+ * "allow" and the DBGA credentials are set. Each DBGA_TEST_LEAD value sends at most one lead.
+ * @param {Record<string, string | undefined>} env @param {string} [result]
+ */
+const dbgaPanel = (env, result = '') =>
+  /^allow/.test(env.DBGA_TEST_LEAD ?? '') && dbgaConfigured(env)
+    ? `<h2>DBGA integration test</h2>
+<p class="note">Sends ONE synthetic lead named "TEST Funeral Funds Integration" (no phone number, email test-lead@example.com, Texas, Final Expense) to DBGA. It can be sent once for the current DBGA_TEST_LEAD value.</p>
+${result}
+<form method="post" action="/test/"><input type="hidden" name="action" value="dbga-test">
+<label><input type="checkbox" name="confirm" value="yes" required> I authorize sending one synthetic test lead to DBGA</label>
+<button type="submit">Send One Test Lead to DBGA</button></form>`
+    : '';
+
+const hubPage = (env = /** @type {Record<string, string | undefined>} */ ({}), result = '') =>
   page(
     'Funnel Test Mode',
     `<h1>Funnel Test Mode</h1>
@@ -93,12 +109,13 @@ const hubPage = () =>
 <li>nothing is sent to Google Analytics or Meta.</li>
 </ul>
 <p class="note">The results show a yellow TEST MODE note. Use Start New Quote to begin again.</p>
+${dbgaPanel(env, result)}
 <form method="post" action="/test/"><input type="hidden" name="action" value="logout"><button class="out" type="submit">Sign Out of Test Mode</button></form>`,
   );
 
 /**
  * @param {Request} request @param {Record<string, string | undefined>} env
- * @param {{ limit?: (key: string, limit: number, windowMs: number) => Promise<boolean>, now?: () => number }} [deps]
+ * @param {{ limit?: (key: string, limit: number, windowMs: number) => Promise<boolean>, once?: (id: string, what: string) => Promise<boolean>, fetchImpl?: typeof fetch, now?: () => number }} [deps]
  */
 export async function handleTestPage(request, env, deps = {}) {
   if (!testPassword(env)) return new Response('Not found', { status: 404, headers: { ...HEADERS, 'content-type': 'text/plain; charset=utf-8' } });
@@ -108,7 +125,7 @@ export async function handleTestPage(request, env, deps = {}) {
     for (const c of cookies) h.append('set-cookie', c);
     return new Response(body, { status, headers: h });
   };
-  if (request.method === 'GET' || request.method === 'HEAD') return html(200, signedIn(request, env, now) ? hubPage() : loginPage());
+  if (request.method === 'GET' || request.method === 'HEAD') return html(200, signedIn(request, env, now) ? hubPage(env) : loginPage());
   if (request.method !== 'POST') return html(405, loginPage());
   if (!allowedOrigin(request.headers.get('origin'), env)) return html(403, loginPage('Please open this page directly and try again.'));
   if (!/^application\/x-www-form-urlencoded\b/i.test(request.headers.get('content-type') ?? '')) return html(415, loginPage());
@@ -121,6 +138,17 @@ export async function handleTestPage(request, env, deps = {}) {
     return new Response(null, { status: 303, headers: h });
   };
   if (form.get('action') === 'logout') return back(logoutCookies());
+  if (form.get('action') === 'dbga-test') {
+    if (!signedIn(request, env, now) || !/^allow/.test(env.DBGA_TEST_LEAD ?? '') || !dbgaConfigured(env) || !deps.once) return html(403, loginPage());
+    if (form.get('confirm') !== 'yes') return html(400, hubPage(env, '<p class="err" role="alert">Please tick the box to authorize the test lead.</p>'));
+    if (!(await deps.once('dbga-synthetic', String(env.DBGA_TEST_LEAD)).catch(() => false)))
+      return html(409, hubPage(env, '<p class="err" role="alert">The test lead for this DBGA_TEST_LEAD value was already sent. Nothing was sent again.</p>'));
+    const iso = new Date(now).toISOString();
+    const r = await postToDbga(env, syntheticTestFields(iso), deps.fetchImpl ?? fetch);
+    console.log(JSON.stringify({ event: 'quote-dbga', type: `synthetic-${r.status}`, http: r.http ?? null, uid: r.uid ?? null }));
+    const esc = (/** @type {string} */ t) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c] ?? c);
+    return html(200, hubPage(env, `<p class="note" role="status"><strong>DBGA result: ${esc(r.status)}</strong>${r.http ? ` (HTTP ${r.http})` : ''}${r.uid ? `, lead UID ${esc(r.uid)}` : ''}${r.response ? `<br>${esc(r.response)}` : ''}${r.error ? `<br>${esc(r.error)}` : ''}</p>`));
+  }
   // Sign-in attempts per IP per hour (stored as an HMAC, never the IP itself).
   const ipKey = createHmac('sha256', env.QUOTE_SESSION_SECRET || env.HEALTH_SEARCH_SECRET || 'ff-test').update(`test-login:${clientIp(request)}`).digest('hex').slice(0, 32);
   if (deps.limit && (await deps.limit(`tl:${ipKey}:${Math.floor(now / HOUR)}`, LOGIN_LIMIT, HOUR).catch(() => true)))

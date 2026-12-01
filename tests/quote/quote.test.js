@@ -940,3 +940,53 @@ test('CRM contact integration V1.0: firstName, lastName and email reach the nati
   const up = crm.calls.find((x) => x.url.endsWith('/contacts/upsert')).body;
   assert.deepEqual([up.firstName, up.lastName, 'email' in up], ['Mary', 'Ann Smith', false]);
 });
+
+// DBGA CRM integration (Randy, November 2026): delivered once at SEE MY RATES on production,
+// alongside GoHighLevel; never in test mode; GHL_LEAD_DELIVERY=off removes GoHighLevel only.
+function fakeBoth({ ghlFail = false, dbga = () => Response.json({ success: 'X1 Lead UID dbgauid1' }) } = {}) {
+  const ghl = fakeCrm({ fail: ghlFail });
+  const dbgaCalls = [];
+  const fetchImpl = async (url, init) => {
+    if (String(url).startsWith('https://api.crm.digitalseniorbenefits.com/')) { dbgaCalls.push(new URLSearchParams(String(init.body))); return dbga(); }
+    return ghl.fetchImpl(url, init);
+  };
+  return { ghl, dbgaCalls, fetchImpl };
+}
+const DB = { ...PROD, DBGA_API_USER: 'u', DBGA_API_KEY: 'k' };
+
+test('DBGA: each production lead is sent once (also when GoHighLevel fails and the visitor retries), UID recorded', async () => {
+  const f = fakeBoth({ ghlFail: true });
+  const c = client(DB, { fetchImpl: f.fetchImpl });
+  const first = await c.call({ ...startBody(), givenName: 'Mary', lastName: 'Smith', firstName: 'Mary Smith' }, PO);
+  assert.equal(first.http, 502);
+  assert.equal(f.dbgaCalls.length, 1);
+  assert.deepEqual([f.dbgaCalls[0].get('first_name'), f.dbgaCalls[0].get('state'), f.dbgaCalls[0].get('policy_type'), f.dbgaCalls[0].has('tobacco')], ['Mary', '36', '570', false]);
+  const again = await c.call({ ...startBody(), givenName: 'Mary', lastName: 'Smith', firstName: 'Mary Smith', retry: first.body.lead }, PO);
+  assert.equal(again.body.lead, first.body.lead);
+  assert.equal(f.dbgaCalls.length, 1, 'no second DBGA delivery for the same lead');
+  const rec = await c.store.getLead(first.body.lead);
+  assert.deepEqual([rec.dbga.status, rec.dbga.uid], ['delivered', 'dbgauid1']);
+});
+
+test('DBGA: ambiguous failures are kept and not retried; the lead is still accepted through GoHighLevel', async () => {
+  const f = fakeBoth({ dbga: () => { throw new Error('timeout'); } });
+  const c = client(DB, { fetchImpl: f.fetchImpl });
+  const r = await c.call(startBody(), PO);
+  assert.equal(r.http, 200);
+  assert.equal((await c.store.getLead(r.body.lead)).dbga.status, 'ambiguous');
+  assert.equal(f.dbgaCalls.length, 1);
+});
+
+test('DBGA: GHL_LEAD_DELIVERY=off sends nothing to GoHighLevel, accepts the lead and still delivers to DBGA; test mode sends nothing', async () => {
+  const f = fakeBoth();
+  const c = client({ ...DB, GHL_LEAD_DELIVERY: 'off' }, { fetchImpl: f.fetchImpl });
+  const r = await c.call(startBody(), PO);
+  assert.equal(r.http, 200, JSON.stringify(r.body));
+  assert.equal(r.body.leadConversion, true);
+  assert.equal(f.ghl.calls.length, 0);
+  assert.equal(f.dbgaCalls.length, 1);
+  const t = fakeBoth();
+  const tc = client({ ...DB, VERCEL_ENV: 'preview' }, { fetchImpl: t.fetchImpl });
+  assert.equal((await tc.call(startBody())).http, 200);
+  assert.equal(t.dbgaCalls.length + t.ghl.calls.length, 0);
+});
