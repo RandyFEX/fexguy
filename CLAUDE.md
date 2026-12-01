@@ -2751,3 +2751,24 @@ decision are listed under `pendingReview` (warnings). Add `-- --strict` to fail 
   Census state outlines (scripts/appalachian-trail/build-map.mjs). The three Maryland state park
   destinations are Unconfirmed: the Maryland DNR statement could not be verified on an official
   page. The national parks, cruise ship and Appalachian Trail guides link to each other.
+
+## DBGA CRM integration (Randy, November 2026; preview, not live)
+
+- server/quote/dbga.js sends every genuine production quote lead (/get-rates/ and /free-quote/)
+  to DBGA (POST https://api.crm.digitalseniorbenefits.com/inbound-lead/, URL-encoded, api_user and
+  api_key as body fields from the server-only env DBGA_API_USER / DBGA_API_KEY) once, at SEE MY
+  RATES, right after the GoHighLevel delivery (store.once(lead, 'dbga'); a visitor retry never
+  resends). Fields: first/last name, email, mobile (10 digits), state and gender as DBGA's numeric
+  ids (DBGA_STATE, DBGA_GENDER; MO 25, MS 26), policy_type 570, website_name (source and funnel
+  URL), sticky_note (age, the exact tobacco answer, the starting coverage, displayed companies and
+  premiums marked as not a selection, submission time, consent, lead id). Never sent: tobacco id
+  (the 12-month question proves neither 70 nor 75), carrier/product ids, date_of_birth, zip,
+  face_amount. The outcome (delivered + UID, rejected + DBGA's message, ambiguous, not-configured)
+  is kept on the lead (`dbga`); ambiguous answers are never retried automatically. Recovery:
+  scripts/dbga-deliver.mjs. Test mode and previews send nothing.
+- Synthetic test lead: with DBGA_TEST_LEAD=allow (any value starting "allow"; each value sends one),
+  the signed-in /test/ hub shows "Send One Test Lead to DBGA" (fake TEST contact, no phone).
+- GoHighLevel cutover: GHL_LEAD_DELIVERY=off stops every GoHighLevel call from the funnel
+  (`ghlLeadDelivery` in server/quote/crm.js); leads are then accepted once saved and still go to
+  DBGA. Not to be set until Randy approves the cutover. Randy's new-lead SMS comes from a
+  GoHighLevel workflow (the site sends no SMS), so it stops with GoHighLevel unless replaced.

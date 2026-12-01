@@ -32,6 +32,7 @@ import { TEST_SESSION_ENDED, ownerTestState } from './owner-test.js';
 import { TOKEN_TTL_MS, newToken, quoteLines, vcardNote } from './vcard.js';
 import { applicationLines, parseApplication } from './application.js';
 import { commentRates, commentsSummary } from './comments.js';
+import { deliverLeadToDbga } from './dbga.js';
 
 /** Direct preview access (preview/local only): the one fixed sample record and its quote. */
 export const PREVIEW_SAMPLE_LEAD = '00000000-0000-4000-8000-000000000000';
@@ -224,7 +225,7 @@ export async function handleQuote(request, env, deps) {
       // A retry after a failed delivery: the same lead, from the same visit, not yet delivered.
       const retryId = typeof body.retry === 'string' && /^[0-9a-f-]{36}$/.test(body.retry) ? body.retry : null;
       const previous = retryId ? await store.getLead(retryId) : null;
-      const reuse = previous && previous.visit === visitHash(visit) && previous.crm?.delivered !== true && previous.leadId !== PREVIEW_SAMPLE_LEAD;
+      const reuse = previous && previous.visit === visitHash(visit) && previous.crm?.delivered !== true && previous.accepted !== true && previous.leadId !== PREVIEW_SAMPLE_LEAD;
       const leadId = reuse ? retryId : randomUUID();
       /** The evidence record (durable; see store.js); it is the lead record. */
       const record = reuse
@@ -262,9 +263,15 @@ export async function handleQuote(request, env, deps) {
         await store.event(leadId, { at: iso, type: delivered ? 'crm-delivered' : crm.sent ? 'crm-delivery-failed' : 'crm-not-configured', step: crm.step ?? null, status: crm.status ?? null, contactId: crm.contactId ?? null, isNew: crm.isNew ?? null, error: crm.error ?? null, lowest10k, rateField: crm.rateField ?? null, customFields: crm.customFields ?? null, commentsField: /** @type {any} */ (crm).commentsField ?? null }).catch(() => {});
         // V1.9: each CRM step's outcome in the runtime logs (no name, phone or answers).
         console.log(JSON.stringify({ event: 'quote-crm', type: delivered ? 'crm-delivered' : crm.sent ? 'crm-delivery-failed' : 'crm-not-configured', funnel: record.funnel, step: crm.step ?? null, status: crm.status ?? null, isNew: crm.isNew ?? null, rateField: crm.rateField ?? null, customFields: crm.customFields ?? null, commentsField: /** @type {any} */ (crm).commentsField ?? null }));
-        record.crm = { delivered, at: iso, contactId: crm.contactId ?? record.crm?.contactId ?? null };
+        // DBGA integration (Randy, November 2026): GHL_LEAD_DELIVERY=off turns GoHighLevel off;
+        // the lead is then accepted once saved (and sent to DBGA below).
+        const ghlOff = /** @type {any} */ (crm).disabled === true;
+        record.crm = { delivered, at: iso, contactId: crm.contactId ?? record.crm?.contactId ?? null, ...(ghlOff ? { disabled: true } : {}) };
+        // DBGA CRM: every genuine production lead, once, at this lead creation event (server/quote/dbga.js).
+        await deliverLeadToDbga(env, store, record, rates, iso, deps.fetchImpl).catch(() => null);
+        if (delivered || ghlOff) record.accepted = true;
         await store.putLead(leadId, record);
-        if (!delivered)
+        if (!delivered && !ghlOff)
           return json(502, { status: 'delivery-failed', lead: leadId, message: `We could not send your request just now. Please try again, or call ${FUNNEL_PHONE}.` });
       }
 
@@ -310,7 +317,7 @@ export async function handleQuote(request, env, deps) {
       if (over) return json(429, { status: 'rate-limited' });
       const record = await store.getLead(leadId);
       const exp = record ? Date.parse(record.submittedAt) + SESSION_MS : 0;
-      const accepted = record && (test ? record.mode === 'test' : record.mode !== 'test' && record.crm?.delivered === true);
+      const accepted = record && (test ? record.mode === 'test' : record.mode !== 'test' && (record.crm?.delivered === true || record.accepted === true));
       if (!accepted || record.visit !== visitHash(visit) || !(exp > now) || record.restartedAt) return json(401, { status: 'verify-required' });
       const sid = newSid();
       await store.putSession(sid, { lid: leadId, createdAt: iso, visit: visitHash(visit), resumed: true }, exp - now);
@@ -499,7 +506,8 @@ export async function handleQuote(request, env, deps) {
       if (!live) return json(200, { status: 'ok', saved: true, testMode: true, crmPreview: crmPreview() });
       const app = record.application;
       const crm = await sendApplicationToCrm(env, record, { comments: app.comments }, deps.fetchImpl).catch(() => ({ sent: true, ok: false, error: 'error' }));
-      const delivered = crm.sent && crm.ok === true;
+      // GHL_LEAD_DELIVERY=off: the answers are saved on the lead; nothing goes to GoHighLevel.
+      const delivered = (crm.sent && crm.ok === true) || /** @type {any} */ (crm).disabled === true;
       await store.event(v.leadId, { at: iso, type: delivered ? 'crm-application-delivered' : crm.sent ? 'crm-application-failed' : 'crm-not-configured', ...crm }).catch(() => {});
       console.log(JSON.stringify({ event: 'quote-crm', type: delivered ? 'crm-application-delivered' : crm.sent ? 'crm-application-failed' : 'crm-not-configured', funnel: record.funnel, step: /** @type {any} */ (crm).step ?? null, status: /** @type {any} */ (crm).status ?? null, commentsField: /** @type {any} */ (crm).commentsField ?? null }));
       record.application.crm = { delivered, at: iso };

@@ -115,6 +115,7 @@ export function crmNote(record, rates = []) {
  * @returns {Promise<{ sent: boolean, ok?: boolean, step?: string, status?: number, contactId?: string, isNew?: boolean, error?: string, rateField?: number | string | null, customFields?: string | null, commentsField?: string | null }>}
  */
 export async function sendLeadToCrm(env, record, rates = [], fetchImpl = fetch, lowest10k = null, comments = null, displayed = null) {
+  if (!ghlLeadDelivery(env)) return { sent: false, disabled: true };
   const token = env.AGENT_CRM_TOKEN ?? '';
   const locationId = env.AGENT_CRM_LOCATION_ID ?? '';
   if (!token || !locationId) return { sent: false };
@@ -254,6 +255,7 @@ export function displayedCoverage(quote, categories) {
  * @returns {Promise<{ sent: boolean, ok?: boolean, status?: number, error?: string }>}
  */
 export async function sendCoverageToCrm(env, contactId, d, fetchImpl = fetch) {
+  if (!ghlLeadDelivery(env)) return { sent: false, disabled: true };
   const token = env.AGENT_CRM_TOKEN ?? '';
   if (!token || !env.AGENT_CRM_LOCATION_ID || !contactId) return { sent: false };
   try {
@@ -298,6 +300,7 @@ export function quoteDownloadNote(record, d) {
  * @returns {Promise<{ sent: boolean, ok?: boolean, step?: string, status?: number, contactId?: string, error?: string }>}
  */
 export async function sendQuoteDownloadToCrm(env, record, d, fetchImpl = fetch) {
+  if (!ghlLeadDelivery(env)) return { sent: false, disabled: true };
   const token = env.AGENT_CRM_TOKEN ?? '';
   const locationId = env.AGENT_CRM_LOCATION_ID ?? '';
   if (!token || !locationId) return { sent: false };
@@ -345,6 +348,7 @@ export const APPLICATION_TAG = 'Application Questionnaire Completed';
  * @returns {Promise<{ sent: boolean, ok?: boolean, step?: string, status?: number, contactId?: string, error?: string, commentsField?: string }>}
  */
 export async function sendApplicationToCrm(env, record, d, fetchImpl = fetch) {
+  if (!ghlLeadDelivery(env)) return { sent: false, disabled: true };
   const token = env.AGENT_CRM_TOKEN ?? '';
   const locationId = env.AGENT_CRM_LOCATION_ID ?? '';
   if (!token || !locationId) return { sent: false };
@@ -377,4 +381,15 @@ export async function sendApplicationToCrm(env, record, d, fetchImpl = fetch) {
   } catch (e) {
     return { sent: true, ok: false, step, error: e instanceof Error ? e.name : 'error' };
   }
+}
+
+/**
+ * GoHighLevel cutover switch (Randy, November 2026, DBGA integration): set the server-only
+ * environment variable GHL_LEAD_DELIVERY=off to stop every Agent CRM (GoHighLevel) call from
+ * the quote funnel (lead upsert, coverage sync, quote download, application). Leads are then
+ * still saved and delivered to DBGA (server/quote/dbga.js). Unset or any other value: on.
+ * @param {Record<string, string | undefined>} env
+ */
+export function ghlLeadDelivery(env) {
+  return String(env.GHL_LEAD_DELIVERY ?? '').trim().toLowerCase() !== 'off';
 }

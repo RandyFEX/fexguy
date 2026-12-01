@@ -15,12 +15,13 @@ import { TEST_NAMESPACE } from '../server/quote/owner-test.js';
 const cfg = redisConfig(process.env);
 const raw = cfg ? upstashStore(cfg) : null;
 const store = raw ? quoteStore(raw, process.env, { ns: TEST_NAMESPACE }) : null;
+const once = store ? (id, what) => store.once(id, what) : undefined;
 const limit = store ? async (key, max, windowMs) => (await store.limit([{ key, limit: max, windowMs }])) > 0 : undefined;
 
 export async function GET(request) {
-  return handleTestPage(request, process.env, { limit });
+  return handleTestPage(request, process.env, { limit, once });
 }
 
 export async function POST(request) {
-  return handleTestPage(request, process.env, { limit });
+  return handleTestPage(request, process.env, { limit, once });
 }
