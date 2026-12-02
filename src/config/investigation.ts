@@ -6,9 +6,9 @@
 // (hub links and Related Topics read a page's H1 from there).
 export const INVESTIGATION = {
   path: '/burial-insurance/state-regulated-life-insurance/',
-  h1: 'State-Regulated Life Insurance Scam Exposed (2027 Update)',
+  h1: 'State-Regulated Life Insurance Mailer Hoax: What to Buy Instead',
   /** The URL's existing approved meta description (kept from the migrated page). */
-  description: 'Got a state-regulated program or Benefit Information for State Citizens Only mailer? Here’s what regulators found and what to know before you reply.',
+  description: 'Got a State-Regulated Life Insurance or Benefit Information card? See what D.C., Iowa and Nebraska regulators found, and what to buy instead.',
   /** The investigation's official publication date (Randy, V12.5). */
   published: '2026-11-20',
   /** Social image: the first annotated mailer (existing asset). */
