@@ -2252,6 +2252,10 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   the shorter office-background recording; source 11.9 MB, MP4 2.03 MB)
   replaced `randy-intro-v2` (v2 files removed); same recipe, same caption
   placement above the burned-in bottom text, new captions from the audio.
+- **Automatic quote video V3.0 (Randy, December 2026):** `randy-intro-v4` ("Let Me Do My
+  Job", 41.3 s, no burned-in text; source 28.1 MB, MP4 3.41 MB, WebM 4.03 MB) replaced
+  `randy-intro-v3` (v3 files removed); same recipe and caption placement, captions
+  transcribed from the audio. The rates still show on the video's own end event.
 - **Pricing reveal and reliability v1.3 (Randy, November 2026):** while the
   overlay is open only the price figures are blurred (`data-video-veil` on
   the funnel root; presentation only, removed on every close: end, close
