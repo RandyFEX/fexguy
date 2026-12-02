@@ -397,7 +397,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
           </video>
           <button class="qv__play" type="button" data-qv-play hidden>Play With Sound</button>
           <button class="qv__close" type="button" data-qv-close aria-label="Close video">
-            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none" /></svg>
+            <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none" /></svg>
           </button>
         </div>
       </div>
@@ -451,7 +451,11 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
      (at most 75vw wide and 70dvh tall, 9:16 kept, centered); desktop unchanged. */
   @media (max-width: 47.99rem) { .qv__box { width: min(75vw, calc(70dvh * 9 / 16)); } }
   .qv__video { display: block; width: 100%; height: 100%; object-fit: contain; background: #000; border-radius: 0.75rem; }
-  .qv__close { position: absolute; top: 0.5rem; right: 0.5rem; display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 2px solid #fff; border-radius: 50%; background: #1f2926; color: #fff; cursor: pointer; }
+  /* Video X V1.0 (Randy, December 2026): the visible X circle is half size (1.375rem); the
+     tap area stays 2.75rem (44px, transparent) around it. */
+  .qv__close { position: absolute; top: 0.5rem; right: 0.5rem; display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: 50%; background: transparent; color: #fff; cursor: pointer; }
+  .qv__close::before { content: ''; position: absolute; width: 1.375rem; height: 1.375rem; box-sizing: border-box; border: 1px solid #fff; border-radius: 50%; background: #1f2926; }
+  .qv__close svg { position: relative; }
   .qv__play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); min-height: 3.5rem; padding: 0 var(--space-6); border: 0; border-radius: 0.5rem; background: var(--color-cta); color: var(--color-on-cta); font-size: 1.25rem; font-weight: 700; cursor: pointer; white-space: nowrap; }
   .qv__play:hover, .qv__close:hover { filter: brightness(0.9); }
   :global(html.qv-open) { overflow: hidden; }
