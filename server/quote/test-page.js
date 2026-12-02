@@ -11,7 +11,7 @@
 //       action=logout sign out
 // See server/quote/owner-test.js for how test mode works.
 import { createHmac } from 'node:crypto';
-import { dbgaConfigured, dbgaFields, postToDbga, syntheticTestFields } from './dbga.js';
+import { dbgaConfigured, postToDbga, syntheticTestFields } from './dbga.js';
 import { TEST_DAYS, loginCookies, logoutCookies, passwordMatches, signedIn, testPassword } from './owner-test.js';
 import { allowedOrigin } from '../rates/public-pricing.js';
 
@@ -93,57 +93,9 @@ ${result}
 <button type="submit">Send One Test Lead to DBGA</button></form>`
     : '';
 
-/**
- * TEMPORARY DBGA recovery (Randy, December 2026, DBGA correction V2.1): the four production leads
- * DBGA rejected for a sticky_note over 250 characters. Only these lead ids, only leads still marked
- * "rejected", each at most once (flag dbga-recovery). Sends nothing to GoHighLevel, starts no
- * workflow and fires no conversion. Remove once the four are confirmed in DBGA.
- */
-export const DBGA_RECOVERY_LEADS = Object.freeze([
-  '287c1f0a-1928-4983-aed0-90999d85f8f1',
-  '591169bf-e05a-4546-a94a-d5c948db8f0f',
-  'a12564f5-bab2-4b08-ae93-61267f67b329',
-  '541b81ee-56f7-4eae-8b57-02581a1a6758',
-]);
-
 const esc = (/** @type {string} */ t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c] ?? c);
 
-const recoveryPanel = (env, deps, result = '') =>
-  dbgaConfigured(env) && deps.recovery
-    ? `<h2>Resend the 4 rejected leads to DBGA</h2>
-<p class="note">Sends the four leads DBGA rejected on December 1-2 (note over 250 characters) again with the corrected note. Each lead is sent at most once; nothing goes to GoHighLevel and no conversion is counted.</p>
-${result}
-<form method="post" action="/test/"><input type="hidden" name="action" value="dbga-recover">
-<label><input type="checkbox" name="confirm" value="yes" required> I authorize resending these 4 leads to DBGA</label>
-<button type="submit">Resend the 4 Rejected Leads to DBGA</button></form>`
-    : '';
-
-/**
- * @param {Record<string, string | undefined>} env
- * @param {{ store: any, rates: (record: any) => Promise<any[]> }} recovery
- * @param {typeof fetch} fetchImpl @param {string} iso
- */
-export async function recoverDbgaLeads(env, recovery, fetchImpl, iso) {
-  const out = [];
-  for (const [i, id] of DBGA_RECOVERY_LEADS.entries()) {
-    const n = `Lead ${i + 1} (${id.slice(0, 8)})`;
-    const record = await recovery.store.getLead(id).catch(() => null);
-    if (!record) { out.push({ n, status: 'not-found' }); continue; }
-    if (record.dbga?.status !== 'rejected') { out.push({ n, status: `skipped: already ${record.dbga?.status ?? 'not attempted'}`, uid: record.dbga?.uid }); continue; }
-    if (!(await recovery.store.once(id, 'dbga-recovery').catch(() => false))) { out.push({ n, status: 'skipped: recovery already attempted' }); continue; }
-    let rates = [];
-    try { rates = await recovery.rates(record); } catch {}
-    const r = await postToDbga(env, dbgaFields(record, rates), fetchImpl).catch(() => ({ status: /** @type {const} */ ('ambiguous'), error: 'error' }));
-    record.dbga = { ...r, at: iso, auto: false, recovery: true, previous: record.dbga };
-    await recovery.store.putLead(id, record).catch(() => {});
-    await recovery.store.event(id, { at: iso, type: `dbga-${r.status}`, recovery: true, http: r.http ?? null, uid: r.uid ?? null, error: r.error ?? null }).catch(() => {});
-    console.log(JSON.stringify({ event: 'quote-dbga', type: `recovery-${r.status}`, funnel: record.funnel, http: r.http ?? null, uid: r.uid ?? null }));
-    out.push({ n, ...r });
-  }
-  return out;
-}
-
-const hubPage = (env = /** @type {Record<string, string | undefined>} */ ({}), result = '', deps = /** @type {any} */ ({}), recoveryResult = '') =>
+const hubPage = (env = /** @type {Record<string, string | undefined>} */ ({}), result = '') =>
   page(
     'Funnel Test Mode',
     `<h1>Funnel Test Mode</h1>
@@ -160,13 +112,12 @@ const hubPage = (env = /** @type {Record<string, string | undefined>} */ ({}), r
 </ul>
 <p class="note">The results show a yellow TEST MODE note. Use Start New Quote to begin again.</p>
 ${dbgaPanel(env, result)}
-${recoveryPanel(env, deps, recoveryResult)}
 <form method="post" action="/test/"><input type="hidden" name="action" value="logout"><button class="out" type="submit">Sign Out of Test Mode</button></form>`,
   );
 
 /**
  * @param {Request} request @param {Record<string, string | undefined>} env
- * @param {{ limit?: (key: string, limit: number, windowMs: number) => Promise<boolean>, once?: (id: string, what: string) => Promise<boolean>, fetchImpl?: typeof fetch, now?: () => number, recovery?: { store: any, rates: (record: any) => Promise<any[]> } }} [deps]
+ * @param {{ limit?: (key: string, limit: number, windowMs: number) => Promise<boolean>, once?: (id: string, what: string) => Promise<boolean>, fetchImpl?: typeof fetch, now?: () => number }} [deps]
  */
 export async function handleTestPage(request, env, deps = {}) {
   if (!testPassword(env)) return new Response('Not found', { status: 404, headers: { ...HEADERS, 'content-type': 'text/plain; charset=utf-8' } });
@@ -176,7 +127,7 @@ export async function handleTestPage(request, env, deps = {}) {
     for (const c of cookies) h.append('set-cookie', c);
     return new Response(body, { status, headers: h });
   };
-  if (request.method === 'GET' || request.method === 'HEAD') return html(200, signedIn(request, env, now) ? hubPage(env, '', deps) : loginPage());
+  if (request.method === 'GET' || request.method === 'HEAD') return html(200, signedIn(request, env, now) ? hubPage(env) : loginPage());
   if (request.method !== 'POST') return html(405, loginPage());
   if (!allowedOrigin(request.headers.get('origin'), env)) return html(403, loginPage('Please open this page directly and try again.'));
   if (!/^application\/x-www-form-urlencoded\b/i.test(request.headers.get('content-type') ?? '')) return html(415, loginPage());
@@ -191,20 +142,13 @@ export async function handleTestPage(request, env, deps = {}) {
   if (form.get('action') === 'logout') return back(logoutCookies());
   if (form.get('action') === 'dbga-test') {
     if (!signedIn(request, env, now) || !/^allow/.test(env.DBGA_TEST_LEAD ?? '') || !dbgaConfigured(env) || !deps.once) return html(403, loginPage());
-    if (form.get('confirm') !== 'yes') return html(400, hubPage(env, '<p class="err" role="alert">Please tick the box to authorize the test lead.</p>', deps));
+    if (form.get('confirm') !== 'yes') return html(400, hubPage(env, '<p class="err" role="alert">Please tick the box to authorize the test lead.</p>'));
     if (!(await deps.once('dbga-synthetic', String(env.DBGA_TEST_LEAD)).catch(() => false)))
-      return html(409, hubPage(env, '<p class="err" role="alert">The test lead for this DBGA_TEST_LEAD value was already sent. Nothing was sent again.</p>', deps));
+      return html(409, hubPage(env, '<p class="err" role="alert">The test lead for this DBGA_TEST_LEAD value was already sent. Nothing was sent again.</p>'));
     const iso = new Date(now).toISOString();
     const r = await postToDbga(env, syntheticTestFields(iso), deps.fetchImpl ?? fetch);
     console.log(JSON.stringify({ event: 'quote-dbga', type: `synthetic-${r.status}`, http: r.http ?? null, uid: r.uid ?? null }));
-    return html(200, hubPage(env, `<p class="note" role="status"><strong>DBGA result: ${esc(r.status)}</strong>${r.http ? ` (HTTP ${r.http})` : ''}${r.uid ? `, lead UID ${esc(r.uid)}` : ''}${r.response ? `<br>${esc(r.response)}` : ''}${r.error ? `<br>${esc(r.error)}` : ''}</p>`, deps));
-  }
-  if (form.get('action') === 'dbga-recover') {
-    if (!signedIn(request, env, now) || !dbgaConfigured(env) || !deps.recovery) return html(403, loginPage());
-    if (form.get('confirm') !== 'yes') return html(400, hubPage(env, '', deps, '<p class="err" role="alert">Please tick the box to authorize the resend.</p>'));
-    const results = await recoverDbgaLeads(env, deps.recovery, deps.fetchImpl ?? fetch, new Date(now).toISOString());
-    const rows = results.map((r) => `<li><strong>${esc(r.n)}: ${esc(r.status)}</strong>${r.http ? ` (HTTP ${r.http})` : ''}${r.uid ? `, DBGA lead UID ${esc(r.uid)}` : ''}${r.response ? `<br>${esc(r.response)}` : ''}${r.error ? `<br>${esc(r.error)}` : ''}</li>`).join('');
-    return html(200, hubPage(env, '', deps, `<div class="note" role="status"><p><strong>DBGA results:</strong></p><ul>${rows}</ul></div>`));
+    return html(200, hubPage(env, `<p class="note" role="status"><strong>DBGA result: ${esc(r.status)}</strong>${r.http ? ` (HTTP ${r.http})` : ''}${r.uid ? `, lead UID ${esc(r.uid)}` : ''}${r.response ? `<br>${esc(r.response)}` : ''}${r.error ? `<br>${esc(r.error)}` : ''}</p>`));
   }
   // Sign-in attempts per IP per hour (stored as an HMAC, never the IP itself).
   const ipKey = createHmac('sha256', env.QUOTE_SESSION_SECRET || env.HEALTH_SEARCH_SECRET || 'ff-test').update(`test-login:${clientIp(request)}`).digest('hex').slice(0, 32);
