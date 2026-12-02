@@ -860,9 +860,9 @@ if (root) {
     // The 10-minute viewing timer keeps running unchanged but is never shown on these pages.
     resultsLead.hidden = fbResults;
     stopCountdown?.();
-    // Quote expiration V2.0: on /get-rates/ and /free-quote/ the hidden 10-minute timer still runs
-    // but no longer hides the prices; the 72-hour quote expiry does.
-    stopCountdown = runCountdown(countdown, offerExpiresAt('results'), fbResults ? () => {} : expireResults);
+    // The hidden 10-minute timer hides the prices at 10 minutes on every page (Randy, December 2026:
+    // restored; the visitor runs a new quote or calls). The 72-hour countdown is shown alongside it.
+    stopCountdown = runCountdown(countdown, offerExpiresAt('results'), expireResults);
     if (fbResults) startQuoteCountdown();
     // V1.5: on /apply/ with the questions open, the rates load behind them (no jump to the results).
     if (applyPage && current === 9) {
