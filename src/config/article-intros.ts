@@ -120,7 +120,6 @@ export const LEGACY_INTROS: Record<string, readonly string[]> = {
   '/burial-insurance/life-insurance-for-seniors/': ["Life insurance for seniors ages 50 to 85 includes term"],
   '/burial-insurance/life-insurance-no-exam/': ["Final expense life insurance with no exam is a"],
   '/burial-insurance/life-insurance-widows/': ["Final expense life insurance for widows is designed to"],
-  '/burial-insurance/life-insurance-with-no-waiting-period/': ["Life insurance with no waiting period is usually simplified"],
   '/burial-insurance/liver-disease-liver-disorder/': ["Getting burial insurance with liver disease depends on how serious"],
   '/burial-insurance/liver-disease/': ["Getting burial insurance with liver disease is possible, but your"],
   '/burial-insurance/lou-gehrigs-disease-als/': ["Getting burial insurance with ALS is very different from most"],

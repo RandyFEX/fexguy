@@ -1085,8 +1085,9 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   },
   '/burial-insurance/life-insurance-with-no-waiting-period/': {
     section: 'burialInsurance',
+    crumb: 'Life Insurance With No Waiting Period',
     quickAnswer:
-      'Yes. Life insurance with no waiting period, also called first-day coverage, pays the full death benefit from the first day the policy takes effect, not just a refund. It’s usually simplified issue, whole life, or burial insurance, and you have to answer health questions to qualify. Guaranteed issue plans skip the health questions but always include a two-year waiting period for natural death.',
+      'Yes. Life insurance with no waiting period, called first-day or level benefit coverage, pays the full death benefit from the day the policy takes effect, not a refund of premiums. It’s simplified issue whole life (final expense or burial insurance) from insurance companies such as Mutual of Omaha and Aetna, and you qualify by answering health questions, with no medical exam. Guaranteed acceptance plans skip the health questions but always carry a 2-year waiting period for natural-cause deaths.',
   },
   '/burial-insurance/no-questions-asked/': {
     section: 'burialInsurance',
