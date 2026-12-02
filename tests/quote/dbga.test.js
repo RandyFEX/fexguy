@@ -54,3 +54,32 @@ test('sticky_note stays within DBGA\'s 250-character limit (DBGA rejected longer
   assert.match(f.sticky_note, /Tobacco last 12 mo: No\./);
   assert.match(f.sticky_note, /not a selection/);
 });
+
+import { DBGA_RECOVERY_LEADS, recoverDbgaLeads } from '../../server/quote/test-page.js';
+
+test('temporary recovery: only the 4 listed rejected leads, each once, nothing else', async () => {
+  const leads = new Map();
+  for (const id of DBGA_RECOVERY_LEADS) leads.set(id, { leadId: id, firstName: 'Pat Doe', phone: '5555550100', state: 'Texas', funnel: 'get-rates', submittedAt: '2026-12-01T21:11:01.796Z', quoteAtSubmission: { age: 70, gender: 'male', tobacco: false, coverage: 5000 }, dbga: { status: 'rejected', http: 400 } });
+  leads.get(DBGA_RECOVERY_LEADS[3]).dbga = { status: 'delivered', uid: 'ALREADY1' };
+  leads.set('other', { leadId: 'other', dbga: { status: 'rejected' } });
+  const flags = new Set();
+  const store = {
+    getLead: async (id) => structuredClone(leads.get(id) ?? null),
+    putLead: async (id, r) => { leads.set(id, r); },
+    event: async () => {},
+    once: async (id, what) => (flags.has(id + what) ? false : (flags.add(id + what), true)),
+  };
+  const sent = [];
+  const fetchImpl = async (_u, init) => { sent.push(Object.fromEntries(init.body)); return new Response(JSON.stringify({ success: `Lead inserted. Lead UID: UID${sent.length}abc` }), { status: 200 }); };
+  const env = { DBGA_API_USER: 'u', DBGA_API_KEY: 'k' };
+  const out = await recoverDbgaLeads(env, { store, rates: async () => [] }, fetchImpl, '2026-12-02T15:00:00.000Z');
+  assert.equal(sent.length, 3);
+  assert.ok(sent.every((f) => f.sticky_note.length <= 250));
+  assert.deepEqual(out.map((r) => r.status), ['delivered', 'delivered', 'delivered', 'skipped: already delivered']);
+  assert.equal(leads.get(DBGA_RECOVERY_LEADS[0]).dbga.recovery, true);
+  assert.equal(leads.get(DBGA_RECOVERY_LEADS[0]).dbga.previous.status, 'rejected');
+  assert.equal(leads.get('other').dbga.status, 'rejected');
+  const again = await recoverDbgaLeads(env, { store, rates: async () => [] }, fetchImpl, '2026-12-02T15:01:00.000Z');
+  assert.equal(sent.length, 3);
+  assert.ok(again.every((r) => r.status.startsWith('skipped')));
+});
