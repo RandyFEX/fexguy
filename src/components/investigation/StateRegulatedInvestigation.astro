@@ -16,13 +16,13 @@ import { INVESTIGATION } from '@/config/investigation';
 interface Props { preview?: boolean }
 const { preview = false } = Astro.props;
 
-const quickAnswer = "State-Regulated Life Insurance cards and letters are considered by many to be the most misleading and untruthful forms of life insurance marketing. I’m going to show you real examples of these deceptive letters below, and explain how to spot the misleading claims so you don’t get misled and have your personal information misused.";
+const quickAnswer = "A “State-Regulated Life Insurance” card is a lead-generation mailer for ordinary final expense whole life insurance, not a state program. Every life insurance policy sold in the U.S. is state-regulated, the state pays no premiums and no death benefit, and the reply card is sold to agents as a sales lead. If you want $5,000 to $35,000 of burial coverage, compare first-day plans from licensed insurance companies directly instead of mailing your personal details back.";
 const keyPoints = [
-  "All life insurance products sold in every state are ”State-regulated.” The card or letter you received does not describe a special program, and the state is not going to pay for your funeral if you give the sender your personal information.",
-  "The card shown says it in its own small print: “Not affiliated with or endorsed by any government agency.”",
-  "Insurance regulators in many states, such as Washington, D.C., Iowa, and Nebraska, have warned about or taken legal action against these types of mailers.",
-  "When you send a card back or letter like this, your information can now be sold to the highest-bidding life insurance agent and your personal information is no longer personal.",
-  "You don’t need to provide your personal information to a deceptive a card or letter to compare your options before you buy.",
+  "“State-regulated” describes every licensed life insurance policy, from Mutual of Omaha and Aetna to Gerber Life and Colonial Penn. It is not a benefit, a subsidy or a government program.",
+  "The 2026 card shown below says it in its own small print: “Not affiliated with or endorsed by any government agency.”",
+  "The D.C. Department of Insurance, Securities and Banking (2020), the Iowa Insurance Division (2020) and the Nebraska Department of Insurance (2022) have warned about, or ordered a stop to, these mailers.",
+  "A returned card becomes a lead that agents buy, often for up to $40 to $60, followed by phone calls and home visits.",
+  "Final expense coverage is priced by age, health, tobacco use, coverage amount and insurance company. Most healthy-enough applicants qualify for first-day coverage instead of a 2-year waiting period.",
 ];
 ---
   <div class="container inv-layout">
@@ -36,32 +36,32 @@ const keyPoints = [
     </div>
 
     <div class="inv__intro">
-      <p>What these state-regulated life insurance cards and letters don't tell you is that they are promoting ordinary whole life insurance, commonly referred to as <a href="/final-expense-life-insurance-complete-guide/">final expense insurance</a>, <a href="/burial-insurance/">burial insurance</a>,  cremation insurance, or funeral funding insurance. The problem with the deceptive advertising you'll see in this report is that it's designed to fool you into thinking you're being offered some special government benefit instead of an ordinary whole life insurance. Most whole life insurance plans offer $50,000 or less in coverage. Each carrier will have its own health questions you'll have to answer to get the lowest rates.  At Funeral Funds, we match people up with the best plan based on their health to get them the lowest rates.</p>
+      <p>Behind every “State-Regulated Life Insurance” card is an ordinary product: <a href="/final-expense-life-insurance-complete-guide/">final expense insurance</a>, a small whole life policy also sold as <a href="/burial-insurance/">burial insurance</a>, cremation insurance or funeral insurance. These policies have fixed premiums that never increase, a death benefit that never decreases, cash value that builds over time, and lifetime coverage as long as premiums are paid. Most whole life plans for seniors offer $50,000 or less in coverage. Each insurance company asks its own health questions, and those answers decide whether you get first-day coverage at the lowest rates, a graded plan, or a guaranteed acceptance policy with a 2-year waiting period. The mailers dress that product up as a government benefit. At Funeral Funds, I compare the plans you qualify for based on your health, so you get the lowest rate available to you.</p>
     </div>
 
     <section class="inv__mailer" aria-labelledby="mailer-2026">
       <div class="inv__banner"><h2 id="mailer-2026">8 Misleading “State Regulated Life Insurance Claims</h2></div>
-      <p>Here's one example of a 2026 state-regulated life insurance mailer. I've numbered eight claims on it that I think every senior life insurance shopper ought to understand before mailing one of these cards or letters back.</p>
+      <p>Here's a 2026 “Benefit Information” mailer, with the sender's address redacted. I've numbered eight claims on it that every senior shopping for burial or final expense insurance should understand before mailing a card like this back.</p>
       <MailerDecoder part="figure" />
       <MailerDecoder part="claims" heading={false} />
     </section>
 
     <section class="inv__mailer" aria-labelledby="mailer-2027">
       <div class="inv__banner"><h2 id="mailer-2027">Another State-Regulated Life Insurance Mailer Exposed</h2></div>
-      <p>Here's another State-Regulated Life Insurance mailer example, this time advertising up to $35,000 for 2027. The wording often changes depending on who mails these cards, but take a look at how many of the same misleading marketing phrases show up again.</p>
+      <p>This 2027 version advertises up to $35,000 of coverage. The sender and the letters in the corner change from card to card, but the same phrases repeat: a state name, a deadline, a coverage amount and no insurance company named.</p>
       <MailerDecoder part="figure" mailer="2027" />
       <MailerDecoder part="claims" mailer="2027" heading={false} />
     </section>
 
     <section class="inv__mailer" aria-labelledby="mailer-notice">
       <div class="inv__banner"><h2 id="mailer-notice">Important Life Insurance Benefit Notice That's Bad</h2></div>
-      <p>This State-Regulated Life Insurance example shows how an ordinary life insurance ad can be dressed up as an "Important Benefit Notice," complete with a respond-by date to create urgency.</p>
+      <p>This example presents an ordinary life insurance ad as an "Important Benefit Notice," with a respond-by date to create urgency. A real insurance company's offer names the company, the product and the licensed agent.</p>
       <MailerDecoder part="figure" mailer="notice" />
       <MailerDecoder part="claims" mailer="notice" heading={false} />
     </section>
 
     <h2 id="regulators">What Insurance Regulators Discovered<br class="br-desk" /> About These Mailers</h2>
-    <p>Many state insurance regulators have looked into mailers similar to the ones shown above. Many have issued warnings to inform and protect their state residents from these deceptive cards and letters.</p>
+    <p>State insurance departments license every insurance company and agent that sells life insurance to their residents, and several have acted against mailers like the ones above.</p>
     <div class="inv__findings">
       <section class="inv__finding">
         <h3>Washington, D.C. (2020): A Consumer Warning</h3>
@@ -77,48 +77,47 @@ const keyPoints = [
       </section>
     </div>
     <p>The Texas Department of Insurance sums it up in its consumer fraud guide: "The government doesn't sell insurance. Agents who say they're with the government are breaking the law."</p>
+    <p>Federal law covers the envelope too. Under the Deceptive Mailings Prevention Act of 1990 (39 U.S.C. 3001(h)), a private company's solicitation that reasonably implies a connection with, or endorsement by, the federal government is nonmailable unless it carries a clear disclaimer. That is why the fine print on these cards says the sender is not affiliated with any government agency.</p>
     <p>Different states, different letters in the corner of the card, same basic idea. Those findings are about those mailers; they don't identify who sent the 2026 card above or show that its sender broke the law.</p>
 
     <h2 id="before-you-respond">Before You Respond to This Mailer…<br class="br-desk" />Know This</h2>
-    <p>Your home state doesn't sponsor, fund, or give away private life insurance policies to its residents. Legitimate government options are limited and specific. For example, Social Security's one-time $255 death payment to an eligible spouse or child, <a href="/burial-insurance/veterans/">VA burial benefits</a> and <a href="https://www.va.gov/life-insurance/options-eligibility/valife/">VALife</a> for eligible veterans, and a few others for particular groups. The government's options are rarely your best and most affordable option.</p>
+    <p>Your state doesn't sponsor, fund or give away private life insurance policies. The real government benefits are limited and specific: Social Security's one-time $255 lump-sum death payment to an eligible spouse or child, <a href="/burial-insurance/veterans/">VA burial benefits</a> and <a href="https://www.va.gov/life-insurance/options-eligibility/valife/">VALife</a> for eligible veterans, and a few programs for particular groups. What the state does provide is protection: its life and health insurance guaranty association protects resident policyholders if a licensed insurer fails, up to at least $300,000 in death benefits and $100,000 in cash value under the limits NOLHGA reports for its member associations. That protection comes with a policy from a licensed insurance company, not from a reply card.</p>
     <ol class="inv__cards">
       <li class="inv__card-cta"><span>NEVER respond to these deceptive cards or letters. Call Funeral Funds, and we'll help you cut through the crap.</span> <a class="btn art-cta__btn" href="https://funeralfunds.com/free-quote/">GET 3 RATES NOW</a></li>
-      <li>If any life insurance agent calls you, ask what your family would receive if you died on the day your policy was approved or your 1st premium was made..</li>
-      <li>Check to confirm that the agent and the life insurance company you are considering are licensed through your state's insurance department.</li>
-      <li>Your actual price and eligibility depend on your age, health, coverage amount, and the insurance company. Most people will qualify for 1st-day coverage with the right plan.</li>
+      <li>Ask any agent who calls what your family would receive if you died the day after your first premium. A level plan pays the full benefit; a graded or guaranteed acceptance plan does not.</li>
+      <li>Confirm the agent's license with your state insurance department, and look up the insurance company's licensing and complaint record in the NAIC's Consumer Insurance Search.</li>
+      <li>Your rate depends on your age, health, tobacco use, coverage amount and insurance company. Most people qualify for first-day coverage with the right plan.</li>
     </ol>
-    <p>The majority of the people I help qualify for <a href="/burial-insurance/with-first-day-coverage/">first-day coverage</a> and the lowest rates. My process is simple and often lets me compare rates from 20 to 30 insurance companies. Depending on your state, age, and health, you can qualify for first-day coverage options with the lowest rates. If you'd like me to look at or compare any other offer you received, call me at <a href="tel:8888629456">888-862-9456</a>.</p>
+    <p>Most of the people I help qualify for <a href="/burial-insurance/with-first-day-coverage/">first-day coverage</a> at the lowest rates. As an independent broker, I often compare rates from 20 to 30 insurance companies for one applicant, including level-benefit plans such as Mutual of Omaha Living Promise (ages 45 to 85) and Aetna Accendo Final Expense, and guaranteed acceptance plans such as Gerber Life Guaranteed Life (ages 50 to 80). If you'd like me to compare an offer you received, call me at <a href="tel:8888629456">888-862-9456</a>.</p>
 
     <h2 id="send-back">One Letter Can Result in 100’s<br class="br-desk" /> of Telephone or Robocalls</h2>
     <p>Here's how a reply card can turn into a phone call:</p>
     <ol class="inv__cards">
-      <li><strong>You fill it out.</strong> Name, home address, phone number, age, and maybe even your spouse's name and age. Then you drop it in the mail.</li>
-      <li><strong>Your reply becomes a lead.</strong> Many of these companies specialize in mailing these cards and selling the replies to new or desperate life insurance agents.</li>
-      <li><strong>An agent buys it.</strong> It is not uncommon for agents to pay up to $40, $50, or $60 for each letter with your information. This depends on the specific lead program and agent contracts.</li>
-      <li><strong>The agent contacts you.</strong> Get ready for the avalanche of phone calls, or the knocks on the door, that the card or letter was really set up to produce.</li>
+      <li><strong>You fill it out.</strong> Name, home address, phone number, age, and often your spouse's name and age. Then you drop it in the mail.</li>
+      <li><strong>Your reply becomes a lead.</strong> Direct mail lead companies print these cards and sell the replies to life insurance agents. In the Iowa case, the mailer company was paid for each lead.</li>
+      <li><strong>An agent buys it.</strong> Agents commonly pay up to $40, $50 or $60 for each returned card, depending on the lead program and the agent's contracts.</li>
+      <li><strong>The agent contacts you.</strong> Expect the phone calls, or the knocks on the door, the card was designed to produce. Registering at donotcall.gov or 1-888-382-1222 limits telemarketing calls, but it doesn't stop a call you requested by returning a card.</li>
     </ol>
-    <p>The agent who buys your personal information (now called a “lead”) may represent one insurance company or several. What you're offered depends on which products that agent has, how well the agent knows his/lher underwriting (which companies accept which health conditions), and your own health and budget.</p>
-    <p>Some agents may lean toward <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/">guaranteed-acceptance insurance</a> with 2-year waiting periods because these types of policies don't ask health questions and are easy to get approved (at a much higher cost). That isn't true of every agent, and you can't tell how an agent works, or how they're paid, just from the card or letter that ended up in your mailbox. Guaranteed acceptance can be the right fit for someone who can't qualify for simplified issue coverage. But it will cost more than first-day coverage for a comparable applicant, and it comes with that mandatory 2-year waiting period before the full benefit is paid for anything other than an accident..</p>
+    <p>The agent who buys your information may represent one insurance company or several. What you're offered depends on which products that agent carries, how well the agent knows underwriting (which companies accept which health conditions, medications and time frames), and your own health and budget.</p>
+    <p>Some agents lean toward <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/">guaranteed acceptance insurance</a> because it asks no health questions and is easy to approve. That isn't true of every agent, and the card in your mailbox tells you nothing about how an agent works or is paid. Guaranteed acceptance is the right fit for someone who can't qualify for simplified issue coverage. For a comparable applicant, though, it costs more than first-day coverage and carries a 2-year waiting period before the full benefit is paid for anything other than an accident.</p>
 
     <h2 id="right-plan">Finding the Right Life Insurance Plan</h2>
-    <p>Finding the right life insurance plan isn't about responding to a misleading official-looking advertisement or choosing the company with the biggest advertised benefit. You should always look for coverage that fits your needs, your health, and your budget.</p>
-    <p>I've spent over a decade helping people compare life insurance companies, and one of the biggest mistakes I see is people buying a policy without knowing what better plans they may qualify for.</p>
-    <p>Most of the people I help qualify for coverage that pays from day one. Others may need a policy with a waiting period. The important thing is knowing which option will actually be available to you, and at a price you can afford.</p>
-    <p>Some people already have enough money set aside to cover their final expenses, and don’t need a new life insurance policy at all.</p>
-    <p>My job is to help you find out whether you need coverage and, if you do, which of the many policies available makes the most sense.</p>
+    <p>The right plan isn't the one on the most official-looking card or the one with the biggest advertised benefit. It's the policy that fits your health, your coverage need and your budget, in this order of preference:</p>
+    <p><strong>Level (first-day) coverage:</strong> the full death benefit from the first day, for applicants who pass the health questions. Lowest rates.<br /><strong>Graded or modified coverage:</strong> for some health histories; a reduced benefit for natural-cause deaths in the first years.<br /><strong>Guaranteed acceptance:</strong> no health questions, a 2-year waiting period and the highest cost per dollar of coverage.</p>
+    <p>I've spent over a decade helping people compare life insurance companies, and one of the biggest mistakes I see is people buying a policy without knowing what better plans they qualify for. Some people already have enough money set aside for their final expenses and don’t need a new policy at all. My job is to tell you whether you need coverage and, if you do, which policy makes the most sense.</p>
 
     <div class="inv__map"><StateMap balancedTitle /></div>
-    <p>Just because these mailers advertise $25,000 to $35,000 in coverage doesn't mean you need that much. Some people only need enough to cover today's final expenses, while others want coverage that accounts for rising costs over the next 20 years or even a lifetime. Use our funeral cost estimates by state and life expectancy to help determine how much coverage makes sense for you. Or call Funeral Funds directly, and I'll help you estimate what you might need today and in the future.</p>
+    <p>A mailer advertising $25,000 to $35,000 doesn't mean you need that much. Some people need enough for today's funeral, burial or cremation costs; others want coverage that keeps up with rising costs over the next 20 years or longer. Use the funeral cost estimates by state and life expectancy above to size your coverage, or call Funeral Funds and I'll help you estimate what you need today and in the future.</p>
 
     <ImpactCalculator variant="embedded" display="gut" mealCost={8} title="Not Sure Which Policy to Get? Trust Your Gut.">
       <p>See how much food the extra premium on a more expensive policy could buy instead.</p>
     </ImpactCalculator>
 
     <h2 id="randy-recommends">What Funeral Funds Recommends</h2>
-    <p>Hi, I’m Randy from Funeral Funds. I've sold life insurance for over a decade, and here's what I recommend before buying anything advertised in one of these “State Regulated” cards or letters.</p>
-    <p>First, figure out how much coverage you actually need. Just because a mailer advertises $25,000 or $35,000 doesn't mean you need that much to cover your current and future needs..</p>
-    <p>Second, find out whether you qualify for coverage that pays from the 1st day. Don't automatically settle for a policy with a mandatory 2-year waiting period just because a deceptive ad says you don't have to answer health questions, or qualify through the state..</p>
-    <p>Third, compare prices from several insurance companies. I recommend you let me help you with that by using <a href="/free-quote/">my free life insurance quoting tool</a> on this page. You'll see actual rates from multiple companies without having to talk to me or any other life insurance agent.</p>
+    <p>I'm Randy VanderVaate, an independent life insurance broker and the founder of Funeral Funds. Before you buy anything advertised on a “State Regulated” card or letter, do three things.</p>
+    <p>First, decide how much coverage you actually need, based on funeral costs in your state, any savings you already have and the years ahead.</p>
+    <p>Second, find out whether you qualify for coverage that pays from the first day. Don't settle for a 2-year waiting period just because an ad says you can skip the health questions.</p>
+    <p>Third, compare rates from several insurance companies. <a href="/free-quote/">My free quote tool</a> shows actual monthly rates from multiple companies for your age, gender and tobacco use, without talking to me or any other agent.</p>
     <p>And if you'd rather talk to me, call me directly at <a href="tel:8888629456">888-862-9456</a>. I'll help you compare your options, find the best coverage that fits your current and future needs and budget, and save you from overpaying on the wrong policy.</p>
 
     <h2 id="sources">Sources and Method</h2>
@@ -127,6 +126,10 @@ const keyPoints = [
       <li>Iowa Insurance Division: "Georgia Mailers Sent to Seniors" (December 28, 2020); Iowa Attorney General consent judgment (Polk County, EQCE086323).</li>
       <li>Nebraska Department of Insurance: "Misleading Marketing" presentation (2022), page 11.</li>
       <li>Texas Department of Insurance: <a href="https://www.tdi.texas.gov/pubs/consumer/cb044.html">consumer fraud guide</a>.</li>
+      <li>Deceptive Mailings Prevention Act of 1990: <a href="https://www.govinfo.gov/content/pkg/USCODE-2023-title39/html/USCODE-2023-title39-partIV-chap30-sec3001.htm">39 U.S.C. 3001(h)</a>.</li>
+      <li>NOLHGA: <a href="https://nolhga.com/policyholders/how-youre-protected/">How You're Protected</a> (guaranty association coverage levels).</li>
+      <li>Federal Trade Commission: <a href="https://www.donotcall.gov/">National Do Not Call Registry</a>.</li>
+      <li>NAIC Consumer Insurance Search (company licensing and closed, confirmed complaints reported by state insurance departments).</li>
       <li><a href="https://www.irs.gov/publications/p525">IRS Publication 525</a>; 20 CFR 404.390 (Social Security lump-sum death payment).</li>
       <li>Premiums: Mutual of Omaha Living Promise Level and Aetna Accendo Preferred from the companies' 2026 rate guides; Gerber Life Guaranteed Life from rate card GL-RC 0922 (monthly ACH); Colonial Penn at $9.95 per unit with coverage per unit by age and sex. Non-tobacco where the plan asks, Texas rates. Totals are simple sums of level premiums.</li>
       <li>2026 &amp; 2007 cards are examples with redacted addresses. Senders are unknown.</li>
