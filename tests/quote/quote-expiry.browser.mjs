@@ -117,11 +117,12 @@ for (const funnel of ['get-rates', 'free-quote']) {
       const starts = [];
       page2.on('request', (r) => { if (r.method() === 'POST' && /"action":"start"/.test(r.postData() ?? '')) starts.push(r.url()); });
       await page2.goto(`${srv.base}/${funnel}/`);
-      await page2.waitForSelector('[data-qf-card="lowest-preferred"] [data-qf-amount]:not(:has(.qf-blur))', { timeout: 15000 });
+      await page2.waitForSelector('[data-step="7"][data-expired="true"]', { timeout: 15000 });
       await page2.waitForTimeout(2500);
       s = await state(page2);
       assert(starts.length === 0, 'the return visit submitted the lead again');
-      assert(s.expired === '' && !s.restart, 'the 10-minute timer hid the prices');
+      // 10-minute blur restored (Randy, December 2026): after 10 minutes the prices are hidden.
+      assert(s.expired === 'true' && s.restart, 'the 10-minute timer did not hide the prices');
       assert(new Set(s.texts).size === 1 && secs(s.texts[0]) <= before && secs(s.texts[0]) >= before - 20, `after return ${s.texts} (before ${before})`);
       // Under 24 hours left: "Quote expires in:"; at 00:00:00 the quote expires.
       await page2.evaluate(() => { const n = Date.now; Date.now = () => n() + (71 * 3600 + 30 * 60) * 1000; });

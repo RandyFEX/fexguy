@@ -685,6 +685,17 @@ is in place; see src/content/README.md for how pages were migrated.
   client-side frameworks without a clear reason: speed and Core Web Vitals
   come first.
 
+## Implementer only: no unrequested changes (Randy, December 2026)
+
+- Claude is an implementer, never an editor or author. Do exactly what Randy asks and nothing
+  else: never change, remove, rewrite, retime, reorder or "improve" any wording, design,
+  behavior, timer or functionality he did not explicitly ask to change, even when Claude
+  believes it would be better or is needed to make the request work.
+- If a request seems to conflict with existing behavior, or a change seems necessary that he
+  did not ask for, STOP and ask Randy before doing it. Never decide it yourself, and never
+  bury it in a report after the fact.
+- Every report states plainly anything that behaves differently afterwards.
+
 ## Editorial authority and approvals (Randy, October 2026)
 
 These rules govern all FEXGuy.com content, research, SEO and article work,
@@ -1949,9 +1960,10 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   return visit, including after the browser is closed (no new lead, CRM contact or
   conversion). Each carrier card's yellow box reads "Quote expires in N days" (3 at
   first) over the HH:MM:SS countdown (hours above 24 allowed), and "Quote expires in:"
-  under 24 hours. The hidden 10-minute timer still runs on these pages but no longer
-  hides the prices; only the 72-hour expiry does (/apply/ unchanged). Lead records are
-  kept; the expiry applies to online quote access, not carrier premiums.
+  under 24 hours. Lead records are kept; the expiry applies to online quote access, not
+  carrier premiums. 10-minute blur restored (Randy, December 2026): the hidden 10-minute timer
+  hides the prices at 10 minutes exactly as before (blurred, Start New Quote); the 72-hour
+  countdowns stay visible. The goal is a call to Randy, not 72 hours of open pricing.
 - **Contact form order V1.0 (Randy, November 2026; preview):** on /get-rates/ and
   /free-quote/ the contact step shows the summary, then the form (Your Name, Mobile
   Phone Number, a required Email Address with the browser's email check and email
