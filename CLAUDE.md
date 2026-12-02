@@ -2268,6 +2268,9 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   Job", 41.3 s, no burned-in text; source 28.1 MB, MP4 3.41 MB, WebM 4.03 MB) replaced
   `randy-intro-v3` (v3 files removed); same recipe and caption placement, captions
   transcribed from the audio. The rates still show on the video's own end event.
+  V3.1 (Randy, December 2026): `randy-intro-v5`, the same recording with
+  funeralfunds.com/get-rates and 888-656-4648 burned in at the bottom, replaced v4 (same audio,
+  same captions; MP4 3.42 MB, WebM 4.20 MB). The close X is half size (22px circle, 44px tap area).
 - **Pricing reveal and reliability v1.3 (Randy, November 2026):** while the
   overlay is open only the price figures are blurred (`data-video-veil` on
   the funnel root; presentation only, removed on every close: end, close

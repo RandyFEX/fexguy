@@ -20,11 +20,13 @@ export const QUOTE_INTRO = {
   // 720x1280 H.264 High, AAC 96 kbps, faststart, 3.41 MB MP4, 4.03 MB WebM.
   // No burned-in text; captions (line:80%) transcribed from the audio.
   // Replaced randy-intro-v3 (24.2 s).
-  id: 'randy-intro-v4',
-  mp4: '/videos/quote-intro/randy-intro-v4.mp4',
-  webm: '/videos/quote-intro/randy-intro-v4.webm',
-  captions: '/videos/quote-intro/randy-intro-v4.vtt',
-  poster: '/videos/quote-intro/randy-intro-v4.jpg',
+  // V3.1 (Randy, December 2026): the same recording with the phone number and URL burned in
+  // (randy-intro-v5; source 19.5 MB, MP4 3.42 MB, WebM 4.20 MB); same audio and captions.
+  id: 'randy-intro-v5',
+  mp4: '/videos/quote-intro/randy-intro-v5.mp4',
+  webm: '/videos/quote-intro/randy-intro-v5.webm',
+  captions: '/videos/quote-intro/randy-intro-v5.vtt',
+  poster: '/videos/quote-intro/randy-intro-v5.jpg',
   /** The dialog's accessible name. */
   label: 'Video message from Funeral Funds',
 } as const;
