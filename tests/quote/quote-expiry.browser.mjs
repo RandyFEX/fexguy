@@ -71,6 +71,7 @@ const state = (page) => page.evaluate(() => {
     lead: document.querySelector('[data-qf-results-lead]').hidden,
     body: document.body.innerText,
     top: document.querySelector('.qf-results-top').innerText.replace(/\s+/g, ' ').trim(),
+    topTel: document.querySelector('.qf-results-top a')?.getAttribute('href'),
     expired: document.querySelector('[data-step="7"]').dataset.expired ?? '',
     quoteExpired: document.querySelector('[data-step="7"]').dataset.quoteExpired ?? '',
     restart: !document.querySelector('[data-qf-restart]').hidden,
@@ -87,15 +88,15 @@ for (const funnel of ['get-rates', 'free-quote']) {
     await check(`/${funnel}/ ${width}px: four synchronized 24-hour countdowns, hidden 10-minute timer, new wording, links, reload, both expiries`, async () => {
       const { ctx, page } = await toRates(funnel, width);
       let s = await state(page);
-      assert(s.texts.length === 4 && s.visible === 4, `countdowns ${s.texts.length}/${s.visible}`);
-      assert(new Set(s.texts).size === 1 && /^\d\d:\d\d:\d\d$/.test(s.texts[0]) && secs(s.texts[0]) > 71 * 3600 + 59 * 60 && secs(s.texts[0]) <= 72 * 3600, `texts ${s.texts}`);
+      assert(s.texts.length === 3 && s.visible === 3, `countdowns ${s.texts.length}/${s.visible}`);
+      assert(new Set(s.texts).size === 1 && /^\d\d:\d\d:\d\d$/.test(s.texts[0]) && secs(s.texts[0]) > 23 * 3600 + 59 * 60 && secs(s.texts[0]) <= 24 * 3600, `texts ${s.texts}`);
       assert(s.styles.length === 1 && s.styles[0].startsWith('rgb(255, 235, 59)|rgb(23, 63, 53)|') && Number(s.styles[0].split('|')[2]) >= 700, `styles ${s.styles}`);
-      assert(s.top === `Call 888-656-4648 to Qualify for These Rates Within ${s.texts[0]}`, s.top);
+      assert(/^Call Now: 888-656-4648 This Page Closes In \d{1,2}:\d\d$/.test(s.top) && s.topTel === 'tel:+18886564648', s.top);
       if (width === 1280) assert(s.oneLine === 1, `top line on ${s.oneLine} lines`);
-      assert(s.lead === true && !/Rates viewable|10:00|10 minutes/i.test(s.body), 'the 10-minute timer is visible');
-      assert(s.mail.every((m) => m === 'Request a Policy to Review|tel:+18886564648') && s.mail.length === 2, `orange ${s.mail}`);
+      assert(s.lead === true, 'the old results lead line is visible');
+      assert(s.mail.every((m) => m === 'Take the Next StepClick Here Within 10 Minutes|tel:+18886564648') && s.mail.length === 2, `orange ${s.mail}`);
       assert(s.randy[0] === 'Call Before Quote Expires HH:MM:SS|tel:+18886564648|0' && s.randy[1] === 'Busy Right Now? Save My Contact Info SAVE NOW|https://funeralfunds.com/randy/|0', `randy ${s.randy}`);
-      assert(s.labels.length === 2 && s.labels.every((l) => l === 'Quote expires in 3 days'), `labels ${s.labels}`);
+      assert(s.labels.length === 2 && s.labels.every((l) => l === 'Your quote expires in 24 hours'), `labels ${s.labels}`);
       assert(!s.overflow, 'text overflows a button or box');
       const sizes = JSON.stringify(s.sizes);
       await page.screenshot({ path: `/tmp/claude-0/exp-${funnel}-${width}.png`, fullPage: true });
@@ -125,10 +126,10 @@ for (const funnel of ['get-rates', 'free-quote']) {
       assert(s.expired === 'true' && s.restart, 'the 10-minute timer did not hide the prices');
       assert(new Set(s.texts).size === 1 && secs(s.texts[0]) <= before && secs(s.texts[0]) >= before - 20, `after return ${s.texts} (before ${before})`);
       // Under 24 hours left: "Quote expires in:"; at 00:00:00 the quote expires.
-      await page2.evaluate(() => { const n = Date.now; Date.now = () => n() + (71 * 3600 + 30 * 60) * 1000; });
+      await page2.evaluate(() => { const n = Date.now; Date.now = () => n() + (23 * 3600 + 30 * 60) * 1000; });
       await page2.waitForTimeout(1500);
       s = await state(page2);
-      assert(s.labels.every((l) => l === 'Quote expires in:') && secs(s.texts[0]) < 24 * 3600, `under 24h ${s.labels} ${s.texts[0]}`);
+      assert(s.labels.every((l) => l === 'Your quote expires in 24 hours') && secs(s.texts[0]) < 3600, `under 24h ${s.labels} ${s.texts[0]}`);
       await page2.evaluate(() => { const n = Date.now; Date.now = () => n() + 24 * 3600 * 1000; });
       await page2.waitForTimeout(1500);
       s = await state(page2);

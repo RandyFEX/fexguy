@@ -1964,6 +1964,14 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   carrier premiums. 10-minute blur restored (Randy, December 2026): the hidden 10-minute timer
   hides the prices at 10 minutes exactly as before (blurred, Start New Quote); the 72-hour
   countdowns stay visible. The goal is a call to Randy, not 72 hours of open pricing.
+- **Results update (Randy, December 2026; replaces the 72 hours above):** online quote access
+  lasts 24 hours (SESSION_MS, MAX_AGE_MS); the carrier cards' yellow boxes read "Your quote
+  expires in 24 hours" over the 24-hour countdown. The green line above the cards reads "Call
+  Now: 888-656-4648" (tel link) "This Page Closes In" with the 10-minute countdown (the existing
+  results window: starts when the rates first show, never restarts on refresh; at zero the prices
+  blur and the cards lock, call links stay). The orange card buttons read "Take the Next Step" /
+  "Click Here Within 10 Minutes" (tel:+18886564648), text at 0.8em so the 48px buttons keep
+  their size. Randy's card is unchanged.
 - **Contact form order V1.0 (Randy, November 2026; preview):** on /get-rates/ and
   /free-quote/ the contact step shows the summary, then the form (Your Name, Mobile
   Phone Number, a required Email Address with the browser's email check and email

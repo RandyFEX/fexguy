@@ -796,7 +796,6 @@ if (root) {
   // its prices are hidden and Start New Quote requests refreshed rates. Independent of the
   // 10-minute viewing timer above.
   let quoteTick = 0;
-  const DAY_MS = 24 * 60 * 60 * 1000;
   const hms = (ms: number) => {
     const t = Math.max(0, Math.ceil(ms / 1000));
     const p = (n: number) => String(n).padStart(2, '0');
@@ -810,13 +809,6 @@ if (root) {
       const text = hms(left);
       root!.querySelectorAll<HTMLElement>('[data-qf-quote-cd]').forEach((el) => {
         if (el.textContent !== text) el.textContent = text;
-      });
-      // Quote expiration V2.0: the card heading follows the time left ("Quote expires in 3 days"
-      // at the start; "Quote expires in:" under 24 hours).
-      const days = Math.ceil(left / DAY_MS);
-      const label = left >= DAY_MS ? `Quote expires in ${days} day${days === 1 ? '' : 's'}` : 'Quote expires in:';
-      root!.querySelectorAll<HTMLElement>('[data-qf-quote-cd-label]').forEach((el) => {
-        if (el.textContent !== label) el.textContent = label;
       });
       if (left <= 0) {
         window.clearInterval(quoteTick);
@@ -833,6 +825,7 @@ if (root) {
   });
   function unlock(quote: PriceQuote, test: boolean, expiresAt?: unknown) {
     if (typeof expiresAt === 'number') accessExpiresAt = expiresAt;
+    let pageCd: HTMLElement | null = null;
     unlocked = true;
     pricing.dataset.locked = 'false';
     testBanner.hidden = !test;
@@ -849,11 +842,12 @@ if (root) {
     // Quote expiration V1.0 (Randy, November 2026): /get-rates/ and /free-quote/ read "Call
     // 888-656-4648 to Qualify for These Rates Within <24-hour countdown>"; /apply/ keeps its own line.
     if (fbResults) {
-      const cd = document.createElement('span');
-      cd.className = 'qf-cd';
-      cd.setAttribute('role', 'timer');
-      cd.dataset.qfQuoteCd = '';
-      resultsTitle.replaceChildren('Call ', call, ' to Qualify for These Rates Within ', cd);
+      // Results update (Randy, December 2026): "Call Now: 888-656-4648" and "This Page Closes In"
+      // with the 10-minute countdown (the 24-hour countdown stays in the cards).
+      pageCd = document.createElement('span');
+      pageCd.className = 'qf-cd';
+      pageCd.setAttribute('role', 'timer');
+      resultsTitle.replaceChildren('Call Now: ', call, ' This Page Closes In ', pageCd);
     }
     else resultsTitle.replaceChildren('Call ', call, ' for even lower-cost state-specific plans.');
     resultsTitle.classList.remove('visually-hidden');
@@ -862,7 +856,7 @@ if (root) {
     stopCountdown?.();
     // The hidden 10-minute timer hides the prices at 10 minutes on every page (Randy, December 2026:
     // restored; the visitor runs a new quote or calls). The 72-hour countdown is shown alongside it.
-    stopCountdown = runCountdown(countdown, offerExpiresAt('results'), expireResults);
+    stopCountdown = runCountdown(fbResults && pageCd ? pageCd : countdown, offerExpiresAt('results'), expireResults);
     if (fbResults) startQuoteCountdown();
     // V1.5: on /apply/ with the questions open, the rates load behind them (no jump to the results).
     if (applyPage && current === 9) {

@@ -269,7 +269,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             {fb && priceCards.map((c, i) => (
               <article class="qf-card qf-card--fb" data-qf-card={c.id} data-state="locked">
                 <h3 class="qf-card__label visually-hidden">{`Rate option ${i + 1}`}</h3>
-                <div class="qf-card__top"><p class="qf-card__zip"><span data-qf-quote-cd-label>Quote expires in 3 days</span><span class="qf-cd qf-cd--card" role="timer" data-qf-quote-cd>72:00:00</span></p><p class="qf-card__timing" data-qf-timing hidden></p></div>
+                <div class="qf-card__top"><p class="qf-card__zip"><span data-qf-quote-cd-label>Your quote expires in 24 hours</span><span class="qf-cd qf-cd--card" role="timer" data-qf-quote-cd>24:00:00</span></p><p class="qf-card__timing" data-qf-timing hidden></p></div>
                 <div class="qf-card__logo" data-qf-logo><span class="qf-blur qf-logo-stand" aria-hidden="true">{LOGO_STAND_INS[i]}</span></div>
                 <p class="qf-card__plan visually-hidden" data-qf-plan><span class="qf-blur" aria-hidden="true">{PLAN_STAND_INS[i]}</span></p>
                 <p class="qf-card__verified">Verified Insurance Rate</p>
@@ -283,7 +283,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                   <span class="qf-meter__bar" aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
                   <p class="qf-meter__level">High</p>
                 </div>
-                <a class="btn qf-card__call qf-card__mail" href={phone.href}>Request a Policy to Review</a>
+                <a class="btn qf-card__call qf-card__mail" href={phone.href}><span class="qf-card__mail-lines"><span>Take the Next Step</span><span>Click Here Within 10 Minutes</span></span></a>
                 <button type="button" data-qf-apply-q disabled hidden>Mail Me a Policy</button>
                 <button class="btn qf-card__call qf-card__save" type="button" data-qf-save disabled hidden>SAVE THIS QUOTE TO YOUR PHONE</button>
                 <p class="qf-card__save-status" role="status" aria-live="polite" data-qf-save-status></p>
@@ -743,6 +743,9 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-card__call svg { flex: none; }
   @media (min-width: 52rem) and (max-width: 63.99rem) { .qf-card__call { font-size: 0.9375rem; gap: 0.3rem; } }
   .qf-card__call[hidden] { display: none; }
+  /* Results update (Randy, December 2026): the orange buttons' two lines inside the unchanged button. */
+  .qf-card__mail-lines { display: flex; flex-direction: column; align-items: center; font-size: 0.8em; line-height: 1.15; }
+  .qf-card .qf-card__mail { padding-block: 0; }
   /* Desktop keeps the hidden timing row's space so the rows line up. */
   @media (min-width: 52rem) { .qf-card__timing[hidden] { display: block; visibility: hidden; } }
   .qf-card__note { margin: 0; color: var(--color-text-muted); }
