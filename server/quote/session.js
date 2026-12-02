@@ -27,7 +27,7 @@ export const COOKIE = 'ff_qs';
 // Quote expiration V1.0 (Randy, November 2026): a saved quote lasts from the unlock for
 // SESSION_MS. V2.0 (Randy, November 2026): 72 hours (was 24), the end shown by the
 // results page's countdowns. Online quote access only: lead records are kept.
-export const SESSION_MS = 72 * 60 * 60 * 1000;
+export const SESSION_MS = 24 * 60 * 60 * 1000;
 export const VISIT_HEADER = 'x-quote-visit';
 const VISIT_RE = /^[A-Za-z0-9_-]{16,64}$/;
 
