@@ -20,10 +20,10 @@ test('field mapping: documented ids, no tobacco id, no carrier/product, no DOB/Z
   assert.deepEqual([f.first_name, f.last_name, f.email, f.mobile, f.state, f.gender, f.policy_type], ['Mary', 'Smith', 'mary@example.com', '2148675309', '25', '30', '570']);
   for (const k of ['tobacco', 'carrier', 'carrier_id', 'product', 'product_id', 'date_of_birth', 'zip', 'face_amount']) assert.ok(!(k in f), k);
   assert.equal(f.website_name, 'Funeral Funds Facebook Quote - https://funeralfunds.com/get-rates/');
-  assert.match(f.sticky_note, /answered: No/);
+  assert.match(f.sticky_note, /Tobacco last 12 mo: No/);
   assert.match(f.sticky_note, /Mutual of Omaha \$21\.00\/mo; Transamerica \$22\.96\/mo/);
-  assert.match(f.sticky_note, /not a carrier selection/);
-  assert.match(f.sticky_note, /Age: 70/);
+  assert.match(f.sticky_note, /not a selection/);
+  assert.match(f.sticky_note, /Age 70/);
 });
 
 test('request: URL-encoded POST with credentials as body fields; responses classified', async () => {
@@ -45,4 +45,12 @@ test('GoHighLevel cutover switch', () => {
   assert.equal(ghlLeadDelivery({}), true);
   assert.equal(ghlLeadDelivery({ GHL_LEAD_DELIVERY: 'on' }), true);
   assert.equal(ghlLeadDelivery({ GHL_LEAD_DELIVERY: 'OFF' }), false);
+});
+
+test('sticky_note stays within DBGA\'s 250-character limit (DBGA rejected longer notes with HTTP 400)', () => {
+  const many = [...rates, { status: 'ok', monthlyPremium: '123.45', coverage: 5000, carriers: [{ carrier: 'Aetna' }] }, { status: 'ok', monthlyPremium: '99.99', coverage: 5000, carriers: [{ carrier: 'A very long insurance company name for testing' }] }];
+  for (const rs of [rates, many, []]) assert.ok(dbgaFields(record, rs).sticky_note.length <= 250);
+  const f = dbgaFields(record, rates);
+  assert.match(f.sticky_note, /Tobacco last 12 mo: No\./);
+  assert.match(f.sticky_note, /not a selection/);
 });

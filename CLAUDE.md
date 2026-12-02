@@ -2787,7 +2787,8 @@ decision are listed under `pendingReview` (warnings). Add `-- --strict` to fail 
   RATES, right after the GoHighLevel delivery (store.once(lead, 'dbga'); a visitor retry never
   resends). Fields: first/last name, email, mobile (10 digits), state and gender as DBGA's numeric
   ids (DBGA_STATE, DBGA_GENDER; MO 25, MS 26), policy_type 570, website_name (source and funnel
-  URL), sticky_note (age, the exact tobacco answer, the starting coverage, displayed companies and
+  URL), sticky_note (max 250 characters, DBGA's limit: it rejected longer notes with HTTP 400;
+  source and date, age and gender, the tobacco answer, displayed companies and
   premiums marked as not a selection, submission time, consent, lead id). Never sent: tobacco id
   (the 12-month question proves neither 70 nor 75), carrier/product ids, date_of_birth, zip,
   face_amount. The outcome (delivered + UID, rejected + DBGA's message, ambiguous, not-configured)
