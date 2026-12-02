@@ -27,6 +27,8 @@ import { crmSource, funnelUrl } from './crm.js';
 export const DBGA_URL = 'https://api.crm.digitalseniorbenefits.com/inbound-lead/';
 export const DBGA_POLICY_FINAL_EXPENSE = '570';
 const TIMEOUT_MS = 10_000;
+/** DBGA's sticky_note limit (its own 400 error: "max length 250 characters"). */
+export const DBGA_NOTE_MAX = 250;
 
 /** DBGA's numeric state ids (from the API instructions; not alphabetical: MO 25, MS 26). */
 export const DBGA_STATE = {
@@ -56,22 +58,23 @@ export function dbgaFields(record, rates = []) {
   const q = record.quoteAtSubmission ?? {};
   const shown = rates.filter((c) => c?.status === 'ok' && c.monthlyPremium);
   const tobaccoAnswer = q.tobacco === true ? 'Yes' : q.tobacco === false ? 'No' : 'not recorded';
-  const source = record.source ?? {};
-  const note = [
-    `Funeral Funds online quote (${crmSource(record)}), submitted ${record.submittedAt}.`,
-    q.age ? `Age: ${q.age}` : '',
-    q.gender ? `Gender: ${q.gender === 'female' ? 'Female' : 'Male'}` : '',
-    `Tobacco question "Have you used any tobacco, nicotine, or vaping products in the last 12 months?" answered: ${tobaccoAnswer}`,
-    q.coverage ? `Quote shown at ${money(q.coverage)} coverage (the funnel's starting amount; the visitor was not asked for an amount).` : '',
+  // DBGA limits sticky_note to 250 characters (it rejected longer notes with HTTP 400 "Wrong
+  // sticky_note value (max length 250 characters)", December 2026). The most useful lines come
+  // first; later ones are added only while they fit, and the note is cut at 250 as a last guard.
+  // The funnel URL is in website_name; the consent record and traffic source stay on the lead.
+  const parts = [
+    `${crmSource(record)} ${String(record.submittedAt ?? '').slice(0, 10)}.`,
+    [q.age ? `Age ${q.age}` : '', q.gender ? (q.gender === 'female' ? 'Female' : 'Male') : ''].filter(Boolean).join(', ').replace(/.$/, '$&.'),
+    `Tobacco last 12 mo: ${tobaccoAnswer}.`,
     shown.length
-      ? `Rates displayed at ${money(shown[0].coverage ?? q.coverage)} (not a carrier selection or application): ${shown.map((c) => `${c.carriers?.[0]?.carrier ?? c.label ?? 'Insurance company'} $${c.monthlyPremium}/mo`).join('; ')}.`
+      ? `Rates shown at ${money(shown[0].coverage ?? q.coverage)} (not a selection): ${shown.map((c) => `${c.carriers?.[0]?.carrier ?? c.label ?? 'Insurance company'} $${c.monthlyPremium}/mo`).join('; ')}.`
       : '',
-    `Original funnel URL: ${funnelUrl(record)}`,
-    source.trafficSource || source.utmSource ? `Traffic source: ${[source.trafficSource, source.utmSource, source.utmCampaign].filter(Boolean).join(' / ')}` : '',
-    record.consent?.given ? `Consent: ${record.consent.method}, ${record.consent.at}, version ${record.consent.version}.` : '',
-    'Phone number not verified.',
-    `Funeral Funds lead id: ${record.leadId}`,
-  ].filter(Boolean).join('\n');
+    'Phone not verified.',
+    `Lead ${record.leadId}`,
+  ].filter(Boolean);
+  let note = '';
+  for (const t of parts) if ((note ? note.length + 1 : 0) + t.length <= DBGA_NOTE_MAX) note = note ? `${note} ${t}` : t;
+  note = note.slice(0, DBGA_NOTE_MAX);
   /** @type {Record<string, string>} */
   const f = {};
   if (first && last) { f.first_name = first; f.last_name = last; } else if (full) f.full_name = full;

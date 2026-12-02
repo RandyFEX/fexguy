@@ -20,10 +20,10 @@ test('field mapping: documented ids, no tobacco id, no carrier/product, no DOB/Z
   assert.deepEqual([f.first_name, f.last_name, f.email, f.mobile, f.state, f.gender, f.policy_type], ['Mary', 'Smith', 'mary@example.com', '2148675309', '25', '30', '570']);
   for (const k of ['tobacco', 'carrier', 'carrier_id', 'product', 'product_id', 'date_of_birth', 'zip', 'face_amount']) assert.ok(!(k in f), k);
   assert.equal(f.website_name, 'Funeral Funds Facebook Quote - https://funeralfunds.com/get-rates/');
-  assert.match(f.sticky_note, /answered: No/);
+  assert.match(f.sticky_note, /Tobacco last 12 mo: No/);
   assert.match(f.sticky_note, /Mutual of Omaha \$21\.00\/mo; Transamerica \$22\.96\/mo/);
-  assert.match(f.sticky_note, /not a carrier selection/);
-  assert.match(f.sticky_note, /Age: 70/);
+  assert.match(f.sticky_note, /not a selection/);
+  assert.match(f.sticky_note, /Age 70/);
 });
 
 test('request: URL-encoded POST with credentials as body fields; responses classified', async () => {
@@ -45,4 +45,41 @@ test('GoHighLevel cutover switch', () => {
   assert.equal(ghlLeadDelivery({}), true);
   assert.equal(ghlLeadDelivery({ GHL_LEAD_DELIVERY: 'on' }), true);
   assert.equal(ghlLeadDelivery({ GHL_LEAD_DELIVERY: 'OFF' }), false);
+});
+
+test('sticky_note stays within DBGA\'s 250-character limit (DBGA rejected longer notes with HTTP 400)', () => {
+  const many = [...rates, { status: 'ok', monthlyPremium: '123.45', coverage: 5000, carriers: [{ carrier: 'Aetna' }] }, { status: 'ok', monthlyPremium: '99.99', coverage: 5000, carriers: [{ carrier: 'A very long insurance company name for testing' }] }];
+  for (const rs of [rates, many, []]) assert.ok(dbgaFields(record, rs).sticky_note.length <= 250);
+  const f = dbgaFields(record, rates);
+  assert.match(f.sticky_note, /Tobacco last 12 mo: No\./);
+  assert.match(f.sticky_note, /not a selection/);
+});
+
+import { DBGA_RECOVERY_LEADS, recoverDbgaLeads } from '../../server/quote/test-page.js';
+
+test('temporary recovery: only the 4 listed rejected leads, each once, nothing else', async () => {
+  const leads = new Map();
+  for (const id of DBGA_RECOVERY_LEADS) leads.set(id, { leadId: id, firstName: 'Pat Doe', phone: '5555550100', state: 'Texas', funnel: 'get-rates', submittedAt: '2026-12-01T21:11:01.796Z', quoteAtSubmission: { age: 70, gender: 'male', tobacco: false, coverage: 5000 }, dbga: { status: 'rejected', http: 400 } });
+  leads.get(DBGA_RECOVERY_LEADS[3]).dbga = { status: 'delivered', uid: 'ALREADY1' };
+  leads.set('other', { leadId: 'other', dbga: { status: 'rejected' } });
+  const flags = new Set();
+  const store = {
+    getLead: async (id) => structuredClone(leads.get(id) ?? null),
+    putLead: async (id, r) => { leads.set(id, r); },
+    event: async () => {},
+    once: async (id, what) => (flags.has(id + what) ? false : (flags.add(id + what), true)),
+  };
+  const sent = [];
+  const fetchImpl = async (_u, init) => { sent.push(Object.fromEntries(init.body)); return new Response(JSON.stringify({ success: `Lead inserted. Lead UID: UID${sent.length}abc` }), { status: 200 }); };
+  const env = { DBGA_API_USER: 'u', DBGA_API_KEY: 'k' };
+  const out = await recoverDbgaLeads(env, { store, rates: async () => [] }, fetchImpl, '2026-12-02T15:00:00.000Z');
+  assert.equal(sent.length, 3);
+  assert.ok(sent.every((f) => f.sticky_note.length <= 250));
+  assert.deepEqual(out.map((r) => r.status), ['delivered', 'delivered', 'delivered', 'skipped: already delivered']);
+  assert.equal(leads.get(DBGA_RECOVERY_LEADS[0]).dbga.recovery, true);
+  assert.equal(leads.get(DBGA_RECOVERY_LEADS[0]).dbga.previous.status, 'rejected');
+  assert.equal(leads.get('other').dbga.status, 'rejected');
+  const again = await recoverDbgaLeads(env, { store, rates: async () => [] }, fetchImpl, '2026-12-02T15:01:00.000Z');
+  assert.equal(sent.length, 3);
+  assert.ok(again.every((r) => r.status.startsWith('skipped')));
 });
