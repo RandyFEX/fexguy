@@ -1,25 +1,26 @@
 ---
-title: "Burial Insurance for Nursing Home Residents [FEW OPTIONS]"
-description: "The best time to buy life insurance, funeral insurance, or burial insurance for nursing home residents is before you are confined to a..."
+title: "Nursing Home Burial Insurance: Guaranteed Issue Options"
+description: "Nursing home residents can't get first-day burial insurance. Compare guaranteed issue plans, the 2-year waiting period, $2,000 to $25,000 limits and alternatives."
 robots: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/burial-insurance/nursing-home-residents/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance for Nursing Home Residents [FEW OPTIONS]"},{"property":"og:description","content":"The best time to buy life insurance, funeral insurance, or burial insurance for nursing home residents is before you are confined to a..."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/nursing-home-residents/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-06-01T12:18:14-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance for Nursing Home Residents [FEW OPTIONS]"},{"name":"twitter:description","content":"The best time to buy life insurance, funeral insurance, or burial insurance for nursing home residents is before you are confined to a..."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"11 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/\",\"name\":\"Burial Insurance for Nursing Home Residents [Use Caution]\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/\",\"name\":\"Burial Insurance for Nursing Home Residents [FEW OPTIONS]\",\"datePublished\":\"2026-06-01T12:17:54-05:00\",\"dateModified\":\"2026-06-01T12:18:14-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance for Nursing Home Residents [FEW OPTIONS]\",\"description\":\"The best time to buy life insurance, funeral insurance, or burial insurance for nursing home residents is before you are confined to a...\",\"keywords\":\"burial insurance for nursing home residents,final expense life insurance nursing home confinement,fexguy burial insurance nursing home,long term care facility life insurance underwriting,first day coverage final expense nursing home,no medical exam burial insurance institutionalized,guaranteed issue life insurance nursing home residents,two year waiting period burial insurance nursing home,skilled nursing facility look back period life insurance,activities of daily living limitations nursing home,assisted living vs nursing home final expense eligibility,graded death benefit plans nursing home,average funeral cost viewing and burial,cremation cost breakdown final expense guy,best way to pay burial insurance premiums bank draft,terminal illness rider final expense policy,nursing home care add on benefit rider,whole life insurance cash value build up,independent life insurance agency high risk,fexguy phone number quotes contact,burial insurance plans to avoid teaser rates,prepaid funeral contracts vs final expense guy,term life insurance for seniors age limitations,level premium whole life insurance benefits,tax free death benefit beneficiary rules,mortgage payment protection plan nursing home,deceased spouse income replacement final expense,legacy insurance gift plan seniors nursing home,medical bill life insurance coverage seniors,postponing life insurance application health risks,fexguy randy vandervaate licenses npn,same day approval life insurance no exam,direct express bank draft lapse rate insurance,electronic prescription history check underwriting,permanent confinement life insurance underwriting questions,hospice care and nursing home burial insurance,power of attorney signing burial insurance nursing home,fexguy editorial guidelines verified articles,funeral home insurance plan nursing home clients,overpaying for final expense coverage advice\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Burial Insurance for Nursing Home Residents [FEW OPTIONS]\",\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/#schema-756216\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Nursing Home Burial Insurance: Guaranteed Issue Options"},{"property":"og:description","content":"Nursing home residents can't get first-day burial insurance. Compare guaranteed issue plans, the 2-year waiting period, $2,000 to $25,000 limits and alternatives."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/nursing-home-residents/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-06-01T12:18:14-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Nursing Home Burial Insurance: Guaranteed Issue Options"},{"name":"twitter:description","content":"Nursing home residents can't get first-day burial insurance. Compare guaranteed issue plans, the 2-year waiting period, $2,000 to $25,000 limits and alternatives."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"11 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/\",\"name\":\"Burial Insurance for Nursing Home Residents [Use Caution]\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/\",\"name\":\"Nursing Home Burial Insurance: Guaranteed Issue Options\",\"datePublished\":\"2026-06-01T12:17:54-05:00\",\"dateModified\":\"2026-06-01T12:18:14-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Nursing Home Burial Insurance: Guaranteed Issue Options\",\"description\":\"Nursing home residents can't get first-day burial insurance. Compare guaranteed issue plans, the 2-year waiting period, $2,000 to $25,000 limits and alternatives.\",\"keywords\":\"burial insurance for nursing home residents,final expense life insurance nursing home confinement,fexguy burial insurance nursing home,long term care facility life insurance underwriting,first day coverage final expense nursing home,no medical exam burial insurance institutionalized,guaranteed issue life insurance nursing home residents,two year waiting period burial insurance nursing home,skilled nursing facility look back period life insurance,activities of daily living limitations nursing home,assisted living vs nursing home final expense eligibility,graded death benefit plans nursing home,average funeral cost viewing and burial,cremation cost breakdown final expense guy,best way to pay burial insurance premiums bank draft,terminal illness rider final expense policy,nursing home care add on benefit rider,whole life insurance cash value build up,independent life insurance agency high risk,fexguy phone number quotes contact,burial insurance plans to avoid teaser rates,prepaid funeral contracts vs final expense guy,term life insurance for seniors age limitations,level premium whole life insurance benefits,tax free death benefit beneficiary rules,mortgage payment protection plan nursing home,deceased spouse income replacement final expense,legacy insurance gift plan seniors nursing home,medical bill life insurance coverage seniors,postponing life insurance application health risks,fexguy randy vandervaate licenses npn,same day approval life insurance no exam,direct express bank draft lapse rate insurance,electronic prescription history check underwriting,permanent confinement life insurance underwriting questions,hospice care and nursing home burial insurance,power of attorney signing burial insurance nursing home,fexguy editorial guidelines verified articles,funeral home insurance plan nursing home clients,overpaying for final expense coverage advice\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Nursing Home Burial Insurance: Guaranteed Issue Options\",\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/#schema-756216\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/nursing-home-residents/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Burial Insurance for Nursing Home Residents [Use Caution]</h1>
+
+<h1>Burial Insurance for Nursing Home Residents</h1>
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• Nursing home residents can’t qualify for traditional or first-day life insurance<br>• Nursing home residents need guaranteed issue coverage<br>• These plans come with a two-year waiting period for natural death<br>• Nursing homes cannot take your life insurance payout from your family<br>• Applying incorrectly can limit your already narrow approval options<br>• Weigh the premiums against your life expectancy and your family’s needs</p>
+<p>• Nursing home residents can’t qualify for traditional or first-day life insurance<br>• Guaranteed issue burial insurance is the coverage nursing home residents need<br>• Guaranteed issue plans carry a two-year waiting period for natural death<br>• A nursing home cannot take your life insurance payout from your family<br>• Applying the wrong way can shrink an already narrow set of approval options<br>• Weigh the guaranteed issue premiums against your life expectancy and your family’s needs</p>
 
 <p>Getting burial insurance as a nursing home resident is tough, but not impossible. Most people won’t qualify for term or traditional whole life insurance because of serious health conditions tied to long-term care. That’s why burial insurance usually becomes the main option, often offered as guaranteed-issue coverage with higher costs and waiting periods. The good news is the money still goes to your family, not the nursing home, as long as you name a beneficiary. The problem is that picking the wrong plan can cost more and delay protection when it matters most.</p>
 
 <p>Get a quote on this page by completing my quote request form now</p>
 
-<p><strong>!!! READ THIS FIRST !!! <br><br>Being in a nursing home often indicates that people have significant health or medical issues, and there are no insurance companies that offer 1st-day coverage to people in nursing homes.<br><br>We recommend people in nursing homes purchase a guaranteed issue life insurance that asks no health questions but does come with a 2-year waiting period.</strong></p>
+<p><strong>!!! READ THIS FIRST !!! <br><br>Being in a nursing home often signals significant health or medical issues, and no insurance company offers first-day coverage to nursing home residents.<br><br>We recommend that nursing home residents buy guaranteed issue life insurance, which asks no health questions but comes with a 2-year waiting period.</strong></p>
 
 <table>
 <thead>
@@ -31,24 +32,24 @@ sidebar: true
 <tr>
 <td>
 <ul>
-<li><a href="#best-option-for-nursing-home-resident">Best Option For Nursing Home Resident</a></li>
-<li><a href="#why-we-don’t-recommend-guaranteed-issue-insurance">What To Weigh Before Buying Guaranteed Issue</a></li>
+<li><a href="#best-option-for-nursing-home-resident">Best Option for a Nursing Home Resident</a></li>
+<li><a href="#why-we-don’t-recommend-guaranteed-issue-insurance">What to Weigh Before Buying Guaranteed Issue</a></li>
 <li><a href="#who-should-buy-guaranteed-issue-insurance">Who Should Buy Guaranteed Issue Insurance</a></li>
-<li><a href="#burial-insurance-to-avoid">Burial Insurance To Avoid</a></li>
+<li><a href="#burial-insurance-to-avoid">Burial Insurance to Avoid</a></li>
 <li><a href="#best-burial-insurance">Best Burial Insurance</a></li>
-<li><a href="#do-i-need-medical-exam">Do I Need Medical Exam?</a></li>
-<li><a href="#determining-your-insurance-coverage-needs">Determining Your Insurance Coverage Needs</a></li>
+<li><a href="#do-i-need-medical-exam">Do I Need a Medical Exam?</a></li>
+<li><a href="#determining-your-insurance-coverage-needs">How Much Coverage You Need</a></li>
 </ul>
 </td>
 <td>
 <ul>
-<li><a href="#best-way-to-pay-your-premium">Best Way To Pay Your Premium</a></li>
+<li><a href="#best-way-to-pay-your-premium">Best Way to Pay Your Premium</a></li>
 <li><a href="#burial-insurance-riders">Burial Insurance Riders</a></li>
-<li><a href="#non-burial-insurance-options">Non-burial Insurance Options</a></li>
-<li><a href="#benefits-of-burial-insurance">Benefits Of Burial Insurance</a></li>
-<li><a href="#uses-of-final-expense-insurance">Uses Of Final Expense Insurance</a></li>
-<li><a href="#best-time-to-buy-burial-insurance">Best Time To Buy Burial Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help</a></li>
+<li><a href="#non-burial-insurance-options">Non-Burial Insurance Options</a></li>
+<li><a href="#benefits-of-burial-insurance">Benefits of Burial Insurance</a></li>
+<li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
+<li><a href="#best-time-to-buy-burial-insurance">Best Time to Buy Burial Insurance</a></li>
+<li><a href="#how-can-final-expense-guy-help">How Funeral Funds Can Help</a></li>
 </ul>
 </td>
 </tr>
@@ -57,85 +58,79 @@ sidebar: true
 
 <h2 id="best-option-for-nursing-home-resident"><br><strong>What is my best insurance option if I’m a nursing home resident?</strong></h2>
 
-<p>If you are in a nursing home, your only option for insurance coverage is a guaranteed issue burial insurance.</p>
+<p>A nursing home resident’s only insurance option is guaranteed issue burial insurance.</p>
 
-<p>Guaranteed issue burial insurance is available without health questions, but you need to live for the first two years, making it a poor fit for people in nursing homes with a short time to live.</p>
+<p>Guaranteed issue burial insurance asks no health questions, which seems ideal for nursing home residents, but it carries a mandatory 2-year waiting period before it pays a death benefit for a natural cause of death. You need to live through those first two years, so it’s a poor fit for residents with a short time to live, and the waiting period is the most important thing to weigh before buying it.</p>
 
-<p>Guaranteed issue life insurance would seem ideal for nursing home residents because they ask no health questions, but there is a catch; this plan has a mandatory 2-year waiting period before paying a death benefit for the natural cause of death. This 2-year waiting period is the most important thing to weigh before buying guaranteed issue burial insurance in a nursing home.</p>
+<p>Only a covered accidental death is paid in full from the first day. A death from a slip, fall, trip, car accident or other accidental cause can be 100% covered from day one, as long as it meets the policy’s definition of an accident and isn’t excluded.</p>
 
-<p>With guaranteed issue life insurance, only a covered accidental death can be paid in full from the first day. A death from slips and falls, trips, car accidents or other accidental causes can be 100% covered from the first day, as long as it meets the policy’s definition of an accident and isn’t excluded.</p>
-
-<p>If you die for any health reason during the waiting period, the insurance company will only refund your premiums plus 5-10% interest. Your beneficiary will only receive your 100% death benefit after the waiting period has passed.</p>
+<p>If you die of any health reason during the waiting period, the insurance company refunds only your premiums plus 5-10% interest. Your beneficiary receives 100% of the death benefit only after the waiting period has passed.</p>
 
 <p><strong>Best Option:</strong> Guaranteed issue burial insurance</p>
 
 <h2 id="why-we-don’t-recommend-guaranteed-issue-insurance"><br><strong>What to weigh before buying guaranteed issue life insurance in a nursing home</strong></h2>
 
-<p>If you are in a nursing home with a terminal illness, buying <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">guaranteed issue</a> life insurance will not help your family much at all.&#160;</p>
+<p>For a nursing home resident with a terminal illness, <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">guaranteed issue</a> life insurance does very little for the family.&#160;</p>
 
-<p>Here are the things to weigh before buying guaranteed acceptance life insurance as a nursing home resident:</p>
+<p>Weigh these three factors before a nursing home resident buys guaranteed acceptance life insurance:</p>
 
 <p><strong>A 2-year Waiting Period</strong></p>
 
-<p>The number one thing to weigh before buying guaranteed life insurance as a nursing home resident is the two-year waiting period.</p>
+<p>The two-year waiting period comes first. A death during the waiting period does not pay your beneficiary the full death benefit.&#160;</p>
 
-<p>Your beneficiary will not receive your full death benefit if you die during the waiting period.&#160;</p>
+<p>Guaranteed acceptance policies pay in full right away only for a covered accidental death, never for a natural or health-related cause of death, which makes them a poor fit for nursing home residents with a shorter life expectancy.</p>
 
-<p>With guaranteed acceptance policies, only a covered accidental death can be paid in full right away. It will not pay a full death benefit if you die from a natural cause or health-related cause of death. This reason makes these policies a poor fit for nursing home residents with a shorter life expectancy.</p>
-
-<p>The two-year waiting period is the insurance companies’ safety net against people who are literally on their deathbed trying to buy burial insurance.&#160;</p>
+<p>The two-year waiting period is the insurance company’s safety net against people literally on their deathbed trying to buy burial insurance.&#160;</p>
 
 <p><br><strong>Premiums Are Expensive</strong></p>
 
-<p>Guaranteed issue <a href="/burial-insurance/no-questions-asked/" target="_blank" rel="noreferrer noopener">no-questions-asked</a> life insurance is the most expensive life insurance policy. It can be two to three times more expensive than simplified issue life insurance that asks health questions. The high premiums are because of the higher risk insurance companies take for approving coverage without asking any health questions.</p>
+<p>Guaranteed issue <a href="/burial-insurance/no-questions-asked/" target="_blank" rel="noreferrer noopener">no-questions-asked</a> life insurance is the most expensive type of life insurance, costing two to three times more than simplified issue life insurance that asks health questions. The higher premiums pay for the higher risk the insurance company takes when it approves coverage without any health questions.</p>
 
 <p>Compare the premiums you expect to pay with simply setting that money aside for your family. A refund of premiums plus the policy’s additional amount is not automatically better than saving the money yourself. The policy’s value is that once the waiting period passes, it pays the full death benefit, which can be far more than the premiums you paid.</p>
 
 <p><br><strong>Limited Death Benefit Option</strong></p>
 
-<p>Guaranteed issue burial insurance coverage is only available in small amounts, often between $2,000 and $25,000. This plan is only designed to cover final expenses such as medical bills, small debts, and end-of-life expenses. If you want to pay your mortgage or leave money for your children’s education, you need to buy multiple policies, which we don’t recommend because it will cost you an arm and a leg.</p>
+<p>Guaranteed issue burial insurance comes only in small face amounts, often $2,000 to $25,000, sized for final expenses such as medical bills, small debts and end-of-life costs. Paying off a mortgage or funding your children’s education would take multiple policies, which we don’t recommend because the combined premiums cost an arm and a leg.</p>
 
 <h2 id="who-should-buy-guaranteed-issue-insurance"><br><strong>Who should buy guaranteed issue life insurance?</strong></h2>
 
-<p>We only sell guaranteed issue life insurance under these circumstances:</p>
+<p>We sell guaranteed issue life insurance only when:</p>
 
 <ul>
 <li>The applicant has a life expectancy of two years or longer.</li>
-<li>The applicant has medical conditions that make them uninsurable for traditional life insurance.</li>
-<li>When the guaranteed issue is the most affordable policy because of their health.</li>
-<li>When applicants insist on no health questions asked life insurance application.</li>
+<li>The applicant’s medical conditions make them uninsurable for traditional life insurance.</li>
+<li>Guaranteed issue is the most affordable policy for the applicant’s health.</li>
+<li>The applicant insists on a no health questions life insurance application.</li>
 </ul>
 
-<p>Guaranteed issue life insurance can provide essential insurance coverage to people who need insurance but don’t have other options.</p>
-
-<p>If you have any of these conditions, buying guaranteed issue burial insurance is often your best option:</p>
+<p>For people who need insurance and have no other options, guaranteed issue life insurance provides essential coverage. With any of these conditions, guaranteed issue burial insurance is often your best option:</p>
 
 <ul>
 <li>COPD with daily oxygen use</li>
-<li>Renal failure, on dialysis because of end-stage kidney disease</li>
+<li>Renal failure with dialysis for end-stage kidney disease</li>
 <li>Organ or tissue transplant</li>
 <li>Alzheimer’s disease</li>
 <li>Cancer diagnosis or treatment in the previous 24 months</li>
 <li>AIDS</li>
-<li>Amputation due to disease</li>
+<li>Amputation caused by disease</li>
 <li>Wheelchair use because of chronic illness</li>
 <li>Needing help with activities of daily living (eating, bathing, dressing, toileting, transferring and continence)</li>
 </ul>
 
-<p>These medical conditions are considered high-risk because they generally reduce the amount of time you will live. </p>
+<p>Insurance companies treat these medical conditions as high-risk because they generally shorten life expectancy. </p>
 
-<p>Having any of these conditions only qualifies you for guaranteed issue burial insurance because you will not be asked any health questions, and your approval is guaranteed. You will need to wait for two years before your coverage is in full effect, but most people that I helped survive past the waiting period.</p>
+<p>Any of these conditions qualifies you only for guaranteed issue burial insurance, which asks no health questions and guarantees approval. Full coverage takes two years to begin, but most people that I helped survive past the waiting period.</p>
 
-<p>Once you live past the first two years, the insurance company will pay your full death benefit if you die for any reason. Your premium will never increase, and your policy can never be canceled (even if your health worsens).</p>
+<p>Once you live past the first two years, the insurance company pays your full death benefit for death from any cause. Your premium never increases, and your policy can never be canceled, even if your health worsens.</p>
 
-<p>Guaranteed issue life insurance should be your last option. Don’t settle for a plan with a two-year waiting period if you are in good health or with some minor health issues that qualify for first-day coverage.</p>
+<p>Guaranteed issue life insurance should be your last option. If you’re in good health or have minor health issues that qualify for first-day coverage, don’t settle for a plan with a two-year waiting period.</p>
 
 <h2 id="burial-insurance-to-avoid"><br><strong>What types of burial insurance should I avoid?</strong></h2>
 
 <table class="table-wrap" id="tablepress-23">
 <thead>
 <tr>
-<th>PLANS TO AVOID</th><th>WHY?</th>
+<th>BURIAL PLANS TO AVOID</th><th>WHY TO AVOID THEM</th>
 </tr>
 </thead>
 <tbody>
@@ -146,16 +141,16 @@ sidebar: true
 <td>Pre-paid funeral plans</td><td>Expensive</td>
 </tr>
 <tr>
-<td>Universal life</td><td>Tied with stocks</td>
+<td>Universal life</td><td>Tied to stocks</td>
 </tr>
 <tr>
-<td>No health questions policies</td><td>With 2-year waiting period</td>
+<td>No health questions policies</td><td>Carry a 2-year waiting period</td>
 </tr>
 <tr>
 <td>Plans offering "teaser rates"</td><td>$9.95 per unit plans or $1 buys $100,000 coverage</td>
 </tr>
 <tr>
-<td>Over priced plans</td><td>Insurance from TV and junk mail </td>
+<td>Overpriced plans</td><td>Insurance sold on TV and through junk mail </td>
 </tr>
 <tr>
 <td>Plans that accept mail-in payments</td><td>Risky</td>
@@ -220,19 +215,17 @@ sidebar: true
 
 <h2 id="do-i-need-medical-exam"><br><strong>Do I need a medical exam to qualify for burial insurance?</strong></h2>
 
-<p>You are NOT required to take a medical exam to qualify for burial insurance for nursing home residents.</p>
+<p>Burial insurance for nursing home residents does NOT require a medical exam.</p>
 
-<p>When you apply for burial insurance, you only have to answer some basic questions about your health. The application process is simple; you don’t need to provide medical records or blood and urine samples.</p>
-
-<p>You’ll get the official approval from the insurance company often within minutes!</p>
+<p>The burial insurance application asks only some basic questions about your health, with no medical records and no blood or urine samples, and the insurance company often issues its official approval within minutes!</p>
 
 <h2 id="determining-your-insurance-coverage-needs"><br><strong>How much insurance do I need if I’m a nursing home resident?</strong></h2>
 
-<p>The amount of burial insurance you should buy varies depending on your personal and financial circumstances. However, burial insurance should cover the cost of your funeral, burial, and final expenses.</p>
+<p>The right amount of burial insurance depends on your personal and financial circumstances, but it should cover your funeral, burial and final expenses.</p>
 
-<p>The first step to figuring out how much burial insurance you need is to know your end-of-life expenses. Your funeral cost is often the biggest single expense you need to pay. Other end-of-life expenses to consider are your outstanding medical bills, living expenses, credit card bills, and other debts.</p>
+<p>Start by adding up your end-of-life expenses. The funeral is often the largest single cost; also count outstanding medical bills, living expenses, credit card bills and other debts.</p>
 
-<p>Here’s an example of a funeral cost breakdown from the National Funeral Directors Association.</p>
+<p>Here’s a funeral cost breakdown from the National Funeral Directors Association.</p>
 
 <p><br>
 </p>
@@ -288,57 +281,57 @@ sidebar: true
 
 <h2 id="best-way-to-pay-your-premium"><br><strong>How should I pay my premiums?</strong></h2>
 
-<p>The best way to pay your premium is through a savings or checking account. We recommend you set a bank draft from your savings or checking account. That way, the bank will automatically pay your premium each month, and you don’t need to worry about your policy lapsing due to non-payment.</p>
+<p>Pay your burial insurance premium by automatic bank draft from your savings or checking account. The bank pays the premium each month, so the policy never lapses for non-payment.</p>
 
 <h2 id="burial-insurance-riders"><br><strong>Nursing home residents and burial insurance riders</strong></h2>
 
-<p>Insurance policy riders add benefits to your policy. Adding insurance riders will enhance your policy to fit your needs. Some riders are built into your policy, while other riders can be added at an additional cost. Most riders are affordable, and it involves little to no underwriting.</p>
+<p>Policy riders add benefits that tailor a burial insurance policy to your needs. Some riders come built into the policy, others cost extra, and most are affordable with little to no underwriting.</p>
 
-<p>Here’s a list of common burial insurance riders:</p>
+<p>Common burial insurance riders include:</p>
 
 <p><br>
 </p>
 
 <h2 id="non-burial-insurance-options"><br><strong>Non-burial insurance options for nursing home residents</strong></h2>
 
-<p>If you are in a nursing home and cannot qualify for life insurance, here are your options to cover your funeral and final expenses:</p>
+<p>A nursing home resident who can’t qualify for life insurance can still cover funeral and final expenses with these options:</p>
 
 <p><strong>Prepaid Funeral Plan</strong></p>
 
-<p>You can take care of your funeral arrangements in advance. Instead of buying burial insurance, you can buy a prepaid funeral plan from your nearest funeral home to cover your funeral and burial expenses.&#160;</p>
+<p>Instead of buying burial insurance, you can arrange your funeral in advance with a prepaid funeral plan from your nearest funeral home, covering your funeral and burial expenses.&#160;</p>
 
-<p>A word of warning: a prepaid funeral plan is not cheap! Be ready to pay between $8,000 and $15,000 to cover your final funeral service and extra expenses. You may need to come up with the money immediately if you choose to buy a prepaid funeral plan because you need to pay the plan in full.&#160;</p>
+<p>A word of warning: a prepaid funeral plan is not cheap! Expect to pay $8,000 to $15,000 for your funeral service and extra expenses, often all at once, because the plan must be paid in full.&#160;</p>
 
 <p><br><strong>Savings Accounts</strong></p>
 
-<p>Opening a savings account or joint savings account where you can deposit money to cover your final expenses is another option if you can’t qualify for burial insurance.</p>
+<p>If you can’t qualify for burial insurance, you can open a savings account or joint savings account and deposit money for your final expenses.</p>
 
-<p>The amount you need to deposit in your account must be between $8,000 to $15,000, so it could be sufficient to cover your final expenses.</p>
+<p>Deposit $8,000 to $15,000 so the account is enough to cover your final expenses.</p>
 
-<p>When you pass away, your loved ones can immediately access your savings account to pay all the expenses associated with your death.</p>
+<p>When you pass away, your loved ones can access the savings account immediately to pay every expense tied to your death.</p>
 
 <p><br><strong>Payable on Death Account (Totten Trust)</strong></p>
 
-<p>If you don’t have burial insurance, you can opt to open a Payable On Death (POD) account or Totten Trust. POD allows you to name a beneficiary on your bank account. Your beneficiary can access the funds on your account upon your death to pay for your final expenses.</p>
+<p>Without burial insurance, you can also open a Payable On Death (POD) account, or Totten Trust, which names a beneficiary on your bank account. At your death, your beneficiary can use the funds to pay your final expenses.</p>
 
 <h2 id="benefits-of-burial-insurance"><br><strong>Benefits of burial &amp; funeral insurance</strong></h2>
 
-<p><strong>Here are some of the benefits of purchasing a burial or funeral policy:</strong></p>
+<p><strong>A burial or funeral insurance policy gives you these benefits:</strong></p>
 
 <ul>
-<li><strong>No medical exam or doctor’s visit required</strong>: easy to get approved.</li>
-<li><strong>Ease of issue</strong>: easy to qualify and get insurance coverage.</li>
-<li><strong>No Money Down to get approved&#160;</strong>: have your policy start whenever you want.</li>
-<li><strong>Level premium</strong>: your premium will never increase.</li>
-<li><strong>Fixed death benefit</strong>: your death benefit will never decrease for any reason.</li>
-<li><strong>Permanent protection</strong>: your policy can not be canceled by the life insurance company as long as you continue to pay your premiums.</li>
-<li><strong>Tax-free</strong>: the death benefit is directly paid to your beneficiary tax-free upon your death</li>
-<li><strong>Cash value builds up</strong>: burial insurance is a whole life policy that builds cash value over time.</li>
+<li><strong>No medical exam or doctor’s visit required</strong>: easy approval.</li>
+<li><strong>Ease of issue</strong>: simple to qualify and get covered.</li>
+<li><strong>No Money Down to get approved&#160;</strong>: start your policy whenever you want.</li>
+<li><strong>Level premium</strong>: your premium never increases.</li>
+<li><strong>Fixed death benefit</strong>: your death benefit never decreases for any reason.</li>
+<li><strong>Permanent protection</strong>: the life insurance company can’t cancel your policy as long as you keep paying your premiums.</li>
+<li><strong>Tax-free</strong>: the death benefit goes directly to your beneficiary tax-free at your death</li>
+<li><strong>Cash value builds up</strong>: burial insurance is whole life insurance that builds cash value over time.</li>
 </ul>
 
 <h2 id="uses-of-final-expense-insurance"><br><strong>Other common uses for final expense life insurance for nursing home residents</strong></h2>
 
-<p><strong>All of these examples are appropriate uses for Final Expense Life Insurance:</strong></p>
+<p><strong>Nursing home residents can use final expense life insurance for any of these plans:</strong></p>
 
 <ul>
 <li>Burial insurance plan for nursing home residents</li>
@@ -352,12 +345,10 @@ sidebar: true
 <li>Medical or doctor bill life insurance plan for nursing home residents</li>
 </ul>
 
-<p>We can help you with any of the plans above. Your pricing will depend on your age, health, and coverage amount for each program option.</p>
+<p>We can help you with any of these plans. Your price for each depends on your age, health and coverage amount.</p>
 
 <h2 id="best-time-to-buy-burial-insurance"><br><strong>When is the best time to buy burial insurance?</strong></h2>
 
-<p>You should buy burial insurance NOW! Do not wait until you are a nursing home resident before you decide to purchase. That’s too late because you can no longer qualify for the best plan.</p>
+<p>Buy burial insurance NOW! Waiting until you’re a nursing home resident is too late, because by then you can no longer qualify for the best plan, and it’s a mistake you’ll regret.</p>
 
-<p>If you have a loved one in a nursing home, learn from their mistake, and buy burial insurance now while you can still qualify for coverage. Waiting to buy burial insurance when you are in a nursing home is a huge mistake that you will regret later!</p>
-
-<p>The best time to buy burial insurance is now! The younger you buy, the lower your rates. The healthier you are, the lower your premiums will be.</p>
+<p>If a loved one is in a nursing home, learn from their experience and buy burial insurance while you can still qualify. The younger and healthier you are when you buy, the lower your rates.</p>
