@@ -1,25 +1,25 @@
 ---
-title: "Burial Insurance if You Are Hospitalized [NOT MANY OPTIONS]"
-description: "Can you get burial insurance if you are hospitalized? Absolutely! Being hospitalized often disqualifies you from getting the best..."
+title: "Burial Insurance While Hospitalized: Guaranteed Issue Options"
+description: "No company offers first-day burial insurance while you're hospitalized. Guaranteed issue: ages 50-85, $2,000-$25,000, 2-year wait, explained."
 robots: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/burial-insurance/hospitalized/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance if You Are Hospitalized [NOT MANY OPTIONS]"},{"property":"og:description","content":"Can you get burial insurance if you are hospitalized? Absolutely! Being hospitalized often disqualifies you from getting the best..."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/hospitalized/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-25T11:44:11-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance if You Are Hospitalized [NOT MANY OPTIONS]"},{"name":"twitter:description","content":"Can you get burial insurance if you are hospitalized? Absolutely! Being hospitalized often disqualifies you from getting the best..."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"12 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/\",\"name\":\"Burial Insurance If You Are Hospitalized\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/hospitalized/\",\"name\":\"Burial Insurance if You Are Hospitalized [NOT MANY OPTIONS]\",\"datePublished\":\"2026-05-21T14:40:07-05:00\",\"dateModified\":\"2026-05-25T11:44:11-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance if You Are Hospitalized [NOT MANY OPTIONS]\",\"description\":\"Can you get burial insurance if you are hospitalized? Absolutely! Being hospitalized often disqualifies you from getting the best...\",\"keywords\":\"burial insurance if you are hospitalized,life insurance for hospitalized patients,can you buy burial insurance in the hospital,guaranteed issue life insurance hospitalized,final expense insurance after hospitalization,burial insurance with recent hospital stay,no medical exam life insurance hospitalized,guaranteed acceptance burial insurance,burial insurance no health questions,graded death benefit life insurance,life insurance with two year waiting period,senior burial insurance hospitalized,funeral insurance for hospitalized seniors,can i get life insurance while in the hospital,burial insurance for terminal illness,high risk burial insurance options,cremation insurance if hospitalized,burial insurance with pre existing conditions,life insurance with legal power of attorney,whole life insurance after hospital discharge,final expense insurance no health check,burial insurance for elderly parents hospitalized,how to get burial insurance while sick,affordable burial insurance high risk,life insurance return of premium plus interest,accidental death coverage first day,burial insurance medical history checks,funeral cost coverage hospitalized,life insurance for seniors in nursing home,guaranteed life insurance approval minutes,fixed premium burial insurance,burial insurance level premium,final expense guy high risk insurance,burial insurance calculator hospital stay,life insurance for critically ill,can you get funeral insurance from hospital bed,burial policy with no health underwriting,end of life insurance hospitalized,buying life insurance for hospitalized relative,burial insurance quote for sick patient\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Burial Insurance if You Are Hospitalized [NOT MANY OPTIONS]\",\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/#schema-754970\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance While Hospitalized: Guaranteed Issue Options"},{"property":"og:description","content":"No company offers first-day burial insurance while you're hospitalized. Guaranteed issue: ages 50-85, $2,000-$25,000, 2-year wait, explained."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/hospitalized/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-25T11:44:11-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance While Hospitalized: Guaranteed Issue Options"},{"name":"twitter:description","content":"No company offers first-day burial insurance while you're hospitalized. Guaranteed issue: ages 50-85, $2,000-$25,000, 2-year wait, explained."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"12 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/\",\"name\":\"Burial Insurance If You Are Hospitalized\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/hospitalized/\",\"name\":\"Burial Insurance While Hospitalized: Guaranteed Issue Options\",\"datePublished\":\"2026-05-21T14:40:07-05:00\",\"dateModified\":\"2026-05-25T11:44:11-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance While Hospitalized: Guaranteed Issue Options\",\"description\":\"No company offers first-day burial insurance while you're hospitalized. Guaranteed issue: ages 50-85, $2,000-$25,000, 2-year wait, explained.\",\"keywords\":\"burial insurance if you are hospitalized,life insurance for hospitalized patients,can you buy burial insurance in the hospital,guaranteed issue life insurance hospitalized,final expense insurance after hospitalization,burial insurance with recent hospital stay,no medical exam life insurance hospitalized,guaranteed acceptance burial insurance,burial insurance no health questions,graded death benefit life insurance,life insurance with two year waiting period,senior burial insurance hospitalized,funeral insurance for hospitalized seniors,can i get life insurance while in the hospital,burial insurance for terminal illness,high risk burial insurance options,cremation insurance if hospitalized,burial insurance with pre existing conditions,life insurance with legal power of attorney,whole life insurance after hospital discharge,final expense insurance no health check,burial insurance for elderly parents hospitalized,how to get burial insurance while sick,affordable burial insurance high risk,life insurance return of premium plus interest,accidental death coverage first day,burial insurance medical history checks,funeral cost coverage hospitalized,life insurance for seniors in nursing home,guaranteed life insurance approval minutes,fixed premium burial insurance,burial insurance level premium,final expense guy high risk insurance,burial insurance calculator hospital stay,life insurance for critically ill,can you get funeral insurance from hospital bed,burial policy with no health underwriting,end of life insurance hospitalized,buying life insurance for hospitalized relative,burial insurance quote for sick patient\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Burial Insurance While Hospitalized: Guaranteed Issue Options\",\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/#schema-754970\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/hospitalized/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Burial Insurance If You Are Hospitalized</h1>
+<h1>Burial Insurance While Hospitalized</h1>
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• Being hospitalized recently can limit your burial insurance options, depending on the insurance company<br>• Some companies will decline you or require a waiting period plan for hospital visits in the last 1-2 years<br>• Guaranteed issue plans cost much more and delay full payouts for 2 years, avoid these plans!<br>• Applying too soon after discharge can lead to worse coverage; depends on the company<br>• Some companies are more flexible depending on your recovery timeline &amp; progress<br>• Applying wrong can lock you into higher premiums for life or delayed benefits</p>
+<p>• A recent hospital stay can narrow your burial insurance options, depending on the insurance company<br>• Some companies decline you or offer only a waiting period plan for hospital stays in the last 1-2 years<br>• Guaranteed issue plans cost much more and hold back the full payout for 2 years, avoid these plans!<br>• Applying too soon after discharge can mean worse coverage, depending on the company<br>• Some companies are more flexible about your recovery timeline &amp; progress<br>• Applying the wrong way can lock you into higher premiums for life or delayed benefits</p>
 
 <p>Burial insurance after being hospitalized depends on how recent the stay was and what caused it. Insurance companies see recent hospital visits as a higher risk, especially within the last 30 to 90 days. That usually means you won’t qualify for immediate coverage and may need a guaranteed issue whole life policy with a waiting period. Burial insurance is still available, but timing and company choice matter more than anything. If your condition improves and enough time passes, better options can open up.</p>
 
 <p>Complete my quote request form on this page to get fast options without costly mistakes.</p>
 
-<p><strong>!!! READ THIS FIRST !!! <br><br>Being hospitalized can be a sign of a life-threatening health condition, and there are no insurance companies that offer 1st-day coverage to people who are currently hospitalized.<br><br>We recommend people who are in the hospital purchase a guaranteed issue life insurance that asks no health questions but does come with a 2-year waiting. </strong></p>
+<p><strong>!!! READ THIS FIRST !!! <br><br>Being hospitalized can signal a life-threatening health condition, and no insurance company offers 1st-day coverage to people who are currently in the hospital.<br><br>If you’re in the hospital, we recommend guaranteed issue life insurance, which asks no health questions but comes with a 2-year waiting period. </strong></p>
 
 <table>
 <thead>
@@ -31,23 +31,23 @@ sidebar: true
 <tr>
 <td>
 <ul>
-<li><a href="#best-option-if-you’re-hospitalized">Best Option If You’re Hospitalized</a></li>
-<li><a href="#understanding-guaranteed-issue-insurance">Understanding Guaranteed Issue Insurance</a></li>
-<li><a href="#burial-insurance-to-avoid">Burial Insurance To Avoid</a></li>
-<li><a href="#best-burial-insurance">Best Burial Insurance</a></li>
-<li><a href="#do-i-need-medical-exam">Do I Need Medical Exam?</a></li>
-<li><a href="#determining-insurance-needs">Determining Insurance Needs</a></li>
-<li><a href="#best-way-to-pay-premium">Best Way To Pay Premium</a></li>
+<li><a href="#best-option-if-you’re-hospitalized">Best Option While Hospitalized</a></li>
+<li><a href="#understanding-guaranteed-issue-insurance">How Guaranteed Issue Works</a></li>
+<li><a href="#burial-insurance-to-avoid">Burial Insurance Plans to Avoid</a></li>
+<li><a href="#best-burial-insurance">Best Type of Burial Insurance</a></li>
+<li><a href="#do-i-need-medical-exam">Is a Medical Exam Required?</a></li>
+<li><a href="#determining-insurance-needs">How Much Coverage You Need</a></li>
+<li><a href="#best-way-to-pay-premium">How to Pay Your Premium</a></li>
 </ul>
 </td>
 <td>
 <ul>
 <li><a href="#burial-insurance-riders">Burial Insurance Riders</a></li>
-<li><a href="#should-you-get-guaranteed-issue-insurance">Should You Get Guaranteed Issue Insurance</a></li>
-<li><a href="#benefits-of-guaranteed-issue-insurance">Benefits Of Guaranteed Issue Insurance</a></li>
+<li><a href="#should-you-get-guaranteed-issue-insurance">Why Buy Guaranteed Issue in the Hospital</a></li>
+<li><a href="#benefits-of-guaranteed-issue-insurance">Guaranteed Issue Benefits</a></li>
 <li><a href="#best-guaranteed-issue-policy">Best Guaranteed Issue Policy</a></li>
-<li><a href="#uses-of-final-expense-insurance">Uses Of Final Expense Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help?</a></li>
+<li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
+<li><a href="#how-can-final-expense-guy-help">How Funeral Funds Can Help</a></li>
 </ul>
 </td>
 </tr>
@@ -56,63 +56,60 @@ sidebar: true
 
 <h2 id="best-option-if-you’re-hospitalized"> <br><strong>What is my best insurance option if I’m hospitalized?</strong></h2>
 
-<p>If you are hospitalized due to any of the following conditions, guaranteed acceptance burial insurance with no health questions asked is your only option for life insurance coverage.</p>
+<p>If you’re hospitalized for any of the conditions below, guaranteed acceptance burial insurance with no health questions is your only life insurance option.</p>
 
-<p>No life insurance company with first-day coverage would accept your application under these medical conditions. </p>
+<p>No life insurance company offering first-day coverage accepts applications with these medical conditions. </p>
 
-<p>Guaranteed issue policies have no health questions, so your application will be approved even with these high-risk conditions.</p>
+<p>Because guaranteed issue policies ask no health questions, you’re approved even with these high-risk conditions.</p>
 
 <p><strong>Best Option:</strong> Guaranteed issue burial insurance</p>
 
-<p id="REQUIREMENTS-TO-QUALIFY-FOR-BURIAL-INSURANCE-IF-YOU-ARE-HOSPITALIZED"><br><strong>REQUIREMENTS TO QUALIFY FOR BURIAL INSURANCE IF YOU ARE HOSPITALIZED</strong></p>
+<p id="REQUIREMENTS-TO-QUALIFY-FOR-BURIAL-INSURANCE-IF-YOU-ARE-HOSPITALIZED"><br><strong>REQUIREMENTS TO QUALIFY FOR BURIAL INSURANCE WHILE HOSPITALIZED</strong></p>
 
-<p><strong>AGE:</strong> Most companies offering guaranteed issue burial insurance accept applicants 50-85 years old, although some companies have their age requirements.</p>
+<p><strong>AGE:</strong> Most guaranteed issue burial insurance companies accept applicants ages 50-85, though some set their own age limits.</p>
 
-<p><br><strong>STATE AVAILABILITY:</strong> Some insurance companies are not licensed in every state. Ensure the company is licensed in your state before applying for coverage.</p>
+<p><br><strong>STATE AVAILABILITY:</strong> Not every insurance company is licensed in every state, so confirm the company is licensed in your state before you apply.</p>
 
-<p><br><strong>ABILITY TO ENTER A LEGAL CONTRACT: </strong>Mental capacity to enter into a legal contract is one of the requirements to qualify for burial insurance. </p>
+<p><br><strong>ABILITY TO ENTER A LEGAL CONTRACT: </strong>You must have the mental capacity to enter a legal contract to qualify for burial insurance. </p>
 
-<p>If you have any cognitive impairment, such as advanced Alzheimer’s disease or dementia, and unable to give legal consent to an agreement, the company may reject your application. </p>
+<p>If a cognitive impairment such as advanced Alzheimer’s disease or dementia leaves you unable to give legal consent, the company may reject your application. </p>
 
 <h2 id="understanding-guaranteed-issue-insurance"><br><br><strong>What you must understand about guaranteed issue burial insurance  </strong></h2>
 
-<p>Most guaranteed acceptance life insurance companies will
-only require your age, gender, resident state information, and whether or not
-you use tobacco products. The application process is simple and
-straightforward.</p>
+<p>Most guaranteed acceptance life insurance companies ask only for your age, gender, state of residence and tobacco use, so the application is simple and straightforward.</p>
 
-<p>A standard part of every guaranteed issue final expense life insurance no exam policy is a graded death benefit or limited benefit period. </p>
+<p>Every guaranteed issue no-exam final expense policy includes a graded death benefit, also called a limited benefit period. </p>
 
-<p>Most companies will have a two-year waiting period for natural causes of death before the 100% death benefit will be available to your beneficiaries. </p>
+<p>Most companies apply a two-year waiting period for natural causes of death before your beneficiaries can receive 100% of the death benefit. </p>
 
 <p><br><strong>WHAT IS A GRADED DEATH BENEFIT?</strong></p>
 
-<p>A graded death benefit or limited benefit period is something every company includes in their plans to protect the company from having to pay large sums of money to people on their deathbed (those who will not be paying much into their policy). </p>
+<p>Every company builds a graded death benefit, or limited benefit period, into its plans so it doesn’t pay large sums to people on their deathbed who paid little into the policy. </p>
 
-<p>A graded death benefit means there is a two to a four-year waiting period before they will give the full death benefit payout to the beneficiary. </p>
+<p>A graded death benefit means a two- to four-year waiting period before the beneficiary receives the full death benefit. </p>
 
-<p>If death occurs during the waiting period, the beneficiary will only receive a return of premium plus 7% to 10% interest. If a covered accidental death occurs during the waiting period, the policy can pay the 100% death benefit.</p>
+<p>If death occurs during the waiting period, the beneficiary receives only a return of premium plus 7% to 10% interest.</p>
 
 <p><br><strong>HOW DOES A GRADED DEATH BENEFIT WORK?</strong></p>
 
-<p>Depending on the policy, a covered accidental death may not be subject to the waiting period, and the full death benefit can be paid to your beneficiaries. </p>
+<p>Depending on the policy, a covered accidental death may be exempt from the waiting period, so your beneficiaries can receive the full death benefit. </p>
 
-<p>If you die from natural causes or any reason other than an accident during the waiting period, your beneficiary will receive all premiums paid plus interest. </p>
+<p>A death from natural causes, or any cause other than an accident, during the waiting period pays your beneficiary all premiums paid plus interest. </p>
 
-<p>For example, you’re a 60-year-old female and pay $1,000 annually for your $25,000 guaranteed issue policy. If you are hospitalized for breast cancer and died one year after taking your policy, your beneficiaries will get $1,100. </p>
+<p>For example, say you’re a 60-year-old female paying $1,000 a year for a $25,000 guaranteed issue policy. If you’re hospitalized for breast cancer and die one year after buying the policy, your beneficiaries get $1,100. </p>
 
-<p>If you pass away after waiting, your family will get the full $25,000.</p>
+<p>If you die after the waiting period, your family gets the full $25,000.</p>
 
 <p id="WHAT-IF-I-OUTLIVE-THE-GRADED-DEATH-BENEFIT-PERIOD"><br><strong>WHAT IF I OUTLIVE THE GRADED DEATH BENEFIT PERIOD?</strong></p>
 
-<p>If you outlive the waiting period even for a day, your beneficiary will receive the 100% death benefit that you signed up for.</p>
+<p>Outlive the waiting period by even a day and your beneficiary receives the full 100% death benefit you signed up for.</p>
 
 <h2 id="burial-insurance-to-avoid"><br><strong>What types of burial insurance should I avoid?</strong></h2>
 
 <table class="table-wrap" id="tablepress-23">
 <thead>
 <tr>
-<th>PLANS TO AVOID</th><th>WHY?</th>
+<th>PLANS TO AVOID</th><th>WHY AVOID THEM?</th>
 </tr>
 </thead>
 <tbody>
@@ -197,42 +194,42 @@ straightforward.</p>
 
 <h2 id="do-i-need-medical-exam"><br><strong>Do I need a medical exam to qualify for burial insurance?</strong></h2>
 
-<p>You are NOT required to take a medical exam to qualify for burial insurance if you are hospitalized.</p>
+<p>No. Burial insurance while you’re hospitalized requires NO medical exam.</p>
 
-<p>When you apply for burial insurance, you only have to answer some basic questions about your health. The application process is simple; you don’t need to provide medical records or blood and urine samples.</p>
+<p>You answer a few basic health questions, and you don’t have to provide medical records or blood and urine samples.</p>
 
-<p>You’ll get the official approval from the insurance company often within minutes!</p>
+<p>The insurance company’s official approval often comes within minutes!</p>
 
-<p>Here are some common situations where guaranteed issue life insurance may be appropriate:</p>
+<p>Guaranteed issue life insurance may be appropriate in these common situations:</p>
 
 <ul>
-<li>Terminal illness (your life expectancy is 24 months or less)</li>
-<li>You have cancer within the last 24 months</li>
+<li>Terminal illness (a life expectancy of 24 months or less)</li>
+<li>Cancer within the last 24 months</li>
 <li>End-stage kidney disease requiring dialysis</li>
-<li>Diagnosed with AIDS or HIV</li>
+<li>An AIDS or HIV diagnosis</li>
 <li>Alzheimer’s or dementia</li>
 <li>Congestive heart failure (CHF)</li>
 <li>Heart attack within the previous 12 months</li>
-<li>A circulatory surgery within the previous 12 months</li>
-<li>Full blown stroke (TIA mini-strokes do not count) within the previous 12 months</li>
+<li>Circulatory surgery within the previous 12 months</li>
+<li>Full-blown stroke (TIA mini-strokes do not count) within the previous 12 months</li>
 <li>Diabetic coma or insulin shock&#160; within the last 24 months</li>
-<li>Amputation due to diabetes</li>
+<li>Amputation caused by diabetes</li>
 <li>Angina (chest pain) within the last 12 months</li>
-<li>Had a heart surgery within the previous 12 months</li>
-<li>Been recommended to have or had an organ transplant</li>
+<li>Heart surgery within the previous 12 months</li>
+<li>An organ transplant, received or recommended</li>
 <li>Oxygen use (only OK for sleep apnea)</li>
-<li>Currently in the hospital, skilled nursing facility, or hospice care</li>
-<li>Confined to a wheelchair or bed because of chronic illness</li>
-<li>Needing assistance with any activities of daily living such as eating, bathing, dressing, transferring and continence</li>
+<li>Currently in the hospital, a skilled nursing facility or hospice care</li>
+<li>Confined to a wheelchair or bed by chronic illness</li>
+<li>Needing help with any activity of daily living, such as eating, bathing, dressing, transferring and continence</li>
 </ul>
 
 <h2 id="determining-insurance-needs"><br><strong>How much insurance do I need if I’m hospitalized?</strong></h2>
 
-<p>The amount of burial insurance you should buy varies depending on your personal and financial circumstances. However, burial insurance should cover the cost of your funeral, burial, and final expenses.</p>
+<p>The right amount of burial insurance depends on your personal and financial situation, but it should cover your funeral, burial and final expenses.</p>
 
-<p>The first step to figuring out how much burial insurance you need is to know your end-of-life expenses. Your funeral cost is often the biggest single expense you need to pay. Other end-of-life expenses to consider are your outstanding medical bills, living expenses, credit card bills, and other debts.</p>
+<p>Start by adding up your end-of-life expenses. The funeral is often the largest single cost; also count outstanding medical bills, living expenses, credit card balances and other debts.</p>
 
-<p>Here’s an example of a funeral cost breakdown from the National Funeral Directors Association.</p>
+<p>Here’s a sample funeral cost breakdown from the National Funeral Directors Association (NFDA).</p>
 
 <p><br>
 </p>
@@ -288,105 +285,89 @@ straightforward.</p>
 
 <h2 id="best-way-to-pay-premium"><br><strong>How should I pay my premiums?</strong></h2>
 
-<p>The best way to pay your premium is through a savings or checking account. We recommend you set a bank draft from your savings or checking account. That way, the bank will automatically pay your premium each month, and you don’t need to worry about your policy lapsing due to non-payment.</p>
+<p>Pay your premium by automatic bank draft from your savings or checking account. The bank pays the premium each month, so your policy won’t lapse for non-payment.</p>
 
 <h2 id="burial-insurance-riders"><br><strong>Hospitalization and burial insurance riders</strong></h2>
 
-<p>Insurance policy riders add benefits to your policy. Adding insurance riders will enhance your policy to fit your needs. Some riders are built into your policy, while others can be added at an additional cost. Most riders are affordable, and it involves little to no underwriting.</p>
+<p>Policy riders add benefits that tailor your burial insurance to your needs. Some riders come built into the policy and others cost extra; most are affordable and involve little or no underwriting.</p>
 
-<p>Here’s a list of common burial insurance riders:</p>
+<p>Common burial insurance riders include:</p>
 
 <p><br>
 </p>
 
 <h2 id="should-you-get-guaranteed-issue-insurance"><br><strong>Why should I get guaranteed issue burial insurance when I’m in a hospital? </strong></h2>
 
-<p>People are in hospital due to different <a href="https://www.rxlist.com/diseases-conditions-medical-tests/article.htm" target="_blank" rel="noreferrer noopener">medical conditions</a> and circumstances. Some are hospitalized temporarily, while others are due to terminal illness. </p>
+<p>People are hospitalized for many different <a href="https://www.rxlist.com/diseases-conditions-medical-tests/article.htm" target="_blank" rel="noreferrer noopener">medical conditions</a> and circumstances: some stays are temporary, others are due to terminal illness. </p>
 
-<p>Buying a GI policy may mean you need to live for two years before you are fully covered for a natural cause of death. If you purchase coverage now, you start working on the waiting period immediately, and chances are you will outlive the waiting period. </p>
+<p>A GI policy may require you to live two years before you’re fully covered for a natural death. Buying now starts that waiting period immediately, and chances are you’ll outlive it. </p>
 
-<p>If you outlive the waiting period by a single day, your beneficiaries will get the full death benefit from the life insurance company. While your family may not receive a large amount of cash from the policy, it will be enough to cover the funeral cost.</p>
+<p>Once you do, your beneficiaries get the full death benefit. It may not be a large amount of cash, but it will be enough to cover the funeral cost.</p>
 
-<p>Having a life insurance policy to cover the cost of your
-funeral, as well as other medical bills and debts that you may have, can be the
-best gift you can leave to your family. Ensuring that your family won’t
-struggle financially when you pass away can offer peace of mind to all.</p>
+<p>A life insurance policy that covers your funeral, plus any medical bills and other debts, can be the best gift you leave your family, and knowing they won’t struggle financially after you pass brings everyone peace of mind.</p>
 
-<p>Postponing your application for burial insurance if you are hospitalized is not wise. Your health may decline at any moment, and you could develop other serious medical conditions in the future. </p>
+<p>Putting off your burial insurance application while you’re hospitalized isn’t wise. Your health can decline at any moment, and you could develop other serious medical conditions. </p>
 
-<p>Buying burial insurance makes more financial sense because it has little risk, and you will never lose money with this plan. Even if you live less than the waiting period, your beneficiaries will still receive the entire amount you paid into the policy plus interest.</p>
+<p>Burial insurance makes financial sense because it carries little risk and you never lose money: even if you die before the waiting period ends, your beneficiaries still receive everything you paid in plus interest.</p>
 
-<p>A guaranteed acceptance life insurance may be a little more expensive than other plans with full medical underwriting, but you don’t need to worry about being denied coverage because you’re in a hospital. </p>
+<p>Guaranteed acceptance life insurance may cost a little more than fully underwritten plans, but being in the hospital can’t get you denied. </p>
 
-<p>Your approval is guaranteed; whatever happens to you tomorrow, you have insurance protection.</p>
+<p>Your approval is guaranteed, so whatever happens tomorrow, you’re protected.</p>
 
 <h2 id="benefits-of-guaranteed-issue-insurance"> <br><strong>Benefits of guaranteed issue life insurance</strong>  </h2>
 
 <p><strong>NO MEDICAL EXAM OR
 HEALTH QUESTIONS</strong></p>
 
-<p>Guaranteed issue life insurance plan will be your best
-option if you are hospitalized because you are not required to answer health
-questions; there’s no medical exam either!</p>
+<p>With no health questions and no medical exam, a guaranteed issue life insurance plan is your best option while hospitalized.</p>
 
-<p>All you have to do is sign on the application over the phone or on your computer or laptop, we will send it to the insurance company, and it’s approved in a couple of minutes. </p>
+<p>You sign the application over the phone or on your computer or laptop, we send it to the insurance company, and it’s approved in a couple of minutes. </p>
 
 <p><br><strong>EASY TO QUALIFY: SIMPLE APPLICATION PROCESS</strong></p>
 
-<p>When you apply for a guaranteed issue plan, you only need to provide your personal information, beneficiary, and payment information. You will easily qualify for this plan, and all you need is the ability to sign your name on the application for coverage.</p>
+<p>A guaranteed issue application asks only for your personal, beneficiary and payment information. Qualifying is easy: all you need is the ability to sign your name.</p>
 
-<p>The company will not check your health history, check your
-prescription history, or pull your medical records. Your policy will be issued
-and mailed to you within a couple of days.</p>
+<p>The company doesn’t review your health history, check your prescription history or pull your medical records, and your policy is issued and mailed to you within a couple of days.</p>
 
 <p><br><strong>LEVEL PREMIUM</strong></p>
 
-<p>A guaranteed acceptance policy’s best benefit is that the monthly premium is fixed. Your monthly insurance bill will never increase because you locked in your premium at your current age and will remain for the rest of your life. </p>
-
-<p>As long as you pay the monthly premiums on time it will never increase for any reason.</p>
+<p>The best benefit of a guaranteed acceptance policy is its fixed monthly premium. Your premium is locked in at your current age and, as long as you pay on time, never increases for any reason for the rest of your life. </p>
 
 <p><br><strong>YOUR DEATH BENEFIT WILL NEVER DECREASE</strong></p>
 
-<p>Your death benefit is a fixed amount and is guaranteed to
-never decrease. Your beneficiaries will receive the 100% death benefit payout
-when you pass away after the waiting period.</p>
+<p>Your death benefit is a fixed amount guaranteed never to decrease, and your beneficiaries receive 100% of it when you pass away after the waiting period.</p>
 
 <p><br><strong>NOT CANCELLABLE</strong></p>
 
-<p>Some policyholders complain about their life insurance canceling because of age or worsening health conditions. Guaranteed issue burial insurance, if you are hospitalized, will never cancel because of advancing age or declining health, as long as premiums are paid on time.</p>
+<p>Some policyholders complain that their life insurance was canceled because of age or worsening health. Guaranteed issue burial insurance bought while hospitalized never cancels for advancing age or declining health, as long as premiums are paid on time.</p>
 
 <p><br><strong>CASH VALUE ACCUMULATION</strong></p>
 
-<p>Guaranteed acceptance burial insurance is whole life
-insurance that accumulates cash value over the years. This accumulated cash
-value can be used for premium payment, or you can borrow the cash value to be
-used for whatever purpose you want.</p>
+<p>Guaranteed acceptance burial insurance is whole life insurance that builds cash value over the years. You can use that cash value to pay premiums or borrow it for any purpose.</p>
 
 <p><br><strong>YOU CAN PURCHASE MINIMAL COVERAGE</strong></p>
 
-<p>If you want to buy burial insurance to pay for your funeral
-and burial expenses, guaranteed issue policies allow you to buy as little as
-you need. You can choose between $2,000 to a maximum of $25,000.</p>
+<p>If you only want to cover your funeral and burial expenses, guaranteed issue policies let you buy just the amount you need.</p>
 
 <p id="HOW-MUCH-CAN-YOU-GET-FROM-A-GUARANTEED-ISSUE-POLICY"> <br><strong>HOW MUCH CAN YOU GET FROM A GUARANTEED ISSUE POLICY?</strong>  </p>
 
-<p>There is a wide range of guaranteed issue coverage options, from $2,000 to a maximum of $25,000. Your death benefit is fixed and will never decrease for any reason. </p>
+<p>Guaranteed issue coverage ranges from $2,000 to a maximum of $25,000. </p>
 
-<p>This death benefit is also not subject to Federal tax if paid to your beneficiary when you pass away.</p>
+<p>The death benefit paid to your beneficiary when you pass away isn’t subject to federal tax.</p>
 
-<p>We highly recommend that you let us compare premiums from several insurance companies before deciding to purchase a plan, as premiums among insurance carriers can differ significantly.</p>
+<p>Premiums differ significantly among insurance carriers, so we strongly recommend letting us compare several companies before you buy.</p>
 
 <h2 id="best-guaranteed-issue-policy"> <br><strong>The best guaranteed issue life insurance policy  </strong></h2>
 
-<p>The best-guaranteed acceptance burial insurance policy will not have you wait more than two years to take effect. Some plans have three or even four-year waiting periods. 3-4 year waiting period plans are terrible, and you should avoid these plans.</p>
+<p>The best guaranteed acceptance burial insurance policy makes you wait no more than two years. Some plans have three- or even four-year waiting periods; those 3-4 year plans are terrible, and you should avoid them.</p>
 
-<p>Two years is the shortest period possible before your coverage is in full force. You don’t have to wait for more than that. </p>
+<p>Two years is the shortest possible wait before your coverage is in full force, so there’s no reason to accept a longer one. </p>
 
-<p>With guaranteed issue burial insurance, your application will be quick and easy because there are no medical exams or health questions. You may even be approved for coverage in 15 minutes!</p>
+<p>With no medical exam or health questions, a guaranteed issue burial insurance application is quick and easy, and you may be approved in 15 minutes!</p>
 
 <h2 id="uses-of-final-expense-insurance"><br><strong>Other common uses for final expense life insurance if you are hospitalized</strong></h2>
 
-<p><strong>All of these examples are appropriate uses for Final Expense Life Insurance:</strong></p>
+<p><strong>Final Expense Life Insurance can be used for any of these plans:</strong></p>
 
 <ul>
 <li>Burial insurance plan if you are hospitalized</li>
@@ -400,4 +381,4 @@ you need. You can choose between $2,000 to a maximum of $25,000.</p>
 <li>Medical or doctor bill life insurance plan if you are hospitalized</li>
 </ul>
 
-<p>We can help you with any of the plans above. Your pricing will depend on your age, health, and coverage amount for each program option.</p>
+<p>We can help with any plan above; your price depends on your age, health and coverage amount.</p>
