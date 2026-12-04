@@ -1,15 +1,15 @@
 ---
-title: "Burial Insurance for Diabetes or Diabetic Complications"
-description: "Life insurance, final expense, or burial insurance for diabetes or diabetic complications like neuropathy, nephropathy, retinopathy and..."
+title: "Diabetic Complications Burial Insurance: Rates and Coverage"
+description: "Burial insurance with diabetic complications: amputation, diabetic coma, insulin shock, neuropathy, nephropathy and retinopathy. Compare first-day and GI rates."
 robots: "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/burial-insurance-diabetic-complications/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance for Diabetes or Diabetic Complications"},{"property":"og:description","content":"Life insurance, final expense, or burial insurance for diabetes or diabetic complications like neuropathy, nephropathy, retinopathy and..."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance-diabetic-complications/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Diabetes Final Expense Whole Life Insurance"},{"property":"og:updated_time","content":"2026-04-14T10:23:54-05:00"},{"property":"article:published_time","content":"2026-04-14T10:23:50-05:00"},{"property":"article:modified_time","content":"2026-04-14T10:23:54-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance for Diabetes or Diabetic Complications"},{"name":"twitter:description","content":"Life insurance, final expense, or burial insurance for diabetes or diabetic complications like neuropathy, nephropathy, retinopathy and..."},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"12 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/\",\"name\":\"Burial Insurance for Diabetes With Diabetic Complications\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/\",\"name\":\"Burial Insurance for Diabetes or Diabetic Complications\",\"datePublished\":\"2026-04-14T10:23:50-05:00\",\"dateModified\":\"2026-04-14T10:23:54-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"headline\":\"Burial Insurance for Diabetes or Diabetic Complications\",\"description\":\"Life insurance, final expense, or burial insurance for diabetes or diabetic complications like neuropathy, nephropathy, retinopathy and...\",\"datePublished\":\"2026-04-14T10:23:50-05:00\",\"dateModified\":\"2026-04-14T10:23:54-05:00\",\"keywords\":\"burial insurance for diabetes or diabetic complications\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"@type\":\"Article\",\"name\":\"Burial Insurance for Diabetes or Diabetic Complications\",\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/#schema-722594\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/#webpage\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Diabetic Complications Burial Insurance: Rates and Coverage"},{"property":"og:description","content":"Burial insurance with diabetic complications: amputation, diabetic coma, insulin shock, neuropathy, nephropathy and retinopathy. Compare first-day and GI rates."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance-diabetic-complications/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Diabetes Final Expense Whole Life Insurance"},{"property":"og:updated_time","content":"2026-04-14T10:23:54-05:00"},{"property":"article:published_time","content":"2026-04-14T10:23:50-05:00"},{"property":"article:modified_time","content":"2026-04-14T10:23:54-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Diabetic Complications Burial Insurance: Rates and Coverage"},{"name":"twitter:description","content":"Burial insurance with diabetic complications: amputation, diabetic coma, insulin shock, neuropathy, nephropathy and retinopathy. Compare first-day and GI rates."},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"12 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/\",\"name\":\"Burial Insurance for Diabetes With Diabetic Complications\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/\",\"name\":\"Diabetic Complications Burial Insurance: Rates and Coverage\",\"datePublished\":\"2026-04-14T10:23:50-05:00\",\"dateModified\":\"2026-04-14T10:23:54-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"headline\":\"Diabetic Complications Burial Insurance: Rates and Coverage\",\"description\":\"Burial insurance with diabetic complications: amputation, diabetic coma, insulin shock, neuropathy, nephropathy and retinopathy. Compare first-day and GI rates.\",\"datePublished\":\"2026-04-14T10:23:50-05:00\",\"dateModified\":\"2026-04-14T10:23:54-05:00\",\"keywords\":\"burial insurance for diabetes or diabetic complications\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"@type\":\"Article\",\"name\":\"Diabetic Complications Burial Insurance: Rates and Coverage\",\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/#schema-722594\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance-diabetic-complications/#webpage\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Burial Insurance for Diabetes With Diabetic Complications</h1>
+<h1>Burial Insurance for Diabetic Complications</h1>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img fetchpriority="high" decoding="async" loading="eager" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="Final Expense Guy"></picture>
 
@@ -23,7 +23,7 @@ sidebar: true
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• A diabetic amputation puts you in a higher risk category fast<br>• Recent amputations usually force a 2-year waiting period plan<br>• Applying to the wrong company can downgrade your approval instantly<br>• You may pay 20% to 40% more for the same coverage<br>• Stable health and older amputations can still qualify for full coverage<br>• Guaranteed issue plans delay payouts when your family needs money most</p>
+<p>• A diabetic amputation moves you into a higher underwriting risk category fast<br>• A recent amputation usually means a whole life plan with a 2-year waiting period<br>• Applying to the wrong burial insurance company can downgrade your approval instantly<br>• You may pay 20% to 40% more for the same face amount<br>• Stable health and an older amputation can still qualify for full first-day coverage<br>• Guaranteed issue plans delay the full payout when your family needs the money most</p>
 
 <p>Burial insurance with a diabetic amputation is still possible, but it depends heavily on timing, recovery, and how well your diabetes is controlled. Insurance companies treat an amputation as a serious long-term circulation issue, not just a one-time event. If your surgery was recent or you’ve had infections, you’ll likely be pushed into a waiting-period whole life policy that doesn’t pay fully right away. If your condition is stable and documented properly, some burial insurance plans can still offer first-day coverage. The difference comes down to how and where you apply.</p>
 
@@ -60,43 +60,43 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="h-does-having-diabetes-really-impact-my-health-and-lifespan"><strong>Does having diabetes really impact my health and lifespan?</strong></h2>
+<h2 id="h-does-having-diabetes-really-impact-my-health-and-lifespan"><strong>How does diabetes affect your health and life expectancy?</strong></h2>
 
-<h3><strong>Diabetes health statistics (U.S.)</strong></h3>
+<h3><strong>U.S. diabetes health statistics</strong></h3>
 
 <figure class="table-wrap"><table><thead><tr><th><strong>Category</strong></th><th><strong>Statistic</strong></th></tr></thead><tbody><tr><td><strong>Total with Diabetes</strong></td><td>38.4 million (11.6% of the U.S. population)</td></tr><tr><td><strong>Undiagnosed Cases</strong></td><td>~20% (1 in 5 people with diabetes don’t know they have it)</td></tr><tr><td><strong>Prediabetes</strong></td><td>96 million adults (38%); over 80% unaware</td></tr><tr><td><strong>Type 2 Diabetes</strong></td><td>90 to 95% of all diagnosed cases</td></tr><tr><td><strong>Type 1 Diabetes</strong></td><td>5 to 10% of all diagnosed cases</td></tr><tr><td><strong>Leading Cause Of</strong></td><td>Kidney failure, amputations, adult blindness</td></tr><tr><td><strong>Cardiovascular Risk</strong></td><td>2x higher risk of heart attack or stroke</td></tr><tr><td><strong>Early Death Risk</strong></td><td>50% higher risk of early death</td></tr><tr><td><strong>Chronic Kidney Disease</strong></td><td>37% of diabetics have CKD</td></tr><tr><td><strong>Vision Problems</strong></td><td>~1 in 6 have diabetic retinopathy</td></tr><tr><td><strong>Amputations (Non-traumatic)</strong></td><td>Most common cause among adults</td></tr><tr><td><strong>Age 65+ Prevalence</strong></td><td>26.4% of seniors have diabetes</td></tr><tr><td><strong>Medical Cost</strong></td><td>$327 billion total (as of 2017)</td></tr><tr><td><strong>Personal Medical Cost Impact</strong></td><td>2.3x higher annual cost for diabetics vs. non-diabetics</td></tr><tr><td><strong>Demographics at Higher Risk</strong></td><td>Older adults, Non-Hispanic Black, Hispanic, Native American populations</td></tr><tr><td><strong>Gender Distribution</strong></td><td>Slightly more common in men than women</td></tr><tr><td><strong>Ranking in Cause of Death</strong></td><td>8th leading cause of death in the U.S.</td></tr></tbody></table></figure>
 
-<h2 id="different-diabetic-complications"><strong>What are the different diabetic complications?</strong></h2>
+<h2 id="different-diabetic-complications"><strong>What are the most common diabetic complications?</strong></h2>
 
-<p>Alright, let’s get real about diabetic complications. When diabetes isn’t kept in check, it can wreak havoc on your body, targeting nerves and blood vessels like it’s on a mission. Here’s the lowdown on the most common complications you need to watch out for:</p>
+<p>Uncontrolled diabetes damages nerves and blood vessels throughout the body. These are the most common diabetic complications burial insurance companies ask about:</p>
 
-<p><strong>Heart Disease and Stroke: </strong>Diabetes loves to mess with your heart and arteries. High blood sugar can clog them up with plaque, leading to heart attacks, strokes, and a bunch of other cardiovascular drama.</p>
+<p><strong>Heart Disease and Stroke: </strong>High blood sugar builds plaque in the heart and arteries, which leads to heart attacks, strokes and other cardiovascular disease.</p>
 
-<p><strong>Kidney Disease (Diabetic Nephropathy): </strong>Your kidneys aren’t safe either. High blood sugar can damage those tiny blood vessels in your kidneys, making it tough for them to filter waste. This can snowball into kidney failure.</p>
+<p><strong>Kidney Disease (Diabetic Nephropathy): </strong>High blood sugar damages the small blood vessels in the kidneys so they can’t filter waste properly, which can progress to kidney failure.</p>
 
-<p><strong>Nerve Damage (Diabetic Neuropathy): </strong>Nerves are another favorite target. High blood sugar can cause pain, numbness, and weakness in your feet, hands, legs, and arms. It can also lead to digestive issues, bladder control problems, and even mess with your sex life.</p>
+<p><strong>Nerve Damage (Diabetic Neuropathy): </strong>High blood sugar causes pain, numbness and weakness in the feet, hands, legs and arms, and can also cause digestive problems, bladder control problems and sexual dysfunction.</p>
 
-<p><strong>Eye Problems (Diabetic Retinopathy):</strong> Your vision isn’t spared. Diabetes can damage the blood vessels in your eyes, causing blurry vision, bleeding, and even blindness. Diabetic retinopathy is no joke.</p>
+<p><strong>Eye Problems (Diabetic Retinopathy):</strong> Diabetes damages the blood vessels in the eyes, causing blurry vision, bleeding and even blindness.</p>
 
-<p><strong>Foot Problems: </strong>If you think your feet are safe, think again. Diabetes can damage the nerves and blood vessels there, making it hard to feel injuries. This can lead to ulcers, infections, and sometimes even amputation.</p>
+<p><strong>Foot Problems: </strong>Nerve and blood vessel damage in the feet makes injuries hard to feel, which leads to ulcers, infections and sometimes amputation.</p>
 
-<p><strong>Diabetic Coma: </strong>This is the big one, folks. Diabetic coma can hit when blood sugar levels skyrocket (hyperglycemia) or if diabetic ketoacidosis (DKA) kicks in. DKA is mainly a type 1 diabetes issue but can pop up in type 2 as well, when your body can’t handle insulin properly, causing a buildup of acidic ketones in the blood.</p>
+<p><strong>Diabetic Coma: </strong>The most serious complication. A diabetic coma happens when blood sugar soars (hyperglycemia) or diabetic ketoacidosis (DKA) sets in. DKA is mainly a type 1 diabetes complication but also occurs in type 2, when the body can’t use insulin properly and acidic ketones build up in the blood.</p>
 
-<p><strong>Insulin Shock (Hypoglycemia): </strong>The flip side of diabetic coma is insulin shock when your blood sugar plummets (below 70 mg/dL). This can happen if you take too much insulin, skip meals, or exercise like crazy without adjusting your insulin intake.</p>
+<p><strong>Insulin Shock (Hypoglycemia): </strong>The opposite of a diabetic coma: blood sugar drops below 70 mg/dL. It happens after taking too much insulin, skipping meals or exercising hard without adjusting your insulin dose.</p>
 
-<p>Insurance companies aren’t blind to these risks. They know diabetic complications can cut life short and rack up healthcare costs, which means higher premiums for those with these conditions. </p>
+<p>Insurance companies know diabetic complications shorten life expectancy and raise healthcare costs, so applicants with these conditions pay higher premiums. </p>
 
-<p>The severity and type of complication will influence the rates: well-managed diabetes with fewer complications might see smaller increases compared to poorly controlled diabetes with multiple issues.</p>
+<p>The type and severity of each complication drive your rate: well-managed diabetes with fewer complications may see smaller increases than poorly controlled diabetes with multiple complications.</p>
 
-<h3>⚠️ <strong>Most dangerous diabetes complications &amp; their impact</strong></h3>
+<h3>⚠️ <strong>The most dangerous diabetes complications and their impact</strong></h3>
 
 <figure class="table-wrap"><table><thead><tr><th><strong>Complication</strong></th><th><strong>Impact on Patient</strong></th></tr></thead><tbody><tr><td><strong>Cardiovascular Disease</strong></td><td>Major cause of death; 2 to 4x increased risk of heart attack and stroke</td></tr><tr><td><strong>Chronic Kidney Disease (CKD)</strong></td><td>Gradual kidney failure; may require dialysis or transplant</td></tr><tr><td><strong>Diabetic Retinopathy</strong></td><td>Eye damage leading to vision loss or blindness</td></tr><tr><td><strong>Peripheral Neuropathy</strong></td><td>Numbness, pain, or weakness in hands and feet; risk of injury and amputation</td></tr><tr><td><strong>Foot Ulcers &amp; Infections</strong></td><td>Poor healing can lead to serious infections and limb amputation</td></tr><tr><td><strong>Stroke</strong></td><td>Higher risk due to damaged blood vessels; can result in paralysis or death</td></tr><tr><td><strong>Diabetic Ketoacidosis (DKA)</strong></td><td>Life-threatening emergency from high blood sugar and ketones</td></tr><tr><td><strong>Hypoglycemia (Low Blood Sugar)</strong></td><td>Sudden onset can cause seizures, unconsciousness, or death</td></tr><tr><td><strong>Cognitive Decline &amp; Dementia</strong></td><td>Elevated risk of Alzheimer’s and other forms of dementia</td></tr><tr><td><strong>Depression &amp; Mental Health</strong></td><td>Chronic illness stress increases risk of depression, impacting treatment adherence</td></tr></tbody></table></figure>
 
-<h2 id="getting-burial-insurance"><strong>Can I get burial insurance if I have diabetes with diabetic complications?</strong></h2>
+<h2 id="getting-burial-insurance"><strong>Can I get burial insurance with diabetic complications?</strong></h2>
 
-<p>Absolutely! You can even snag a first-day coverage plan, whether you’re popping pills or taking injections to keep your diabetes in check.</p>
+<p>Yes. You can even qualify for a first-day coverage plan whether you control your diabetes with pills or insulin injections.</p>
 
-<h2 id="burial-insurance-available"><strong>Burial insurance available for diabetics</strong></h2>
+<h2 id="burial-insurance-available"><strong>Burial insurance plans available to diabetics</strong></h2>
 
 <table>
 <thead>
@@ -129,43 +129,43 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>First-Day Coverage</strong>: No medical exam needed! Just answer a few health questions and boom, you’re covered from day one. No waiting around, just instant coverage. How fabulous is that?</p>
+<p><strong>First-Day Coverage</strong>: No medical exam. Answer a few health questions and you’re covered from day one, with no waiting period.</p>
 
-<p><strong>Modified Coverage </strong>: You’re covered from day one, but your benefits ramp up gradually over time.</p>
+<p><strong>Modified Coverage </strong>: Coverage starts on day one, but the benefit increases gradually over time.</p>
 
-<p><strong>Guaranteed Issue</strong>: This policy does not require a medical exam or health questions, and it offers straightforward coverage. It is perfect for those with serious health issues who can’t get traditional life insurance.</p>
+<p><strong>Guaranteed Issue</strong>: No medical exam and no health questions. It’s built for people with serious health issues who can’t get traditional life insurance.</p>
 
-<p>But hold up, there’s a catch: guaranteed issue whole life insurance has a two-year waiting period and higher premiums than first-day coverage. If you kick the bucket during this period, you won’t get the full death benefit.</p>
+<p>Guaranteed issue whole life insurance has a two-year waiting period and higher premiums than first-day coverage. If you die during the waiting period, your beneficiary doesn’t receive the full death benefit.</p>
 
-<p>Instead, you’ll get the premiums you’ve paid plus 7-10% interest, depending on the carrier. So, make sure you know what you’re signing up for!</p>
+<p>Instead, your beneficiary receives the premiums you paid plus 7-10% interest, depending on the carrier, so know these terms before you sign.</p>
 
-<h2 id="best-insurance-option"><strong>What is my best insurance option if I have diabetes with diabetic complications?</strong></h2>
+<h2 id="best-insurance-option"><strong>What is my best burial insurance option with diabetic complications?</strong></h2>
 
-<p><strong>TYPE 1 DIABETES</strong><br>Got juvenile diabetes? No worries! Your best bet is a first-day coverage life insurance with certain companies. You’re covered from the get-go if you go with the right insurance company!</p>
+<p><strong>TYPE 1 DIABETES</strong><br>With type 1 (juvenile) diabetes, your best option is first-day coverage life insurance from certain companies: the right insurance company covers you from day one.</p>
 
-<p><strong>TYPE 2 DIABETES</strong><br>With type 2 diabetes, most insurance companies will roll out the red carpet for you. First-day coverage is easily within reach!</p>
+<p><strong>TYPE 2 DIABETES</strong><br>Most insurance companies accept type 2 diabetes, so first-day coverage is easily within reach.</p>
 
-<p><strong>GESTATIONAL DIABETES</strong><br>Expecting and managing gestational diabetes? You’re in luck! A first-day coverage plan is all yours.</p>
+<p><strong>GESTATIONAL DIABETES</strong><br>With gestational diabetes, you qualify for a first-day coverage plan.</p>
 
-<p><strong>DIABETIC AMPUTATION</strong><br>Got a diabetic amputation? Insurance companies will want to know if you can handle your daily activities (ADLs) on your own. If you can, you’re good to go with first-day coverage burial insurance with some companies. If you need help, guaranteed acceptance life insurance is your best friend. Most burial insurance companies won’t offer first-day coverage if you need assistance with ADLs.</p>
+<p><strong>DIABETIC AMPUTATION</strong><br>After a diabetic amputation, insurance companies ask whether you handle your activities of daily living (ADLs) on your own. If you do, some companies offer first-day coverage burial insurance. If you need help, guaranteed acceptance life insurance is your option, because most burial insurance companies won’t offer first-day coverage when you need assistance with ADLs.</p>
 
-<p><strong>DIABETIC COMA</strong><br>Had a diabetic coma in the last two years? You can still go for 1st-day coverage with a limited number of companies. If you’ve been hospitalized repeatedly in the last 2 years or need help with ADLs, you’ll likely need to go for guaranteed acceptance life insurance.</p>
+<p><strong>DIABETIC COMA</strong><br>With a diabetic coma in the last two years, a limited number of companies still offer 1st-day coverage. If you’ve been hospitalized repeatedly in the last 2 years or need help with ADLs, you’ll likely need guaranteed acceptance life insurance.</p>
 
-<p><strong>INSULIN SHOCK</strong><br>If your insulin shock happened over two years ago, you’re in the clear for first-day coverage insurance. No need to sweat it!</p>
+<p><strong>INSULIN SHOCK</strong><br>If your insulin shock happened over two years ago, you qualify for first-day coverage insurance.</p>
 
-<p><strong>NEUROPATHY</strong> (Nerve/Circulatory Issues due to Diabetes)<br>Nerve or circulatory issues? A few insurance companies still have your back with first-day coverage insurance.</p>
+<p><strong>NEUROPATHY</strong> (Nerve/Circulatory Issues due to Diabetes)<br>With diabetic nerve or circulatory issues, a few insurance companies still offer first-day coverage insurance.</p>
 
-<p><strong>NEPHROPATHY</strong> (Kidney issues due to diabetes)<br>Dealing with kidney issues or dialysis due to uncontrolled diabetes? There’s burial insurance out there that’ll accept you for a first-day coverage plan, depending on what plans are available in your state.</p>
+<p><strong>NEPHROPATHY</strong> (Kidney issues due to diabetes)<br>With kidney issues or dialysis from uncontrolled diabetes, there’s burial insurance that accepts you for a first-day coverage plan, depending on which plans are available in your state.</p>
 
-<p><strong>RETINOPATHY</strong> (Eye issues due to diabetes)<br>Got eye issues from diabetes? First-day coverage insurance is your best option. Clear vision on coverage!</p>
+<p><strong>RETINOPATHY</strong> (Eye issues due to diabetes)<br>With diabetic eye issues, first-day coverage insurance is your best option.</p>
 
-<p><strong>INABILITY TO PERFORM ADL’S (Activities of Daily Living)</strong><br>If you need help with daily activities, every life insurance company will ask. If you can’t do them independently, guaranteed issue life insurance is your go-to.</p>
+<p><strong>INABILITY TO PERFORM ADL’S (Activities of Daily Living)</strong><br>Every life insurance company asks whether you need help with daily activities. If you can’t perform them independently, guaranteed issue life insurance is your option.</p>
 
-<h2 id="best-insurance-rates"><strong>How to get the best insurance rates&#160;</strong></h2>
+<h2 id="best-insurance-rates"><strong>How to get the best burial insurance rates with diabetes&#160;</strong></h2>
 
-<p>To get the best rate for burial insurance, partner with an independent agency like Funeral Funds. We’ll hunt down the most diabetic-friendly company to get you the best deal out there.</p>
+<p>For the best burial insurance rate, work with an independent agency like Funeral Funds. We find the most diabetic-friendly company for your health history.</p>
 
-<p>Check out these sample rates for a beautiful 60-year-old female with diabetes and diabetic complications:</p>
+<p>Sample $10,000 rates for a 60-year-old female with diabetes and diabetic complications:</p>
 
 <table>
 <thead>
@@ -198,7 +198,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p>Check out these sample rates for a burly 60-year-old male with diabetes and diabetic complications:</p>
+<p>Sample $10,000 rates for a 60-year-old male with diabetes and diabetic complications:</p>
 
 <table>
 <thead>
@@ -231,21 +231,21 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="do-i-need-medical-exam"><strong>Do I need to take a medical exam to qualify for burial insurance?</strong></h2>
+<h2 id="do-i-need-medical-exam"><strong>Do I need a medical exam to qualify for burial insurance?</strong></h2>
 
-<p>No, you are not required to take a medical examination to qualify for coverage. You also won’t need to submit blood and urine samples as part of the application process. You’ll only need to answer a simple health questionnaire to qualify for coverage.</p>
+<p>No. Burial insurance requires no medical exam and no blood or urine samples, only a simple health questionnaire.</p>
 
-<p><strong>You can qualify for no medical exam insurance if you are:</strong></p>
+<p><strong>You qualify for no-exam burial insurance if you:</strong></p>
 
 <ul>
-<li>Type 1 diabetic</li>
-<li>Type 2 diabetic</li>
-<li>With gestational diabetes</li>
-<li>Taking oral medication for diabetes</li>
-<li>Taking insulin for Type 1 diabetes</li>
+<li>Have type 1 diabetes</li>
+<li>Have type 2 diabetes</li>
+<li>Have gestational diabetes</li>
+<li>Take oral medication for diabetes</li>
+<li>Take insulin for type 1 diabetes</li>
 </ul>
 
-<p><strong>You will still be able to qualify for burial insurance even if you have diabetic complications such as:</strong></p>
+<p><strong>You can still qualify for burial insurance with diabetic complications such as:</strong></p>
 
 <ul>
 <li>Diabetic amputation&#160;</li>
@@ -256,15 +256,15 @@ sidebar: true
 <li>Retinopathy (Eye issues due to diabetes)</li>
 </ul>
 
-<h2 id="why-do-insurance-companies-care"><strong>Why do insurance companies care if you have diabetes with diabetic complications?</strong></h2>
+<h2 id="why-do-insurance-companies-care"><strong>Why do insurance companies care about diabetic complications?</strong></h2>
 
-<p>Well, uncontrolled diabetes can wreak havoc on your nerves and blood vessels, leading to heart disease or a stroke. Not exactly a party, right?</p>
+<p>Uncontrolled diabetes damages nerves and blood vessels and leads to heart disease and stroke.</p>
 
-<p>The American Diabetes Association (ADA) spills the tea: over 30 million Americans have diabetes, with a staggering 95% rocking type 2. And let’s not forget, nearly 84 million people are chilling in the pre-diabetes zone.</p>
+<p>According to the American Diabetes Association (ADA), over 30 million Americans have diabetes, 95% of them type 2, and nearly 84 million people have prediabetes.</p>
 
-<h2 id="underwriting-for-diabetes"><strong>Burial insurance underwriting for diabetes with diabetic complications</strong></h2>
+<h2 id="underwriting-for-diabetes"><strong>Burial insurance underwriting for diabetic complications</strong></h2>
 
-<p>If you want first-day coverage, get ready for some health questions and a deep dive into your prescription history. These insurance companies don’t mess around!</p>
+<p>First-day coverage plans review your answers to the application’s health questions and your prescription history.</p>
 
 <p><strong>COMMON HEALTH QUESTIONS:</strong></p>
 
@@ -274,12 +274,12 @@ sidebar: true
 <li>Within the past 2 years, have you had or been diagnosed with, received, or been advised to receive treatment or medication for complications of diabetes such as diabetic coma, insulin shock, retinopathy (eye), nephropathy (kidney), or neuropathy (nerve, circulatory)?</li>
 </ul>
 
-<p><strong>Here are some common diabetic complications questions asked on burial insurance applications:</strong></p>
+<p><strong>Diabetic complications burial insurance applications commonly ask about:</strong></p>
 
 <ul>
 <li>Amputation due to diabetic complications</li>
-<li>Diabetic Coma</li>
-<li>Insulin Shock</li>
+<li>Diabetic coma</li>
+<li>Insulin shock</li>
 <li>Neuropathy (Nerve/Circulatory Issues due to diabetes)</li>
 <li>Nephropathy (Kidney issues due to diabetes)</li>
 <li>Retinopathy (Eye issues due to diabetes)</li>
@@ -287,9 +287,9 @@ sidebar: true
 
 <p><strong><br>PRESCRIPTION MEDICATIONS:</strong></p>
 
-<p>Insurance companies are like detectives: they’ll snoop through your prescription history to get the low-down on your medical background.</p>
+<p>Insurance companies check your prescription history to confirm your medical background.</p>
 
-<p><strong>Here are some common diabetic medications:</strong></p>
+<p><strong>Common diabetes medications they look for:</strong></p>
 
 <ul>
 <li>Apidra</li>
@@ -308,55 +308,55 @@ sidebar: true
 <li>Toujeo</li>
 </ul>
 
-<p>If you’re on any of these meds, trust me, the insurance company will totally know you’ve got a history of diabetes.</p>
+<p>If you take any of these medications, the insurance company will know you have a history of diabetes.</p>
 
-<h2 id="information-we-need"><strong>Information we need if you have diabetes with diabetic complications</strong></h2>
+<h2 id="information-we-need"><strong>Information we need about your diabetic complications</strong></h2>
 
-<p><strong>Here are some common questions we may ask to help you get 1st-day coverage with diabetes:</strong></p>
+<p><strong>Questions we may ask to help you get 1st-day coverage with diabetes:</strong></p>
 
 <ol>
-<li>Which type of diabetes do you have (Type 1 or Type 2)?</li>
-<li>When were you initially diagnosed with diabetes?</li>
-<li>What prescription medications are you taking to control your condition?</li>
+<li>Do you have type 1 or type 2 diabetes?</li>
+<li>When were you first diagnosed with diabetes?</li>
+<li>Which prescription medications do you take to control it?</li>
 <li>Have you ever gone into <a href="https://diabetes.org/health-wellness/medication/insulin-basics" target="_blank" rel="noreferrer noopener">insulin</a> shock?</li>
-<li>Have you experienced a diabetic coma?</li>
-<li>Do you have retinopathy or eye issues due to diabetes?</li>
-<li>Do you have diabetic neuropathy or nerve issues due to diabetes?</li>
-<li>Do you have nephropathy or kidney issues due to diabetes?</li>
-<li>Are you being treated for diminished kidney functions, including medications, dialysis, or kidney transplant?</li>
+<li>Have you had a diabetic coma?</li>
+<li>Do you have retinopathy or other diabetic eye issues?</li>
+<li>Do you have diabetic neuropathy or other diabetic nerve issues?</li>
+<li>Do you have nephropathy or other diabetic kidney issues?</li>
+<li>Are you being treated for diminished kidney function, including medications, dialysis or a kidney transplant?</li>
 </ol>
 
-<p>These questions will give us the lowdown on your condition and help us nail down the perfect quote for you.</p>
+<p>Your answers give us the full picture of your condition so we can find the right quote.</p>
 
 <h2 id="faq">  <strong>Frequently asked questions </strong></h2>
 
-<p><strong>Can I get insurance if I have diabetes?</strong></p>
+<p><strong>Can I get burial insurance if I have diabetes?</strong></p>
 
-<p>Heck yes! You can even snag first-day coverage insurance whether you’ve got type 1 diabetes, type 2 diabetes, or even that temporary guest, gestational diabetes.</p>
+<p>Yes. You can qualify for first-day coverage with type 1 diabetes, type 2 diabetes or gestational diabetes.</p>
 
 <p><br><strong>Can diabetics get life insurance coverage?</strong></p>
 
-<p>Absolutely! Most insurers are game for covering diabetics. Some are even up for insuring you through the thick of diabetic neuropathy, retinopathy, nephropathy, insulin shock, or even a diabetic coma.</p>
+<p>Yes. Most insurers cover diabetics, and some also insure people with diabetic neuropathy, retinopathy, nephropathy, insulin shock or a diabetic coma.</p>
 
-<p><strong><br>Is Type 1 diabetes considered a pre-existing condition?</strong></p>
+<p><strong><br>Is type 1 diabetes considered a pre-existing condition?</strong></p>
 
-<p>You betcha! Any medical condition you had before getting insured is flagged as a pre-existing condition by life insurance companies.</p>
+<p>Yes. Life insurance companies treat any medical condition you had before applying as a pre-existing condition.</p>
 
-<p><br><strong>Is death from Type 2 diabetes covered by life insurance?</strong></p>
+<p><br><strong>Does life insurance cover death from type 2 diabetes?</strong></p>
 
-<p>Yes, type 2 diabetes is covered by burial or final expense insurance.</p>
+<p>Yes, burial and final expense insurance cover death from type 2 diabetes.</p>
 
 <p><br><strong>Can you be denied life insurance for diabetes?</strong></p>
 
-<p>Oh yeah, you might get a flat-out “no” for first-day coverage insurance if you’ve been making the hospital your second home, hitting it up two or more times in the last couple of years, or if your diabetes comes with a few extra complications (depending on who’s writing the policy).</p>
+<p>Yes, you can be declined for first-day coverage insurance if you’ve been hospitalized two or more times in the last two years, or if your diabetes comes with certain complications (depending on the insurance company).</p>
 
-<p><br><strong>Do I need to tell the insurance companies about my type 2 diabetes?</strong></p>
+<p><br><strong>Do I need to tell insurance companies about my type 2 diabetes?</strong></p>
 
-<p>&#160;You bet! They want the scoop on all your pre-existing conditions, so don’t hold back.<br></p>
+<p>&#160;Yes. Insurance companies require you to disclose every pre-existing condition.<br></p>
 
-<p><strong>Does Type 2 diabetes affect life insurance?</strong></p>
+<p><strong>Does type 2 diabetes affect life insurance?</strong></p>
 
-<p>Not really. It doesn’t have to be a deal-breaker. You can still score coverage even if you’ve got type 2 diabetes without any complications.</p>
+<p>Not much. Type 2 diabetes without complications doesn’t have to be a deal-breaker, and you can still get coverage.</p>
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
