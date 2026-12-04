@@ -39,8 +39,8 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
 ---
 
 <BaseLayout
-  title={pageTitle('Scattering Ashes Along the Appalachian Trail: One Last Amazing Adventure')}
-  description="Where families can remember a loved one along the Appalachian Trail, and what each land manager allows for scattering ashes."
+  title={pageTitle('Scattering Ashes on the Appalachian Trail: Rules by State')}
+  description="Where you can scatter ashes on the Appalachian Trail, Georgia to Maine: land manager rules, permits, GPS-mapped destinations and traveling with an urn."
   canonical="/scattering-ashes-on-the-appalachian-trail/"
   stickyCall={false}
   preFooter={false}
@@ -55,9 +55,9 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
       </picture>
       <div class="ola-hero__shade"></div>
       <div class="ola-hero__text">
-        <h1>Scattering Ashes Along the Appalachian Trail</h1>
+        <h1>Scattering Ashes on the Appalachian Trail</h1>
         <p class="ola-hero__sub ola-hero__sub--name">One Last Amazing Adventure</p>
-        <p class="ola-hero__sub">{total} Places to Say Goodbye, From Georgia to Maine</p>
+        <p class="ola-hero__sub">{total} Places to Say Goodbye, From Georgia to Maine, With Scattering Rules</p>
       </div>
       <p class="ola-credit ola-credit--hero">{hero.caption}. Photo: <a href={hero.sourceUrl} rel="noopener" target="_blank">{hero.credit}</a> ({hero.license.name})</p>
     </header>
@@ -65,21 +65,21 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
     <section class="ola-wrap ola-intro" aria-labelledby="at-intro-title">
       <h2 id="at-intro-title" class="visually-hidden">About this guide</h2>
       {intro.lead.map((p, i) => <p class:list={[{ 'ola-lead': i === 0 }]}>{p}</p>)}
-      <p class="ola-intro__count">This guide covers {total} destinations in {states.filter((s) => s.destinations.length).length} of the Trail's 14 states, listed from Georgia to Maine in trail order.</p>
+      <p class="ola-intro__count">This guide covers {total} destinations in {states.filter((s) => s.destinations.length).length} of the Appalachian Trail's 14 states, listed in trail order from Georgia to Maine.</p>
     </section>
 
     <section class="at-rules" aria-labelledby="at-rules-title">
       <div class="ola-wrap">
-        <h2 id="at-rules-title">How Scattering Rules Work on the Trail</h2>
+        <h2 id="at-rules-title">How Ash Scattering Rules Work on the Appalachian Trail</h2>
         <div class="at-rules__text">
           {intro.rules.map((p) => <p>{p}</p>)}
-          <h3>Remembrance places and scattering places</h3>
+          <h3>Remembrance places versus scattering places</h3>
           {intro.remembrance.map((p) => <p>{p}</p>)}
-          <h3>Leave no trace</h3>
+          <h3>Leave No Trace on the Trail</h3>
           {intro.leaveNoTrace.map((p) => <p>{p}</p>)}
         </div>
         <section class="at-classes" aria-labelledby="at-classes-title">
-          <h3 id="at-classes-title" class="at-classes__title">The Four Classifications</h3>
+          <h3 id="at-classes-title" class="at-classes__title">The Four Scattering Classifications</h3>
           <ul class="at-classes__cards">
             {intro.classifications.map((c, n) => {
               const i = c.indexOf('.');
@@ -100,7 +100,7 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
           </ul>
         </section>
         <div class="at-rules__text at-rules__nps-block">
-          <h3>General Guidelines for Scattering Ashes</h3>
+          <h3>General Guidelines for Scattering Ashes on Public Land</h3>
           {intro.npsLead[0] && <p>{intro.npsLead[0]}</p>}
           <ul class="at-rules__list">{intro.npsRules.map((r) => <li>{r}</li>)}</ul>
           {intro.npsLead.slice(1).map((t) => <p>{t}</p>)}
@@ -110,8 +110,8 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
 
     <section class="ola-browse" id="at-browse" aria-labelledby="at-browse-title" data-at-browse>
       <div class="ola-wrap">
-        <h2 id="at-browse-title">Find a Destination Along the Trail</h2>
-        <p class="at-browse__hint">States are listed from south to north, in the order the Trail reaches them.</p>
+        <h2 id="at-browse-title">Find an Appalachian Trail Destination by State</h2>
+        <p class="at-browse__hint">States run south to north, in the order the Appalachian Trail reaches them.</p>
         <div class="ola-states at-states" role="group" aria-label="States along the Trail, Georgia to Maine">
           <button type="button" class="ola-state-btn" data-state="all" aria-pressed="true">All States <span class="ola-state-btn__n">{total}</span></button>
           {
@@ -124,8 +124,8 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
         </div>
         <div class="at-choose">
           <h3>Choose Your Last Adventure</h3>
-          <p><strong>Accessible Destinations:</strong> Meaningful remembrance locations that are relatively easy to reach, generally requiring less walking, climbing or physical exertion.</p>
-          <p><strong>Extraordinary Destinations:</strong> Remarkable summits, scenic overlooks, waterfalls and other memorable locations that offer an exceptional final adventure. Some require longer hikes or more challenging terrain.</p>
+          <p><strong>Accessible Destinations:</strong> Meaningful remembrance locations that are relatively easy to reach, generally with less walking, climbing or physical exertion.</p>
+          <p><strong>Extraordinary Destinations:</strong> Summits, scenic overlooks, waterfalls and other memorable locations for an exceptional final adventure; some require longer hikes or more challenging terrain.</p>
         </div>
         <div class="at-filters">
           <div class="at-filter" role="group" aria-label="Type of destination">
@@ -165,7 +165,7 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
             })
           }
         </ul>
-        <p class="ola-browse__empty" data-at-empty hidden>No destinations match these filters. Choose All to see every destination.</p>
+        <p class="ola-browse__empty" data-at-empty hidden>No destinations match these filters. Choose All to see every Appalachian Trail destination.</p>
       </div>
     </section>
 
@@ -359,33 +359,33 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
         <h2 id="at-travel-title" class="at-bar">Traveling With Cremated Remains</h2>
         <div class="at-panel">
           <p>
-            Whatever way you travel, the rule of this guide stays the same: keep your loved one's ashes sealed in an unbreakable
-            urn and bring them back with you unless you are scattering them where it is allowed. If you are flying, the urn also
-            has to be one that airport security can screen. This section covers travel within the United States only.
+            However you travel, this guide's rule stays the same: keep your loved one's ashes sealed in an unbreakable urn and
+            bring them back with you unless you're scattering them where it's allowed. If you're flying, TSA must also be able to
+            screen the urn. This section covers travel within the United States only.
           </p>
 
-          <h3>The urn and the paperwork</h3>
+          <h3>The urn, the death certificate and the cremation certificate</h3>
           <ul>
             <li><strong>A securely sealed, unbreakable urn.</strong> Choose an urn with a closure that cannot work loose, such as a screw-top or a lid sealed by the crematory, made of a material that will not crack if it is dropped.</li>
             <li><strong>For flights, a material TSA can see through.</strong> TSA suggests a container made of a lighter material, such as wood or plastic. A container that shows up as an opaque image on the X-ray, which can happen with dense materials such as metal or stone, will not be allowed through. A temporary plastic container from the crematory is one option; you can move the ashes into a permanent urn at home.</li>
-            <li><strong>Documents to carry.</strong> A certified copy of the death certificate and the certificate of cremation from the crematory or funeral home. Some airlines ask for them; they also answer questions anywhere along the way. Ask your funeral home which documents your state recommends.</li>
+            <li><strong>Documents to carry.</strong> A certified copy of the death certificate and the certificate of cremation from the crematory or funeral home. Some airlines ask for them, and they answer questions anywhere along the way. Ask your funeral home which documents your state recommends.</li>
           </ul>
 
-          <h3>By personal vehicle</h3>
+          <h3>Driving with an urn</h3>
           <p>
-            Driving gives you the most control. Place the urn where it cannot tip, slide or fall: inside a padded bag or box on the
-            floor, or strapped in, rather than loose on a seat. Keep the documents in the car with the urn, and never leave it
-            in a vehicle where it could be stolen with the car's contents.
+            Driving gives you the most control. Place the urn where it can't tip, slide or fall: in a padded bag or box on the
+            floor, or strapped in, never loose on a seat. Keep the documents in the car with the urn, and never leave the urn in
+            a vehicle where it could be stolen with the car's contents.
           </p>
 
-          <h3>By commercial airline</h3>
+          <h3>Flying with cremated remains</h3>
           <p>
             TSA allows cremated remains in carry-on bags, with special instructions, and in checked bags, but some airlines do
             not allow them in checked bags. Out of respect for the deceased, TSA officers will not open the container, even if
             you ask them to; the officer at the checkpoint decides whether it can go through
             (<a href="https://www.tsa.gov/travel/security-screening/whatcanibring/items/cremated-remains" {...ext}>TSA</a>).
-            We recommend carrying the urn on board, where it stays with you. Tell the gate agent early if the overhead bins
-            are filling up. TSA's contact center can answer screening questions at 866-289-9673.
+            We recommend carrying the urn on board, where it stays with you, and telling the gate agent early if the overhead
+            bins are filling up. TSA's contact center answers screening questions at 866-289-9673.
           </p>
           <div class="at-air">
             <table class="at-stack">
@@ -410,18 +410,18 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
             rules change, so confirm with your airline before you fly.
           </p>
 
-          <h3>By train</h3>
+          <h3>Taking Amtrak with cremated remains</h3>
           <p>
-            Amtrak's published baggage and prohibited-item pages do not mention cremated remains, so we found no specific
-            policy. Amtrak's shipping service says it does not accept human remains, so carry the urn with you rather than
-            sending it. Before you travel, ask Amtrak at 1-800-USA-RAIL
+            Amtrak's published baggage and prohibited-item pages don't mention cremated remains, so we found no specific
+            policy. Amtrak's shipping service says it doesn't accept human remains, so carry the urn with you rather than
+            shipping it. Before you travel, ask Amtrak at 1-800-USA-RAIL
             (<a href="https://www.amtrak.com/baggage-policy.html" {...ext}>Amtrak baggage policy</a>).
           </p>
 
-          <h3>By bus</h3>
+          <h3>Taking Greyhound with cremated remains</h3>
           <p>
-            Greyhound's published baggage pages do not mention cremated remains, so we found no specific policy. Keep the urn
-            with you on board rather than in the luggage bay, and ask Greyhound customer service before you travel
+            Greyhound's published baggage pages don't mention cremated remains, so we found no specific policy. Keep the urn
+            with you on board, not in the luggage bay, and ask Greyhound customer service before you travel
             (<a href="https://www.greyhound.com/en/help-and-info/travel-info/baggage" {...ext}>Greyhound baggage information</a>).
           </p>
         </div>
@@ -430,17 +430,17 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
 
     <section class="ola-park at-guide" aria-labelledby="at-plan-title">
       <div class="ola-wrap">
-        <h2 id="at-plan-title" class="at-bar">How to Plan Your Last Amazing Adventure</h2>
+        <h2 id="at-plan-title" class="at-bar">How to Plan an Appalachian Trail Ash Scattering</h2>
         <div class="at-panel">
           <ol class="at-steps">
-            <li><strong>Choose a meaningful destination.</strong> Start with the places your loved one talked about: a summit they climbed, a section they hiked, a view they loved. Use the state buttons above to see every destination along the Trail.</li>
-            <li><strong>Choose an accessible or extraordinary destination.</strong> Think about everyone who will come. Accessible destinations need little walking; extraordinary ones may mean a long hike. Read each destination's distance, climbing and parking notes before you decide.</li>
+            <li><strong>Choose a meaningful destination.</strong> Start with the places your loved one talked about: a summit they climbed, a section they hiked, a view they loved. Use the state buttons above to see every Appalachian Trail destination.</li>
+            <li><strong>Choose an accessible or extraordinary destination.</strong> Think about everyone who will come: accessible destinations need little walking, while extraordinary ones may mean a long hike. Read each destination's distance, climbing and parking notes before you decide.</li>
             <li><strong>Confirm the scattering rules and get any permission.</strong> Check the destination's classification and its Scattering Rules box. Download a letter or apply for a permit where one is required; Harpers Ferry, for example, asks for permit applications at least a month ahead. Where no rule is published, ask the land manager and keep the answer in writing.</li>
-            <li><strong>Prepare a securely sealed, unbreakable urn.</strong> Choose one that suits how you will travel: one that will not break or open on the trail, and one TSA can screen if you are flying. Carry a certified copy of the death certificate and the certificate of cremation.</li>
+            <li><strong>Prepare a securely sealed, unbreakable urn.</strong> Match it to how you'll travel: it must not break or open on the trail, and TSA must be able to screen it if you're flying. Carry a certified copy of the death certificate and the certificate of cremation.</li>
             <li><strong>Arrange travel, lodging and hiking supplies.</strong> Check road and seasonal closures, parking limits, park entrance fees and passes. Pack water, layers, sturdy shoes, a map and a padded bag for the urn.</li>
-            <li><strong>Plan the remembrance ceremony.</strong> Decide who will speak, what will be read and which photos you will take. Keep the group small where a park sets a limit, and plan to leave nothing behind.</li>
+            <li><strong>Plan the remembrance ceremony.</strong> Decide who will speak, what will be read and which photos you'll take. Keep the group small where a park sets a limit, and leave nothing behind.</li>
             <li><strong>Take your loved one on one last amazing adventure.</strong> Walk the Trail together, share the stories at the place they loved, and take your time. The remembrance is the heart of the day, wherever the ashes will rest.</li>
-            <li><strong>Scatter where it is allowed, or bring the ashes back.</strong> Where scattering is permitted, follow the conditions exactly. Everywhere else, keep the ashes sealed in the urn, bring them back with you, and scatter them later at an authorized location, such as one of the verified places in this guide.</li>
+            <li><strong>Scatter where it's allowed, or bring the ashes back.</strong> Where scattering is permitted, follow the conditions exactly. Everywhere else, keep the ashes sealed in the urn, bring them home, and scatter them later at an authorized location, such as one of the verified places in this guide.</li>
           </ol>
         </div>
       </div>
@@ -448,7 +448,7 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
 
     <section class="ola-park at-planning" aria-labelledby="at-planning-title">
       <div class="ola-wrap">
-        <h2 id="at-planning-title">Planning the Day</h2>
+        <h2 id="at-planning-title">Planning the Day on the Trail</h2>
         <ul class="at-planning__list">
           {intro.planning.map((t) => {
             const i = t.indexOf('.');
@@ -458,15 +458,15 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
         <h2>A Final Word</h2>
         {intro.finalWord.map((p) => <p class="ola-park__intro">{p}</p>)}
         <p class="ola-park__intro">
-          If you are still deciding where a loved one's ashes should go, our guides to <a href="/scattering-ashes-in-us-national-parks/">scattering ashes in U.S. national parks</a> and <a href="/scattering-ashes-from-a-cruise-ship/">scattering ashes from a cruise ship</a> cover two other paths families often choose.
+          If you're still deciding where a loved one's ashes should go, our guides to <a href="/scattering-ashes-in-us-national-parks/">scattering ashes in U.S. national parks</a> and <a href="/scattering-ashes-from-a-cruise-ship/">scattering ashes from a cruise ship</a> cover two other paths families often choose.
         </p>
       </div>
     </section>
 
     <footer class="ola-wrap ola-foot">
       <p>
-        Distances, elevations and rules come from the land managers' published pages, labeled by source on each destination.
-        Where a fact could not be confirmed it is shown as not established. GPS buttons show coordinates published by the National
+        Distances, elevations and scattering rules come from the land managers' published pages, labeled by source on each
+        destination. Where a fact couldn't be confirmed, it's shown as not established. GPS buttons show coordinates published by the National
         Park Service, points Funeral Funds mapped from named OpenStreetMap features (labeled as such, not official), or, where
         neither exists, the Appalachian Trail Conservancy map point. Conditions, closures and rules change: check with the
         land manager before you go.
