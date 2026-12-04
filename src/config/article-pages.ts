@@ -90,7 +90,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
       { href: '/final-expense-life-insurance-complete-guide/' },
     ],
     quickAnswer:
-      'Final expense insurance cost depends mainly on your age, sex, health, tobacco use, state, the plan you qualify for, and how much coverage you buy. In the sample rates published on our company reviews, $10,000 of coverage costs about $22 to $146 a month with Family Benefit Life or Aetna, from a 50-year-old woman to an 80-year-old man. Graded plans for people with health issues cost more, and guaranteed issue plans cost more and make you wait two years for the full natural-death benefit. Comparing companies is the only way to know your actual price.',
+      'Final expense insurance cost depends mainly on your age, sex, health, tobacco use, state, the plan you qualify for and your coverage amount. In the sample rates published on our company reviews, $10,000 of coverage with Family Benefit Life or Aetna costs about $22 to $146 a month, from a 50-year-old woman to an 80-year-old man. Graded plans for people with health issues cost more, and guaranteed issue plans cost more and make you wait two years for the full natural-death benefit. Comparing companies is the only way to know your actual price.',
   },
 
   // Health pilot (10 pages, October 2026): representative health-condition
@@ -106,28 +106,28 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     family: 'health',
     crumb: 'Help with Transferring',
     quickAnswer:
-      'If you currently need another person’s help transferring between your bed, a chair, the toilet, or a wheelchair, you won’t qualify for first-day coverage, but you can still get burial insurance. Guaranteed acceptance burial insurance asks no health questions and is the option for anyone who needs help with an activity of daily living. It has a two-year waiting period: a covered accidental death can pay the full benefit right away, while a natural death in the first two years refunds your premiums plus a contract-specified amount, typically 7% to 10%.',
+      'If you currently need another person’s help transferring between your bed, a chair, the toilet, or a wheelchair, you won’t qualify for first-day coverage, but you can still buy burial insurance. Guaranteed acceptance burial insurance asks no health questions and is the option for anyone who needs help with an activity of daily living. It carries a two-year waiting period: a covered accidental death can pay the full benefit right away, while a natural death in the first two years refunds your premiums plus a contract-specified amount, typically 7% to 10%.',
   },
   '/burial-insurance/need-help-with-dressing-activities-of-daily-living-adl/': {
     family: 'health',
     crumb: 'Help with Dressing',
     quickAnswer:
-      'If another person currently helps you get dressed, a guaranteed acceptance burial insurance plan is the option we recommend, because plans that ask health questions will decline you while you need this help. Guaranteed acceptance asks no health questions, but it costs more and has a two-year waiting period for natural death. If you die of natural causes during that time, your beneficiaries get your premiums back plus an additional amount set by the policy, typically 7% to 10%, while a covered accidental death can pay the full benefit from day one.',
+      'If another person currently helps you get dressed, guaranteed acceptance burial insurance is the option we recommend, because plans that ask health questions will decline you while you need this help. Guaranteed acceptance asks no health questions, but it costs more and has a two-year waiting period for natural death. If you die of natural causes during those two years, your beneficiaries get your premiums back plus an additional amount set by the policy, typically 7% to 10%, while a covered accidental death can pay the full benefit from day one.',
   },
   '/burial-insurance/stent/': {
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance after a heart stent, but timing and recovery matter more than anything. Reaching 2 years after your stent is generally when you get the lowest rates and first-day coverage with most top carriers. Within those 2 years, you may get a level or graded plan, and one insurance company may offer first-day coverage, depending on your eligibility. Finish any pending heart tests or consultations before you apply.',
+      'Yes, you can get burial insurance after a heart stent, but timing and recovery matter more than anything. Reaching 2 years after your stent is generally when you get the lowest rates and first-day coverage with most top carriers. Within those 2 years, you may get a level or graded plan, and one insurance company may offer first-day coverage, depending on your eligibility. Finish any pending heart tests or cardiology consultations before you apply.',
   },
   '/burial-insurance/oxygen-use/': {
     family: 'health',
     quickAnswer:
-      'Continuous (24/7) oxygen use is generally a serious underwriting issue and commonly leads to a guaranteed issue plan with a 2-year waiting period. Oxygen used with CPAP for sleep apnea, only after exercise, or seasonally may be treated differently. Some situations qualify for graded coverage, or even first-day coverage with the right carrier, so the right plan depends on matching your exact circumstances to each company’s underwriting rules.',
+      'Continuous (24/7) oxygen use is generally a serious underwriting issue and commonly leads to a guaranteed issue plan with a 2-year waiting period. Oxygen used with CPAP for sleep apnea, only after exercise or seasonally may be treated differently. Some oxygen users qualify for graded coverage, or even first-day coverage with the right carrier, so the right plan depends on matching your exact circumstances to each insurance company’s underwriting rules.',
   },
   '/burial-insurance/hospitalized/': {
     family: 'health',
     quickAnswer:
-      'Burial insurance after being hospitalized depends on how recent the stay was and what caused it. No insurance company offers first-day coverage to people who are currently hospitalized, so guaranteed acceptance burial insurance with no health questions is your only option, and it has a two-year waiting period for natural death. If you die of natural causes during that period, your beneficiary receives the premiums paid plus an additional amount set by the policy, typically 7% to 10%. If your condition improves and enough time passes, better options can open up.',
+      'Burial insurance after a hospital stay depends on how recent the stay was and what caused it. No insurance company offers first-day coverage to people who are currently hospitalized, so guaranteed acceptance burial insurance with no health questions is your only option, with a two-year waiting period for natural death. If you die of natural causes during those two years, your beneficiary receives the premiums paid plus an additional amount set by the policy, typically 7% to 10%. If your condition improves and enough time passes, better options can open up.',
   },
   '/burial-insurance/blood-thinner/': {
     family: 'health',
@@ -137,12 +137,13 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/sarcoidosis/': {
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with sarcoidosis depends on how serious and stable your condition is. Mild sarcoidosis qualifies you for first-day coverage with most life insurance companies, and moderate sarcoidosis needing minimal treatment may qualify with some companies. If you need supplemental oxygen, it will be challenging to qualify for first-day coverage, but you will be eligible for guaranteed acceptance. Needing another person’s help with bathing, dressing, eating, toileting or transferring means guaranteed acceptance, which has a two-year waiting period for natural causes of death.',
+      'Burial insurance with sarcoidosis depends on how serious and stable the condition is. Mild sarcoidosis qualifies you for first-day coverage with most life insurance companies, and moderate sarcoidosis needing minimal treatment may qualify with some companies. If you need supplemental oxygen, qualifying for first-day coverage will be challenging, but you will be eligible for guaranteed acceptance. Needing another person’s help with bathing, dressing, eating, toileting or transferring means guaranteed acceptance, which has a two-year waiting period for natural causes of death.',
   },
   '/final-expense-life-insurance-diabetics/': {
+    crumb: 'Diabetic Final Expense',
     family: 'health',
     quickAnswer:
-      'Most people with diabetes still qualify for final expense life insurance, and many companies will approve you even if you use insulin. Insurers look at how stable your diabetes is: your A1C level, your medications and any recent dosage changes, complications like neuropathy or kidney disease, and diabetes-related hospital stays in the last year. Controlled diabetes can qualify for first-day coverage with no medical exam. Unstable cases often get pushed into higher-cost plans with a two-year waiting period.',
+      'Most people with Type 1 or Type 2 diabetes still qualify for final expense life insurance, and many companies will approve you even if you use insulin. Insurers judge how stable your diabetes is: your A1C level, your medications and any recent dosage changes, complications like neuropathy or kidney disease, and diabetes-related hospital stays in the last year. Controlled diabetes can qualify for first-day coverage with no medical exam. Unstable cases often get pushed into higher-cost plans with a two-year waiting period.',
   },
 
   // Health rollout (October 2026): every remaining health-condition and
@@ -550,251 +551,277 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
       'Burial insurance with heart failure is possible, but your options are limited and depend on how serious your condition is. Depending on your health and the plans available in your zip code, you might even get first-day coverage with no waiting period. If you’re currently hospitalized or need another person’s help with bathing, dressing, eating, toileting or transferring, first-day coverage isn’t available, and guaranteed acceptance is the option. Many heart failure applicants end up in guaranteed acceptance plans with higher premiums and a 2-year waiting period.',
   },
   '/burial-insurance/heart-murmur/': {
+    crumb: 'Heart Murmur',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with a heart murmur depends on what’s causing it. Most insurance companies view a heart murmur as a minor health issue. If tests show it’s “innocent,” you can often qualify with normal rates, and immediate first-day coverage is widely available for people with heart murmurs. If the murmur is tied to valve problems or other heart issues, your options narrow and costs go up.',
+      'Getting burial insurance with a heart murmur depends on what’s causing the murmur. Most insurance companies treat a heart murmur as a minor health issue. If tests show it’s “innocent,” you can often qualify at normal rates, and immediate first-day coverage is widely available for heart murmurs. If the murmur is tied to valve problems or other heart issues, your options narrow and premiums go up.',
   },
   '/burial-insurance/heart-surgery/': {
+    crumb: 'Heart Surgery',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance after heart surgery depends heavily on timing and recovery. If your surgery was more than 2 years ago and you’ve stayed stable, you can qualify for a level plan with no waiting period. If it was within the last 2 years, most companies will either decline you or make you wait. One insurance company does offer first-day coverage after recent heart surgery if your doctor has medically cleared and released you, you’re stable, you meet its other underwriting requirements, and it is available in your state. If a heart procedure is still pending, you can’t qualify for a standard plan until it’s done.',
+      'Getting burial insurance after heart surgery depends heavily on timing and recovery. If your surgery was more than 2 years ago and you’ve stayed stable, you can qualify for a level plan with no waiting period. If it was within the last 2 years, most companies will either decline you or make you wait. One insurance company does offer first-day coverage after recent heart surgery if your doctor has medically cleared and released you, you’re stable, you meet its other underwriting requirements, and it is available in your state. While a heart procedure is still pending, you can’t qualify for a standard plan until it’s done.',
   },
   '/burial-insurance/hepatitis-b/': {
+    crumb: 'Hepatitis B',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with Hepatitis B depends on how recent your diagnosis is and whether you’re still in treatment. If your treatment ended over 2 years ago and your condition is stable, you may qualify for first-day coverage at better rates. If you were diagnosed in the last two years and are still in treatment, your best option is a first-day benefit plan, which covers you from the first day but phases in the death benefit over time.',
+      'Getting burial insurance with hepatitis B depends on how recent your diagnosis is and whether you’re still in treatment. If your treatment ended over 2 years ago and your condition is stable, you may qualify for first-day coverage at better rates. If you were diagnosed in the last two years and are still in treatment, your best option is a first-day benefit plan, which covers you from the first day but phases in the death benefit over time.',
   },
   '/burial-insurance/hepatitis-c/': {
+    crumb: 'Hepatitis C',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with Hepatitis C depends on your current liver health and treatment status. If your treatment is completed and you’ve been virus-free for at least two years, you can qualify for a first-day coverage plan. If you were diagnosed in the last two years and are still in treatment, your best option is a plan that covers you from the first day but phases in the death benefit over time. Liver damage like cirrhosis makes a higher-cost policy with a waiting period more likely.',
+      'Getting burial insurance with hepatitis C depends on your current liver health and treatment status. If your treatment is completed and you’ve been virus-free for at least two years, you can qualify for a first-day coverage plan. If you were diagnosed in the last two years and are still in treatment, your best option is a plan that covers you from the first day but phases in the death benefit over time. Liver damage such as cirrhosis makes a higher-cost policy with a waiting period more likely.',
   },
   '/burial-insurance/high-blood-pressure/': {
     family: 'health',
     crumb: 'High Blood Pressure',
     quickAnswer:
-      'Yes, most people with high blood pressure can get burial insurance, and many who take their medication and follow their doctor’s advice qualify for first-day coverage. Even uncontrolled high blood pressure does not automatically mean guaranteed issue. Several medications, readings that stay high, recent hospitalizations, and related heart, kidney, or stroke history can make underwriting harder. If uncontrolled high blood pressure is your only significant health issue, first-day coverage may be available through certain companies in some states.',
+      'Yes. Most people with high blood pressure (hypertension) can get burial insurance, and many who take their blood pressure medication and follow their doctor’s advice qualify for first-day coverage with no waiting period. Even uncontrolled high blood pressure does not automatically mean guaranteed issue. Several medications, readings that stay high, recent hospitalizations, and related heart, kidney, or stroke history can make underwriting harder. If uncontrolled high blood pressure is your only significant health issue, first-day coverage may be available through certain companies in some states.',
   },
   '/burial-insurance/high-cholesterol/': {
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with high cholesterol is usually easier than people think. Most insurance companies don’t ask about high cholesterol or cholesterol medications, so it often won’t stop you from qualifying. Your best option is a first-day coverage plan with no waiting period. If you had a recent stroke because of high cholesterol, most companies won’t approve first-day coverage until two years have passed.',
+      'Burial insurance with high cholesterol is usually easier to get than people think. Most insurance companies don’t ask about high cholesterol or cholesterol medications such as statins, so it often won’t stop you from qualifying. Your best option is a first-day coverage plan with no waiting period. If high cholesterol caused a recent stroke, most companies won’t approve first-day coverage until two years have passed.',
   },
   '/burial-insurance/hodgkins-disease/': {
+    crumb: 'Hodgkin’s Disease',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with Hodgkin’s disease depends heavily on how long you’ve been cancer-free. If you’ve been cancer-free and treatment-free for at least two years, you can qualify for first-day coverage. Some specialized carriers may consider you for immediate benefits as soon as your doctor officially declares you cancer-free. If you currently have Hodgkin’s disease, are in remission, or are still in chemotherapy or radiation, you need a guaranteed acceptance policy, which has a two-year waiting period for natural death.',
+      'Burial insurance with Hodgkin’s disease depends heavily on how long you’ve been cancer-free. After at least two years cancer-free and treatment-free, you can qualify for first-day coverage. Some specialized carriers may consider you for immediate benefits as soon as your doctor officially declares you cancer-free. If you currently have Hodgkin’s disease, are in remission, or are still in chemotherapy or radiation, you need a guaranteed acceptance policy, which has a two-year waiting period for natural death.',
   },
   '/burial-insurance/hospice-patients/': {
     family: 'health',
     crumb: 'Hospice Patients',
     quickAnswer:
-      'Hospice patients can’t qualify for first-day burial insurance, so guaranteed acceptance is the only option. These plans accept you without health questions, but the full natural-death benefit has a two-year waiting period. If death from natural causes happens during that time, your family receives the premiums paid plus an extra amount set by the contract, typically 7% to 10%, not the full benefit. When life expectancy is much shorter than two years, we generally don’t recommend buying a new policy, and savings or a prepaid funeral plan may make more sense.',
+      'Hospice patients can’t qualify for first-day burial insurance, so guaranteed acceptance is the only option. Guaranteed acceptance plans accept you without health questions, but the full natural-death benefit has a two-year waiting period. If death from natural causes happens during that time, your family receives the premiums paid plus an extra amount set by the contract, typically 7% to 10%, not the full benefit. When life expectancy is much shorter than two years, we generally don’t recommend buying a new policy, and savings or a prepaid funeral plan may make more sense.',
   },
   '/burial-insurance/huntingtons-disease/': {
+    crumb: 'Huntington’s Disease',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with Huntington’s disease, but many insurance companies will decline an application once there is a diagnosis. A small number of companies may offer first-day coverage, and some applicants with early, stable symptoms may qualify for a graded plan. Your options depend on the company, your state, your symptoms, recent hospital stays, and your other health conditions. If you need help with daily activities like bathing or eating, guaranteed issue is the option, with a two-year waiting period for natural death.',
+      'Yes, you can get burial insurance with Huntington’s disease, but many insurance companies decline an application once there is a diagnosis. A small number of companies may offer first-day coverage, and some applicants with early, stable symptoms may qualify for a graded plan. Your options depend on the insurance company, your state, your symptoms, recent hospital stays and your other health conditions. If you need help with daily activities like bathing or eating, guaranteed issue burial insurance is the option, with a two-year waiting period for natural death.',
   },
   '/burial-insurance/insulin-diabetics/': {
+    crumb: 'Insulin-Dependent Diabetics',
     family: 'health',
     quickAnswer:
-      'Yes, most insulin-dependent diabetics can still get burial insurance, and many with well-controlled diabetes qualify for first-day coverage. Complications such as neuropathy, retinopathy, nephropathy, and dialysis are serious underwriting factors that narrow your options. Some complications do not automatically mean guaranteed acceptance, because a limited number of companies may offer first-day coverage in some states, depending on your full medical picture. If you need another person’s help with bathing, dressing, eating, toileting or transferring, you need guaranteed acceptance, and if you are on dialysis, guaranteed acceptance is often the practical option.',
+      'Yes, most insulin-dependent diabetics can still get burial insurance, and many with well-controlled diabetes qualify for first-day coverage. Diabetic complications such as neuropathy, retinopathy, nephropathy and dialysis are serious underwriting factors that narrow your options. Some complications do not automatically mean guaranteed acceptance, because a limited number of insurance companies may offer first-day coverage in some states, depending on your full medical picture. If you need another person’s help with bathing, dressing, eating, toileting or transferring, you need guaranteed acceptance, and if you are on dialysis, guaranteed acceptance is often the practical option.',
   },
   '/burial-insurance/kidney-disease/': {
+    crumb: 'Kidney Disease',
     family: 'health',
     // Summarized from the article's own text (October 2026 pilot).
     quickAnswer:
-      'Getting burial insurance with kidney disease depends on how advanced your condition is and how stable your health has been. If your condition is in its early stages and well managed, you may still qualify for first-day coverage, depending on your zip code. Guaranteed issue plans ask no health questions, but have a two-year waiting period for health-related causes of death.',
+      'Burial insurance with kidney disease depends on how advanced your condition is and how stable your health has been. If your kidney disease is in its early stages and well managed, you may still qualify for first-day coverage, depending on your zip code. Guaranteed issue plans ask no health questions but have a two-year waiting period for health-related causes of death.',
   },
   '/burial-insurance/leukemia/': {
+    crumb: 'Leukemia',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with leukemia, but what you qualify for depends on where you are in treatment. If you currently have leukemia, are in remission, or are on maintenance treatment, you need guaranteed acceptance coverage, which has a two-year waiting period. Remission is not the same as being declared cancer-free. Once your doctor declares you cancer-free and the company’s lookback period has passed, often two years and sometimes three, you can qualify for first-day coverage.',
+      'Yes, you can get burial insurance with leukemia, but what you qualify for depends on where you are in treatment. If you currently have leukemia, are in remission or are on maintenance treatment, you need guaranteed acceptance coverage, which has a two-year waiting period. Remission is not the same as being declared cancer-free. Once your doctor declares you cancer-free and the insurance company’s lookback period has passed, often two years and sometimes three, you can qualify for first-day coverage.',
   },
   '/burial-insurance/liver-disease-liver-disorder/': {
+    crumb: 'Liver Disease Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with liver disease depends on how serious your condition is and how well it’s controlled. Insurers look at your diagnosis, liver test results, medications, and whether your condition is stable or getting worse. If it’s mild or managed, you may still qualify for first-day coverage. If it’s severe or recent, you’ll likely be pushed into a guaranteed issue plan with higher costs and a 2-year waiting period.',
+      'Burial insurance with liver disease depends on how serious your liver condition is and how well it’s controlled. Insurers review your diagnosis, liver test results such as ALT and AST, your medications, and whether your condition is stable or getting worse. If your liver disease is mild or managed, you may still qualify for first-day coverage. If it’s severe or recent, you’ll likely be pushed into a guaranteed issue plan with higher premiums and a 2-year waiting period.',
   },
   '/burial-insurance/liver-disease/': {
+    crumb: 'Liver Disease Options',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with liver disease is possible, but your options depend on how serious your condition is and how stable your health has been. If your condition is mild or well-controlled, you may still qualify for first-day coverage with no medical exam, just a few health questions. If it’s advanced, you’ll likely be limited to guaranteed issue plans with a 2-year waiting period.',
+      'Burial insurance with liver disease is possible, but your options depend on how serious your liver condition is and how stable your health has been. If your liver disease is mild or well-controlled, you may still qualify for first-day coverage with no medical exam, just a few health questions. If it’s advanced, you’ll likely be limited to guaranteed issue plans with a 2-year waiting period.',
   },
   '/burial-insurance/lou-gehrigs-disease-als/': {
+    crumb: 'ALS Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with ALS, but most insurance companies are highly restrictive, and guaranteed issue is generally the practical option. Guaranteed issue plans ask no health questions, but the full natural-death benefit has a two-year waiting period, while a covered accidental death can pay in full from day one. A very limited first-day exception may exist through certain companies in some states, depending on your other health conditions, but it is not widely available. Applying soon after diagnosis starts the waiting period sooner.',
+      'Yes, you can get burial insurance with ALS (Lou Gehrig’s disease), but most insurance companies are highly restrictive, and guaranteed issue is generally the practical option. Guaranteed issue plans ask no health questions, but the full natural-death benefit has a two-year waiting period, while a covered accidental death can pay in full from day one. A very limited first-day exception may exist through certain companies in some states, depending on your other health conditions, but it is not widely available. Applying soon after your ALS diagnosis starts the waiting period sooner.',
   },
   '/burial-insurance/lung-cancer/': {
+    crumb: 'Lung Cancer Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with lung cancer, but timing and treatment status matter most. If your cancer is active, in remission, or still being treated, you need guaranteed acceptance coverage, which has a two-year waiting period. Remission is not the same as being declared cancer-free. Once your doctor declares you cancer-free and the company’s lookback period has passed, often two years and sometimes longer, you can qualify for first-day coverage. Surgery alone does not guarantee immediate coverage, and other conditions such as COPD still matter.',
+      'Yes, you can get burial insurance with lung cancer, but timing and treatment status matter most. If your lung cancer is active, in remission, or still being treated, you need guaranteed acceptance coverage, which has a two-year waiting period. Remission is not the same as being declared cancer-free. Once your doctor declares you cancer-free and the company’s lookback period has passed, often two years and sometimes longer, you can qualify for first-day coverage. Surgery alone does not guarantee immediate coverage, and other conditions such as COPD still matter.',
   },
   '/burial-insurance/lung-disease/': {
+    crumb: 'Lung Disease Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Yes, many people with lung disease such as COPD or emphysema can get burial insurance, and those with mild, controlled conditions often qualify for first-day coverage. Your options depend on how severe your condition is, how often you use oxygen, your medications, recent hospital stays, pending treatment, and other health conditions. Continuous 24/7 oxygen usually means guaranteed issue, while occasional or as-needed oxygen is evaluated differently by each company. A recent hospital stay can mean waiting to apply, a graded or modified plan, or guaranteed issue.',
+      'Yes, many people with lung disease such as COPD or emphysema can get burial insurance, and those with mild, controlled lung disease often qualify for first-day coverage. Your options depend on how severe your lung disease is, how often you use oxygen, your medications, recent hospital stays, pending treatment, and your other health conditions. Continuous 24/7 oxygen use usually means guaranteed issue, while occasional or as-needed oxygen is evaluated differently by each company. A recent hospital stay can mean waiting to apply, a graded or modified plan, or guaranteed issue.',
   },
   '/burial-insurance/lupus/': {
+    crumb: 'Lupus',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with lupus, and no medical exam is required. If your lupus diagnosis and treatment were more than two years ago, a few companies may offer a level death benefit plan with first-day coverage. If your diagnosis or treatment was within the last two years, a graded or modified plan is usually the best option, so the full death benefit for a natural death is not paid right away. Insurers review your health answers and prescription history, so your type of lupus, medications, and any complications or hospitalizations all matter.',
+      'Yes. Burial insurance with lupus requires no medical exam. If your lupus diagnosis and treatment were more than two years ago, a few companies may offer a level death benefit plan with first-day coverage. If your diagnosis or treatment was within the last two years, a graded or modified plan is usually the best option, so the full death benefit for a natural death is not paid right away. Insurers review your health answers and prescription history, so your type of lupus, your medications, and any complications or hospitalizations all affect which plan and rate you get.',
   },
   '/burial-insurance/marijuana-use/': {
     family: 'health',
     quickAnswer:
-      'Yes. Most burial insurance and whole life companies will still approve you, but they look at how often you use marijuana, how you use it, and why. Some insurers may treat you like a non-smoker, while others classify you as a smoker, which can double your cost. If you use it for minor issues and have a stable history, you can often qualify for a level plan that pays in full from the first payment.',
+      'Yes. Most burial insurance and whole life companies still approve marijuana users, but they look at how often you use marijuana, how you use it, and why. Some insurers may rate you as a non-smoker, while others classify you as a smoker, which can double your premium. If you use marijuana for minor issues and have a stable history, you can often qualify for a level plan that pays the full death benefit from the first payment.',
   },
   '/burial-insurance/medical-marijuana/': {
+    crumb: 'Medical Marijuana',
     family: 'health',
     quickAnswer:
-      'Using medical marijuana doesn’t block you from getting burial insurance. Insurance companies care less about the marijuana and more about why you’re using it. If you use it for a minor health condition and are otherwise healthy, you can qualify for a level death benefit with first-day coverage, though that depends on the individual company. If it treats a severe condition like a recent cancer diagnosis or terminal illness, you’ll be declined for first-day coverage, but you can still get guaranteed issue burial insurance with a two-year waiting period for natural causes of death.',
+      'Medical marijuana doesn’t block you from burial insurance. Insurance companies care less about the marijuana than about the condition you use it for. If you use it for a minor health condition and are otherwise healthy, you can qualify for a level death benefit with first-day coverage, though that depends on the individual company. If it treats a severe condition such as a recent cancer diagnosis or terminal illness, you’ll be declined for first-day coverage, but you can still get guaranteed issue burial insurance with a two-year waiting period for natural causes of death.',
   },
   '/burial-insurance/melanoma-skin-cancer/': {
     family: 'health',
     crumb: 'Melanoma',
     quickAnswer:
-      'Yes, you can get burial insurance after melanoma, but timing matters. If you finished treatment and have been cancer-free for at least two years, many companies may offer first-day coverage, although some look back three years and approval is not automatic. If you are still in treatment or were treated within the last two years, a guaranteed issue plan with a two-year waiting period is usually the option. Melanoma is underwritten differently from basal and squamous cell skin cancers, which generally do not prevent first-day coverage once treated.',
+      'Yes, you can get burial insurance after melanoma, but timing matters. If you finished melanoma treatment and have been cancer-free for at least two years, many companies may offer first-day coverage, although some look back three years and approval is not automatic. If you are still in treatment or were treated within the last two years, a guaranteed issue plan with a two-year waiting period is usually the option. Underwriters treat melanoma differently from basal cell and squamous cell skin cancers, which generally do not prevent first-day coverage once treated.',
   },
   '/burial-insurance/mental-health-conditions/': {
+    crumb: 'Mental Health Conditions',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with a mental health condition is usually much easier than people think. Insurers focus more on stability than the diagnosis itself. If your condition is managed and you’re living normally, you can often qualify for first-day coverage. If you’ve had recent hospitalizations or severe episodes, your options can narrow and costs can rise. If your condition means you need another person’s help with eating, bathing, dressing, toileting or transferring, you need a guaranteed acceptance plan.',
+      'Burial insurance with a mental health condition such as depression, anxiety, bipolar disorder or PTSD is usually much easier to get than people think, because insurers weigh stability more than the diagnosis itself. If your condition is managed and you’re living normally, you can often qualify for first-day coverage. Recent psychiatric hospitalizations or severe episodes can narrow your options and raise your premium. If your condition means you need another person’s help with eating, bathing, dressing, toileting or transferring, you need a guaranteed acceptance plan.',
   },
   '/burial-insurance/multiple-myeloma/': {
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with multiple myeloma, but your options depend on your cancer status. If you currently have myeloma, are in remission, or take maintenance medication, you need a guaranteed acceptance plan with a two-year waiting period. Maintenance therapy and stable lab results are not the same as being cured. After your doctor declares you cancer-free and you have finished all treatment for the company’s lookback period, often two years or more, some companies may offer first-day coverage.',
+      'Yes, you can get burial insurance with multiple myeloma, but your options depend on your cancer status. If you currently have myeloma, are in remission, or take maintenance medication such as Revlimid, you need a guaranteed acceptance plan with a two-year waiting period, because maintenance therapy and stable lab results are not the same as being cured. After your doctor declares you cancer-free and you have finished all treatment for the company’s lookback period, often two years or more, some companies may offer first-day coverage.',
   },
   '/burial-insurance/multiple-sclerosis/': {
     family: 'health',
     quickAnswer:
-      'Burial insurance with multiple sclerosis is still possible, but it depends on how your condition is managed and how recently symptoms have progressed. Insurers look closely at flare-ups, mobility, medications, and hospital history. If your MS is stable, some whole life burial insurance plans can offer full coverage from day one. If not, you’ll likely be placed into a policy with a waiting period that delays the payout, and needing another person’s help with bathing, dressing, eating, toileting or transferring means a guaranteed acceptance plan with a two-year waiting period for natural death.',
+      'Burial insurance with multiple sclerosis is still possible, but it depends on how your MS is managed and how recently symptoms have progressed. Insurers look closely at flare-ups, mobility, medications and hospital history. If your MS is stable, some whole life burial insurance plans can offer full coverage from day one. If not, you’ll likely be placed in a policy with a waiting period that delays the payout, and needing another person’s help with bathing, dressing, eating, toileting or transferring means a guaranteed acceptance plan with a two-year waiting period for natural death.',
   },
   '/burial-insurance/muscular-dystrophy/': {
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with muscular dystrophy, and how independent you are matters most. If you can handle daily activities on your own, you may qualify for a level plan with first-day coverage through select companies. If you need another person’s help with activities like bathing or dressing, or need permanent home health care for that help, you need guaranteed acceptance coverage with a two-year waiting period. Using a wheelchair or receiving home health care is not automatically the same as needing that help.',
+      'Yes, you can get burial insurance with muscular dystrophy, and how independent you are matters most. If you handle daily activities on your own, you may qualify for a level plan with first-day coverage through select companies. If you need another person’s help with activities like bathing or dressing, or need permanent home health care for that help, you need guaranteed acceptance coverage with a two-year waiting period. Using a wheelchair or receiving home health care is not automatically the same as needing that help.',
   },
   '/burial-insurance/myelodysplastic-syndrome/': {
+    crumb: 'MDS Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with myelodysplastic syndrome (MDS), but your options depend on your status. If you currently have MDS, are in remission, or take maintenance treatment, you need a guaranteed acceptance plan with a two-year waiting period, even when your blood counts are stable. Stable counts are not the same as being cured. If your doctor has documented that you are cancer-free and you pass the company’s lookback period, often two years, some companies may offer first-day coverage.',
+      'Yes, you can get burial insurance with myelodysplastic syndrome (MDS), and your options depend on your status. If you currently have MDS, are in remission or take maintenance treatment, you need a guaranteed acceptance plan with a two-year waiting period, even when your blood counts are stable, because stable counts are not a cure. If your doctor has documented that you are cancer-free and you pass the company’s lookback period, often two years, some companies may offer first-day coverage.',
   },
   '/burial-insurance/neurological-disorders/': {
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with a neurological disorder, and your options depend on the condition, how stable it is, and how independent you are. If your condition is stable and you handle daily activities on your own, you may qualify for first-day coverage with better rates. If you need another person’s help with activities like eating, bathing, or dressing, or you have dementia or Alzheimer’s, a guaranteed issue plan with a two-year waiting period is your option. Pending tests or procedures, a current hospitalization, and other health conditions can also limit your choices.',
+      'Yes, you can get burial insurance with a neurological disorder, and your options depend on the condition, how stable it is and how independent you are. If your condition is stable and you handle daily activities on your own, you may qualify for first-day coverage at better rates. If you need another person’s help with activities like eating, bathing or dressing, or you have dementia or Alzheimer’s, your option is a guaranteed issue plan with a two-year waiting period. Pending tests or procedures, a current hospitalization and other health conditions can also limit your choices.',
   },
   '/burial-insurance/nursing-home-residents/': {
     family: 'health',
     crumb: 'Nursing Home Residents',
     quickAnswer:
-      'A nursing home resident can usually get burial insurance through a guaranteed acceptance plan, which is the option we recommend because traditional and first-day plans are not available to nursing home residents. Guaranteed acceptance asks no health questions but costs more, and it pays the full benefit for a natural death only after a two-year waiting period. Before that, it refunds premiums plus an additional amount set by the policy, typically 7% to 10%, which is not automatically better than saving the money yourself. Weigh the premiums against your life expectancy and what your family will need.',
+      'A nursing home resident can usually get burial insurance through a guaranteed acceptance plan, the option we recommend, because traditional and first-day plans are not available to nursing home residents. Guaranteed acceptance asks no health questions but costs more, and it pays the full benefit for a natural death only after a two-year waiting period. Before then, it refunds premiums plus an additional amount set by the policy, typically 7% to 10%, which is not automatically better than saving the money yourself. Weigh the premiums against your life expectancy and what your family will need.',
   },
   '/burial-insurance/organ-transplant/': {
+    crumb: 'Organ Transplant',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance after an organ transplant, but most companies are highly restrictive. Transplant recipients generally need a guaranteed issue plan, which asks no health questions and has a two-year waiting period for natural death, though a covered accidental death can pay the full benefit right away. One narrow exception: if your transplant was more than five years ago and you otherwise qualify, certain companies in some states may offer first-day coverage. Rejection problems, secondary health issues, and pending procedures can still rule that out.',
+      'Yes, you can get burial insurance after an organ transplant, but most life insurance companies are highly restrictive. Transplant recipients generally need a guaranteed issue plan, which asks no health questions and has a two-year waiting period for natural death, though a covered accidental death can pay the full benefit right away. The one narrow exception: if your transplant was more than five years ago and you otherwise qualify, certain companies in some states may offer first-day coverage. Rejection problems, secondary health issues and pending procedures can still rule that out.',
   },
   '/burial-insurance/ovarian-cancer/': {
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with ovarian cancer depends almost entirely on timing and recovery. If the cancer is active or recent, most companies will only offer guaranteed issue plans with higher costs and a two-year waiting period. Most carriers want you two years free of all cancer treatments before offering their best “level” rates with first-day coverage. Certain companies may allow first-day coverage once you’re declared cancer-free and cured.',
+      'Burial insurance with ovarian cancer depends almost entirely on timing and recovery. With active or recent cancer, most companies will only offer guaranteed issue plans, which cost more and carry a two-year waiting period. Most carriers want you two years free of all cancer treatments before they offer their best “level” rates with first-day coverage, and certain companies may allow first-day coverage once you’re declared cancer-free and cured.',
   },
   '/burial-insurance/overweight-obese/': {
+    crumb: 'Overweight and Obese',
     family: 'health',
     quickAnswer:
-      'Yes, overweight and obese people can get burial insurance, and weight alone doesn’t automatically rule out first-day coverage or the best rates. Some companies compare your height and weight to a build chart, while others don’t ask about your weight at all. Your options depend on the company, your state, and your other health conditions, such as diabetes or heart disease. If you need another person’s help with daily activities like bathing or dressing, guaranteed issue coverage with a two-year waiting period is the option.',
+      'Yes, overweight and obese people can get burial insurance, and weight alone doesn’t automatically rule out first-day coverage or the best rates. Some insurance companies check your height and weight against a build chart, while others never ask about your weight at all. Your options depend on the company, your state and your other health conditions, such as diabetes or heart disease. If you need another person’s help with daily activities like bathing or dressing, guaranteed issue coverage with a two-year waiting period is the option.',
   },
   '/burial-insurance/pacemaker/': {
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with a pacemaker, but insurance companies treat the implant as heart or circulatory surgery. If an implant, battery change, or heart test is pending, it’s generally best to complete it before applying for first-day coverage. After your surgery, first-day coverage may be available depending on the company, your state, your other health conditions, and any recent hospital stays. Each company uses its own lookback period, so some people with a recent implant are offered a graded, modified, or guaranteed issue plan instead.',
+      'Yes, you can get burial insurance with a pacemaker, but insurance companies treat the implant as heart or circulatory surgery. If an implant, battery change or heart test is pending, it’s generally best to complete it before applying for first-day coverage. After your surgery, first-day coverage may be available depending on the company, your state, your other health conditions and any recent hospital stays. Each company uses its own lookback period, so some people with a recent implant are offered a graded, modified or guaranteed issue plan instead.',
   },
   '/burial-insurance/pancreatic-cancer/': {
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with pancreatic cancer is extremely limited. If you’re currently in treatment or taking medication because the cancer is still present, you’ll be restricted to a guaranteed acceptance policy with a two-year waiting period. Once a doctor declares you cancer-free, certain companies may offer first-day coverage. After you’ve been cured for at least two years with no further treatment or medication, carriers like Aflac and Family Benefit Life become available.',
+      'Burial insurance with pancreatic cancer is extremely limited. If you’re in treatment or taking medication because the cancer is still present, you’re restricted to a guaranteed acceptance policy with a two-year waiting period. Once a doctor declares you cancer-free, certain companies may offer first-day coverage, and after at least two years cured with no further treatment or medication, carriers such as Aflac and Family Benefit Life become available.',
   },
   '/burial-insurance/paralysis-paralyzed/': {
+    crumb: 'Paralysis',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with paralysis is possible, but your options depend on how severe your condition is. The big question is whether you can handle daily activities like eating, bathing and dressing on your own. If you can, you might get a first-day coverage plan with no waiting period. If you have severe paralysis and need help with these activities, your best bet is guaranteed issue burial insurance, which has a mandatory two-year waiting period.',
+      'Burial insurance with paralysis is possible, and your plan options depend on how severe the paralysis is. Carriers focus on whether you can handle daily activities such as eating, bathing and dressing on your own. If you can, you might qualify for a first-day coverage plan with no waiting period. If severe paralysis means you need help with those activities, your best option is guaranteed issue burial insurance, which has a mandatory two-year waiting period.',
   },
   '/burial-insurance/parkinsons-disease/': {
+    crumb: 'Parkinson’s Disease',
     family: 'health',
     // Summarized from the article's own text (October 2026 pilot).
     quickAnswer:
-      'Getting burial insurance with Parkinson’s disease comes down to how advanced your condition is right now. Insurance companies look at severity, progression, and whether you can still function independently. If symptoms are mild and stable, you may still qualify for whole life or burial insurance with immediate coverage. If the disease has progressed, you’re more likely to end up in guaranteed issue burial insurance with higher costs and a 2-year waiting period.',
+      'Burial insurance with Parkinson’s disease depends on how advanced your condition is right now. Carriers weigh severity, progression and whether you still function independently. With mild, stable symptoms, you may still qualify for whole life burial insurance with immediate coverage. If Parkinson’s has progressed, you’re more likely to end up with guaranteed issue burial insurance, which costs more and has a 2-year waiting period.',
   },
   '/burial-insurance/peripheral-vascular-disease-pvd-pad/': {
     family: 'health', crumb: 'Peripheral Vascular Disease',
     quickAnswer:
-      'Burial insurance with peripheral vascular disease (PVD or PAD) is more available than most people think, but it depends on how serious and stable your condition is. If you only use medications to treat it, the best option is a level plan with first-day coverage. If you’ve had surgery like angioplasty, bypass or a stent, timing matters: some companies will offer first-day coverage once it’s been two years or longer. If it’s recent or severe, you’ll likely face higher costs or waiting periods.',
+      'Burial insurance with peripheral vascular disease (PVD or PAD) is more available than most people think, but it depends on how serious and stable your condition is. If you treat PVD with medication only, the best option is a level plan with first-day coverage. After surgery such as angioplasty, bypass or a stent, timing matters: some companies offer first-day coverage once it’s been two years or longer. If your PVD is recent or severe, you’ll likely face higher costs or waiting periods.',
   },
   '/burial-insurance/prion-disease/': {
+    crumb: 'Prion Disease',
     family: 'health',
     quickAnswer:
-      'Prion disease is one of the most severe conditions you can have when applying for burial insurance. Most life insurance companies won’t provide a first-day coverage plan, so it usually means a guaranteed acceptance plan, which asks no health questions but has a 2-year waiting period. During that time, a covered accidental death can pay 100%, depending on the contract; if you die from an illness, your beneficiary gets your premiums back plus an additional amount set by the policy, typically 7% to 10%.',
+      'Prion disease is one of the most severe conditions you can have when applying for burial insurance. Most life insurance companies won’t offer a first-day coverage plan, so it usually means a guaranteed acceptance plan, which asks no health questions but has a 2-year waiting period. During that period, a covered accidental death can pay 100%, depending on the contract; if you die from an illness, your beneficiary gets your premiums back plus an additional amount set by the policy, typically 7% to 10%.',
   },
   '/burial-insurance/prostate-cancer/': {
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with prostate cancer, but your options depend on whether your cancer is active, in remission, or medically declared cured. Active prostate cancer, remission, or treatment for cancer that is still present means you need a guaranteed acceptance plan with a two-year waiting period. Hormone therapy by itself does not mean the cancer is active: if your cancer has been cured or removed and you still take hormone therapy, how that is treated depends on the insurance company. Once your doctor documents that you’re cancer-free, first-day coverage may become available. After surgical removal of the prostate, certain companies may offer it right away, while others want about two years after treatment.',
+      'Yes, you can buy burial insurance with prostate cancer, but your options depend on whether the cancer is active, in remission, or medically declared cured. Active prostate cancer, remission, or treatment for cancer that is still present means you need a guaranteed acceptance plan with a two-year waiting period. Hormone therapy by itself does not mean the cancer is active: if your cancer was cured or removed and you still take hormone therapy, each insurance company treats that differently. Once your doctor documents that you’re cancer-free, first-day coverage may become available. After a prostatectomy (surgical removal of the prostate), certain companies may offer it right away, while others want about two years after treatment.',
   },
   '/burial-insurance/ptsd/': {
     family: 'health',
     quickAnswer:
-      'Yes, burial insurance with PTSD is more available than most people think, and insurance companies don’t automatically decline you. Most people who manage their PTSD with consistent treatment can get first-day coverage with no 2-year waiting period. An inpatient psychiatric stay in the last 2 years may limit your immediate options. If your condition is so severe that you need help with bathing or dressing, guaranteed issue, with its 2-year waiting period, is the logical choice.',
+      'Yes, burial insurance with PTSD is more available than most people think, and insurance companies don’t automatically decline you. Most people who manage PTSD with consistent treatment can get first-day coverage with no 2-year waiting period. An inpatient psychiatric stay in the last 2 years may limit your immediate options. If PTSD is so severe that you need help with bathing or dressing, guaranteed issue burial insurance, with its 2-year waiting period, is the logical choice.',
   },
   '/burial-insurance/respiratory-lung-conditions/': {
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with a respiratory or lung condition depends on how serious and stable your condition is. Mild or well-managed conditions, like stable COPD or asthma, may still qualify for immediate coverage. Oxygen use typically triggers a two-year waiting period with most insurers, though some specialty carriers look at why you use oxygen and may offer immediate protection. If your lung condition means you need another person’s help with bathing, dressing, or eating, you need a guaranteed acceptance plan, which has a two-year waiting period for natural death.',
+      'Burial insurance with a respiratory or lung condition depends on how serious and stable the condition is. Mild or well-managed conditions, like stable COPD or asthma, may still qualify for immediate coverage. Oxygen use typically triggers a two-year waiting period with most insurers, though some specialty carriers look at why you use oxygen and may offer immediate protection. If your lung condition means you need another person’s help with bathing, dressing, or eating, you need a guaranteed acceptance plan, which has a two-year waiting period for natural death.',
   },
   '/burial-insurance/sarcoma/': {
+    crumb: 'Sarcoma Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with sarcoma depends almost entirely on timing and your treatment status. During treatment, you need guaranteed acceptance burial insurance, which has a 2-year waiting period before full benefits pay for a natural death. Most carriers require a 24-month wait after treatment for first-day coverage, but one insurance company may offer it much sooner if your doctor officially declares your cancer cured. If your sarcoma has spread to the lungs or other organs, you need a guaranteed acceptance plan.',
+      'Getting burial insurance with sarcoma depends almost entirely on timing and your treatment status. During sarcoma treatment, you need guaranteed acceptance burial insurance, which has a 2-year waiting period before the full death benefit pays for a natural death. Most carriers require a 24-month wait after treatment for first-day coverage, but one insurance company may offer it much sooner if your doctor officially declares your cancer cured. If your sarcoma has spread to the lungs or other organs, you need a guaranteed acceptance plan.',
   },
   '/burial-insurance/schizophrenia/': {
+    crumb: 'Schizophrenia Burial Insurance',
     family: 'health',
     quickAnswer:
       'Burial insurance with schizophrenia is more available than most people think, but it depends on how stable your condition is. If you’ve stayed out of the hospital for at least 24 months and take your medication consistently, first-day “level” plans become available. A psychiatric facility stay within the last two years typically moves you to a graded or guaranteed issue plan with a waiting period. If you need help with daily activities like bathing or dressing, you’ll be placed in guaranteed issue with a 2-year waiting period.',
   },
   '/burial-insurance/scleroderma/': {
+    crumb: 'Scleroderma',
     family: 'health',
     quickAnswer:
-      'Burial insurance with scleroderma is more available than most people think. Scleroderma on its own is a non-issue to most final expense insurance providers, and if your symptoms are minimal to moderate, you’ll easily qualify for a level plan with first-day coverage. Complications from systemic scleroderma can mean higher premiums and possibly a waiting period, and some, like amputation, chronic kidney failure, or being advised to get an organ transplant, leave guaranteed issue as your only option.',
+      'Burial insurance with scleroderma is more available than most people think. Most final expense carriers treat scleroderma on its own as a non-issue, and with minimal to moderate symptoms you’ll easily qualify for a level death benefit plan with first-day coverage. Systemic scleroderma complications can mean higher premiums and possibly a waiting period, and some, such as amputation, chronic kidney failure, or a doctor’s advice to get an organ transplant, leave guaranteed issue burial insurance as your only option.',
   },
   '/burial-insurance/sickle-cell-anemia/': {
     family: 'health',
     crumb: 'Sickle Cell Anemia',
     quickAnswer:
-      'Yes, many people with sickle cell anemia or sickle cell trait can get burial insurance, and those without major complications may qualify for first-day coverage. Recent hospitalizations matter, but each company looks back a different length of time, such as six, twelve, or twenty-four months. Depending on the company and your overall condition, a recent hospital stay or serious complications can mean a graded, modified, or guaranteed issue plan instead. A hospitalization years ago does not permanently limit you to guaranteed issue.',
+      'Yes, many people with sickle cell anemia or sickle cell trait can get burial insurance, and applicants without major sickle cell complications may qualify for first-day coverage. Recent hospitalizations matter, but each insurance company looks back a different length of time, such as six, twelve, or twenty-four months. Depending on the carrier and your overall condition, a recent hospital stay or serious complications can mean a graded, modified, or guaranteed issue plan instead. A hospitalization years ago does not permanently limit you to guaranteed issue.',
   },
   '/burial-insurance/skin-cancer/': {
     family: 'health',
     quickAnswer:
-      'Burial insurance with skin cancer is still available in most cases. Basal and squamous cell skin cancers are treated as low risk and usually qualify for first-day coverage once they’ve been removed. Melanoma is handled more carefully: if it was diagnosed within the last 24 months, many carriers will offer a graded plan with a waiting period, but if it was Stage 0 or Stage 1 and removed more than two years ago, you can often qualify for first-day coverage. If you’re in active treatment, the recommended option is a guaranteed issue plan with a 2-year waiting period.',
+      'Burial insurance with skin cancer is still available in most cases. Carriers treat basal cell and squamous cell carcinoma as low risk, and once removed they usually qualify for first-day coverage. Melanoma is underwritten more carefully: a melanoma diagnosis within the last 24 months leads many carriers to offer a graded plan with a waiting period, while Stage 0 or Stage 1 melanoma removed more than two years ago can often qualify for first-day coverage. If you’re in active treatment, the recommended option is a guaranteed issue plan with a 2-year waiting period.',
   },
   '/burial-insurance/sleep-apnea/': {
     family: 'health',
     quickAnswer:
-      'Sleep apnea usually won’t stop you from getting burial insurance. The key is how well it’s managed. If you use a CPAP and your health is stable, many companies will still offer coverage, and consistent CPAP use often gets you first-day coverage. If it’s untreated or tied to other issues like obesity or heart problems, costs go up or options shrink.',
+      'Sleep apnea usually won’t stop you from getting burial insurance; what matters is how well it’s managed. If you use a CPAP and your health is stable, many carriers will still offer coverage, and consistent CPAP use often earns first-day coverage. Untreated sleep apnea, or sleep apnea tied to obesity or heart problems, raises premiums or narrows your options.',
   },
   '/burial-insurance/stroke-tia/': {
     family: 'health',
     quickAnswer:
-      'Getting burial insurance after a stroke or TIA depends mostly on timing and recovery. If your stroke or TIA was more than 12 to 24 months ago and your health is stable, you may qualify for first-day coverage. If it’s more recent, most companies will offer graded or guaranteed issue plans with higher costs and delayed payouts, though one insurance company may offer first-day coverage. If you have paralysis or need help with eating, bathing, or dressing, guaranteed issue with a 2-year waiting period is your only option.',
+      'Burial insurance after a stroke or TIA depends mostly on timing and recovery. If your stroke or TIA was more than 12 to 24 months ago and your health is stable, you may qualify for first-day coverage. After a more recent event, most carriers offer graded or guaranteed issue plans with higher premiums and delayed payouts, though one insurance company may offer first-day coverage. If you have paralysis or need help eating, bathing or dressing, guaranteed issue with a 2-year waiting period is your only option.',
   },
   '/burial-insurance/terminally-ill-patients/': {
     family: 'health',
     quickAnswer:
-      'Yes, terminally ill patients can get burial insurance, but guaranteed acceptance coverage with no health questions is the only option. These plans have a two-year waiting period: a covered accidental death can pay the full benefit right away, while a natural death in the first two years refunds the premiums plus the interest or additional amount the contract specifies, typically 7% to 10%. We can help you get a guaranteed acceptance policy, but we generally don’t recommend buying a new one when death is expected within the two-year waiting period.',
+      'Yes, terminally ill patients can get burial insurance, but guaranteed acceptance coverage with no health questions is the only option. Guaranteed acceptance plans have a two-year waiting period: a covered accidental death can pay the full death benefit right away, while a natural death in the first two years refunds the premiums plus the interest or additional amount the contract specifies, typically 7% to 10%. We can help you get a guaranteed acceptance policy, but we generally don’t recommend buying a new one when death is expected within the two-year waiting period.',
   },
   '/burial-insurance/testicular-cancer/': {
     family: 'health',
@@ -804,33 +831,35 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/thyroid-cancer/': {
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with thyroid cancer, but your options depend on whether the cancer is active, in remission, or medically declared cured. Active cancer, remission, or ongoing treatment such as radioactive iodine means you need a guaranteed acceptance plan with a two-year waiting period. After your doctor documents a cure, first-day coverage may be available through certain companies, while others use lookback periods of twelve, twenty-four, or thirty-six months. Your treatment history and the company you choose also affect your options.',
+      'Yes, you can get burial insurance with thyroid cancer, but your options depend on whether the cancer is active, in remission, or medically declared cured. Active cancer, remission, or ongoing treatment such as radioactive iodine means you need a guaranteed acceptance plan with a two-year waiting period. After your doctor documents a cure, first-day coverage may be available through certain companies, while others use look-back periods of twelve, twenty-four, or thirty-six months. Your treatment history and the insurance company you choose also shape your options and rates.',
   },
   '/burial-insurance/toileting-activities-of-daily-living-adl/': {
     family: 'health', crumb: 'Help with Toileting',
     quickAnswer:
-      'If you need help with toileting or any other activity of daily living, you won’t qualify for first-day coverage. Every burial insurance company with health questions asks about it, and answering “yes” means a decline for first-day coverage. Your only option is guaranteed issue burial insurance, which has no medical exam or health questions but costs more and has a 2-year waiting period. If you die during the waiting period, your premiums are returned plus interest.',
+      'If you need help with toileting or any other activity of daily living (ADL), you won’t qualify for first-day coverage. Every burial insurance company with health questions asks about ADLs, and answering “yes” means a decline for first-day coverage. Your only option is guaranteed issue burial insurance, which has no medical exam or health questions but costs more and has a 2-year waiting period. If you die during the waiting period, your premiums are returned plus interest.',
   },
   '/burial-insurance/traumatic-brain-injury-tbi/': {
+    crumb: 'Traumatic Brain Injury',
     family: 'health',
     quickAnswer:
-      'Yes, many people with a traumatic brain injury can get burial insurance, and a stable, fully recovered injury is often no issue for first-day coverage. Your options depend on any lasting impairments, your treatment and rehabilitation, seizures, hospital stays, and your other health conditions. A recent or severe injury may lead some companies to offer only a graded, modified, or guaranteed issue plan, although first-day coverage may still be available through certain companies in some states. If you need help with daily activities like bathing or dressing, guaranteed issue is the option.',
+      'Yes, many people with a traumatic brain injury can get burial insurance, and a stable, fully recovered TBI is often no issue for first-day coverage. Your options depend on lasting impairments, treatment and rehabilitation, seizures, hospital stays, and your other health conditions. After a recent or severe injury, some companies may offer only a graded, modified, or guaranteed issue plan, although first-day coverage may still be available through certain companies in some states. If you need help with daily activities like bathing or dressing, guaranteed issue is the option.',
   },
   '/burial-insurance/valvular-heart-disease/': {
+    crumb: 'Valvular Heart Disease',
     family: 'health',
     quickAnswer:
-      'Yes, many people with valvular heart disease can get burial insurance, and stable, well-managed cases may qualify for first-day coverage. Recent valve surgery limits your options with most companies, which may offer a graded, modified, or guaranteed issue plan instead. A narrow first-day option may exist in some states when treatment is complete, you have no other significant health conditions, and your hospital history satisfies the company’s questions. If surgery or heart tests are pending, it’s best to finish them before applying.',
+      'Yes, many people with valvular heart disease can get burial insurance, and stable, well-managed valve disease may qualify for first-day coverage. Recent valve repair or replacement surgery limits your options with most companies, which may offer a graded, modified, or guaranteed issue plan instead. A narrow first-day option may exist in some states when treatment is complete, you have no other significant health conditions, and your hospital history satisfies the company’s questions. If valve surgery or heart tests are pending, it’s best to finish them before you apply.',
   },
   '/burial-insurance/wheelchair-users/': {
     family: 'health',
     quickAnswer:
-      'Yes, wheelchair users can get burial insurance, and using a wheelchair doesn’t automatically mean a waiting period. Temporary or occasional users who can walk and handle daily activities on their own can often qualify for first-day coverage, and some companies may offer it to full-time wheelchair users too, depending on why you use the wheelchair and your other health conditions. Other companies ask about wheelchair use and may decline. If you need another person’s help with daily activities like bathing, dressing, or transferring, guaranteed issue with a two-year waiting period is the option.',
+      'Yes, wheelchair users can get burial insurance, and using a wheelchair doesn’t automatically mean a waiting period. Temporary or occasional wheelchair users who can walk and handle activities of daily living on their own can often qualify for first-day coverage, and some companies may offer it to full-time wheelchair users too, depending on why you use the wheelchair and your other health conditions. Other companies ask about wheelchair use and may decline. If you need another person’s help with daily activities like bathing, dressing, or transferring, guaranteed issue with a two-year waiting period is the option.',
   },
   '/life-insurance-for-hiv-positive/': {
     family: 'health',
     crumb: 'HIV Positive',
     quickAnswer:
-      'Yes, you can get burial insurance if you’re HIV positive, but for the final expense plans we recommend, your option is guaranteed issue coverage with a two-year waiting period. These plans ask no health questions, and none of these companies will offer you first-day coverage if you are HIV positive. If you die of natural causes during the waiting period, the insurance company refunds the premiums paid plus interest, and a covered accidental death can be paid in full right away.',
+      'Yes, you can get burial insurance if you’re HIV positive, but with the final expense plans we recommend, your option is guaranteed issue whole life coverage with a two-year waiting period. These plans ask no health questions, and none of these companies will offer you first-day coverage if you are HIV positive. A natural death during the waiting period returns the premiums paid plus interest, while a covered accidental death can be paid in full right away.',
   },
 
   // Review pilot (10 pages, October 2026): representative company-review
@@ -841,7 +870,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     family: 'review',
     crumb: 'Lumico',
     quickAnswer:
-      'Lumico burial insurance is no longer available to new buyers. Lumico stopped accepting new applications in late 2024 to early 2025; its Help Center gives January 8, 2025, and says existing customers are not affected. If you already own a Lumico policy, keep it in force and don’t cancel it until a replacement policy is approved and active. If you’re shopping for burial insurance now, compare plans from other insurance companies, since many of them accept a wide range of health issues.',
+      'Lumico burial insurance is no longer available to new buyers. Lumico stopped accepting new applications in late 2024 to early 2025; the Lumico Help Center gives January 8, 2025, and says existing customers are not affected. If you already own a Lumico policy, keep it in force and don’t cancel it until a replacement policy is approved and active. If you’re shopping for burial insurance now, compare plans from other insurance companies, since many of them accept a wide range of health issues.',
   },
   '/aig-life-insurance-company-review/': {
     family: 'review', crumb: 'AIG',
@@ -852,17 +881,17 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     family: 'review',
     crumb: 'Oxford Life',
     quickAnswer:
-      'Oxford Life offers first-day coverage to applicants who qualify, so it can be a good choice if you’re in fairly good health. Its health questions are relatively strict, and we found no graded, modified, or guaranteed issue plan from Oxford, so people who don’t qualify need to look at other companies. In that case, a guaranteed issue plan comes with a two-year waiting period before the full benefit is paid for a natural death.',
+      'Oxford Life’s Assurance whole life plans offer first-day coverage to applicants who qualify, so Oxford Life can be a good choice if you’re in fairly good health. Its health questions are relatively strict, and we found no graded, modified or guaranteed issue plan from Oxford Life, so applicants who don’t qualify need to look at other insurance companies. In that case, a guaranteed issue plan comes with a two-year waiting period before the full benefit is paid for a natural death.',
   },
   '/royal-neighbors-of-america/': {
     family: 'review', crumb: 'Royal Neighbors of America',
     quickAnswer:
-      'Royal Neighbors of America is a legitimate fraternal benefit society with an A (Excellent) rating from A.M. Best, but its burial insurance is often a poor fit. Its Level plan pays the full benefit from day one, yet tighter underwriting now makes first-day coverage harder to get with common chronic conditions, and healthy people often pay more than with other top-rated carriers. Its guaranteed issue plan has a two-year waiting period and can cost up to 2 or 3 times more than other leading companies.',
+      'Royal Neighbors of America is a legitimate fraternal benefit society rated A (Excellent) by A.M. Best, but its burial insurance is often a poor fit. The Level plan pays the full death benefit from day one, yet tighter underwriting now makes first-day coverage harder to get with common chronic conditions, and healthy applicants often pay more than with other top-rated carriers. The Guaranteed Issue plan has a two-year waiting period and can cost up to 2 or 3 times more than other leading companies.',
   },
   '/lincoln-heritage-funeral-advantage-review/': {
     family: 'review', crumb: 'Lincoln Heritage',
     quickAnswer:
-      'Lincoln Heritage sells whole life burial insurance through its Funeral Advantage program. Its captive agents sell only Lincoln Heritage policies, so they can’t compare prices or coverage from other insurance companies. Lincoln Heritage’s premiums are substantially higher than comparable first-day coverage offered by competing carriers. Applicants who answer yes to certain significant health questions receive a modified plan that limits natural-death benefits for the first two years at ages 50 through 85, or three years under age 50. During those years, a natural death pays back only the premiums paid plus 10%, 20%, or 30%, depending on the policy year. Most all applicants can qualify for first-day coverage elsewhere at a lower price.',
+      'Lincoln Heritage sells whole life burial insurance through its Funeral Advantage program, and its captive agents sell only Lincoln Heritage policies, so they can’t compare prices or coverage from other insurance companies. Lincoln Heritage premiums are substantially higher than comparable first-day coverage from competing carriers. Applicants who answer yes to certain significant health questions get a modified plan that limits natural-death benefits for the first two years at ages 50 through 85, or three years under age 50; during those years, a natural death pays back only the premiums paid plus 10%, 20% or 30%, depending on the policy year. Most all applicants can qualify for first-day coverage elsewhere at a lower price.',
   },
   '/mutual-of-omaha-burial-insurance/': {
     family: 'review',
@@ -875,19 +904,19 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     family: 'review',
     crumb: 'Senior Legacy Life',
     quickAnswer:
-      'Senior Legacy Life is not an insurance company, and it doesn’t sell insurance itself. Its own website calls it a branded referral network, a dba of MJ Ventures LLC, and says it is not an insurance company or agency. When you call, your information goes to insurance agents who then contact you to sell a final expense or whole life policy, often with possible waiting periods. You won’t see real prices until an agent calls, which makes it hard to compare options.',
+      'Senior Legacy Life is not an insurance company, and it doesn’t sell insurance itself: its own website calls it a branded referral network, a dba of MJ Ventures LLC, and says it is not an insurance company or agency. When you call, your information goes to insurance agents who then contact you to sell a final expense or whole life policy, often with possible waiting periods. You see no real prices until an agent calls, which makes comparing burial insurance options hard.',
   },
   '/life-insurance-savings-group-review/': {
     family: 'review',
     crumb: 'Life Insurance Savings Group',
     quickAnswer:
-      'Life Insurance Savings Group isn’t an insurance company. It is a SelectQuote marketing brand: its website’s terms say the site is operated by SelectQuote Insurance Services or its affiliates, and its TV commercials promote guaranteed acceptance life insurance. Those plans have a two-year waiting period, so a natural death in that time returns your premiums plus an additional amount set by the contract, instead of the full benefit. Many people can qualify for first-day coverage at a lower price by comparing several companies through an independent agent.',
+      'Life Insurance Savings Group isn’t an insurance company. It is a SelectQuote marketing brand: its website’s terms say the site is operated by SelectQuote Insurance Services or its affiliates, and its TV commercials promote guaranteed acceptance life insurance. Those plans carry a two-year waiting period, so a natural death in that time returns your premiums plus an additional amount set by the contract instead of the full death benefit. Many people can qualify for first-day coverage at a lower price by comparing several companies through an independent agent.',
   },
   '/trustage-life-insurance-review/': {
     family: 'review',
     crumb: 'TruStage',
     quickAnswer:
-      'TruStage can be convenient, with no medical exam and quick decisions, but it is not always the best value. Its term life policy can look inexpensive at first, but the premium goes up every five years as you enter a new age band, and the coverage ends at age 80. Its whole life premiums stay level, while the guaranteed acceptance plan pays back premiums plus 10% for a natural death in the first two years. Compare prices with other companies before you buy.',
+      'TruStage can be convenient, with no medical exam and quick decisions, but it isn’t always the best value. TruStage Term Life can look inexpensive at first, but its premium goes up every five years as you enter a new age band, and the coverage ends at age 80. TruStage Whole Life premiums stay level, while the TruStage guaranteed acceptance plan pays back premiums plus 10% for a natural death in the first two years. Compare rates from other companies before you buy.',
   },
   '/americo-life-insurance-quit-smoking-advantage/': {
     family: 'review', crumb: 'Americo Quit Smoking Advantage',
@@ -934,113 +963,113 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     family: 'review',
     crumb: 'CICA Life',
     quickAnswer:
-      'CICA Life is a strong choice for seniors with serious health issues, because its standard plan offers first-day coverage for many conditions that most other companies decline, as long as you meet its underwriting questions. AM Best rates it B++ (Good), a lower financial strength rating than some top competitors. Its first-day rates are slightly higher than some other companies, so healthier applicants may find lower prices elsewhere. Its guaranteed issue plan has a two-year waiting period and usually costs more than other companies’ guaranteed issue plans.',
+      'CICA Life is a strong choice for seniors with serious health issues: its Superior Choice Standard plan gives first-day coverage for many conditions most other companies decline, as long as you meet its underwriting questions. AM Best rates CICA Life B++ (Good), lower than some top competitors. Its first-day rates run slightly higher than some other companies, so healthier applicants may find lower prices elsewhere. Its Superior Choice Guaranteed Issue plan has a two-year waiting period and usually costs more than other companies’ guaranteed issue plans.',
   },
   '/ethos-life-insurance-review/': {
     family: 'review', crumb: 'Ethos',
     quickAnswer:
-      'Ethos isn’t an insurance company. It’s a licensed online agency that sells term and whole life policies issued by partner insurers like Legal & General America, Ameritas Life, and TruStage. It’s built for speed, often without a medical exam, and works best for healthy young to middle-aged adults who want fast temporary coverage and don’t mind not getting the best pricing. Seniors and people with pre-existing conditions may be automatically placed in graded or small guaranteed-issue plans.',
+      'Ethos isn’t an insurance company: it’s a licensed online agency selling term and whole life policies issued by partner insurers such as Legal & General America, Ameritas Life and TruStage. Ethos is built for speed, often with no medical exam, and works best for healthy young to middle-aged adults who want fast temporary coverage and don’t mind not getting the best pricing. Seniors and applicants with pre-existing conditions may be automatically placed in graded or small guaranteed issue plans.',
   },
   '/family-benefit-life-burial-insurance-review/': {
     family: 'review', crumb: 'Family Benefit Life',
     quickAnswer:
-      'Family Benefit Life is an excellent choice for most people, mainly because of its Golden Eagle first-day coverage plan, which is known for low rates and easy approval. Its underwriting is flexible, and most health issues qualify for first-day coverage, including diabetes if you started insulin after age 40 and haven’t had insulin shock, diabetic coma, or a diabetic amputation. Family Benefit Life isn’t licensed in every state, but its sister company, Trinity Life Insurance Company, offers identical coverage where Family Benefit Life isn’t available.',
+      'Family Benefit Life is an excellent choice for most people, mainly because its Golden Eagle first-day coverage plan is known for low rates and easy approval. Its underwriting is flexible, and most health issues qualify for first-day coverage, including diabetes if you started insulin after age 40 and haven’t had insulin shock, diabetic coma or a diabetic amputation. Family Benefit Life isn’t licensed in every state, but where it isn’t available, its sister company, Trinity Life Insurance Company, offers identical coverage.',
   },
   '/fidelity-life-burial-insurance-review/': {
     family: 'review', crumb: 'Fidelity Life',
     quickAnswer:
-      'Fidelity Life’s RapiDecision Final Expense plan offers first-day coverage with no medical exam, but only if you’re healthy or have minor health issues like high blood pressure or high cholesterol, and it tends to cost more than other companies. If you answer yes to any health question, you may be offered its guaranteed issue plan instead, which has a three-year waiting period rather than the two years most guaranteed issue plans have. During that wait, a death from illness pays back only your premiums plus 5% interest.',
+      'Fidelity Life’s RapiDecision Final Expense plan offers first-day coverage with no medical exam, but only if you’re healthy or have minor health issues like high blood pressure or high cholesterol, and it tends to cost more than other companies. Answer yes to any health question and you may be offered its RapiDecision Guaranteed Issue plan instead, which has a three-year waiting period rather than the two years most guaranteed issue plans carry. During that wait, a death from illness pays back only your premiums plus 5% interest.',
   },
   '/foresters-burial-insurance-review/': {
     family: 'review', crumb: 'Foresters',
     // Summarized from the article's own text (October 2026 pilot).
     quickAnswer:
-      'Foresters burial insurance is whole life insurance called PlanRight, designed to cover final expenses. There’s no medical exam; you only answer a set of health questions. Depending on your health, you can qualify for a level, graded, or modified death benefit, and the level plan has first-day coverage. It’s a decent option in certain situations, but rarely the best value if you actually shop around.',
+      'Foresters burial insurance is PlanRight whole life insurance, built to cover final expenses. There’s no medical exam; you answer a set of health questions. Your health determines whether you qualify for the level, graded or modified death benefit, and the level plan has first-day coverage. PlanRight is a decent option in certain situations, but rarely the best value if you actually shop around.',
   },
   '/gerber-life-insurance-review/': {
     family: 'review', crumb: 'Gerber Life',
     quickAnswer:
-      'Gerber Life’s Guaranteed Issue policy accepts anyone between 50 and 80 with no health questions or medical exam, but it has a mandatory two-year waiting period, even if you’re healthy. If you die from a health or medical reason in the first two years, your family gets back only your premiums plus 10% interest; accidental death pays from day one. Its premiums are significantly higher than those of most other companies, so it only makes sense if your health is terrible and you have no other options.',
+      'Gerber Life’s Guaranteed Issue whole life policy accepts applicants ages 50 to 80 with no health questions and no medical exam, but it carries a mandatory two-year waiting period, even if you’re healthy. If you die of a health or medical cause in the first two years, your beneficiary gets back only your premiums plus 10% interest; accidental death pays the full benefit from day one. Gerber’s premiums are significantly higher than those of most other carriers, so the plan only makes sense if your health is terrible and you have no other options.',
   },
   '/great-western-burial-insurance-review/': {
     family: 'review',
     crumb: 'Great Western',
     quickAnswer:
-      'Great Western no longer sells new burial insurance. According to a notice from its parent company, Wellabe, it stopped offering new final expense policies effective August 31, 2024, and existing policies remain in force with claims still paid. When its plans were sold, healthy applicants could often find lower first-day rates elsewhere, and many applicants ended up in graded or two-year waiting period plans. If you’re shopping now, compare companies that offer first-day coverage, or a guaranteed issue plan such as Gerber Life’s if your health rules out first-day coverage.',
+      'Great Western no longer sells new burial insurance. According to a notice from its parent company, Wellabe, Great Western stopped offering new final expense policies effective August 31, 2024; existing policies remain in force, and claims are still paid. When its plans were sold, healthy applicants could often find lower first-day rates elsewhere, and many applicants ended up in Great Western’s graded or two-year waiting period plans. If you’re shopping now, compare carriers that offer first-day coverage, or a guaranteed issue plan such as Gerber Life’s if your health rules out first-day coverage.',
   },
   '/guarantee-trust-life-insurance-review/': {
     family: 'review', crumb: 'Guarantee Trust Life',
     quickAnswer:
-      'Guarantee Trust Life’s Heritage Plan is a graded benefit whole life policy for people 50 to 90 with significant health problems who don’t want a two-year waiting period plan. There’s no medical exam, just limited health questions. If you die in the first 12 months, it pays your premiums plus 5%; in months 13 to 24, it pays 50%; after 24 months, it pays 100%. Accidental death is covered in full from day one. If you can qualify for first-day coverage, that’s the better choice.',
+      'Guarantee Trust Life’s Heritage Plan is graded benefit whole life insurance for people ages 50 to 90 with significant health problems who don’t want a two-year waiting period plan. There’s no medical exam, just limited health questions. If you die in the first 12 months, the Heritage Plan pays your premiums plus 5%; in months 13 to 24, it pays 50%; after 24 months, it pays 100%. Accidental death is covered in full from day one. If you can qualify for first-day coverage, that’s the better choice.',
   },
   '/liberty-bankers-burial-insurance-review/': {
     family: 'review', crumb: 'Liberty Bankers',
     quickAnswer:
-      'Liberty Bankers sells whole life burial insurance with no medical exam, but you still have to answer health questions. Its SIMPL Preferred and SIMPL Standard plans have no waiting period, and SIMPL Standard offers first-day coverage for some serious illnesses like COPD, kidney disease, and Parkinson’s disease. If you don’t qualify, its Modified Whole Life plan is expensive and comes with a three-year waiting period. A guaranteed issue plan with a two-year waiting period is a better option than that plan.',
+      'Liberty Bankers Life sells whole life burial insurance with no medical exam, but you still have to answer health questions. Its SIMPL Preferred and SIMPL Standard plans have no waiting period, and SIMPL Standard gives first-day coverage for some serious illnesses like COPD, kidney disease, and Parkinson’s disease. If you don’t qualify for either, its Modified Whole Life plan is expensive and has a three-year waiting period. A guaranteed issue plan with a two-year waiting period is a better option than that plan.',
   },
   '/open-care-life-insurance-review/': {
     family: 'review', crumb: 'Open Care',
     quickAnswer:
-      'Open Care is a marketing company, not an insurer. When you respond to its ads, you end up with a call center representative, and the policies come from other carriers that underwrite the coverage and pay claims. Open Care markets mostly guaranteed acceptance products, which cost more than first-day coverage for people who qualify for it, and most of its policies have a 2-year waiting period when a death from natural causes only returns the premiums paid plus an additional amount, which varies by product. Many seniors with controlled conditions still qualify for first-day coverage at lower rates.',
+      'Open Care is a marketing company, not an insurer: responding to its ads connects you with a call center representative, and other carriers underwrite the policies and pay the claims. Open Care markets mostly guaranteed acceptance products, which cost more than first-day coverage for people who qualify for it, and most of its policies have a 2-year waiting period during which a death from natural causes returns only the premiums paid plus an additional amount that varies by product. Many seniors with controlled conditions still qualify for first-day coverage at lower rates.',
   },
   '/phoenix-life-burial-insurance-review-pros-cons/': {
     family: 'review', crumb: 'Phoenix Life',
     quickAnswer:
-      'Phoenix Life burial insurance, now part of Nassau Re, is a whole life plan with no medical exam that can offer first-day coverage if you qualify. The catch is price: it’s often more expensive than other companies offering similar or better coverage, and its financial ratings sit below many top insurers. It can make sense for certain health conditions, like some mental disorders, but most people will find stronger and cheaper options elsewhere.',
+      'Phoenix Life burial insurance, now part of Nassau Re, is a no-exam whole life plan, Phoenix Remembrance Life, that can offer first-day coverage if you qualify. The catch is price: it’s often more expensive than other companies offering similar or better coverage, and its financial ratings sit below many top insurers. It can make sense for certain health conditions, like some mental disorders, but most people will find stronger and cheaper options elsewhere.',
   },
   '/primerica-life-insurance-review/': {
     family: 'review', crumb: 'Primerica',
     quickAnswer:
-      'Primerica is a legitimate, financially stable company, but it only sells term life insurance, so your coverage is temporary and expires after a set period. Its policies require full medical underwriting, and when the term ends, premiums can rise sharply, which is why many policies lapse at renewal. Term coverage can play a limited role for younger people with short-term income needs, but Primerica isn’t built for final expense planning or lifetime protection.',
+      'Primerica is a legitimate, financially stable life insurance company, but it sells only term life insurance, so your coverage is temporary and expires after a set period. Primerica policies require full medical underwriting, and when the term ends, renewal premiums can rise sharply, which is why many Primerica policies lapse at renewal. Term coverage can play a limited role for younger buyers with short-term income needs, but Primerica isn’t built for final expense planning or lifetime protection.',
   },
   '/prosperity-life-burial-insurance-review-pros-cons/': {
     family: 'review', crumb: 'Prosperity Life',
     quickAnswer:
-      'Prosperity Life burial insurance is a no-exam whole life policy for final expenses, with coverage usually between $1,500 and $35,000. If you qualify for its Level Benefit plan, you get full coverage from the first day, and many medical conditions qualify. If your health is worse, you may be placed in a graded plan that pays only part of the benefit in the first two years, or a modified plan with a two-year waiting period that returns premiums instead. Prosperity may be your best option if you qualify for the Level Benefit plan, but not if you only qualify for the graded or modified plans.',
+      'Prosperity Life burial insurance is no-exam whole life coverage for final expenses, usually with face amounts between $1,500 and $35,000. Qualify for the Level Benefit plan and you get full coverage from the first day, and many medical conditions qualify. With worse health, you may be placed in the Graded Benefit plan, which pays only part of the death benefit in the first two years, or the Modified Benefit plan, which has a two-year waiting period and returns premiums instead. Prosperity Life may be your best option if you qualify for the Level Benefit plan, but not if you only qualify for the Graded or Modified plans.',
   },
   '/security-national-burial-insurance-review/': { family: 'review', crumb: 'Security National' },
   '/senior-life-insurance-review/': {
     family: 'review', crumb: 'Senior Life',
     quickAnswer:
-      'Senior Life Insurance Company is a real, licensed insurer that sells final expense whole life insurance with easy approval, even if you have health issues, and you can often qualify without a medical exam. The tradeoff is cost and limitations: its rates usually run higher than the market average, coverage is usually smaller, and many plans include waiting periods before full benefits are paid. Reviews are mixed, and its captive agents only sell Senior Life products.',
+      'Senior Life Insurance Company is a real, licensed insurer selling final expense whole life insurance with easy approval, even if you have health issues, and you can often qualify without a medical exam. The tradeoff is cost and limitations: Senior Life’s rates usually run higher than the market average, its coverage is usually smaller, and many of its plans include waiting periods before full benefits are paid. Reviews are mixed, and its captive agents sell only Senior Life products.',
   },
   '/state-farm/': {
     family: 'review', crumb: 'State Farm',
     quickAnswer:
-      'State Farm’s burial insurance is a guaranteed issue whole life policy, so there are no health questions or medical exam, but everyone faces a mandatory two-year waiting period. If you die of natural causes in the first two years, your family gets only the premiums paid plus 10% interest. Coverage tops out at $15,000 in most states, and pricing is higher because every applicant is treated as high-risk. If your health is stable, a policy with simple health questions can often give you first-day coverage for a much lower monthly cost.',
+      'State Farm burial insurance is a guaranteed issue whole life policy: no health questions, no medical exam and a mandatory two-year waiting period for every buyer. If you die of natural causes in the first two years, your family receives only the premiums paid plus 10% interest. Coverage tops out at $15,000 in most states, and premiums run higher because State Farm treats every applicant as high-risk. If your health is stable, a policy with simple health questions can often give you first-day coverage for a much lower monthly premium.',
   },
   '/transamerica-burial-insurance-review/': {
     family: 'review', crumb: 'Transamerica',
     quickAnswer:
-      'Transamerica burial insurance can work, but only in the right situation. If you qualify for its Immediate Solution whole life policy, you get full coverage from day one with no waiting period. Its underwriting is tougher, though, and many people get pushed into more expensive plans or its Easy Solution graded plan with a two-year waiting period, so you could pay more and still not get full protection right away.',
+      'Transamerica burial insurance can work, but only in the right situation. If you qualify for the Immediate Solution whole life policy, you get full coverage from day one with no waiting period. Transamerica’s underwriting is tougher, though, and many applicants get pushed into more expensive plans or the Easy Solution graded plan with its two-year waiting period, so you could pay more and still not have full protection right away.',
   },
   '/trinity-life-insurance-review/': {
     family: 'review', crumb: 'Trinity Life',
     // Built from the article's own facts (V21).
     quickAnswer:
-      'Trinity Life’s burial insurance is its Golden Eagle whole life plan for ages 50 to 85, with coverage from $2,500 to $25,000. If you can answer “no” to its health questions, you get full coverage from day one, with no medical exam: just health questions, a prescription check and a short phone interview. Premiums never increase, the death benefit never decreases, and the accelerated living benefit is included at no extra cost. Trinity Life isn’t licensed in every state, but its sister company, Family Benefit Life, offers identical coverage where Trinity Life isn’t available.',
+      'Trinity Life’s burial insurance is the Golden Eagle whole life plan for ages 50 to 85, with $2,500 to $25,000 of coverage. Answer “no” to its health questions and you get full coverage from day one with no medical exam: just health questions, a prescription check and a short phone interview. Premiums never increase, the death benefit never decreases and the accelerated living benefit is included at no extra cost. Trinity Life isn’t licensed in every state, but its sister company, Family Benefit Life, offers identical coverage where Trinity Life isn’t available.',
   },
   '/united-heritage-burial-insurance-review/': {
     family: 'review',
     crumb: 'United Heritage',
     quickAnswer:
-      'United Heritage offers two final expense plans. If you answer no to every health question, Protector whole life gives you full coverage from day one, but it tends to cost more than similar policies from other companies. If you qualify only for the Protector modified plan, a non-accidental death in the first two years pays back your premiums plus interest instead of the full death benefit. A.M. Best rates the company A- (Excellent).',
+      'United Heritage offers two final expense plans. If you answer no to every health question, Protector whole life gives you full coverage from day one, but it tends to cost more than similar policies from other companies. If you qualify only for the Protector modified plan, a non-accidental death in the first two years pays back your premiums plus interest instead of the full death benefit. A.M. Best rates United Heritage A- (Excellent).',
   },
   '/valife/': {
     family: 'review', crumb: 'VALife',
     quickAnswer:
-      'VALife is a legitimate whole life insurance program run by the VA for veterans with a service-connected disability rating from 0% to 100%, with up to $40,000 in coverage and no medical exam or health questions. The catch is a mandatory two-year waiting period: if you die of natural causes in the first 24 months, your family gets back only the premiums you paid plus a small amount of interest. Healthy veterans can often pay less, and get first-day coverage, with a private plan that asks health questions.',
+      'VALife is a legitimate whole life insurance program the VA runs for veterans with a service-connected disability rating from 0% to 100%, offering up to $40,000 in coverage with no medical exam or health questions. The catch is a mandatory two-year waiting period: if you die of natural causes in the first 24 months, your family gets back only the premiums you paid plus a small amount of interest. Healthy veterans can often pay less, and get first-day coverage, with a private plan that asks health questions.',
   },
   '/globe-life-price-increase/': {
     family: 'review', crumb: 'Globe Life',
     quickAnswer:
-      'Yes, on its term life insurance. Globe Life’s term policy isn’t level term: it renews every five years, and your premium rises automatically at each renewal as you move into a higher age bracket, even if your health never changes. Depending on your state, coverage ends at age 80 or 90, with no payout and no refund if you outlive it. Globe Life’s whole life plans have level premiums, with coverage up to $50,000.',
+      'Yes, on its term life insurance. Globe Life’s term policy isn’t level term: it renews every five years, and your premium rises automatically at each renewal as you move into a higher age bracket, even if your health never changes. Depending on your state, Globe Life term coverage ends at age 80 or 90, with no payout and no refund if you outlive it. Globe Life’s whole life plans have level premiums, with face amounts up to $50,000.',
   },
   '/trustage-price-increase/': {
     family: 'review',
     crumb: 'TruStage',
     quickAnswer:
-      'TruStage term life insurance goes up in price because the increases are built into the policy. The premium is based on five-year age bands, and it rises each time you enter a new band, through age 75, until the coverage ends at age 80. The policy can look inexpensive at first but become much more expensive as you get older. These increases apply to the term policy, not to TruStage’s whole life plans, whose premiums are fixed for life.',
+      'TruStage term life insurance goes up in price because the increases are built into the policy. The premium is set by five-year age bands and rises each time you enter a new band, through age 75, until the coverage ends at age 80. TruStage Term Life can look inexpensive at first but become much more expensive as you age. These increases apply to the term policy, not to TruStage’s whole life plans, whose premiums are fixed for life.',
   },
   '/senior-legacy-vs-senior-legacy-life/': { family: 'review', crumb: 'Senior Legacy' },
 
@@ -1122,19 +1151,21 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
       'Dave Ramsey recommends term life insurance and tells people to “buy term and invest the difference” instead of buying whole life insurance, which he criticizes as a poor investment. That advice can work for younger people who need to replace their income for a set number of years. Applied broadly to seniors who need coverage for funeral costs and final bills, it falls short: term life expires, and new coverage at older ages can be expensive or impossible to get. Final expense whole life insurance is permanent coverage with premiums that never increase, so the death benefit is still there when your family needs it.',
   },
   '/burial-insurance/how-to-apply-for-burial-insurance/': {
+    crumb: 'How to Apply',
     section: 'burialInsurance',
     quickAnswer:
-      'Applying for burial insurance is straightforward. You choose the type and amount of coverage, compare quotes, and fill out an application with an agent by phone or in person, which includes questions about your medical history. Some applications get approved the same day, while others need a quick phone interview or review. Applying with the right company for your health determines whether you get full coverage or a waiting period.',
+      'Applying for burial insurance is straightforward. You choose the type and amount of coverage, compare quotes from several insurance companies, and complete an application with an agent by phone or in person, including questions about your medical history. Some applications are approved the same day, while others need a quick phone interview or review. Applying with the right company for your health determines whether you get full first-day coverage or a waiting period.',
   },
   '/burial-insurance/is-burial-insurance-permanent/': {
+    crumb: 'Is Burial Insurance Permanent?',
     section: 'burialInsurance',
     quickAnswer:
-      'Yes, burial insurance is permanent coverage, not temporary. It’s a type of whole life insurance, so it stays active for your entire life as long as you keep paying the premium. Your premiums stay the same, and the death benefit does not decrease. That’s the key difference from term life insurance, which only lasts 10 to 30 years and then expires.',
+      'Yes, burial insurance is permanent coverage, not temporary. It’s a type of whole life insurance that stays in force for your entire life as long as you keep paying the premium. Your premiums stay the same, and the death benefit does not decrease. That’s the key difference from term life insurance, which lasts only 10 to 30 years and then expires.',
   },
   '/burial-insurance/life-insurance-no-exam/': {
     section: 'burialInsurance',
     quickAnswer:
-      'Yes. Final expense life insurance with no exam is whole life insurance that skips bloodwork and doctor visits, but you still answer health questions and the insurer checks your prescription records. Most no-exam plans offer full first-day coverage as long as you can pass the basic health questions. If you can’t, guaranteed acceptance plans skip the questions but always come with a 2-year waiting period for natural causes.',
+      'Yes. No exam final expense life insurance is whole life coverage that skips bloodwork and doctor visits, but you still answer health questions and the insurer checks your prescription records. Most no-exam plans offer full first-day coverage as long as you can pass the basic health questions. If you can’t, guaranteed acceptance plans skip the questions but always carry a 2-year waiting period for natural causes.',
   },
   '/burial-insurance/life-insurance-with-no-waiting-period/': {
     section: 'burialInsurance',
@@ -1145,73 +1176,82 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/no-questions-asked/': {
     section: 'burialInsurance',
     quickAnswer:
-      'Burial insurance with no questions asked is guaranteed acceptance whole life insurance: there’s no medical exam and no health questions, and your approval is guaranteed regardless of your medical conditions. The catch is the waiting period. Guaranteed acceptance policies have a two-year waiting period for natural death, and if you die of natural causes during that time, your family gets your premiums back plus an additional amount set by the contract, typically 7% to 10%. If you qualify, burial insurance with a few health questions is better, since it gives you immediate coverage at a lower cost.',
+      'No questions asked burial insurance is guaranteed acceptance whole life insurance: no medical exam, no health questions, and guaranteed approval regardless of your medical conditions. The catch is the two-year waiting period for natural death. A natural death during those two years pays your family your premiums back plus an additional amount set by the contract, typically 7% to 10%. If you qualify, burial insurance with a few health questions is better, because it gives you immediate first-day coverage at a lower premium.',
   },
   '/burial-insurance/online/': {
     section: 'burialInsurance',
     quickAnswer:
-      'Yes, you can buy burial insurance online, and it’s quick and convenient. The catch is that online forms don’t always match you with the right company based on your health, so you could get approved with higher rates or a waiting period you didn’t expect. Simplified issue plans ask a few yes-or-no health questions and cover you from day one if you qualify. Guaranteed issue plans skip the health questions but come with a two-year waiting period.',
+      'Yes, you can buy burial insurance online, and it’s quick and convenient. The catch is that online forms don’t always match you with the right insurance company for your health, so you could be approved at higher rates or with a waiting period you didn’t expect. Simplified issue plans ask a few yes-or-no health questions and cover you from day one if you qualify. Guaranteed issue plans skip the health questions but come with a two-year waiting period.',
   },
   '/burial-insurance/scams/': {
+    crumb: 'Burial Insurance Scams',
     section: 'burialInsurance',
     quickAnswer:
-      'Burial insurance scams usually come down to confusion and missing details. Watch for term insurance sold as burial insurance, which typically goes up in price every five years and may expire once you pass 80, and no-questions-asked policies that don’t cover natural causes of death from day one. Other scams include teaser rates, fake websites and agents, identity theft emails and calls, and agents who pocket your premiums. Never pay premiums in cash, and make sure the company receives your payments.',
+      'Burial insurance scams usually come down to confusion and missing details. Watch for term life insurance sold as burial insurance, which typically goes up in price every five years and may expire once you pass 80, and no-questions-asked policies that don’t cover natural causes of death from day one. Other scams include teaser rates, fake websites and agents, identity theft emails and calls, and agents who pocket your premiums. Never pay premiums in cash, and confirm the insurance company receives your payments.',
   },
   // Rewritten T2/T-2 mailer guide (October 2026; Randy's sourced research).
   '/t2-life-insurance/': {
     section: 'burialInsurance', crumb: 'T2 Life Insurance Form',
     quickAnswer:
-      'The T2 (or T-2) form is a mailer, not an insurance company or an insurance policy. Regulators have tied mailers like it to lead generation: if you send the card back, your information can go to an insurance agent or agency who contacts you to sell coverage. The mailer doesn’t decide which insurance company you’re offered, your price, your approval or any waiting period. Those depend on the actual insurance company and policy.',
+      'The T2 (or T-2) form is a final expense mailer, not an insurance company or an insurance policy. Regulators have tied mailers like it to lead generation: if you send the card back, your information can go to an insurance agent or agency who contacts you to sell coverage. The mailer doesn’t decide which insurance company you’re offered, your price, your approval or any waiting period. The actual insurance company and policy decide those.',
     related: [
       { href: '/burial-insurance/state-regulated-life-insurance/' },
       { href: '/burial-insurance/scams/' },
     ],
   },
   '/burial-insurance/with-first-day-coverage/': {
+    crumb: 'First-Day Coverage',
     section: 'burialInsurance',
     quickAnswer:
-      'Burial insurance with first-day coverage pays your full death benefit from day one, whether you die from an accident or a medical cause. To get it, you have to answer basic health questions so the insurance company can judge your risk, but there’s no medical exam. Most people qualify, even when they’re not in perfect health. If you skip the health questions, you’ll be placed into a guaranteed issue plan with a 2-year waiting period, where your family only gets premiums back plus interest if you die of natural causes early on.',
+      'Burial insurance with first-day coverage pays your full death benefit from day one, whether you die from an accident or a medical cause. To qualify, you answer basic health questions so the insurance company can judge your risk, with no medical exam. Most people qualify, even when they’re not in perfect health. Skip the health questions and you’re placed in a guaranteed issue plan with a 2-year waiting period, where a natural death early on returns only your premiums plus interest to your family.',
   },
   '/declined-for-life-insurance/': {
+    crumb: 'Declined for Life Insurance',
     section: 'burialInsurance',
     quickAnswer:
-      'A decline from one insurance company doesn’t mean every company will turn you down, because each insurer evaluates risk differently. Start by finding out exactly why you were declined, and correct any errors in your records. Life insurance companies share coded information from past applications through the Medical Information Bureau (MIB), so answer every question truthfully. An independent agent can compare companies for you, and guaranteed issue coverage, with a two-year waiting period, remains an option.',
+      'A decline from one life insurance company doesn’t mean every company will turn you down, because each insurer underwrites risk differently. Start by finding out exactly why you were declined, and correct any errors in your medical records. Life insurance companies share coded information from past applications through the Medical Information Bureau (MIB), so answer every application question truthfully. An independent agent can compare companies for your condition, and guaranteed issue coverage, with a two-year waiting period, remains an option.',
   },
   '/finding-affordable-burial-insurance/': {
+    crumb: 'Affordable Burial Insurance',
     section: 'burialInsurance',
     quickAnswer:
-      'To find affordable burial insurance, shop around and compare prices from several companies before you apply. The cheapest policies typically ask health questions, because lower risk means lower cost. Guaranteed acceptance plans skip the health questions but cost more and have a two-year waiting period for natural death. Your price depends on your age, gender, height and weight, tobacco use, health, and coverage amount, and the younger you are, the cheaper it is.',
+      'To find affordable burial insurance, shop around and compare prices from several insurance companies before you apply. The cheapest policies typically ask health questions, because lower risk means a lower premium. Guaranteed acceptance plans skip the health questions but cost more and carry a two-year waiting period for natural death. Your price depends on your age, gender, height and weight, tobacco use, health and coverage amount, and the younger you are, the cheaper it is.',
   },
   '/how-much-burial-insurance-do-i-need/': {
+    crumb: 'How Much Coverage Do I Need?',
     section: 'burialInsurance',
     quickAnswer:
-      'It depends on what you want covered. Add up the cost of the funeral and burial or cremation you want, then add medical bills, debts, and other final expenses. The average funeral and burial costs around $10,000, so it’s wise to plan on at least $15,000 to cover inflation. Most policies fall between $5,000 and $25,000, and you’ll need more if you also want to cover bills or leave extra money behind.',
+      'It depends on what you want covered. Add up the funeral and burial or cremation you want, then add medical bills, debts and other final expenses. The average funeral and burial costs around $10,000, so it’s wise to plan on at least $15,000 to cover inflation. Most burial insurance policies fall between $5,000 and $25,000, and you’ll need more to also pay bills or leave extra money behind.',
   },
   '/is-burial-insurance-worth-it/': {
+    crumb: 'Is Burial Insurance Worth It?',
     section: 'burialInsurance',
     quickAnswer:
-      'For many families, yes. Burial insurance is a whole life policy that helps keep funeral and final expenses from becoming a burden on the people you leave behind, and its premiums stay the same for life. Most applicants can qualify for first-day coverage by answering health questions, while guaranteed acceptance plans accept anyone but have a two-year waiting period for natural death, so avoid accepting a plan with a longer waiting period when a better option is available. It makes the most sense when your savings or existing life insurance wouldn’t cover your final expenses.',
+      'For many families, yes. Burial insurance is a whole life policy that keeps funeral and final expenses from becoming a burden on the people you leave behind, and its premiums stay the same for life. Most applicants can qualify for first-day coverage by answering health questions, while guaranteed acceptance plans accept anyone but have a two-year waiting period for natural death, so avoid a plan with a longer waiting period when a better option is available. It makes the most sense when your savings or existing life insurance wouldn’t cover your final expenses.',
   },
   '/the-importance-of-burial-insurance/': {
+    crumb: 'Importance of Burial Insurance',
     section: 'burialInsurance',
     quickAnswer:
-      'Burial insurance is a type of whole life insurance designed to cover funeral costs, medical bills and other final expenses, so your family isn’t left scrambling for money when you die. The payout is smaller, usually $5,000 to $25,000, and goes directly to your beneficiary, who can use it however they want. Premiums are fixed, the death benefit never decreases, and the policy lasts a lifetime.',
+      'Burial insurance is whole life insurance built to pay for funeral costs, medical bills and other final expenses, so your family isn’t left scrambling for money when you die. The death benefit is smaller, usually $5,000 to $25,000, and goes directly to your beneficiary, who can spend it however they choose. Premiums are fixed, the death benefit never decreases and the policy lasts your lifetime.',
   },
   '/life-insurance-height-weight-guidelines/': {
+    crumb: 'Height and Weight Guidelines',
     section: 'burialInsurance',
     quickAnswer:
-      'Life insurance companies use height and weight “build charts” to decide how risky you are and what you’ll pay. If your height and weight fall within a company’s optimum range, you can potentially get lower rates. If you’re above or below it, you may still qualify, possibly at a higher price, and if you’re well over or under, you may be denied by some companies but not others. Each company has its own chart, and final expense policies often have less strict build charts or may not have them at all.',
+      'Life insurance companies use height and weight “build charts” to rate your risk and set what you’ll pay. If your height and weight fall within a company’s optimum range, you can potentially get lower rates. If you’re above or below it, you may still qualify, possibly at a higher price, and if you’re well over or under, you may be denied by some companies but not others. Every insurer has its own build chart, and final expense policies often have less strict build charts or may not have them at all.',
   },
   '/funeral-plan-insurance-policies/': {
+    crumb: 'Funeral Plan Insurance',
     section: 'burialInsurance',
     quickAnswer:
-      'Funeral plan insurance is a small whole life insurance policy that pays cash to your beneficiary when you die, to cover your funeral, medical bills, and other final expenses. It is different from a prepaid funeral contract, where you pay a funeral home in advance for specific goods and services. If you qualify by answering health questions, you can get first-day coverage with no waiting period. Guaranteed acceptance plans make you wait two years before the full natural-death benefit pays, while some graded plans for people with health issues limit the benefit for three years, so if you need guaranteed acceptance, look for a two-year plan instead of accepting a longer waiting period when a better option is available.',
+      'Funeral plan insurance is a small whole life insurance policy that pays cash to your beneficiary when you die, to cover your funeral, medical bills and other final expenses. It differs from a prepaid funeral contract, where you pay a funeral home in advance for specific goods and services. If you qualify by answering health questions, you can get first-day coverage with no waiting period. Guaranteed acceptance plans make you wait two years before the full natural-death benefit pays, while some graded plans for people with health issues limit the benefit for three years, so if you need guaranteed acceptance, choose a two-year plan instead of accepting a longer waiting period when a better option is available.',
   },
   '/rapture-life-insurance/': {
     section: 'burialInsurance',
     crumb: 'Rapture Life Insurance',
     quickAnswer:
-      'No policy pays automatically because of a Rapture-style disappearance, but a claim isn’t automatically denied either. Life insurance pays when death is legally established, and a disappearance alone isn’t proof of death. Under state law, a court can eventually declare a missing person legally dead, and that declaration, along with the insurer’s claim paperwork, may allow the beneficiary to file a claim under the policy. How long that takes depends on the state and the circumstances.',
+      'No life insurance policy pays automatically because of a Rapture-style disappearance, but the claim isn’t automatically denied either. A policy pays when death is legally established, and a disappearance alone isn’t proof of death. Under state law, a court can eventually declare a missing person legally dead, and that declaration, together with the insurer’s claim paperwork, may let the beneficiary file a claim under the policy. How long that takes depends on the state and the circumstances.',
   },
   '/burial-insurance/brother/': {
     crumb: 'Burial Insurance for Brother',
@@ -1222,12 +1262,13 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/sister/': {
     section: 'burialInsurance',
     quickAnswer:
-      'Yes, you can buy burial insurance on your sister, but you must show “insurable interest,” meaning her death would cause you financial loss. That could be things like shared bills, caregiving, or debt responsibility. She also has to know about the policy and agree to it, and she must complete whatever signature or authorization process the insurance company requires, even for no-exam policies. If you skip these steps or set it up wrong, the policy can be denied or canceled.',
+      'Yes, you can buy burial insurance on your sister, but you must show “insurable interest,” meaning her death would cause you a financial loss, such as shared bills, caregiving costs, or debt responsibility. She also has to know about the policy and agree to it, and she must complete whatever signature or authorization process the insurance company requires, even for no-exam policies. Skip these steps or set the policy up wrong, and it can be denied or canceled.',
   },
   '/burial-insurance/parents/': {
+    crumb: 'Parents',
     section: 'burialInsurance',
     quickAnswer:
-      'Yes, you can take out burial insurance on your parents. As their child, you have an insurable interest, but your parents must consent and sign the application. They won’t need a medical exam, but they’ll answer some health questions and the carrier will check their prescription history. Most applicants qualify for first-day coverage even with health issues; a parent with a significant medical condition may only qualify for guaranteed issue, which has a two-year waiting period.',
+      'Yes, you can buy burial insurance on your parents. As their child, you have an insurable interest, but your parents must consent and sign the application. No medical exam is required; they answer health questions, and the carrier checks their prescription history. Most applicants qualify for first-day coverage even with health issues, while a parent with a significant medical condition may only qualify for guaranteed issue, which has a two-year waiting period.',
   },
   '/burial-insurance/can-i-buy-life-insurance-on-my-mother/': {
     section: 'burialInsurance',
@@ -1237,17 +1278,17 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/on-someone-else/': {
     section: 'burialInsurance',
     quickAnswer:
-      'Yes, buying burial insurance on someone else is possible, but you need two things: consent and insurable interest. The person has to agree to the policy and sign the application, and you must show their death would financially affect you. Children commonly buy it for parents, and spouses for each other. You can’t secretly take out a policy on someone or insure a friend. Coverage on a minor child follows different rules, set by the insurance company and state law.',
+      'Yes, you can buy burial insurance on someone else, but you need two things: consent and insurable interest. The person has to agree to the policy and sign the application, and you must show their death would affect you financially. Children commonly buy burial insurance for parents, and spouses for each other. You can’t secretly take out a policy on someone or insure a friend. Coverage on a minor child follows different rules, set by the insurance company and state law.',
   },
   '/burial-insurance/life-insurance-widows/': {
     section: 'burialInsurance',
     quickAnswer:
-      'Final expense life insurance for widows is a whole life policy that pays a smaller benefit, usually enough to cover funeral bills, medical expenses, and small debts. Premiums stay level, and the benefit never decreases. Most widows can qualify for first-day coverage through simplified issue plans, even if they take medication or manage chronic conditions. Guaranteed issue plans skip health questions but cost more and come with a two-year waiting period.',
+      'Final expense life insurance for widows is a whole life policy with a smaller benefit, usually enough for funeral bills, medical expenses and small debts. Premiums stay level, and the benefit never decreases. Most widows can qualify for first-day coverage through simplified issue plans, even if they take medication or manage chronic conditions. Guaranteed issue plans skip health questions but cost more and carry a two-year waiting period.',
   },
   '/what-happens-when-your-spouse-died-no-life-insurance/': {
     section: 'burialInsurance', crumb: 'When a Spouse Dies Without Life Insurance',
     quickAnswer:
-      'When your spouse dies without life insurance, there’s no payout coming in, so funeral costs, medical bills and debts have to be covered by savings, the estate, or family out of pocket. If there isn’t enough money, people take loans, use credit cards or sell assets just to get through it. Some help exists, like Social Security’s one-time $255 death benefit, VA burial benefits for veterans’ families and local indigent burial programs, but government help is small and won’t cover full funeral costs.',
+      'When your spouse dies without life insurance, no death benefit comes in, so the funeral, medical bills and debts are paid from savings, the estate or the family’s own pockets. If that isn’t enough, families take out loans, use credit cards or sell assets just to get through it. Some help exists, such as Social Security’s one-time $255 death benefit, VA burial benefits for veterans’ families and local indigent burial programs, but government help is small and won’t cover a full funeral.',
   },
   '/burial-insurance/for-seniors/': {
     crumb: 'Burial Policies for Seniors',
@@ -1270,30 +1311,35 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/life-insurance-for-seniors/': {
     section: 'burialInsurance', crumb: 'Life Insurance for Seniors',
     quickAnswer:
-      'Life insurance for seniors ages 50 to 85 includes term life, whole life, and burial insurance. Term life is the cheapest, but it can expire before you pass away, while whole life and burial insurance last your entire life. You don’t need a medical exam, and most seniors qualify for a first-day coverage plan even with health issues. Serious conditions often push you into guaranteed issue plans with a 2-year waiting period.',
+      'Seniors ages 50 to 85 can buy term life, whole life or burial insurance. Term life costs the least but can expire before you pass away, while whole life and burial insurance cover your entire life. You don’t need a medical exam, and most seniors qualify for a first-day coverage plan even with health issues. Serious conditions often push you into a guaranteed issue plan with a 2-year waiting period.',
   },
   '/burial-insurance/over-70/': {
+    crumb: 'Burial Insurance Over 70',
     section: 'burialInsurance',
     quickAnswer:
-      'Yes, burial insurance over 70 is still very possible, but your options depend heavily on your health and timing. Even with health problems, you can get approved. Whole life burial policies have monthly premiums that don’t increase as you age and won’t expire as long as you keep paying, but some TV and magazine policies may increase in price every five years. If you qualify for a plan with first-day coverage, it’s much better than guaranteed acceptance policies, which cost more and come with a 2-year delay. Most companies accept applicants 85 and younger.',
+      'Yes, you can still get burial insurance over 70, but your options depend heavily on your health and timing, and you can get approved even with health problems. A whole life burial policy keeps the same monthly premium as you age and won’t expire as long as you keep paying, while some TV and magazine policies may increase in price every five years. If you qualify for a plan with first-day coverage, it’s much better than a guaranteed acceptance policy, which costs more and comes with a 2-year delay. Most companies accept applicants 85 and younger.',
   },
   '/burial-insurance/over-80/': {
+    crumb: 'Burial Insurance Over 80',
     section: 'burialInsurance',
     quickAnswer:
-      'Yes, burial insurance over 80 is still available, but your options are limited and more expensive. Even with health problems, you can get approved. Whole life burial policies have monthly premiums that don’t increase as you age and won’t expire as long as you keep paying, but some TV and magazine policies may increase in price every five years. Timing matters most: very few companies will consider coverage for people over 85, so if you’re 80 to 85, now is the best time to buy.',
+      'Yes, you can still get burial insurance over 80, though your options are limited and more expensive, and you can get approved even with health problems. A whole life burial policy keeps the same monthly premium as you age and won’t expire as long as you keep paying, while some TV and magazine policies may increase in price every five years. Timing matters most: very few companies will consider coverage for people over 85, so if you’re 80 to 85, now is the best time to buy.',
   },
   '/final-expense-life-insurance-over-80/': {
+    crumb: 'Seniors Over 80',
     section: 'burialInsurance',
     quickAnswer:
-      'Yes. Final expense insurance is usually your only real option over 80, and it’s small whole life coverage meant for funeral and final expenses, with no medical exam. If your health matches a company’s guidelines, simplified issue whole life can still give you first-day coverage. If not, guaranteed issue plans accept you without health questions but cost more and have a two-year waiting period for natural causes. Each company sets its own age cutoffs, so another company may still accept you after one says no.',
+      'Yes. Over 80, final expense insurance is usually your only real option: a small whole life policy for funeral and final expenses, with no medical exam. If your health fits an insurance company’s guidelines, simplified issue whole life can still give you first-day coverage. If not, guaranteed issue plans accept you without health questions but cost more and have a two-year waiting period for natural causes. Each company sets its own age cutoffs, so another company may still accept you after one says no.',
   },
   '/final-expense-life-insurance-medicaid/': {
+    crumb: 'Final Expense and Medicaid',
     section: 'burialInsurance',
     // Quick Answer re-derived October 2026 after the Medicaid corrections (eCFR SSI and Medicaid rules).
     quickAnswer:
-      'A final expense policy doesn’t automatically disqualify you from Medicaid. Whether a policy counts depends on your state and Medicaid program, who owns it, its face value and its cash surrender value. Don’t change who owns a policy just to protect your eligibility without checking your state’s rules first, because changing ownership can count as a transfer of assets.',
+      'A final expense policy doesn’t automatically disqualify you from Medicaid. Whether Medicaid counts the policy depends on your state and Medicaid program, who owns it, its face value and its cash surrender value. Don’t change a policy’s owner just to protect your Medicaid eligibility without checking your state’s rules first, because changing ownership can count as a transfer of assets.',
   },
   '/medicaid-spend-down-rules-on-life-insurance/': {
+    crumb: 'Medicaid Spend-Down Rules',
     section: 'burialInsurance',
     quickAnswer:
       'Yes, life insurance can count. Medicaid doesn’t count the death benefit, but the cash surrender value of whole life or other permanent insurance can count toward your state’s asset limit unless an exclusion applies, such as the $1,500 total face value rule many states use. Term life has no cash value, so it usually doesn’t count. Asset limits vary by state and Medicaid program, and giving away or transferring a policy can be treated as a transfer under the five-year look-back for long-term care Medicaid.',
@@ -1305,12 +1351,13 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-vs-cremation/': {
     section: 'none',
     quickAnswer:
-      'Cremation is usually much cheaper than burial because you avoid paying for a casket, a burial plot, and cemetery fees. It also gives your family more time and options for a memorial, like a service held later or keeping or scattering the ashes. Burial costs more because the cemetery bills separately for the plot, vault, opening and closing, and marker, but it gives your family a permanent place to visit and aligns with many cultural or religious traditions.',
+      'Cremation usually costs much less than burial because it skips the casket, burial plot and cemetery fees. It also gives your family more time and memorial options, like a service held later or keeping or scattering the ashes. Burial costs more because the cemetery bills separately for the plot, vault, opening and closing, and marker, but it gives your family a permanent place to visit and fits many cultural and religious traditions.',
   },
   '/cremation-cost-and-info/': {
+    crumb: 'Cremation Cost',
     section: 'none',
     quickAnswer:
-      'A direct cremation, with no viewing or ceremony, usually runs about $1,000 to $3,000, depending on where you live and the provider. Adding services raises the price fast: the NFDA median for a cremation with a viewing and memorial service is about $6,280. The difference is the extras, like viewings, ceremonies, urns, and funeral home fees. The most expensive part is rarely the cremation itself.',
+      'Direct cremation, with no viewing or ceremony, usually costs about $1,000 to $3,000 depending on where you live and the provider. Services raise the price fast: the NFDA median for a cremation with a viewing and memorial service is about $6,280. The difference comes from viewings, ceremonies, urns and funeral home fees; the cremation itself is rarely the most expensive part.',
     related: [
       { href: '/cremation-cost-questions/' },
     ],
@@ -1318,40 +1365,43 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/cremation-cost-questions/': {
     section: 'none', crumb: 'Cremation Questions',
     quickAnswer:
-      'Cremation costs depend heavily on what you choose. Direct cremation, which skips the viewing and ceremony, is the cheapest option. Low advertised prices usually don’t include required fees like death certificates, transportation, and the basic container. Adding a viewing, chapel service, or memorial can make cremation cost about as much as a simple burial package. To save, ask for an itemized price list, compare providers, and know you can use an urn bought elsewhere.',
+      'Cremation cost depends on the services you choose. Direct cremation, which skips the viewing and ceremony, is the cheapest option. Low advertised prices usually leave out required fees for death certificates, transportation and the basic container. Adding a viewing, chapel service or memorial can make cremation cost about as much as a simple burial package. To save, ask for an itemized price list, compare cremation providers and use an urn bought elsewhere.',
   },
   '/how-much-does-a-funeral-cost/': {
+    crumb: 'Funeral Cost',
     section: 'none',
     quickAnswer:
-      'A funeral can easily cost thousands of dollars. The median cost of an adult funeral with viewing and burial in the U.S. is $7,848, or up to $9,420 if the cemetery requires a vault. A funeral with viewing and cremation costs $6,970, while a direct cremation can cost less than $1,000. Your total depends on your choices, and items like a cemetery plot, headstone, obituary, and flowers aren’t included in those figures.',
+      'A funeral can easily cost thousands of dollars. The median U.S. adult funeral with viewing and burial costs $7,848, or up to $9,420 when the cemetery requires a vault. A funeral with viewing and cremation costs $6,970, while a direct cremation can cost less than $1,000. Your total depends on your choices, and a cemetery plot, headstone, obituary and flowers aren’t included in those figures.',
     related: [
       { href: '/burial-vs-cremation/' },
       { href: '/cremation-cost-and-info/' },
     ],
   },
   '/pay-for-a-funeral-without-life-insurance/': {
+    crumb: 'Paying for a Funeral',
     section: 'none',
     quickAnswer:
-      'Without life insurance, the family typically pays the funeral costs, and most funeral homes require full payment upfront before services are scheduled. Most families scramble by using savings, credit, retirement money, loans, or online fundraisers, which drain savings or add high-interest debt. Simpler choices like direct cremation, green burial, or a memorial service without the body present can lower costs significantly. Government help is limited, such as Social Security’s one-time $255 death benefit.',
+      'Without life insurance, the family typically pays the funeral bill, and most funeral homes require full payment upfront before services are scheduled. Most families scramble with savings, credit cards, retirement money, loans or online fundraisers, which drain savings or add high-interest debt. Simpler choices like direct cremation, green burial or a memorial service without the body present can lower costs significantly. Government help is limited, such as Social Security’s one-time $255 death benefit.',
   },
   '/prepaid-caskets-pros-and-cons/': {
     section: 'none',
     quickAnswer:
-      'A prepaid casket is a merchandise contract: you choose a specific casket, pay upfront, and the funeral home promises to provide that model at the time of death. It can reduce emotional overspending and help someone who wants a very specific design, but most families don’t benefit from one. It ties your family to one funeral home and one set of rules, and portability, refunds, and substitutions depend on state law and the funeral home’s policies. Final expense life insurance pays a cash benefit your family can use at any funeral home.',
+      'A prepaid casket is a funeral home merchandise contract: you choose a specific casket model, pay upfront, and the funeral home promises to provide that model at the time of death. It can curb emotional overspending and help someone who wants a very specific design, but most families don’t benefit from one. It ties your family to one funeral home and one set of rules, and portability, refunds and substitutions depend on state law and the funeral home’s policies. Final expense life insurance pays a cash benefit your family can use at any funeral home.',
   },
   '/prepaid-funeral/': {
     section: 'none',
     // Summarized from the article's own text (October 2026 pilot).
     quickAnswer:
-      'A prepaid funeral plan lets you pay a funeral home in advance for specific services, in a lump sum or in installments. The funeral home either puts your money in a state-regulated trust fund or buys a life insurance policy with the death benefit assigned to them. You can lock in today’s prices and reduce stress for your family, but your money is tied to that funeral home.',
+      'A prepaid funeral plan lets you pay a funeral home in advance for specific services, in a lump sum or in installments. The funeral home either puts your money in a state-regulated trust fund or buys a life insurance policy with the death benefit assigned to them. You lock in today’s prices and reduce stress for your family, but your money stays tied to that one funeral home.',
     related: [
       { href: '/prepaid-caskets-pros-and-cons/' },
     ],
   },
   '/what-to-do-when-a-loved-one-dies/': {
+    crumb: 'After a Loved One Dies',
     section: 'none',
     quickAnswer:
-      'First, have the death legally pronounced by someone in authority, such as a doctor, hospice nurse, coroner or medical examiner, and get multiple copies of the death certificate. Then contact a funeral home, notify family, and start planning burial or cremation. After that, you deal with documents like the will, insurance policies and financial accounts, including starting any life insurance claim and notifying Social Security, the bank and credit card companies.',
+      'Start by having the death legally pronounced by someone with authority, such as a doctor, hospice nurse, coroner or medical examiner, and order multiple copies of the death certificate. Next, call a funeral home, notify family and plan the burial or cremation. After that, handle the will, life insurance policies and financial accounts: start any life insurance claim and notify Social Security, the bank and the credit card companies.',
   },
   '/burial-insurance/donating-your-body-to-science/': {
     section: 'none', crumb: 'Donating Your Body to Science',
@@ -1359,9 +1409,10 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
       'To donate your body to science, pre-register with a medical school, university or whole body donation program before death and sign its consent form. Tell your family and put instructions in your will so they know whom to contact. Many programs cover transportation and cremation, but some don’t cover transportation, and a program may reject your donation. That’s why you still need a backup plan, such as burial insurance, for the final expenses your family can still face.',
   },
   '/flameless-cremation-burial-insurance/': {
+    crumb: 'Flameless Cremation Insurance',
     section: 'burialInsurance',
     quickAnswer:
-      'Yes. Burial insurance pays your beneficiary a cash benefit that can generally be used for any lawful final expense, including flameless cremation (aquamation), so you don’t need a special policy, just enough coverage. Flameless cremation is legal in a growing number of states, but not all, so check your state and the providers near you. It is usually cheaper than a traditional burial, but its price can be comparable to or higher than traditional cremation. If you buy a guaranteed issue policy, the full natural-death benefit is delayed for two years.',
+      'Yes. Burial insurance pays your beneficiary a cash death benefit that can generally be used for any lawful final expense, including flameless cremation (aquamation), so you don’t need a special policy, just enough coverage. Flameless cremation is legal in a growing number of states, but not all, so check your state and the providers near you. Aquamation usually costs less than a traditional burial, but its price can be comparable to or higher than flame cremation. If you buy a guaranteed issue policy, the full natural-death benefit is delayed for two years.',
   },
   // Occupation and member-organization pages: final-expense articles go under
   // Burial Insurance; employer group life is top level.
@@ -1373,17 +1424,18 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/native-americans/': {
     section: 'burialInsurance',
     quickAnswer:
-      'Burial insurance for Native Americans works the same as it does for anyone else: there is no special policy based on Native American ancestry or tribal membership. Your eligibility depends on your age, health answers, and state, and if your health qualifies, your best option is a level death benefit plan with first-day coverage. Separately, some tribes may provide burial assistance or burial funds for eligible members, but those benefits depend on the specific tribe and program and are not life insurance.',
+      'Burial insurance for Native Americans works the same as it does for anyone else: no special policy exists based on Native American ancestry or tribal membership. Your eligibility depends on your age, health answers and state, and if your health qualifies, your best option is a level death benefit plan with first-day coverage. Separately, some tribes may provide burial assistance or burial funds for eligible members, but those benefits depend on the specific tribe and program and are not life insurance.',
   },
   '/burial-insurance/veterans/': {
     section: 'burialInsurance',
     quickAnswer:
-      'Burial insurance for veterans fills the gap that VA benefits don’t cover. The VA helps with burial allowances, transportation, and gravesites in national cemeteries, but these payments are limited and often only reimburse part of the cost. Burial insurance pays your family cash directly so they can cover all final expenses. You don’t need a medical exam, and most veterans can answer the health questions and get approved for simplified issue coverage with no waiting period. Veterans with dementia or who need another person’s help with bathing, dressing, eating, toileting or transferring qualify only for guaranteed acceptance, which has a two-year waiting period for natural death, and dialysis usually means guaranteed acceptance as well.',
+      'Burial insurance for veterans fills the gap VA burial benefits leave. The VA helps with burial allowances, transportation, and gravesites in national cemeteries, but those payments are limited and often reimburse only part of the cost. Burial insurance pays your family cash directly so they can cover every final expense. No medical exam is required, and most veterans can answer the health questions and get approved for simplified issue coverage with no waiting period. Veterans with dementia, or who need another person’s help with bathing, dressing, eating, toileting or transferring, qualify only for guaranteed acceptance, which has a two-year waiting period for natural death, and dialysis usually means guaranteed acceptance as well.',
   },
   '/final-expense-life-insurance-retired-truckers/': {
+    crumb: 'Retired Trucker Insurance',
     section: 'burialInsurance',
     quickAnswer:
-      'Yes. Most retired truckers can get final expense life insurance, and many qualify for first-day coverage even with common conditions like controlled diabetes, high blood pressure, sleep apnea, mild COPD, or past heart procedures. Your options depend on how well your conditions are controlled, recent hospitalizations or procedures, the company, and your state. Serious conditions such as continuous oxygen use, dialysis, or a recent heart attack usually lead to a graded, modified, or guaranteed acceptance plan, with only narrow exceptions, and current cancer means a guaranteed acceptance plan. Comparing companies helps you avoid a two-year waiting period you don’t need.',
+      'Yes. Most retired truckers can get final expense whole life insurance, and many qualify for first-day coverage even with common conditions like controlled diabetes, high blood pressure, sleep apnea, mild COPD or past heart procedures. Your options depend on how well those conditions are controlled, recent hospitalizations or procedures, the insurance company and your state. Serious conditions such as continuous oxygen use, dialysis or a recent heart attack usually lead to a graded, modified or guaranteed acceptance plan, with only narrow exceptions, and current cancer means a guaranteed acceptance plan. Comparing companies helps you avoid a two-year waiting period you don’t need.',
   },
   '/american-legion-life-insurance/': {
     crumb: 'American Legion Life Insurance',
@@ -1391,44 +1443,50 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     quickAnswer:
       'American Legion insurance isn’t full life insurance. The no-cost LegionCare benefit is accidental death coverage only: it pays up to $5,000 for a covered accident tied to a Legion event, $1,000 for other covered accidents and nothing for illness. The Auxiliary senior term plan, underwritten by Hartford Life and Accident Insurance Company, is guaranteed acceptance but caps coverage at $25,000 under age 65 and $10,000 at 65 or older; its premiums rise every five years, and coverage over $5,000 drops to $5,000 at age 80.',
   },
-  '/elks-lodge-life-insurance-options/': { section: 'burialInsurance' },
+  '/elks-lodge-life-insurance-options/': {
+    crumb: 'Elks Lodge Life Insurance', section: 'burialInsurance' },
   '/lions-club-member-life-insurance/': {
     section: 'burialInsurance', crumb: 'Lions Club Member Life Insurance',
     quickAnswer:
-      'Lions Club membership doesn’t include any life insurance, death benefit, or funeral benefit; the club only maintains liability insurance for official activities. To protect your family, you need your own personal coverage. Term life offers higher coverage for families who still have obligations like a mortgage or dependents, but many companies stop offering it after age 70 to 75. Whole life then becomes the main option, and simplified issue plans offer full immediate benefits and are designed to approve common conditions like high blood pressure or controlled diabetes.',
+      'Lions Club membership includes no life insurance, death benefit or funeral benefit; Lions Clubs International carries only liability insurance for official club activities. To protect your family, you need your own personal policy. Term life offers higher coverage for families who still have a mortgage, dependents or other obligations, but many companies stop offering it after age 70 to 75. After that, whole life becomes the main option, and simplified issue plans pay full benefits immediately and are designed to approve common conditions such as high blood pressure and controlled diabetes.',
   },
   '/veterans-of-foreign-wars-vfw-life-insurance-options/': {
     section: 'burialInsurance',
     crumb: 'VFW Life Insurance Options',
     quickAnswer:
-      'VFW membership does not include free life insurance that pays for a death from illness or natural causes. Members in good standing get a no-cost accidental death and dismemberment benefit of up to $1,000, which drops to 50% at age 75 and pays only for covered accidents. Term life, senior term life and extra accident coverage are sold separately through the VFW Insurance Program, and term premiums can rise as you age. For permanent coverage, many veterans compare whole life plans from independent carriers.',
+      'VFW membership includes no free life insurance that pays for a death from illness or natural causes. Members in good standing get a no-cost accidental death and dismemberment benefit of up to $1,000, which drops to 50% at age 75 and pays only for covered accidents. Term life, senior term life and extra accident coverage are sold separately through the VFW Insurance Program, and VFW term premiums can rise as you age. For permanent coverage, many veterans compare whole life plans from independent carriers.',
   },
   '/life-insurance-for-employees/': {
+    crumb: 'Life Insurance for Employees',
     section: 'none',
     quickAnswer:
-      'Life insurance through your job, usually classified as group life insurance, can be a good starting point, but it is usually not enough. It’s often free or very cheap, and many people get approved without a medical exam, but most plans only cover 1 to 2 times your salary. If you leave your job, you will usually lose the coverage. If it isn’t enough, you may need to add an individual policy, which you own and can keep even if you leave your job.',
+      'Group life insurance through your job can be a good starting point, but it usually isn’t enough. It’s often free or very cheap, and many employees get approved without a medical exam, but most plans cover only 1 to 2 times your salary, and you will usually lose the coverage when you leave your job. If group coverage falls short, you may need to add an individual life insurance policy, which you own and can keep even if you leave your job.',
   },
   // Term, mortgage protection and other products: top level for now.
   '/term-life-conversion-to-whole-life/': {
+    crumb: 'Term Life Conversion',
     section: 'none',
     quickAnswer:
-      'Yes, if your term policy has a conversion option, you can usually switch some or all of it to whole life before a deadline set in your contract, without new medical underwriting. The whole life premium is usually based on your age when you convert, and for the same amount of coverage it is generally much higher than your term premium. Converting a smaller amount can keep the premium closer to what you pay now. Check your policy for its conversion deadline, because missing it ends the option.',
+      'Yes. If your term policy has a conversion option, you can usually switch some or all of it to whole life before the deadline set in your contract, without new medical underwriting. The whole life premium is usually based on your age when you convert and, for the same coverage amount, is generally much higher than your term premium. Converting a smaller amount can keep the premium closer to what you pay now. Check your policy’s conversion deadline, because missing it ends the option.',
   },
   '/term-life-insurance-doctors/': {
+    crumb: 'Term Life for Doctors',
     section: 'none',
     quickAnswer:
-      'Doctors usually need far more life insurance than an employer plan gives them. Group plans often pay one or two times salary, while a common rule of thumb is 10 to 15 times income, and a typical range for physicians is $2,000,000 to $5,000,000, depending on specialty, debt, dependents and goals. Most doctors need longer-term, level coverage, such as a 20- or 30-year term, in a personally owned policy that follows them through every job change.',
+      'Doctors usually need far more life insurance than an employer group plan provides. Group plans often pay one or two times salary, while a common rule of thumb is 10 to 15 times income, and a typical range for physicians is $2,000,000 to $5,000,000, depending on specialty, debt, dependents and goals. Most doctors need longer-term level coverage, such as a 20- or 30-year term, in a personally owned policy that follows them through every job change.',
   },
   '/term-life-insurance-truckers/': {
+    crumb: 'Truck Driver Term Life',
     section: 'none',
     quickAnswer:
-      'Term life is usually the smartest starting point for truck drivers because it gives you the most coverage for the lowest cost. Trucking is considered higher risk, so insurers look closely at your health, driving history and job details, and your job can raise rates, but most drivers still qualify. Simplified issue term with no medical exam fits life on the road, and term lets you lock in coverage for 10, 20 or 30 years to protect your income, debts and family.',
+      'Term life is usually the smartest starting point for truck drivers because it buys the most coverage for the lowest cost. Insurers treat trucking as higher risk and look closely at your health, driving history and job details, so your job can raise rates, but most drivers still qualify. Simplified issue term with no medical exam fits life on the road, and term lets you lock in coverage for 10, 20 or 30 years to protect your income, debts and family.',
   },
   '/term-life-insurance-guide-everyone/': {
+    crumb: 'Term Life Insurance Guide',
     section: 'none',
     // Summarized from the article's own text (October 2026 pilot).
     quickAnswer:
-      'Term life insurance covers you for a set period, usually 10 to 30 years, and pays your family if you die during that time. You pay a set premium, and as long as you pay on time, the company cannot change the price during the guaranteed term. It has no cash value. Term life is usually the right tool when your largest financial risks are temporary.',
+      'A term life insurance policy covers you for a set period, usually 10 to 30 years, and pays your beneficiary if you die during that term. You pay a set premium, and as long as you pay on time, the insurance company cannot change the price during the guaranteed term. Term life builds no cash value. It is usually the right tool when your largest financial risks are temporary.',
     related: [
       { href: '/term-life-insurance-doctors/' },
     ],
@@ -1442,13 +1500,14 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/cancer-insurance/': {
     section: 'none',
     quickAnswer:
-      'Cancer insurance is optional supplemental health coverage that pays you money if you are diagnosed with a covered cancer. Depending on the policy, it pays a lump sum or set benefits during treatment, and you can use the money for deductibles, travel, lost income, and other costs your health insurance doesn’t fully cover. It doesn’t replace health insurance, and many policies have waiting periods and benefit limits. Not everyone needs it, but it may be worth considering if you have a family history of cancer or couldn’t easily cover out-of-pocket costs.',
+      'Cancer insurance is optional supplemental health coverage that pays you money after a diagnosis of a covered cancer. Depending on the policy, it pays a lump sum or set benefits during treatment, and you can spend it on deductibles, travel, lost income and other costs your health insurance doesn’t fully cover. It doesn’t replace health insurance, and many policies have waiting periods and benefit limits. Not everyone needs it, but it may be worth considering if you have a family history of cancer or couldn’t easily cover out-of-pocket costs.',
   },
   '/children-grandchild-policies/': {
+    crumb: 'Children\'s Life Insurance',
     section: 'none',
     // Rewritten October 2026 from Randy's carrier research (Gerber, Mutual of Omaha).
     quickAnswer:
-      'Children’s life insurance is usually permanent whole life coverage that a parent, grandparent or guardian buys on a minor. It can last for life and build cash value. But the details vary by insurance company, including who can apply, whether a parent must sign, who owns the policy and whether the child can buy more coverage later.',
+      'Children’s life insurance is usually permanent whole life coverage that a parent, grandparent or guardian buys on a minor. It can last for life and build cash value. The details vary by insurance company, including who can apply, whether a parent must sign, who owns the policy and whether the child can buy more coverage later.',
     related: [{ href: '/burial-insurance/on-someone-else/' }],
   },
   // IUL articles: section IUL Playbook (/iul-book/, which keeps its own layout).
@@ -1456,27 +1515,28 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     section: 'iulPlaybook', crumb: 'IUL for Church Members',
     // Rewritten October 2026 from Randy's source packet (NAIC illustrations, IRS Pub. 525, Rev. Rul. 2007-38).
     quickAnswer:
-      'Names like “Kingdom Banking” or “Infinite Banking God’s Way” describe a money strategy, not a different kind of insurance. The policy is usually an indexed universal life (IUL) policy, and religious framing doesn’t change what its contract says. Before you buy, separate the guaranteed values from the illustrated assumptions, understand the charges and how much you must pay in, and know that loans, a lapse or a surrender can create a tax bill. If you mainly need a death benefit, simpler coverage may fit better.',
+      '“Kingdom Banking” and “Infinite Banking God’s Way” name a money strategy, not a different kind of insurance. The policy behind the pitch is usually an indexed universal life (IUL) policy, and religious framing doesn’t change a word of its contract. Before you buy, separate the guaranteed values from the illustrated assumptions, know the policy charges and how much you must pay in, and understand that a policy loan, a lapse or a surrender can create a tax bill. If you mainly need a death benefit, simpler coverage may fit better.',
   },
   '/iul-book/iul-military-members-veterans/': {
+    crumb: 'IUL for Military and Veterans',
     section: 'iulPlaybook',
     quickAnswer:
-      'For most military members and veterans, an IUL is an expensive gamble they don’t need. Your gains are capped and reduced by fees, and your cost of insurance increases with age every year. If the policy underperforms, you may have to pay more to keep it active or risk losing it altogether. IULs are only suitable for a narrow group of high-income earners who are comfortable reviewing and adjusting the plan every year. For nearly all veterans, whole life or term life insurance is the safer, smarter path.',
+      'For most military members and veterans, an indexed universal life (IUL) policy is an expensive gamble they don’t need. IUL gains are capped and reduced by fees, and the cost of insurance rises with age every year. If the policy underperforms, you may have to pay more to keep it in force or risk losing it altogether. An IUL suits only a narrow group of high-income earners comfortable reviewing and adjusting the plan every year. For nearly all veterans, whole life or term life insurance is the safer, smarter path.',
   },
   '/iul-book/iul-police-officers-firefighters/': {
     section: 'iulPlaybook', crumb: 'IULs for Police and Firefighters',
     quickAnswer:
-      'For most police officers and firefighters, an IUL adds risk you don’t need. Caps limit your gains, fees erode your value, and the cost of insurance increases with age. Once the cash value is too low, the insurer demands higher premiums, and the policy may lapse if you can’t pay them. IULs only work for high-income buyers who can fund and manage them consistently for decades. Most police officers and firefighters do better with whole life or level term life insurance.',
+      'For most police officers and firefighters, an indexed universal life (IUL) policy adds risk you don’t need. Caps limit your gains, fees erode your cash value, and the cost of insurance rises with age. Once the cash value runs too low, the insurer demands higher premiums, and the policy may lapse if you can’t pay them. An IUL works only for high-income buyers who can fund and manage it consistently for decades. Most police officers and firefighters do better with whole life or level term life insurance.',
   },
   '/iul-book/iuls-for-truckers/': {
     section: 'iulPlaybook', crumb: 'IULs for Truckers',
     quickAnswer:
-      'For most truckers, an IUL is the wrong tool. Cash value growth is limited by caps and participation rates, while the cost of insurance within the policy increases each year. Missed or reduced payments during slow driving months drain the cash value, and once it drops too low, the policy can lapse unless additional premium is paid. Term life usually gives you far more coverage for the same money, while whole life or burial insurance gives stable, predictable protection that doesn’t depend on market performance.',
+      'For most truckers, an IUL is the wrong tool. Index caps and participation rates limit cash value growth, while the cost of insurance inside the policy increases each year. Missed or reduced payments during slow driving months drain the cash value, and once it drops too low, the policy can lapse unless additional premium is paid. Term life usually gives you far more coverage for the same money, while whole life or burial insurance gives stable, predictable protection that doesn’t depend on market performance.',
   },
   '/iul-book/teachers-indexed-universal-life-iul/': {
     section: 'iulPlaybook', crumb: 'IULs for Teachers',
     quickAnswer:
-      'For most teachers, an IUL ends up being more complicated and expensive than simpler options. Your gains are capped and controlled by the insurance company, and internal costs increase over time. If the policy underperforms, you may have to pay more just to keep it active, and policy loans can trigger taxes if the policy lapses. Most teachers benefit from either level term life for income protection or final expense whole life for lifetime peace of mind.',
+      'For most teachers, an indexed universal life (IUL) policy ends up more complicated and expensive than simpler options. The insurance company caps and controls your gains, and internal costs increase over time. If the policy underperforms, you may have to pay more just to keep it in force, and policy loans can trigger taxes if the policy lapses. Most teachers benefit from either level term life for income protection or final expense whole life for lifetime peace of mind.',
   },
 
   // Pillar guides (October 2026): standard article template, section Burial
@@ -1485,24 +1545,26 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     section: 'burialInsurance',
     // Summarized from the article's own text (October 2026 pilot).
     quickAnswer:
-      'Burial insurance is a type of whole life insurance designed to cover funeral, burial, and other final expenses. It usually offers smaller coverage amounts and is easier to qualify for because most plans don’t require a medical exam. Coverage lasts a lifetime, and your premiums stay the same. Your beneficiary gets a tax-free check they can use however they see fit.',
+      'Burial insurance is a type of whole life insurance designed to pay for the funeral, burial and other final expenses. It usually offers smaller coverage amounts and is easier to qualify for because most plans don’t require a medical exam. Coverage lasts a lifetime, and your premiums never change. Your beneficiary receives a tax-free check to use however they see fit.',
   },
   '/final-expense-life-insurance-complete-guide/': {
+    crumb: 'Final Expense Guide',
     section: 'burialInsurance',
     quickAnswer:
-      'Final expense life insurance is a type of whole life insurance designed to cover funeral costs, small debts, and end-of-life expenses. You pay a fixed monthly premium that stays the same for life, and coverage is usually $5,000 to $25,000, sometimes more. There’s no medical exam; you answer health questions and the company checks your prescription history. If you qualify for level benefit coverage, the full amount pays from day one. Serious or recent health problems may mean a graded or modified plan, which limits the payout during its first years, or a guaranteed acceptance plan, which has a two-year waiting period for natural death.',
+      'Final expense life insurance is a type of whole life insurance designed to cover funeral costs, small debts, and end-of-life expenses. You pay a fixed monthly premium that stays the same for life, for coverage of usually $5,000 to $25,000, sometimes more. There’s no medical exam: you answer health questions and the insurance company checks your prescription history. If you qualify for level benefit coverage, the full death benefit pays from day one. Serious or recent health problems may mean a graded or modified plan, which limits the payout during its first years, or a guaranteed acceptance plan, which has a two-year waiting period for natural death.',
   },
   '/burial-insurance/top-10-final-expense-life-insurance-companies/': {
+    crumb: 'Top 10 Final Expense Companies',
     section: 'burialInsurance',
     quickAnswer:
-      'There’s no single best final expense company for everyone, because the price and how easily you qualify depend on your age, health, medications, and state. Our top 10 list ranks the companies we help people with and shows each one’s product, ages, coverage amounts, and the health conditions it does and doesn’t accept. Most offer plans with first-day coverage, while the guaranteed issue plans on the list have a two-year waiting period and make sense only if you can’t qualify for first-day coverage.',
+      'No single final expense company is best for everyone: your price and how easily you qualify depend on your age, health, medications, and state. Our top 10 list ranks the carriers we place clients with and shows each one’s product, issue ages, face amounts, and the health conditions it does and doesn’t accept. Most offer plans with first-day coverage, while the guaranteed issue plans on the list carry a two-year waiting period and make sense only if you can’t qualify for first-day coverage.',
   },
   '/buyers-guide/': { section: 'burialInsurance' },
   '/final-expense-life-insurance-pre-existing-conditions/': {
     section: 'burialInsurance',
     crumb: 'Pre-Existing Conditions',
     quickAnswer:
-      'Yes, more often than most people think. Many common conditions still qualify for full first-day coverage, and many companies accept past cancer, current COPD, a past heart attack, or a stroke for first-day coverage. More serious or recent conditions can push you into graded or guaranteed issue plans with higher costs and delayed payouts. Guaranteed issue plans skip all health questions, but every one has a mandatory two-year waiting period for natural causes.',
+      'Yes, more often than most people think. Many common conditions still qualify for full first-day coverage, and many insurance companies accept past cancer, current COPD, a past heart attack or a stroke with first-day coverage. More serious or recent conditions can push you into graded or guaranteed issue plans with higher premiums and delayed payouts. Guaranteed issue plans skip all health questions, but every one has a mandatory two-year waiting period for natural causes.',
   },
 
   // E. A–Z hub.

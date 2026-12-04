@@ -25,7 +25,7 @@ sidebar: true
 
 <p>Prosperity Life burial insurance is a type of whole life insurance designed for final expenses, and it stands out for offering first-day coverage to more people than many companies. But not everyone qualifies for that top plan. If your health is worse, you may be placed into a graded or modified policy where your family only gets partial payouts in the first 2 years or just a refund of premiums early on. Coverage is usually between $1,500 and $35,000, which is meant for funeral costs, not long-term financial protection. If you don’t understand which plan you’re getting, you can pay full price for limited early coverage.</p>
 
-<p>Complete the quote request form on this page to compare Prosperity Life with other carriers before you apply.</p>
+<p>Complete my quote request form on this page to quickly avoid costly mistakes.</p>
 
 <table>
 <thead>

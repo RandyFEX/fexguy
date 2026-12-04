@@ -17,7 +17,7 @@ sidebar: true
 
 <p>Rapture life insurance isn’t an actual type of policy you can rely on. Life insurance works based on a legal death being confirmed, which requires documentation like a death certificate. Events like disappearance or religious concepts such as the “rapture” don’t meet that requirement on their own, so no benefit would be paid unless a court eventually declares the person legally dead. If you want real protection, you need standard life insurance like term life or whole life that covers real, provable causes of death. That’s what actually protects your family financially.</p>
 
-<p>Complete the quote request form on this page to get first-day coverage that actually pays.</p>
+<p>Complete my quote request form on this page to get real coverage that actually pays.</p>
 
 <h2><strong>What the Rapture means for a life insurance policy</strong></h2>
 
