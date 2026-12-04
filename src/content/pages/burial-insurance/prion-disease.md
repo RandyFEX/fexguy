@@ -1,17 +1,17 @@
 ---
-title: "Burial Insurance with Prion Disease - [Save Money Now]"
-description: "Life insurance, final expense, or burial insurance with prion disease is available with immediate approval. Compare prices here!"
+title: "Prion Disease Burial Insurance: Guaranteed Issue and Rates"
+description: "Burial insurance with prion disease (CJD, vCJD, FFI, GSS): guaranteed issue plans with no health questions or medical exam and a 2-year wait, ages 40-85."
 robots: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/burial-insurance/prion-disease/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance with Prion Disease - [Save Money Now]"},{"property":"og:description","content":"Life insurance, final expense, or burial insurance with prion disease is available with immediate approval. Compare prices here!"},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/prion-disease/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-06-03T21:10:09-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance with Prion Disease - [Save Money Now]"},{"name":"twitter:description","content":"Life insurance, final expense, or burial insurance with prion disease is available with immediate approval. Compare prices here!"},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"10 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/\",\"name\":\"Burial Insurance with Prion Disease\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/prion-disease/\",\"name\":\"Burial Insurance with Prion Disease - [Save Money Now]\",\"datePublished\":\"2026-06-03T21:07:32-05:00\",\"dateModified\":\"2026-06-03T21:10:09-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance with Prion Disease - [Save Money Now]\",\"description\":\"Life insurance, final expense, or burial insurance with prion disease is available with immediate approval. Compare prices here!\",\"keywords\":\"burial insurance with prion disease,funeral insurance for prion disease,final expense insurance for rare neurological conditions,life insurance with prion disease diagnosis,burial insurance eligibility for neurodegenerative diseases,guaranteed issue burial insurance for prion disease,burial insurance no medical exam for rare diseases,burial insurance underwriting for prion disease,buying burial insurance with Creutzfeldt-Jakob disease,life insurance options for rare brain disorders,affordable burial insurance for neurological patients,burial insurance waiting period for prion conditions,how to get funeral insurance with a rare diagnosis,burial insurance quotes for prion disease,burial insurance for seniors with neurological decline,simplified issue burial insurance for rare disorders,burial insurance for those with terminal neurological issues,immediate benefit burial insurance for prion disease,burial insurance rates for neurodegenerative conditions,burial insurance for advanced prion disease,funeral insurance for rare disease patients,life insurance for progressive brain diseases,burial insurance after prion diagnosis,burial insurance for those requiring hospice care,burial insurance for medically complex individuals,burial insurance death benefit for prion disease,burial insurance policy for rare neurological conditions,final expense coverage for prion disease,burial insurance application with rare diagnosis,burial insurance vs life insurance for brain disorders,burial insurance for elderly with rare neurological disease,burial insurance for prion disease and cognitive impairment,burial insurance for prion disease and physical decline,burial insurance for rare disease patients over 60,burial insurance for rare disease patients over 70,funeral planning for neurodegenerative disease patients,burial insurance coverage for rare medical conditions,burial insurance with health questions for rare diseases,burial insurance for rare disease family support,burial insurance for prion disease guide\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Burial Insurance with Prion Disease - [Save Money Now]\",\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/#schema-756373\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Prion Disease Burial Insurance: Guaranteed Issue and Rates"},{"property":"og:description","content":"Burial insurance with prion disease (CJD, vCJD, FFI, GSS): guaranteed issue plans with no health questions or medical exam and a 2-year wait, ages 40-85."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/prion-disease/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-06-03T21:10:09-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Prion Disease Burial Insurance: Guaranteed Issue and Rates"},{"name":"twitter:description","content":"Burial insurance with prion disease (CJD, vCJD, FFI, GSS): guaranteed issue plans with no health questions or medical exam and a 2-year wait, ages 40-85."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"10 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/\",\"name\":\"Burial Insurance with Prion Disease\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/prion-disease/\",\"name\":\"Prion Disease Burial Insurance: Guaranteed Issue and Rates\",\"datePublished\":\"2026-06-03T21:07:32-05:00\",\"dateModified\":\"2026-06-03T21:10:09-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Prion Disease Burial Insurance: Guaranteed Issue and Rates\",\"description\":\"Burial insurance with prion disease (CJD, vCJD, FFI, GSS): guaranteed issue plans with no health questions or medical exam and a 2-year wait, ages 40-85.\",\"keywords\":\"burial insurance with prion disease,funeral insurance for prion disease,final expense insurance for rare neurological conditions,life insurance with prion disease diagnosis,burial insurance eligibility for neurodegenerative diseases,guaranteed issue burial insurance for prion disease,burial insurance no medical exam for rare diseases,burial insurance underwriting for prion disease,buying burial insurance with Creutzfeldt-Jakob disease,life insurance options for rare brain disorders,affordable burial insurance for neurological patients,burial insurance waiting period for prion conditions,how to get funeral insurance with a rare diagnosis,burial insurance quotes for prion disease,burial insurance for seniors with neurological decline,simplified issue burial insurance for rare disorders,burial insurance for those with terminal neurological issues,immediate benefit burial insurance for prion disease,burial insurance rates for neurodegenerative conditions,burial insurance for advanced prion disease,funeral insurance for rare disease patients,life insurance for progressive brain diseases,burial insurance after prion diagnosis,burial insurance for those requiring hospice care,burial insurance for medically complex individuals,burial insurance death benefit for prion disease,burial insurance policy for rare neurological conditions,final expense coverage for prion disease,burial insurance application with rare diagnosis,burial insurance vs life insurance for brain disorders,burial insurance for elderly with rare neurological disease,burial insurance for prion disease and cognitive impairment,burial insurance for prion disease and physical decline,burial insurance for rare disease patients over 60,burial insurance for rare disease patients over 70,funeral planning for neurodegenerative disease patients,burial insurance coverage for rare medical conditions,burial insurance with health questions for rare diseases,burial insurance for rare disease family support,burial insurance for prion disease guide\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Prion Disease Burial Insurance: Guaranteed Issue and Rates\",\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/#schema-756373\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/prion-disease/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Burial Insurance with Prion Disease</h1>
+<h1>Prion Disease Burial Insurance: Your Coverage Options</h1>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Prion disease is terminal, so most policies decline you immediately<br>• Guaranteed issue is usually the only option, and it has a waiting period<br>• You’ll pay high premiums for very small coverage amounts<br>• Applying after diagnosis leaves you with almost no real choices<br>• Early death during waiting period limits payout to premiums plus interest<br>• Waiting or delaying means your family may end up with nothing</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Prion disease is terminal, so most policies decline you immediately<br>• Guaranteed issue burial insurance is usually the only option, and it carries a waiting period<br>• Premiums are high for very small coverage amounts<br>• Applying after diagnosis leaves almost no real choices<br>• A death from illness during the waiting period pays only premiums plus interest<br>• Delaying can leave your family with nothing</p>
 
 <p>Prion disease is one of the most severe conditions you can have when applying for burial insurance. It’s a rare, fast-progressing, and terminal brain disease, which makes traditional life insurance approval extremely unlikely. Burial insurance, a type of whole life insurance, becomes the fallback option, but even that usually means guaranteed issue plans with higher costs and a 2-year waiting period. Insurance companies base decisions heavily on health risk, and serious conditions like this often lead to declines or expensive, limited coverage. That’s why timing matters more than anything.</p>
 
@@ -31,21 +31,21 @@ sidebar: true
 <tr>
 <td>
 <ul>
-<li><a href="#best-option-for-people-with-prion-disease">Best Option For People With Prion Disease</a></li>
-<li><a href="#burial-insurance-to-avoid">Burial Insurance To Avoid</a></li>
-<li><a href="#best-burial-insurance">Best Burial Insurance</a></li>
-<li><a href="#do-i-need-a-medical-exam">Do I Need A Medical Exam?</a></li>
-<li><a href="#burial-insurance-underwriting">Burial Insurance Underwriting</a></li>
-<li><a href="#determining-insurance-needs">Determining Insurance Needs</a></li>
+<li><a href="#best-option-for-people-with-prion-disease">Best Plan for Prion Disease</a></li>
+<li><a href="#burial-insurance-to-avoid">Burial Insurance Plans to Avoid</a></li>
+<li><a href="#best-burial-insurance">Best Type of Burial Insurance</a></li>
+<li><a href="#do-i-need-a-medical-exam">Medical Exam Requirements</a></li>
+<li><a href="#burial-insurance-underwriting">Prion Disease Underwriting</a></li>
+<li><a href="#determining-insurance-needs">How Much Coverage You Need</a></li>
 </ul>
 </td>
 <td>
 <ul>
-<li><a href="#best-way-to-pay-premiums">Best Way To Pay Premiums</a></li>
+<li><a href="#best-way-to-pay-premiums">Best Way to Pay Premiums</a></li>
 <li><a href="#burial-insurance-riders">Burial Insurance Riders</a></li>
-<li><a href="#benefits-of-burial-insurance">Benefits Of Burial Insurance</a></li>
-<li><a href="#uses-of-final-expense-insurance">Uses Of Final Expense Insurance</a></li>
-<li><a href="#what-if-i’m-declined">What If I’m Declined?</a></li>
+<li><a href="#benefits-of-burial-insurance">Burial Insurance Benefits</a></li>
+<li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
+<li><a href="#what-if-i’m-declined">After a Decline</a></li>
 <li><a href="#how-final-expense-guy-can-help">How Can Funeral Funds Help</a></li>
 </ul>
 </td>
@@ -53,19 +53,19 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="best-option-for-people-with-prion-disease"><strong>What is my best insurance option if I have a history of prion disease?</strong></h2>
+<h2 id="best-option-for-people-with-prion-disease"><strong>What is my best insurance option with a history of prion disease?</strong></h2>
 
-<p>Prion diseases are a group of <a href="https://www.hopkinsmedicine.org/health/conditions-and-diseases/prion-diseases" target="_blank" rel="noreferrer noopener">neurodegenerative diseases</a> that significantly reduces life expectancy. Your life insurance options are limited, but you may still qualify for first-day benefits.</p>
+<p>Prion diseases are a group of <a href="https://www.hopkinsmedicine.org/health/conditions-and-diseases/prion-diseases" target="_blank" rel="noreferrer noopener">neurodegenerative diseases</a> that significantly shorten life expectancy. Your life insurance options are limited, but you may still qualify for first-day benefits.</p>
 
-<p><strong>Best Option:</strong> First day benefits</p>
+<p><strong>Best Option:</strong> First-day benefits</p>
 
-<p><br><strong>What is a Guaranteed Issue Burial Insurance?</strong></p>
+<p><br><strong>What Is Guaranteed Issue Burial Insurance?</strong></p>
 
-<p><br><strong>OTHER FACTORS THAT MAY ONLY QUALIFY FOR GUARANTEED ISSUE BURIAL INSURANCE:</strong></p>
+<p><br><strong>OTHER FACTORS THAT MAY QUALIFY YOU ONLY FOR GUARANTEED ISSUE BURIAL INSURANCE:</strong></p>
 
 <p><strong><a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">Activities of Daily Living </a></strong></p>
 
-<p>Every life insurance company will ask if you need help with any of the ADL’s in the knockout section of the application. Activities of daily living include:</p>
+<p>Every life insurance company asks, in the knockout section of the application, whether you need help with any ADLs. Activities of daily living include:</p>
 
 <ul>
 <li><a rel="noreferrer noopener" href="/burial-insurance/eating-activities-of-daily-living-adl/" target="_blank">Eating</a></li>
@@ -76,36 +76,31 @@ sidebar: true
 <li><a href="/burial-insurance/transferring-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">Transferring</a> </li>
 </ul>
 
-<p>If you are in the late stage of Prion disease, you will require help with activities of daily living because your condition is getting worse. Traditional life insurance declines the application of anyone who needs help with ADLs. Guaranteed issue no questions asked is your only option for coverage.</p>
+<p>In late-stage Prion disease, you will need help with activities of daily living as your condition worsens. Traditional life insurance declines anyone who needs help with ADLs, so guaranteed issue, no questions asked, is your only option for coverage.</p>
 
-<p>You can get approved for <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">Guaranteed issue</a> burial insurance without answering any health questions. This policy is great for those with cognition loss or difficulty answering application questions coherently. </p>
+<p>You can get approved for <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">Guaranteed issue</a> burial insurance without answering any health questions, which makes it a strong fit for applicants with cognitive loss or difficulty answering application questions coherently. </p>
 
-<p>The minimum age requirement to apply is 40 to 85 years old. If you are a U.S. citizen and reside in the state where this policy is sold, and you’re within the age requirement, you will be eligible for this policy.</p>
+<p>The age requirement to apply is 40 to 85. If you’re a U.S. citizen within that age range and live in a state where the policy is sold, you’re eligible.</p>
 
-<p>The application process is quick and easy. It only takes several minutes over the phone or computer.  </p>
+<p>The application takes only several minutes by phone or computer.  </p>
 
-<p>Guaranteed issue policies can pay 100% of the face amount from day one for a covered accidental death, but they don’t pay the full benefit for natural causes of death until the two-year waiting period is over.</p>
+<p>Guaranteed issue policies can pay 100% of the face amount from day one for a covered accidental death, but they don’t pay the full benefit for natural causes of death until the two-year waiting period ends.</p>
 
-<p>If you pass away from an illness as a consequence of Prion disease, the insurance company will pay your beneficiary all the premiums you paid plus 10% interest. After the waiting period, the company will pay 100% of the death benefit for any reason for death.</p>
+<p>If you die from an illness caused by Prion disease during that period, the insurance company pays your beneficiary all the premiums you paid plus 10% interest. After the waiting period, the company pays 100% of the death benefit for any cause of death.</p>
 
 <p><strong>Best Option:</strong> Guaranteed issue burial insurance</p>
 
 <p><br><strong>Home Health Care</strong></p>
 
-<p>Aside from activities of daily living, the life insurance companies will also ask if you need home health care. Most Prion disease patients need permanent home health care during the late stage of Prion disease. If this is your condition or your loved ones, it would be best for you to take out a guaranteed issue burial insurance.</p>
+<p>Life insurance companies also ask whether you need home health care. Most Prion disease patients need permanent home health care in the late stage; if that describes you or your loved one, guaranteed issue burial insurance is the best choice.</p>
 
 <p><strong>Best Option:</strong> Guaranteed issue burial insurance</p>
 
 <p><br><strong>WHY YOU SHOULD BUY LIFE INSURANCE IF YOU HAVE PRION DISEASE</strong> </p>
 
-<p>Prion disease causes degeneration of brain cells, including
-those that control voluntary movement. The condition worsens over time. There’s
-still no cure for Prion disease, and there is no treatment discovered that
-could stop the progression of this disease.</p>
+<p>Prion disease destroys brain cells, including the cells that control voluntary movement, and worsens over time. There’s still no cure for Prion disease and no treatment that stops its progression.</p>
 
-<p>Additionally, the amount you will pay is based on your
-application age. You will save on premium if you apply now when you are
-younger.</p>
+<p>Your premium is also based on your age at application, so applying now, while you’re younger, saves on premium.</p>
 
 <h2 id="burial-insurance-to-avoid"><br><strong>What types of burial insurance should I avoid?</strong></h2>
 
@@ -152,7 +147,7 @@ younger.</p>
 <thead>
 <tr>
 <th>FUNERAL FUNDS PLAN BENEFITS</th>
-<th>Included</th>
+<th>INCLUDED</th>
 </tr>
 </thead>
 <tbody>
@@ -195,25 +190,23 @@ younger.</p>
 </tbody>
 </table>
 
-<h2 id="do-i-need-a-medical-exam"><br><strong> Do I need a medical exam to qualify?</strong></h2>
+<h2 id="do-i-need-a-medical-exam"><br><strong> Do I need a medical exam to qualify for burial insurance with prion disease?</strong></h2>
 
-<p>You are NOT required to take a medical exam to qualify for burial insurance with prion disease.</p>
+<p>No. You are NOT required to take a medical exam for burial insurance with prion disease.</p>
 
-<p>When you apply for burial insurance, you only have to answer some basic questions about your health. The application process is simple; you don’t need to provide medical records or blood and urine samples.</p>
+<p>You only answer basic health questions on the application, with no medical records and no blood or urine samples, and the insurance company often approves you within minutes.</p>
 
-<p>You’ll get the official approval from the insurance company often within minutes!</p>
+<h2 id="burial-insurance-underwriting"><br><strong>Burial insurance underwriting for prion disease</strong></h2>
 
-<h2 id="burial-insurance-underwriting"><br><strong>Burial insurance underwriting if you have prion disease</strong></h2>
+<p><strong>Burial insurance companies underwrite two ways:</strong></p>
 
-<p><strong>Burial insurance companies have two ways of underwriting:</strong></p>
+<p><strong>FIRST</strong>: They may ask a series of health questions, and your answers determine your eligibility.</p>
 
-<p><strong>FIRST</strong>: They may ask you a series of health questions. Your answers to their questions will determine your eligibility.</p>
-
-<p><strong>SECOND</strong>: They will electronically review your prescription history to verify your health.</p>
+<p><strong>SECOND</strong>: They electronically review your prescription history to verify your health.</p>
 
 <p><br><strong>HEALTH QUESTIONS:</strong></p>
 
-<p>You will typically see Prion disease asked this way:</p>
+<p>Applications typically ask about Prion disease this way:</p>
 
 <ul>
 <li>Have you ever been diagnosed, treated, or taken medication for Alzheimer’s disease, dementia, or organic brain syndrome, or mental incapacity?</li>
@@ -222,34 +215,34 @@ younger.</p>
 
 <p><br><strong>WHY DO INSURANCE COMPANIES CARE IF YOU HAVE PRION DISEASE?</strong> </p>
 
-<p>Prion disease is a degenerative brain disorder that leads to dementia and death. Symptoms can look like those of other dementia-like brain disorders. The patient will have a rapid cognitive decline. It progresses more rapidly and can be fatal within a few months, although some can last a few years.</p>
+<p>Prion disease is a degenerative brain disorder that leads to dementia and death. Its symptoms resemble other dementia-like brain disorders, but the cognitive decline is rapid: it can be fatal within a few months, although some cases last a few years.</p>
 
-<p>As with other causes of dementia, Prion disease profoundly affects the brain and the body.  They may also forget to care for themselves and get into a coma. Prion disease is a terminal illness that will result in premature death. </p>
+<p>Like other causes of dementia, Prion disease profoundly affects the brain and body. Patients may forget to care for themselves and slip into a coma. Prion disease is a terminal illness that results in premature death. </p>
 
 <p><strong>Types of Prion
 Diseases</strong></p>
 
 <ol>
 <li>Creutzfeldt-Jakob disease (CJD),</li>
-<li>Variant Creutzfeldt: Jakob disease (vCJD)</li>
+<li>Variant Creutzfeldt-Jakob disease (vCJD)</li>
 <li>Fatal Familial Insomnia (FFI)</li>
 <li>Gerstmann-Straussler-Scheinker syndrome (GSS)</li>
 <li>Kuru</li>
 </ol>
 
-<p>Prion diseases are marked by rapid mental deterioration. As Prion disease progresses, the mental symptoms worsen. Most patients eventually lapse into a coma.&#160; Respiratory failure, heart failure, pneumonia, or other infections are the common cause of death. Death usually occurs within a year.</p>
+<p>As Prion disease progresses, the mental symptoms worsen, and most patients eventually lapse into a coma.&#160; Respiratory failure, heart failure, pneumonia or other infections are the common causes of death, and death usually occurs within a year.</p>
 
-<p>Because there’s still no cure for Prion disease, a complete breakdown of the motor system is certain. It is the reason why life insurance companies are cautious about offering first-day coverage with this condition. </p>
+<p>Because Prion disease has no cure, a complete breakdown of the motor system is certain, which is why life insurance companies are cautious about offering first-day coverage. </p>
 
-<p>Life insurance companies understand that Prion diseases are serious diseases that cause premature death. If you or your family member has Prion disease, we are confident that we can find you an affordable final expense insurance policy.</p>
+<p>If you or your family member has Prion disease, we are confident we can find you an affordable final expense insurance policy.</p>
 
-<h2 id="determining-insurance-needs"><br><strong>How much insurance do I need if I have prion disease?</strong></h2>
+<h2 id="determining-insurance-needs"><br><strong>How much burial insurance do I need with prion disease?</strong></h2>
 
-<p>The amount of burial insurance you should buy varies depending on your personal and financial circumstances. However, burial insurance should cover the cost of your funeral, burial, and final expenses.</p>
+<p>The right face amount depends on your personal and financial circumstances, but burial insurance should cover your funeral, burial and final expenses.</p>
 
-<p>The first step to figuring out how much burial insurance you need is to know your end-of-life expenses. Your funeral cost is often the biggest single expense you need to pay. Other end-of-life expenses to consider are your outstanding medical bills, living expenses, credit card bills, and other debts.</p>
+<p>Start by adding up your end-of-life expenses. The funeral is often the largest single cost; also count outstanding medical bills, living expenses, credit card bills and other debts.</p>
 
-<p>Here’s an example of a funeral cost breakdown from the National Funeral Directors Association.</p>
+<p>Here’s a funeral cost breakdown from the National Funeral Directors Association.</p>
 
 <p><br>
 </p>
@@ -305,41 +298,41 @@ Diseases</strong></p>
 
 <h2 id="best-way-to-pay-premiums"><br><strong>How should I pay my premiums?</strong></h2>
 
-<p>The best way to pay your premium is through a savings or checking account. We recommend you set a bank draft from your savings or checking account. That way, the bank will automatically pay your premium each month, and you don’t need to worry about your policy lapsing due to non-payment.</p>
+<p>Pay your premium by bank draft from a savings or checking account. The bank pays the premium automatically each month, so your policy won’t lapse for non-payment.</p>
 
 <h2 id="burial-insurance-riders"><br><strong>Prion disease and burial insurance riders</strong></h2>
 
-<p>Insurance policy riders add benefits to your policy. Adding insurance riders will enhance your policy to fit your needs. Some riders are built into your policy, while others can be added at an additional cost. Most riders are affordable, and it involves little to no underwriting.</p>
+<p>Riders add benefits that tailor your burial insurance policy to your needs. Some riders are built into the policy, and others cost extra; most are affordable and involve little to no underwriting.</p>
 
-<p>Here’s a list of common burial insurance riders:</p>
+<p>Common burial insurance riders:</p>
 
 <p><br>
 </p>
 
 <h2 id="benefits-of-burial-insurance"><br><strong>Benefits of burial &amp; funeral insurance</strong></h2>
 
-<p><strong>Here are some of the benefits of purchasing a burial or funeral policy:</strong></p>
+<p><strong>Benefits of a burial or funeral insurance policy:</strong></p>
 
 <ul>
-<li><strong>No medical exam or doctor’s visit is </strong>required: easy to get approved.</li>
-<li>Ease of issue: easy to qualify and get insurance coverage.</li>
-<li>No Money Down to get approved: have your policy start whenever you want.</li>
-<li>Level premium: your premium will never increase.</li>
-<li>Fixed death benefit: your death benefit will never decrease for any reason.</li>
-<li>Permanent protection: your policy can not be canceled by the life insurance company if you continue to pay your premiums.</li>
-<li>Tax-free: the death benefit is directly paid to your beneficiary tax-free upon your death.</li>
-<li><strong>Cash value builds up</strong>: burial insurance is a whole life policy that builds cash value over time.</li>
+<li><strong>No medical exam or doctor’s visit </strong>: easy approval.</li>
+<li>Ease of issue: simple to qualify and get coverage.</li>
+<li>No money down to get approved: start your policy whenever you choose.</li>
+<li>Level premium: your premium never increases.</li>
+<li>Fixed death benefit: your death benefit never decreases for any reason.</li>
+<li>Permanent protection: the life insurance company can’t cancel your policy as long as you pay your premiums.</li>
+<li>Tax-free: the death benefit is paid directly to your beneficiary tax-free at your death.</li>
+<li><strong>Cash value</strong>: burial insurance is whole life insurance that builds cash value over time.</li>
 </ul>
 
 <h2 id="uses-of-final-expense-insurance"><br><strong>Other common uses for final expense life insurance </strong></h2>
 
-<p><strong>All of these examples are appropriate uses for Final Expense Life Insurance:</strong></p>
+<p><strong>Final expense life insurance fits each of these uses:</strong></p>
 
 <ul>
 <li>Burial insurance plan with prion disease</li>
 <li>Cremation insurance plan with prion disease</li>
 <li>Funeral home insurance plan with prion disease</li>
-<li>Final Expense insurance plan with prion disease</li>
+<li>Final expense insurance plan with prion disease</li>
 <li>Prepaid funeral plan insurance with prion disease</li>
 <li>Mortgage payment protection plan with prion disease</li>
 <li>Mortgage payoff life insurance plan with prion disease</li>
@@ -348,14 +341,10 @@ Diseases</strong></p>
 <li>Medical or doctor bill life insurance plan with prion disease</li>
 </ul>
 
-<p>We can help you with any of the plans above. Your pricing will depend on your age, health, and coverage amount for each program option.</p>
+<p>We can help with any of these plans; pricing for each depends on your age, health and coverage amount.</p>
 
-<h2 id="what-if-i’m-declined"><br><strong>What if I have been declined in the past?</strong> </h2>
+<h2 id="what-if-i’m-declined"><br><strong>What if I’ve been declined in the past?</strong> </h2>
 
-<p>Since you cannot qualify for a plan with first-day coverage, we will help you find the best first-day benefit or guaranteed issue life insurance policy with the lowest premium.</p>
+<p>Since you can’t qualify for a first-day coverage plan, we’ll find the first-day benefit or guaranteed issue life insurance policy with the lowest premium, with no medical exam or health questions, and get your application approved quickly.</p>
 
-<p>You won’t need to take a medical exam or answer health
-questions. We will help you get your life insurance application approved
-quickly.</p>
-
-<p>If you have Prion disease and are ready to apply for burial insurance, we will help you. We work with the best-rated life insurance companies in the market, and our job is to get the best policy for you that will fit your budget.</p>
+<p>When you’re ready to apply for burial insurance with Prion disease, we work with the best-rated life insurance companies in the market to get you the best policy that fits your budget.</p>
