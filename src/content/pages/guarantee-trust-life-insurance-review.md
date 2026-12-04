@@ -1,19 +1,19 @@
 ---
-title: "Guarantee Trust Life Insurance Review - Pros and Cons"
-description: "This Guarantee Trust Life insurance review will help you decide if the GTL insurance product is the right fit for you."
+title: "Guarantee Trust Life Insurance Review: Heritage Plan Rates"
+description: "Guarantee Trust Life’s Heritage Plan is graded whole life for ages 50 to 90: $2,500 to $20,000, premiums plus 5% in year one, 50% in year two."
 robots: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/guarantee-trust-life-insurance-review/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Guarantee Trust Life Insurance Review - Pros and Cons"},{"property":"og:description","content":"This Guarantee Trust Life insurance review will help you decide if the GTL insurance product is the right fit for you."},{"property":"og:url","content":"https://funeralfunds.com/guarantee-trust-life-insurance-review/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-21T20:00:17-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Guarantee Trust Life Insurance Review - Pros and Cons"},{"name":"twitter:description","content":"This Guarantee Trust Life insurance review will help you decide if the GTL insurance product is the right fit for you."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"9 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/\",\"name\":\"Guarantee Trust Life Insurance Review\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/#webpage\",\"url\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/\",\"name\":\"Guarantee Trust Life Insurance Review - Pros and Cons\",\"datePublished\":\"2026-05-21T19:59:02-05:00\",\"dateModified\":\"2026-05-21T20:00:17-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Guarantee Trust Life Insurance Review - Pros and Cons\",\"description\":\"This Guarantee Trust Life insurance review will help you decide if the GTL insurance product is the right fit for you.\",\"keywords\":\"guarantee trust life insurance,guarantee trust life insurance review,gtl life insurance reviews,guarantee trust life final expense,gtl final expense insurance,guarantee trust life burial insurance,fexguy guarantee trust life,is guarantee trust life insurance legitimate,gtl heritage life insurance review,guarantee trust life select review,gtl life insurance complaints,guarantee trust life insurance phone number,gtl final expense underwriting rules,guarantee trust life senior insurance,gtl graded death benefit whole life,affordable final expense insurance gtl,guarantee trust life am best rating,low cost senior burial insurance,gtl life insurance no medical exam,guarantee trust life simplified issue,final expense guy gtl review,gtl heritage life underwriting guidelines,guarantee trust life insurance for seniors,is gtl life insurance expensive,gtl life insurance payout timeline,guarantee trust life cash value,gtl whole life insurance pros and cons,burial insurance for high risk seniors,gtl life insurance automatic approval,guarantee trust life customer service reviews,final expense insurance with pre existing conditions,gtl life insurance application process,guarantee trust life independent broker quotes,senior life insurance age ninety gtl,gtl accident and health insurance,guarantee trust life level premium,avoid two year waiting period life insurance,how does gtl graded benefit work,funeral concierge services gtl insurance,guarantee trust life electronic application,best final expense carriers for complex health\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Guarantee Trust Life Insurance Review - Pros and Cons\",\"subjectOf\":[{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Guarantee Trust Life a good company?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, Guarantee Trust Life (GTL) is a highly reputable insurance provider. It holds an A (Excellent) financial strength rating from AM Best (as of October 2024), reflecting a strong financial foundation.\"}},{\"@type\":\"Question\",\"name\":\"Do you need a medical exam to qualify for Guarantee Trust Life?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, you do not need to take a physical medical exam or provide blood work to qualify for the GTL Heritage Plan. Approval is determined through a simplified application process containing a few basic yes-or-no health questions.\"}},{\"@type\":\"Question\",\"name\":\"Who owns Guarantee Trust Life?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Guarantee Trust Life is a mutual reserve insurance company that has been privately held and operated by the Holson family for three generations, since its founding in 1936.\"}},{\"@type\":\"Question\",\"name\":\"What is the age requirement to apply for Guarantee Trust Life?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"To apply for the GTL Heritage Plan graded whole life insurance policy, applicants must be within the issue age range of 50 to 90 years old.\"}},{\"@type\":\"Question\",\"name\":\"Is Guarantee Trust Life insurance expensive?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, GTL features highly competitive pricing. It often provides much lower premium rates than standard guaranteed issue policies for individuals with moderate-to-severe chronic health conditions.\"}},{\"@type\":\"Question\",\"name\":\"Does Guarantee Trust Life accumulate cash value and can I borrow against it?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, because the GTL Heritage Plan is structured as permanent whole life insurance, it builds cash value over time. Policyholders retain the contractual right to borrow money against this accumulated cash value during financial emergencies.\"}},{\"@type\":\"Question\",\"name\":\"Does the Guarantee Trust Life Heritage plan expire?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, the GTL Heritage Plan does not have an expiration date. It is a permanent whole life insurance policy that remains active for the duration of your life, provided that the required monthly premium payments are maintained.\"}}]}],\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/#schema-755196\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Guarantee Trust Life Insurance Review: Heritage Plan Rates"},{"property":"og:description","content":"Guarantee Trust Life’s Heritage Plan is graded whole life for ages 50 to 90: $2,500 to $20,000, premiums plus 5% in year one, 50% in year two."},{"property":"og:url","content":"https://funeralfunds.com/guarantee-trust-life-insurance-review/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-21T20:00:17-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Guarantee Trust Life Insurance Review: Heritage Plan Rates"},{"name":"twitter:description","content":"Guarantee Trust Life’s Heritage Plan is graded whole life for ages 50 to 90: $2,500 to $20,000, premiums plus 5% in year one, 50% in year two."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"9 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/\",\"name\":\"Guarantee Trust Life Insurance Review: Heritage Plan\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/#webpage\",\"url\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/\",\"name\":\"Guarantee Trust Life Insurance Review: Heritage Plan Rates\",\"datePublished\":\"2026-05-21T19:59:02-05:00\",\"dateModified\":\"2026-05-21T20:00:17-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Guarantee Trust Life Insurance Review: Heritage Plan Rates\",\"description\":\"Guarantee Trust Life’s Heritage Plan is graded whole life for ages 50 to 90: $2,500 to $20,000, premiums plus 5% in year one, 50% in year two.\",\"keywords\":\"guarantee trust life insurance,guarantee trust life insurance review,gtl life insurance reviews,guarantee trust life final expense,gtl final expense insurance,guarantee trust life burial insurance,fexguy guarantee trust life,is guarantee trust life insurance legitimate,gtl heritage life insurance review,guarantee trust life select review,gtl life insurance complaints,guarantee trust life insurance phone number,gtl final expense underwriting rules,guarantee trust life senior insurance,gtl graded death benefit whole life,affordable final expense insurance gtl,guarantee trust life am best rating,low cost senior burial insurance,gtl life insurance no medical exam,guarantee trust life simplified issue,final expense guy gtl review,gtl heritage life underwriting guidelines,guarantee trust life insurance for seniors,is gtl life insurance expensive,gtl life insurance payout timeline,guarantee trust life cash value,gtl whole life insurance pros and cons,burial insurance for high risk seniors,gtl life insurance automatic approval,guarantee trust life customer service reviews,final expense insurance with pre existing conditions,gtl life insurance application process,guarantee trust life independent broker quotes,senior life insurance age ninety gtl,gtl accident and health insurance,guarantee trust life level premium,avoid two year waiting period life insurance,how does gtl graded benefit work,funeral concierge services gtl insurance,guarantee trust life electronic application,best final expense carriers for complex health\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Guarantee Trust Life Insurance Review: Heritage Plan Rates\",\"subjectOf\":[{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Guarantee Trust Life a good company?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, Guarantee Trust Life (GTL) is a highly reputable insurance provider. It holds an A (Excellent) financial strength rating from AM Best (as of October 2024), reflecting a strong financial foundation.\"}},{\"@type\":\"Question\",\"name\":\"Do you need a medical exam to qualify for Guarantee Trust Life?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, you do not need to take a physical medical exam or provide blood work to qualify for the GTL Heritage Plan. Approval is determined through a simplified application process containing a few basic yes-or-no health questions.\"}},{\"@type\":\"Question\",\"name\":\"Who owns Guarantee Trust Life?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Guarantee Trust Life is a mutual reserve insurance company that has been privately held and operated by the Holson family for three generations, since its founding in 1936.\"}},{\"@type\":\"Question\",\"name\":\"What is the age requirement to apply for Guarantee Trust Life?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"To apply for the GTL Heritage Plan graded whole life insurance policy, applicants must be within the issue age range of 50 to 90 years old.\"}},{\"@type\":\"Question\",\"name\":\"Is Guarantee Trust Life insurance expensive?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, GTL features highly competitive pricing. It often provides much lower premium rates than standard guaranteed issue policies for individuals with moderate-to-severe chronic health conditions.\"}},{\"@type\":\"Question\",\"name\":\"Does Guarantee Trust Life accumulate cash value and can I borrow against it?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, because the GTL Heritage Plan is structured as permanent whole life insurance, it builds cash value over time. Policyholders retain the contractual right to borrow money against this accumulated cash value during financial emergencies.\"}},{\"@type\":\"Question\",\"name\":\"Does the Guarantee Trust Life Heritage plan expire?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, the GTL Heritage Plan does not have an expiration date. It is a permanent whole life insurance policy that remains active for the duration of your life, provided that the required monthly premium payments are maintained.\"}}]}],\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/#schema-755196\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/guarantee-trust-life-insurance-review/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Guarantee Trust Life Insurance Review</h1>
+<h1>Guarantee Trust Life Insurance Review: Heritage Plan</h1>
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• Guarantee Trust Life uses graded policies that are massively better than 2-year wait plans<br>• Months 1-12 policy returns premiums + 5%: no risk of losing money, great interest rate<br>• Months 13-24 policy pays out 50% of the death benefit, much better than a 2-year wait<br>• Easy approval for people with higher-risk health issues without a full 2-year wait<br>• Coverage amounts can be adjusted based on your needs and funeral costs<br>• Always let me shop for you to find the best first-day coverage options</p>
+<p>• Guarantee Trust Life’s graded Heritage Plan is massively better than a 2-year waiting period plan<br>• In months 1-12, the Heritage Plan returns premiums + 5%: no risk of losing money, and a great interest rate<br>• In months 13-24, it pays 50% of the death benefit, much better than a 2-year wait<br>• Easy approval for people with higher-risk health issues, without a full 2-year wait<br>• You choose the face amount to fit your needs and funeral costs<br>• Always let me shop for you to find the best first-day coverage options</p>
 
 <p>Guarantee Trust Life burial insurance is a whole life policy designed for final expenses, but it comes with tradeoffs. Their main product uses a graded benefit structure, which means your family doesn’t get full coverage right away. In the first year, it typically returns only your premiums plus a small percentage, and in year two, it may pay only about 50% of the benefit. That’s the catch behind the easy approval. If your goal is immediate protection, this type of policy can leave a gap when your family needs money most.</p>
 
@@ -51,55 +51,51 @@ sidebar: true
 
 <h3 id="h-what-are-my-policy-options-with-guarantee-trust-life">What are my policy options with Guarantee Trust Life?</h3>
 
-<p>Guarantee Trust Life offers Heritage Plan graded benefit whole life insurance designed for people 50-90 years old with significant health problems who do not want a policy with a two-year waiting period. </p>
+<p>Guarantee Trust Life (GTL) sells the Heritage Plan, a graded benefit whole life policy for people ages 50-90 with significant health problems who don’t want a policy with a two-year waiting period. </p>
 
 <h3>What insurance plan does Guarantee Trust Life offer?</h3>
 
-<p><strong>Guarantee Trust Life offers their whole life Heritage Plan offers the following benefits:</strong></p>
+<p><strong>Guarantee Trust Life’s whole life Heritage Plan offers these benefits:</strong></p>
 
 <ul>
-<li>No Medical Exam</li>
-<li>Limited Health Questions</li>
-<li>Ages 50-90 years old are accepted</li>
-<li>Permanent Coverage that never expires</li>
-<li>Your monthly premium will never increase</li>
-<li>$2,500 to $20,000 available coverage amount</li>
-<li>Cash value buildup that can be borrowed against in emergencies</li>
+<li>No medical exam</li>
+<li>Limited health questions</li>
+<li>Issue ages 50-90</li>
+<li>Permanent coverage that never expires</li>
+<li>A monthly premium that never increases</li>
+<li>Face amounts from $2,500 to $20,000</li>
+<li>Cash value you can borrow against in an emergency</li>
 </ul>
 
 <h3 id="h-how-does-heritage-plan-work">How does Heritage Plan work?</h3>
 
-<p>Guaranteed Trust Life Heritage Plan is a burial insurance policy designed to pay for burial, cremation, funeral, or final expenses. </p>
+<p>The Guarantee Trust Life Heritage Plan is burial insurance designed to pay for burial, cremation, funeral, or other final expenses.</p>
 
-<p>The Heritage Plan has simple health questions and easy underwriting, and they approve most health issues.</p>
+<p>The Heritage Plan has simple health questions and easy underwriting, and GTL approves most health issues.</p>
 
-<p>If you qualify for this plan, your insurance benefits will begin the day you pay your first premium. However, your death benefit will be phased in during the first two years of the policy.</p>
+<p>If you qualify, your coverage begins the day you pay your first premium, but the death benefit phases in over the policy’s first two years.</p>
 
-<p><strong>Death Benefit Payout Schedule:</strong></p>
+<p><strong>Heritage Plan death benefit payout schedule:</strong></p>
 
 <ul>
 <li><strong>1st-Day Coverage </strong>: Any accidental or catastrophic cause of death</li>
-<li><strong>Months 1-12</strong>: Death benefit is equal to premiums paid plus 5%</li>
-<li><strong>Months 13-24</strong>: Death benefit is 50% of the coverage amount</li>
-<li><strong>After 24 Months</strong>: Death benefit is 100% of the coverage amount</li>
+<li><strong>Months 1-12</strong>: Death benefit equals premiums paid plus 5%</li>
+<li><strong>Months 13-24</strong>: Death benefit is 50% of the face amount</li>
+<li><strong>After 24 Months</strong>: Death benefit is 100% of the face amount</li>
 </ul>
-
-<p>For accidental death (during the first two years) GTL would pay the full coverage amount.</p>
 
 <h3 id="h-does-guarantee-trust-life-have-any-fine-print-in-their-policy">Does Guarantee Trust Life have any “Fine Print” in their policy? </h3>
 
-<p>There is no “fine print” with the GTL Heritage plan.</p>
+<p>The GTL Heritage Plan has no “fine print.”</p>
 
-<p>However, there are some policy details to be aware of to ensure this is the right plan for you.</p>
-
-<p>Although coverage begins on the first day, they phase in the death benefit according the timeline below:</p>
+<p>Still, know these policy details to be sure the Heritage Plan is right for you. Although coverage begins on the first day, GTL phases in the death benefit on this timeline:</p>
 
 <ul>
 <li>Issue Ages: 50-90 years</li>
-<li>Death Benefit Amounts: $2,500 to $20,000<br>• Death Benefit in year one is Premiums Paid plus 5%<br>• Death Benefit in year two is 50% of the face amount<br>• Death Benefit after year two is 100% of the face amount</li>
+<li>Death Benefit Amounts: $2,500 to $20,000<br>• Year one death benefit: premiums paid plus 5%<br>• Year two death benefit: 50% of the face amount<br>• After year two: 100% of the face amount</li>
 </ul>
 
-<p>GTL will pay the full face amount for any accidental death. Accidental death coverage is a first-day benefit.</p>
+<p>Accidental death coverage is a first-day benefit: GTL pays the full face amount for any accidental death.</p>
 
 <h2 id="pros-&-cons"><strong>What are the pros &amp; cons of Guarantee Trust Life insurance?</strong></h2>
 
@@ -108,19 +104,19 @@ sidebar: true
 <p><strong>PROS</strong></p>
 
 <ul>
-<li>Easy application and phone approval</li>
-<li>Wider age availability (50-90 years old)</li>
-<li>They approved smokers at non-smoker rates</li>
-<li>No medical exams and simple health questions to answer</li>
-<li>Competitive pricing compared to most insurance companies</li>
-<li>Cash value builds in the policy. You can borrow in case of financial need</li>
-<li>GTL has lenient underwriting. They approved most health issues for coverage</li>
+<li>Easy application and approval by phone</li>
+<li>Wide issue ages (50-90 years old)</li>
+<li>Smokers approved at non-smoker rates</li>
+<li>No medical exam and simple health questions</li>
+<li>Competitive pricing compared with most insurance companies</li>
+<li>Cash value builds in the policy, and you can borrow it in a financial emergency</li>
+<li>Lenient underwriting: GTL approves most health issues for coverage</li>
 </ul>
 
 <p><strong>CONS</strong></p>
 
 <ul>
-<li>Limited coverage amount of $20,000 maximum</li>
+<li>Coverage limited to a $20,000 maximum face amount</li>
 </ul>
 
 <h2 id="other-benefits"><strong>Are there any riders or other benefits with Guarantee Trust Life life insurance?</strong></h2>
@@ -128,7 +124,7 @@ sidebar: true
 <h3>Guarantee Trust Life riders</h3>
 
 <ul>
-<li>Guarantee Trust Life includes no riders in their Heritage Plan.</li>
+<li>The Guarantee Trust Life Heritage Plan includes no riders.</li>
 </ul>
 
 <h3>Guarantee Trust Life other benefits</h3>
@@ -139,21 +135,21 @@ sidebar: true
 
 <h3>What discounts does Guarantee Trust Life offer?</h3>
 
-<p>Guarantee Trust Life offers these discounts:</p>
+<p>Guarantee Trust Life’s Heritage Plan pricing advantages:</p>
 
 <ul>
-<li>No height or weight chart to qualify</li>
+<li>No height and weight chart to qualify</li>
 <li>Smokers qualify for non-smoker rates</li>
-<li>Premium discounts compared to other companies for people with significant health problems.</li>
+<li>Lower premiums than other companies charge people with significant health problems</li>
 </ul>
 
 <h2 id="getting-approved"><strong>How do I get approved by Guarantee Trust Life?</strong></h2>
 
-<p>Guarantee Trust Life’s graded benefit whole life insurance will ask if you’ve had health issues in the last 24 months.</p>
+<p>The Guarantee Trust Life graded benefit whole life application asks about health issues in the last 24 months.</p>
 
 <h3 id="h-what-are-guarantee-trust-life-s-application-questions">What are Guarantee Trust Life’s application questions?</h3>
 
-<p>If any answer to questions 1 through 6 is YES, you are not eligible for coverage.</p>
+<p>A YES answer to any of questions 1 through 6 makes you ineligible for coverage.</p>
 
 <ol>
 <li>Within the last twenty four (24) months, have you been receiving kidney dialysis, require daily oxygen use (excluding CPAP), have an implanted defibrillator or received or been advised by a medical professional to get an organ transplant?</li>
@@ -164,15 +160,15 @@ sidebar: true
 <li>Have you been diagnosed by a medical professional as having the Human Immunodeficiency Virus (HIV), ARC or AIDS?</li>
 </ol>
 
-<p>To qualify for the Guarantee Trust Life Heritage Plan, you must answer “No” to the health questions above.</p>
+<p>To qualify for the Guarantee Trust Life Heritage Plan, you must answer “No” to every health question above.</p>
 
 <h3>How do you qualify for a GTL burial, cremation, or final expense insurance plan?</h3>
 
-<p>One good thing about GTL underwriting is that they do not check your MIB (Medical Information Bureau) records. This makes your application submission and approval process simple and easy. </p>
+<p>One advantage of GTL underwriting: Guarantee Trust Life doesn’t check your MIB (Medical Information Bureau) records, which keeps your application and approval simple and easy. </p>
 
 <h3>Is Guarantee Trust Life your best option if you have health issues?</h3>
 
-<p>Guarantee Trust life is your best option if you have any of these health problems:</p>
+<p>Guarantee Trust Life is your best option if you have any of these health conditions:</p>
 
 <ul>
 <li>Aneurysm</li>
@@ -209,17 +205,15 @@ sidebar: true
 <li>Zero Activities of Daily Living (ADL) questions</li>
 </ul>
 
-<p>With most other insurance companies, if you have any of the above health issues, they would only offer you a two-year waiting period policy (which we never recommend!). </p>
+<p>With these health issues, most other insurance companies would offer you only a two-year waiting period policy (which we never recommend!). </p>
 
 <h3>Does Guarantee Trust Life have the same day approval process?</h3>
 
-<p>Guarantee Trust Life has a simple application process through Funeral Funds.</p>
-
-<p>We can complete your application in less than 15 minutes and get your policy in force within 24 hours.</p>
+<p>Applying for Guarantee Trust Life through Funeral Funds is simple: we can complete your application in less than 15 minutes and get your policy in force within 24 hours.</p>
 
 <h2 id="pricing-examples"><strong>How can I get life insurance pricing?</strong></h2>
 
-<p>Guarantee Trust Life rates are based on your age, gender, health, coverage amount, and the state you live in at the time of application.</p>
+<p>Guarantee Trust Life rates depend on your age, gender, health, face amount, and the state you live in when you apply.</p>
 
 <table class="table-wrap" id="tablepress-226">
 <thead>
@@ -363,15 +357,15 @@ sidebar: true
 </tbody>
 </table>
 
-<p> *Pricing is for illustration purposes only and is subject to change without notice. </p>
+<p> *Rates are for illustration only and can change without notice. </p>
 
 <h3>How does Guarantee Trust Life life insurance compare?</h3>
 
-<p>We always recommend first-day coverage if possible and don’t recommend GTL if you are in good to below-average health.</p>
+<p>We always recommend first-day coverage when possible, and we don’t recommend GTL if you’re in good to below-average health.</p>
 
-<p>However, if you have some significant health issues, Guarantee Trust Life is a great way to get coverage that doesn’t take a full two years (like those garbage plans you see offered on TV).</p>
+<p>If you have significant health issues, though, Guarantee Trust Life is a great way to get coverage that doesn’t make you wait a full two years (like those garbage plans you see advertised on TV).</p>
 
-<p>If you are open to looking at better insurance companies with better rates, we can offer you some help!</p>
+<p>If you’re open to carriers with better rates, we can help!</p>
 
 <p class="quote-cta"><a class="button-link" href="#quote">GET QUOTES NOW</a></p>
 
@@ -379,9 +373,9 @@ sidebar: true
 
 <h3 id="Financial-Rating">What is Guarantee Trust Life’s operational history</h3>
 
-<p>Guarantee Trust Life is a family-owned mutual reserve company. It was established in 1936 by Richard Holson. </p>
+<p>Guarantee Trust Life is a family-owned mutual reserve company founded in 1936 by Richard Holson. </p>
 
-<p>The Holson family has remained at the company’s helm for three generations. GTL provides accident, life, and special risk insurance programs to individuals, families, and groups.</p>
+<p>Three generations of the Holson family have led the company. GTL provides accident, life, and special risk insurance programs to individuals, families, and groups.</p>
 
 <h4>Company address</h4>
 
@@ -393,27 +387,27 @@ sidebar: true
 
 <h3 id="Financial-Rating">What is Guarantee Trust Life’s financial rating?</h3>
 
-<p>Guarantee Trust Life has an A- (Excellent) rating from A.M. Best, the country’s number-one rating agency. This rating shows the financial strength of the company and its ability to pay claims on time.</p>
+<p>A.M. Best, the country’s number-one rating agency, rates Guarantee Trust Life A- (Excellent), a measure of GTL’s financial strength and its ability to pay claims on time.</p>
 
 <h3>Does Guarantee Trust Life have any consumer complaints?</h3>
 
-<p>Guarantee Trust Life has six complaints recorded in the National Association of Insurance Commissioners (NAIC). Most of the complaints are regarding claim handling.</p>
+<p>Guarantee Trust Life has six complaints recorded with the National Association of Insurance Commissioners (NAIC), most of them about claim handling.</p>
 
 <h2 id="before-you-buy"><strong>What should you know before buying Guarantee Trust Life life insurance?</strong></h2>
 
 <h3 id="Financial-Rating">What is Guarantee Trust Life’s sales process?</h3>
 
-<p>Funeral Funds as an approved agency to sell their life insurance products. GTL does not have any agents that work within the company to help you buy their insurance products.</p>
+<p>Funeral Funds is an approved agency for Guarantee Trust Life’s life insurance products. GTL has no in-house agents to help you buy its insurance.</p>
 
-<p>Working with an independent agency like Funeral Funds allows us to shop many <a href="/a-z-companies/" target="_blank" rel="noreferrer noopener">other life insurance companies</a> to see who will give you the best pricing and 1st-day coverage or benefits.</p>
+<p>As an independent agency, Funeral Funds shops many <a href="/a-z-companies/" target="_blank" rel="noreferrer noopener">other life insurance companies</a> to find who gives you the best pricing and first-day coverage or benefits.</p>
 
 <h3 id="h-are-any-health-conditions-not-accepted-by-guarantee-trust-life">Are any health conditions not accepted by Guarantee Trust Life?</h3>
 
-<p>They do not accept these health issues for GTL Heritage Plan:</p>
+<p>GTL doesn’t accept these health conditions for its Heritage Plan:</p>
 
 <ul>
 <li>Alzheimer’s or Dementia</li>
-<li>AIDs, HIV, ARC</li>
+<li>AIDS, HIV, ARC</li>
 <li>Current cancer</li>
 <li>Defibrillator implant</li>
 <li>Dementia</li>
@@ -431,11 +425,11 @@ sidebar: true
 
 <h3 id="h-how-can-i-get-pricing-help-today">How can I get pricing help today?</h3>
 
-<p>Use our quoting software below to see how Guarantee Trust Life pricing compares to other companies.</p>
+<p>Use our quoting software below to compare Guarantee Trust Life rates with other carriers.</p>
 
 <ul>
-<li>$10,000 to 15,000 is often appropriate for burial needs</li>
-<li>$3,000 to $7,000 is often appropriate for cremation needs</li>
+<li>$10,000 to 15,000 is often the right face amount for burial</li>
+<li>$3,000 to $7,000 is often the right face amount for cremation</li>
 </ul>
 
 <p class="quote-cta"><a class="button-link" href="#quote">GET QUOTES NOW</a></p>
@@ -444,53 +438,53 @@ sidebar: true
 
 <details>
 <summary><b>Is Guarantee Trust Life a good company?</b></summary>
-GTL has an A- (Excellent) financial rating, which means they can pay claims on time.
+GTL has an A- (Excellent) financial strength rating from A.M. Best, which means it can pay claims on time.
 </details>
 
 <details>
 <summary><b>Do you need a medical exam to qualify for Guarantee Trust Life?</b></summary>
-You do not need to take a medical exam to qualify for the GTL Heritage plan.
+No. The GTL Heritage Plan requires no medical exam.
 </details>
 
 <details>
 <summary><b>Who owns Guarantee Trust Life?</b></summary>
-GTL is owned by the Holson family.
+The Holson family owns GTL.
 </details>
 
 <details>
 <summary><b>What is the maximum age to apply for Guarantee Trust Life?</b></summary>
-The maximum age to apply is 90 years old.
+The maximum issue age is 90.
 </details>
 
 <details>
 <summary><b>Is Guarantee Trust Life expensive?</b></summary>
-GTL has competitive pricing.
+No. GTL’s pricing is competitive.
 </details>
 
 <details>
 <summary><b>Does Guarantee Trust Life accumulate cash value?</b></summary>
-GTL Heritage Plan is whole life insurance that accumulates cash value over time.
+Yes. The GTL Heritage Plan is whole life insurance that builds cash value over time.
 </details>
 
 <details>
 <summary><b>Can I borrow money against my life insurance with Guarantee Trust Life?</b></summary>
-GTL accumulates cash value you can borrow when you have financial need.
+Yes. You can borrow against your GTL policy’s cash value when you have a financial need.
 </details>
 
 <details>
 <summary><b>Does the Guarantee Trust Life Heritage plan expire?</b></summary>
-GTL Heritage Plan is whole life insurance that does not expire.
+No. The GTL Heritage Plan is whole life insurance and never expires.
 </details>
 
 <details>
 <summary><b>How old do you have to be to apply for Guarantee Trust Life?</b></summary>
-You must be 50-90 years old to apply for GTL Heritage Plan.
+The GTL Heritage Plan accepts applicants ages 50-90.
 </details>
 
 <details>
 <summary><b>What are the common terms used when searching for Guarantee Trust Life Insurance</b></summary>
 <ul>
-Here are some common terms people use when searching for, or describing Guarantee Trust Life life insurance Products:
+Common terms people use to search for or describe Guarantee Trust Life insurance products:
 <li>Guarantee Trust Life Burial Insurance</li>
 <li>Guarantee Trust Life Cremation Insurance</li>
 <li>Guarantee Trust Life Final Expense Insurance</li>
