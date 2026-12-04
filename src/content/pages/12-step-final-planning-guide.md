@@ -1,103 +1,100 @@
 ---
-title: "12 Step Final Planning Guide - Funeral Funds"
+title: "12-Step Funeral Planning Guide and Checklist - Funeral Funds"
 robots: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"12 Step Final Planning Guide - Funeral Funds"},{"property":"og:description","content":"Our 12-week final planning guide will help you document your final wishes. Just follow the simple steps in this article to make your funeral planning easier."},{"property":"og:url","content":"https://funeralfunds.com/12-step-final-planning-guide/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2025-10-21T09:07:54-05:00"},{"property":"og:image","content":"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg"},{"property":"og:image:secure_url","content":"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg"},{"property":"og:image:width","content":"590"},{"property":"og:image:height","content":"774"},{"property":"og:image:alt","content":"12 Step Final Planning Guide"},{"property":"og:image:type","content":"image/jpeg"},{"property":"article:published_time","content":"2021-10-07T14:17:25-05:00"},{"property":"article:modified_time","content":"2025-10-21T09:07:54-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"12 Step Final Planning Guide - Funeral Funds"},{"name":"twitter:description","content":"Our 12-week final planning guide will help you document your final wishes. Just follow the simple steps in this article to make your funeral planning easier."},{"name":"twitter:image","content":"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg"},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"16 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg\",\"url\":\"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg\",\"width\":\"200\",\"height\":\"200\",\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/\",\"name\":\"12 Step Final Planning Guide\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/#webpage\",\"url\":\"https://funeralfunds.com/12-step-final-planning-guide/\",\"name\":\"12 Step Final Planning Guide - Funeral Funds\",\"datePublished\":\"2021-10-07T14:17:25-05:00\",\"dateModified\":\"2025-10-21T09:07:54-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"12 Step Final Planning Guide - Funeral Funds\",\"datePublished\":\"2021-10-07T14:17:25-05:00\",\"dateModified\":\"2025-10-21T09:07:54-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"Our 12-week final planning guide will help you document your final wishes. Just follow the simple steps in this article to make your funeral planning easier.\",\"name\":\"12 Step Final Planning Guide - Funeral Funds\",\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/#webpage\"},\"image\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/#webpage\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"12-Step Funeral Planning Guide and Checklist - Funeral Funds"},{"property":"og:description","content":"Plan your funeral in 12 steps: body donation, burial or cremation, casket or urn, funeral home, obituary, plot, headstone, flowers, identity theft and your estate."},{"property":"og:url","content":"https://funeralfunds.com/12-step-final-planning-guide/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2025-10-21T09:07:54-05:00"},{"property":"og:image","content":"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg"},{"property":"og:image:secure_url","content":"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg"},{"property":"og:image:width","content":"590"},{"property":"og:image:height","content":"774"},{"property":"og:image:alt","content":"12 Step Final Planning Guide"},{"property":"og:image:type","content":"image/jpeg"},{"property":"article:published_time","content":"2021-10-07T14:17:25-05:00"},{"property":"article:modified_time","content":"2025-10-21T09:07:54-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"12-Step Funeral Planning Guide and Checklist - Funeral Funds"},{"name":"twitter:description","content":"Plan your funeral in 12 steps: body donation, burial or cremation, casket or urn, funeral home, obituary, plot, headstone, flowers, identity theft and your estate."},{"name":"twitter:image","content":"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg"},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"16 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg\",\"url\":\"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg\",\"width\":\"200\",\"height\":\"200\",\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/\",\"name\":\"12-Step Funeral and Final Planning Guide\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/#webpage\",\"url\":\"https://funeralfunds.com/12-step-final-planning-guide/\",\"name\":\"12-Step Funeral Planning Guide and Checklist - Funeral Funds\",\"datePublished\":\"2021-10-07T14:17:25-05:00\",\"dateModified\":\"2025-10-21T09:07:54-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"12-Step Funeral Planning Guide and Checklist - Funeral Funds\",\"datePublished\":\"2021-10-07T14:17:25-05:00\",\"dateModified\":\"2025-10-21T09:07:54-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"Plan your funeral in 12 steps: body donation, burial or cremation, casket or urn, funeral home, obituary, plot, headstone, flowers, identity theft and your estate.\",\"name\":\"12-Step Funeral Planning Guide and Checklist - Funeral Funds\",\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/#webpage\"},\"image\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2020/01/Funeral-Funds-Funeral-And-Estate-Planning-Guide.jpg\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/12-step-final-planning-guide/#webpage\"}}]}"]
 source: "live"
 search: true
 ---
 
+<h1>12-Step Funeral and Final Planning Guide</h1>
 
-<h1>12 Step Final Planning Guide</h1>
+<p>This 12-week final planning guide walks you through documenting your final wishes, from organ donation and burial or cremation to your obituary, headstone and estate, one step at a time, so your family isn't left guessing or overspending.</p>
 
-<p>Our 12-week final planning guide will help you document your final wishes. Just follow the simple steps in this article to make your funeral planning easier.</p>
-
-<p><br><strong>FOR EASIER NAVIGATION:</strong></p>
+<p><br><strong>JUMP TO A STEP:</strong></p>
 
 <ul data-article-part="toc">
-<li><strong><a href="#Week-1-–-Organ-And-Tissue-Donation">Step 1: Organ and Tissue Donation</a></strong></li>
-<li><strong><a href="#Week-2-–-Choosing-Your-Method-Of-Disposition">Step 2: Choosing Your Method of Disposition</a></strong></li>
-<li><strong><a href="#Week-3-–-Choosing-A-Casket-Or-Urn">Step 3: Choosing a Casket or Urn</a></strong></li>
+<li><strong><a href="#Week-1-–-Organ-And-Tissue-Donation">Step 1: Organ, Tissue and Body Donation</a></strong></li>
+<li><strong><a href="#Week-2-–-Choosing-Your-Method-Of-Disposition">Step 2: Choosing Burial or Cremation</a></strong></li>
+<li><strong><a href="#Week-3-–-Choosing-A-Casket-Or-Urn">Step 3: Choosing a Casket or Cremation Urn</a></strong></li>
 <li><strong><a href="#Week-4-–-Choosing-A-Funeral-Home">Step 4: Choosing a Funeral Home</a></strong></li>
-<li><strong><a href="#Week-5-–-Writing-An-Obituary">Step 5: Writing an Obituary</a></strong></li>
+<li><strong><a href="#Week-5-–-Writing-An-Obituary">Step 5: Writing Your Obituary</a></strong></li>
 <li><strong><a href="#Week-6-–-Choosing-A-Cemetery-Or-Burial-Plot">Step 6: Choosing a Cemetery or Burial Plot</a></strong></li>
 <li><strong><a href="#Week-7-–-Choosing-A-Headstone">Step 7: Choosing a Headstone</a></strong></li>
-<li><strong><a href="#Week-8-–-Choosing-Funeral-Flowers">Step 8: Choosing Funeral Flowers</a></strong></li>
-<li><strong><a href="#Week-9-–-Selecting-The-Funeral-Service">Step 9: Selecting the Funeral Service</a></strong></li>
-<li><strong><a href="#Week-10-–-Preventing-Identity-Theft">Step 10: Preventing Identity Theft</a></strong></li>
-<li><strong><a href="#Week-11-–-Proper-Medication-Disposal">Step 11: Proper Medication Disposal</a></strong></li>
-<li><strong><a href="#Week-12-–-Liquidating-Assets-After-Your-Death">Step 12: Liquidating Assets After Your Death</a></strong></li>
-<li><strong><a href="#Bonus-Content-–-Selecting-Bible-Verses-For-Your-Funeral">Bonus Content: Selecting Bible Verses for Your Funeral</a></strong></li>
+<li><strong><a href="#Week-8-–-Choosing-Funeral-Flowers">Step 8: Choosing Funeral Flowers or a Charity</a></strong></li>
+<li><strong><a href="#Week-9-–-Selecting-The-Funeral-Service">Step 9: Selecting Your Funeral or Memorial Service</a></strong></li>
+<li><strong><a href="#Week-10-–-Preventing-Identity-Theft">Step 10: Preventing Identity Theft After Death</a></strong></li>
+<li><strong><a href="#Week-11-–-Proper-Medication-Disposal">Step 11: Disposing of Unused Medications</a></strong></li>
+<li><strong><a href="#Week-12-–-Liquidating-Assets-After-Your-Death">Step 12: Distributing Your Assets After Death</a></strong></li>
+<li><strong><a href="#Bonus-Content-–-Selecting-Bible-Verses-For-Your-Funeral">Bonus: Selecting Bible Verses for Your Funeral</a></strong></li>
 </ul>
 
-<h2 id="Week-1-–-Organ-And-Tissue-Donation" class="as-h3"><strong>STEP 1: ORGAN AND TISSUE DONATION</strong></h2>
+<h2 id="Week-1-–-Organ-And-Tissue-Donation" class="as-h3"><strong>Step 1: Organ, tissue and whole-body donation</strong></h2>
 
-<p>Thinking about organ, tissue, or whole-body donation should be part of your funeral planning. Donation is a great way to help others and advance science. Whole-body donation is an excellent way to avoid the cost of funerals and burial.</p>
+<p>Your funeral plan should settle whether you'll donate organs, tissue or your whole body. Donation helps other patients and advances medical science, and whole-body donation also avoids most funeral and burial costs.</p>
 
-<p>If you choose to donate organs or tissues, it is best to do it during your driver’s license renewal. Check the box for “organ donor” for whole body donation. Check the medical schools or independent donation programs near your area.</p>
+<p>The easiest time to register as an organ or tissue donor is at your driver's license renewal: check the "organ donor" box. For whole-body donation, contact the medical schools or independent donation programs near you.</p>
 
-<p>Whole-body donation programs can provide free copies of death certificates, body transportation, cremation, and the return of your ashes to your family.</p>
+<p>Whole-body donation programs can cover free copies of the death certificate, transportation of the body, cremation and the return of your ashes to your family.</p>
 
-<p>Let your family know if you choose to donate your organ, tissue, or body to science. Also, make sure that you leave some instructions in your will so that your loved ones will know what to do when you pass away.</p>
+<p>Tell your family about your donation decision, and put instructions in your will so your loved ones know exactly what to do when you pass away.</p>
 
-<p>Make a backup plan in case the program declines to accept your body donation. The best way to do it is to purchase a burial insurance policy to cover your end-of-life expenses. This way, you will not be a burden to your family when you pass away.</p>
+<p>Have a backup plan in case the donation program declines your body. The surest backup is a burial insurance policy that pays your end-of-life expenses, so your family isn't left with the bill.</p>
 
 <div class="button-link"><a href="/burial-insurance/donating-your-body-to-science/" target="_blank" rel="noreferrer noopener">READ THE FULL WEEK 1 ARTICLE</a></div>
 
-<h2 id="Week-2-–-Choosing-Your-Method-Of-Disposition" class="as-h3"><strong><strong>STEP </strong>2: CHOOSING YOUR METHOD OF DISPOSITION</strong></h2>
+<h2 id="Week-2-–-Choosing-Your-Method-Of-Disposition" class="as-h3"><strong>Step 2: Choosing burial or cremation</strong></h2>
 
-<p>Determine if you want to be buried or cremated. Choosing the best option should be made before you pass away so that your loved ones will know your final wishes.</p>
+<p>Decide between burial and cremation before you pass away so your loved ones know your final wishes.</p>
 
-<p>Choosing between burial and cremation is a personal prerogative. It should be based on your budget, personal beliefs, religion, and other preferences.</p>
+<p>The choice is personal and should reflect your budget, personal beliefs, religion and other preferences. These pros and cons of burial and cremation will help you decide.</p>
 
-<p>We enumerated below the pros and cons of burial and cremation to help you decide on what method of disposition to use.</p>
-
-<p><strong>Burial Pros:</strong></p>
+<p><strong>Burial pros:</strong></p>
 
 <ul>
-<li>Burial is traditional and more conventional.</li>
-<li>Most religions around the world widely accept burial.</li>
-<li>Burial provides family and survivors a permanent gravesite to visit.</li>
-<li>Burial allows you to be interred close to your loved ones.</li>
+<li>Burial is the traditional, conventional choice.</li>
+<li>Most of the world's religions widely accept burial.</li>
+<li>Burial gives family and survivors a permanent gravesite to visit.</li>
+<li>Burial lets you be interred close to your loved ones.</li>
 </ul>
 
-<p><strong>Burial Cons:</strong></p>
+<p><strong>Burial cons:</strong></p>
 
 <ul>
-<li>Burial is more expensive than cremation. The average cost of a funeral is around $9,135.</li>
-<li>Visiting a gravesite may be difficult for family members who live far away.</li>
+<li>Burial costs more than cremation: the average funeral costs around $9,135.</li>
+<li>Family members who live far away may find it hard to visit the gravesite.</li>
 <li>Burials have a negative effect on the environment.</li>
 </ul>
 
-<p><strong>Cremation Pros:</strong></p>
+<p><strong>Cremation pros:</strong></p>
 
 <ul>
-<li>Cremation is more affordable than burial.</li>
-<li>Cremation helps save ground space.</li>
-<li>Urns are portable, and family members can take them if they move.</li>
-<li>Cremation offers flexibility in memorialization.</li>
+<li>Cremation costs less than burial.</li>
+<li>Cremation saves ground space.</li>
+<li>Urns are portable, so family members can take them along if they move.</li>
+<li>Cremation offers flexible memorialization options.</li>
 <li>Cremation is more environmentally friendly than burial.</li>
 </ul>
 
-<p><strong>Cremation Cons:</strong></p>
+<p><strong>Cremation cons:</strong></p>
 
 <ul>
-<li>Not all religions accept the practice of cremation.</li>
-<li>Cremation is permanent and non-reversible. Remains cannot be exhumed later.</li>
+<li>Not every religion accepts cremation.</li>
+<li>Cremation is permanent and irreversible: the remains can't be exhumed later.</li>
 <li>Cremation is not widely available.</li>
 </ul>
 
 <div class="button-link"><a href="/burial-vs-cremation/" target="_blank" rel="noreferrer noopener">READ THE FULL WEEK 2 ARTICLE</a></div>
 
-<h2 id="Week-3-–-Choosing-A-Casket-Or-Urn" class="as-h3"><strong><strong>STEP </strong>3: CHOOSING A CASKET OR URN</strong></h2>
+<h2 id="Week-3-–-Choosing-A-Casket-Or-Urn" class="as-h3"><strong>Step 3: Choosing a casket or cremation urn</strong></h2>
 
-<p>After determining your method of disposition, you can now choose if you want a casket or an urn.</p>
+<p>Once you've chosen burial or cremation, choose the casket or urn to match.</p>
 
-<p>If you decide to go for a traditional burial, it’s time to choose a casket for your funeral arrangements. Deciding which type of casket, you want will prevent your family from overspending during an emotional time.</p>
+<p>For a traditional burial, pick your casket now. Deciding the casket type in advance keeps your family from overspending during an emotional time.</p>
 
-<p>Do some research on the different types of caskets and their cost. Doing research will help you choose a beautiful casket that fits your budget.</p>
+<p>Research casket types and their costs so you can choose a casket you like that fits your budget.</p>
 
-<p><strong>Different Types of Caskets:</strong></p>
+<p><strong>Casket types:</strong></p>
 
 <ul>
 <li>Wooden caskets</li>
@@ -114,74 +111,74 @@ search: true
 <li>Oversize caskets</li>
 </ul>
 
-<p><strong>Where Can You Buy A Casket?</strong></p>
+<p><strong>Where to buy a casket:</strong></p>
 
 <ul>
 <li>Funeral homes</li>
-<li>Online providers</li>
+<li>Online casket providers</li>
 <li>Casket retailers</li>
 </ul>
 
-<p><strong>How to Buy a Casket</strong></p>
+<p><strong>How to buy a casket</strong></p>
 
-<p>Step 1: Determine what type of casket you want</p>
+<p>Step 1: Decide which casket type you want</p>
 
-<p>Step 2: Consider your budget</p>
+<p>Step 2: Set your casket budget</p>
 
-<p>Step 3: Do your research</p>
+<p>Step 3: Research casket options</p>
 
-<p>Step 4: Visit funeral home or retail showroom</p>
+<p>Step 4: Visit a funeral home or retail showroom</p>
 
-<p>Step 5: Gather necessary information</p>
+<p>Step 5: Gather the information you need</p>
 
-<p>Step 6: Compare prices</p>
+<p>Step 6: Compare casket prices</p>
 
-<p>Step 7: Document your casket choice</p>
+<p>Step 7: Record your casket choice</p>
 
-<p><br><strong>CHOOSING AN URN</strong></p>
+<p><br><strong>CHOOSING A CREMATION URN</strong></p>
 
-<p>Choosing an urn is your next step if you want to be cremated when you pass away. Determining the type of and the price range will simplify the process for your loved ones.</p>
+<p>If you want to be cremated, choose your urn next. Settling the urn type and price range now simplifies the process for your loved ones.</p>
 
-<p>Cremation urns are available in different styles, shapes, and sizes. You don’t need to buy an urn from a funeral home or crematory, and there are many vendors to choose from.</p>
+<p>Cremation urns come in many styles, shapes and sizes, and you don't have to buy one from a funeral home or crematory: many other vendors sell them.</p>
 
-<p><strong>How to Buy an Urn</strong></p>
+<p><strong>How to buy an urn</strong></p>
 
 <p>Step 1: Consider your final resting place</p>
 
-<p>Step 2: Determine your budget</p>
+<p>Step 2: Set your urn budget</p>
 
-<p>Step 3: Figure out the size of the urn your need</p>
+<p>Step 3: Work out the urn size you need</p>
 
-<p>Step 4: Determine the type of materials</p>
+<p>Step 4: Choose the urn material</p>
 
-<p>Step 5: Choose the type of urn you want and write it in your funeral planning guide.</p>
+<p>Step 5: Choose the urn you want and record it in your funeral planning guide.</p>
 
 
-<h2 id="Week-4-–-Choosing-A-Funeral-Home" class="as-h3"><strong><strong>STEP </strong>4: CHOOSING A FUNERAL HOME</strong></h2>
+<h2 id="Week-4-–-Choosing-A-Funeral-Home" class="as-h3"><strong>Step 4: Choosing a funeral home</strong></h2>
 
-<p>Determine what type of funeral services and goods you need to let your family know your preferences.</p>
+<p>Decide which funeral services and goods you need so your family knows your preferences.</p>
 
-<p>Step 1: Determine your method of disposition.</p>
+<p>Step 1: Settle your method of disposition</p>
 
-<p>Step 2: Determine your funeral service preferences</p>
+<p>Step 2: Set your funeral service preferences</p>
 
-<p>Step 3: Set a budget</p>
+<p>Step 3: Set a funeral budget</p>
 
-<p>Step 4: Do your research</p>
+<p>Step 4: Research local funeral homes</p>
 
-<p>Step 5: Get quotes</p>
+<p>Step 5: Get price quotes</p>
 
-<p>Step 6- Compare prices</p>
+<p>Step 6: Compare funeral home prices</p>
 
 <p>Step 7: Visit the funeral home facilities</p>
 
-<p>Step 8: Narrow down your selection</p>
+<p>Step 8: Narrow down your shortlist</p>
 
-<p>Step 9: Know the payment options</p>
+<p>Step 9: Learn the payment options</p>
 
 <p>Step 10: Make your decision</p>
 
-<p><br><strong>Guide Questions In Choosing The Right Funeral Home?</strong></p>
+<p><br><strong>Questions to ask a funeral home</strong></p>
 
 <ol>
 <li>How long have you been in business?</li>
@@ -198,131 +195,131 @@ search: true
 <li>Are you on call 24/7?</li>
 </ol>
 
-<p><br><strong>Qualities of a Good Funeral Home</strong></p>
+<p><br><strong>Qualities of a good funeral home</strong></p>
 
-<p>1. Has a good reputation</p>
+<p>1. A good reputation</p>
 
-<p>2. Offers a good location, services, and facility</p>
+<p>2. A convenient location, solid services and a well-kept facility</p>
 
-<p>3. Transparent on cost and product description</p>
+<p>3. Transparent pricing and product descriptions</p>
 
-<p>4. Accommodates religious and cultural beliefs</p>
+<p>4. Respect for religious and cultural beliefs</p>
 
-<p>5. Employs compassionate staff</p>
+<p>5. Compassionate staff</p>
 
-<p>6. Willing to provide a personalized experience</p>
+<p>6. Willingness to personalize the service</p>
 
-<p>7. Uses up-to-date technology</p>
+<p>7. Up-to-date technology</p>
 
 <p>8. Excellent customer service</p>
 
-<p>9. Offers grief support</p>
+<p>9. Grief support</p>
 
-<p>10. Provides education and community programs</p>
+<p>10. Education and community programs</p>
 
 
-<h2 id="Week-5-–-Writing-An-Obituary" class="as-h3"><strong><strong>STEP </strong>5: WRITING AN OBITUARY</strong></h2>
+<h2 id="Week-5-–-Writing-An-Obituary" class="as-h3"><strong>Step 5: Writing your obituary</strong></h2>
 
-<p>Before you draft your obituary, check your local newspaper and note the format to know what to include. Obituaries are no longer restricted to newspapers. It can also be published on memorial sites and social media.</p>
+<p>Before you draft your obituary, read a few in your local newspaper and note the format so you know what to include. Obituaries now also appear on memorial websites and social media, not just in newspapers.</p>
 
-<p><strong>Different Parts of an Obituary:</strong></p>
+<p><strong>Parts of an obituary:</strong></p>
 
-<p>1. Announcement of death</p>
+<p>1. Death announcement</p>
 
-<p>2. Summary of your life</p>
+<p>2. Life summary</p>
 
 <p>3. Family information</p>
 
-<p>4. Funeral or memorial service information</p>
+<p>4. Funeral or memorial service details</p>
 
 <p>5. Special messages</p>
 
 <p>6. Photo</p>
 
-<p><br><strong>Tips in Writing an Obituary:</strong></p>
+<p><br><strong>Obituary writing tips:</strong></p>
 
-<p>1. Prepare the basic details</p>
+<p>1. Gather the basic details</p>
 
 <ul>
 <li>Full name</li>
 <li>Date of birth and age</li>
 <li>City of residence</li>
-<li>Spouse or partner’s name</li>
-<li>Children’s name</li>
-<li>School attended</li>
-<li>Years in the military service</li>
+<li>Spouse or partner's name</li>
+<li>Children's names</li>
+<li>Schools attended</li>
+<li>Years of military service</li>
 <li>Honors and awards received</li>
-<li>Organization affiliation</li>
+<li>Organization affiliations</li>
 <li>Religious denomination and address</li>
 <li>Funeral home and address</li>
-<li>Days of visitation and time</li>
-<li>Funeral service date, time, and address</li>
-<li>Memorial service date, time, and address</li>
-<li>Interment date, time, and address</li>
+<li>Visitation days and times</li>
+<li>Funeral service date, time and address</li>
+<li>Memorial service date, time and address</li>
+<li>Interment date, time and address</li>
 </ul>
 
-<p>2<strong>. Things you should never mention in an obituary</strong></p>
+<p>2<strong>. What to leave out of an obituary</strong></p>
 
-<p>Some things should never go into an obituary because this information can make you and your family vulnerable to identity theft or fraud:</p>
+<p>Leave these details out of any obituary, because identity thieves can use them to commit fraud against you and your family:</p>
 
 <ul>
 <li>Complete date of birth</li>
 <li>Complete home address</li>
-<li>Mother’s maiden name</li>
+<li>Mother's maiden name</li>
 </ul>
 
-<p>The reason for not including this information is that identity thieves can be a real problem. Some unscrupulous people may try to use your loved one’s identity to access bank accounts and personal credit.</p>
+<p>Dishonest people use a deceased person's identity to open or access bank accounts and personal credit.</p>
 
 
-<h2 id="Week-6-–-Choosing-A-Cemetery-Or-Burial-Plot" class="as-h3"><strong><strong>STEP </strong>6: CHOOSING A CEMETERY OR BURIAL PLOT</strong></h2>
+<h2 id="Week-6-–-Choosing-A-Cemetery-Or-Burial-Plot" class="as-h3"><strong>Step 6: Choosing a cemetery or burial plot</strong></h2>
 
-<p>Reserving a burial plot or buying a plot in advance can be cheaper than buying a plot at the last minute.</p>
+<p>Reserving or buying a burial plot in advance can cost less than buying one at the last minute.</p>
 
-<p>A burial plot is an asset, and it can appreciate in value with time.&#160;</p>
+<p>A burial plot is an asset that can appreciate in value over time.&#160;</p>
 
-<p><strong>Preventive Measures When Buying A Cemetery or Burial Plots</strong></p>
+<p><strong>Precautions when buying a cemetery or burial plot</strong></p>
 
-<p>1. Before buying a burial plot, make sure that the seller is the owner on the record with the cemetery. Suppose the seller inherited the burial plot and the original owner neglected to inform the cemetery. In that case, they won’t be able to transfer the ownership until the inheritance issue is ironed out.</p>
+<p>1. Confirm the seller is the owner of record with the cemetery. If the seller inherited the plot and the original owner never informed the cemetery, ownership can't transfer until the inheritance issue is resolved.</p>
 
-<p>2. Don’t forget to ask what’s included in the price. Some sellers include the headstone in the price.</p>
+<p>2. Ask what the price includes. Some sellers include the headstone.</p>
 
-<p>3. Check what you are paying for. Some sellers only sell the rights to the plot, and you need to pay for an in-ground crypt which may incur additional costs and fees.</p>
+<p>3. Confirm exactly what you're buying. Some sellers sell only the rights to the plot, and an in-ground crypt can add costs and fees.</p>
 
 
-<h2 id="Week-7-–-Choosing-A-Headstone" class="as-h3"><strong><strong>STEP </strong>7: CHOOSING A HEADSTONE</strong></h2>
+<h2 id="Week-7-–-Choosing-A-Headstone" class="as-h3"><strong>Step 7: Choosing a headstone</strong></h2>
 
-<p>Choosing a headstone is one important aspect if you want to be buried. Your headstone is one way of memorializing your life after you are gone.</p>
+<p>If you plan to be buried, your headstone is how your life is memorialized after you're gone.</p>
 
-<p>When choosing a headstone, it is crucial to know the cemetery rules and regulations. Set a budget and choose the appropriate materials and design to make the process less stressful.</p>
+<p>Learn the cemetery's headstone rules and regulations first, then set a budget and choose the materials and design to keep the process low-stress.</p>
 
-<p><strong>Steps in Selecting a Headstone:</strong></p>
+<p><strong>How to select a headstone:</strong></p>
 
-<p>Step 1: Consult the memorial park or cemetery you want to be interned about their headstone regulations.</p>
+<p>Step 1: Ask the memorial park or cemetery where you'll be interred about its headstone regulations</p>
 
-<p>Step 2: Ask for the cemetery’s installation services</p>
+<p>Step 2: Ask about the cemetery's installation services</p>
 
-<p>Step 3: Set a budget</p>
+<p>Step 3: Set a headstone budget</p>
 
-<p>Step 4: Get yourself familiar with headstone designs and materials</p>
+<p>Step 4: Learn the common headstone designs and materials</p>
 
-<p>Step 5: Decide on the type of headstone you need</p>
+<p>Step 5: Decide which type of headstone you need</p>
 
 <p>Step 6: Select the headstone material</p>
 
 <p>Step 7: Select the headstone finish</p>
 
-<p>Step 8: Prepare the inscriptions</p>
+<p>Step 8: Prepare the inscription</p>
 
 <p>Step 9: Select a headstone supplier</p>
 
 <p>Step 10: Write your draft</p>
 
 
-<h2 id="Week-8-–-Choosing-Funeral-Flowers" class="as-h3"><strong><strong>STEP </strong>8: CHOOSING FUNERAL FLOWERS</strong></h2>
+<h2 id="Week-8-–-Choosing-Funeral-Flowers" class="as-h3"><strong>Step 8: Choosing funeral flowers or a charity</strong></h2>
 
-<p>You can choose your funeral flowers or opt to donate to a charity instead of flowers. Write your choice in your funeral planning guide.</p>
+<p>Choose your funeral flowers, or ask for donations to a charity instead, and record the choice in your funeral planning guide.</p>
 
-<p><strong>Funeral flower arrangements you can choose from:</strong></p>
+<p><strong>Funeral flower arrangements to choose from:</strong></p>
 
 <ul>
 <li>Sprays</li>
@@ -336,56 +333,56 @@ search: true
 <li>Live plants</li>
 </ul>
 
-<p>Write the types of flowers you want for your funeral.</p>
+<p>Write down the flowers you want at your funeral.</p>
 
-<p>Write the charity or foundation you want and the details if you opt for a donation in lieu of flowers.</p>
+<p>If you prefer donations in lieu of flowers, write down the charity or foundation and its details.</p>
 
 
-<h2 id="Week-9-–-Selecting-The-Funeral-Service" class="as-h3"><strong><strong>STEP </strong>9: <strong>SELECTING THE FUNERAL SERVICE&#160;</strong></strong></h2>
+<h2 id="Week-9-–-Selecting-The-Funeral-Service" class="as-h3"><strong>Step 9: Selecting your funeral or memorial service</strong></h2>
 
-<p>A funeral service can be a valuable part of the grieving process for your loved ones. Choose the type of funeral service you want.</p>
+<p>A funeral service can be a valuable part of your loved ones' grieving process, so choose the type of service you want.</p>
 
-<p><strong>Here are the traditional funeral or memorial services you can choose from:</strong></p>
+<p><strong>Traditional funeral and memorial service options:</strong></p>
 
 <ul>
 <li>Funeral service, followed by burial or cremation</li>
-<li>Funeral service, followed by graveside service or service at the crematory</li>
-<li>Graveside service followed by burial</li>
-<li>Service at the crematory followed by cremation</li>
+<li>Funeral service, followed by a graveside service or a service at the crematory</li>
+<li>Graveside service, followed by burial</li>
+<li>Service at the crematory, followed by cremation</li>
 <li>Memorial service after the burial or cremation</li>
 <li>Funeral service at your own home</li>
 <li>Funeral service at the funeral home</li>
-<li>Funeral service at the place of worship</li>
+<li>Funeral service at your place of worship</li>
 </ul>
 
-<p>Funeral service can be tailored to your personality. It can reflect your spiritual beliefs, hobbies, or interest. You can also select the venue or site that holds meaning to you.</p>
+<p>You can tailor the service to your personality, spiritual beliefs, hobbies and interests, and hold it at a venue that's meaningful to you.</p>
 
-<p>A funeral service program can feature some songs, a short biography, and your favorite quotes. It will serve as a fitting tribute to your life. After the service, your loved ones can have the time to socialize and enjoy a refreshment while offering support to one another.</p>
+<p>The service program can include songs, a short biography and your favorite quotes as a fitting tribute to your life. Afterward, your loved ones can share refreshments and support one another.</p>
 
 
-<h2 id="Week-10-–-Preventing-Identity-Theft" class="as-h3"><strong><strong>STEP </strong>10 </strong>: <strong>PREVENTING IDENTITY THEFT</strong></h2>
+<h2 id="Week-10-–-Preventing-Identity-Theft" class="as-h3"><strong>Step 10: Preventing identity theft after death</strong></h2>
 
-<p>Preventing identity theft after your death must also be included in your funeral planning guide.</p>
+<p>Your funeral planning guide should also cover protecting your identity after your death.</p>
 
-<p><strong>Identity theft may attempt to steal the following:</strong></p>
+<p><strong>What identity thieves try to steal:</strong></p>
 
-<p>1. Your social security number</p>
+<p>1. Your Social Security number</p>
 
 <p>2. Your government benefits</p>
 
 <p>3. Your tax returns</p>
 
-<p>4. Your driver’s license</p>
+<p>4. Your driver's license</p>
 
 <p>5. Your medical information</p>
 
-<p><strong>Advise your family that identity theft may get your information through the following:</strong></p>
+<p><strong>Warn your family that identity thieves can find your information through:</strong></p>
 
 <p>1. Obituaries</p>
 
-<p>2. Death master file</p>
+<p>2. The Death Master File</p>
 
-<p>3. Internet</p>
+<p>3. The internet</p>
 
 <p>4. Genealogy programs</p>
 
@@ -393,89 +390,89 @@ search: true
 
 <p>6. Other relevant documents</p>
 
-<p><br><strong>Here are the different ways to protect your information from identity theft:</strong></p>
+<p><br><strong>How to protect your information from identity theft:</strong></p>
 
-<p>1. Advise your loved ones to be mindful of the information on the obituary</p>
+<p>1. Ask your loved ones to be careful about what goes in the obituary</p>
 
 <p>2. Contact the Social Security Administration&#160;</p>
 
-<p>3. Pull your credit report before reaching out to the credit bureaus</p>
+<p>3. Pull your credit report before contacting the credit bureaus</p>
 
-<p>4. Report your death to the credit bureaus</p>
+<p>4. Report the death to the credit bureaus</p>
 
 <p>5. Request a death flag</p>
 
-<p>6. Contact all financial institutions you have accounts with, like banks, credit card companies, insurance companies, stockbrokers, other financial institutions</p>
+<p>6. Contact every financial institution holding an account, including banks, credit card companies, insurance companies and stockbrokers</p>
 
-<p>7. Contact every creditor listed in the credit report</p>
+<p>7. Contact every creditor listed on the credit report</p>
 
-<p>8. Ask the Direct Marketing Association to put you on the do not call list.</p>
+<p>8. Ask the Direct Marketing Association to add you to its do-not-call list.</p>
 
-<p>9. Cancel your identity documents</p>
+<p>9. Cancel identity documents</p>
 
-<p>10. Shut down emails and social media accounts</p>
+<p>10. Shut down email and social media accounts</p>
 
-<p>11. Don’t share personal information</p>
+<p>11. Don't share personal information</p>
 
 
-<h2 id="Week-11-–-Proper-Medication-Disposal" class="as-h3"><strong><strong>STEP </strong>11: PROPER MEDICATION DISPOSAL</strong></h2>
+<h2 id="Week-11-–-Proper-Medication-Disposal" class="as-h3"><strong>Step 11: Disposing of unused medications</strong></h2>
 
-<p>Remind your family to dispose of your medication after you are gone. This is necessary if there are small children in the home. Exposure to dangerous medicine is a major cause of unintentional poisoning in children.</p>
+<p>Remind your family to dispose of your medications after you're gone, especially if small children live in the home: exposure to dangerous medicine is a major cause of unintentional poisoning in children.</p>
 
-<p><strong>Things you should not do with unused medicines:</strong></p>
+<p><strong>What not to do with unused medicines:</strong></p>
 
-<p>1. Don’t put unused medicines in the recycle bin,</p>
+<p>1. Don't put unused medicines in the recycling bin.</p>
 
-<p>2. Don’t put medicines in the trash without dissolving them.</p>
+<p>2. Don't put medicines in the trash without dissolving them.</p>
 
-<p>3. Don’t give unused medicines to anyone else even if they have the same ailments.</p>
+<p>3. Don't give unused medicines to anyone else, even someone with the same condition.</p>
 
-<p>4. Don’t flush the medication down the toilet.</p>
+<p>4. Don't flush medication down the toilet.</p>
 
-<p><strong>Proper medication disposal:</strong></p>
+<p><strong>Safe medication disposal options:</strong></p>
 
-<p>1. Take-back programs: drop the unused medications at the take-back site. Authorized take-back centers may include hospitals, pharmacies, and local law enforcement agencies.</p>
+<p>1. Take-back programs: drop unused medications at a take-back site. Authorized take-back centers may include hospitals, pharmacies and local law enforcement agencies.</p>
 
-<p>2. Donation: if the unused medication is unexpired, sealed, and not a narcotic or opioid, you can donate them to some authorized collectors like hospitals, non-profit clinics, law enforcement collection sites, pharmacies, or prescription drug collection programs.</p>
+<p>2. Donation: unexpired, sealed medications that aren't narcotics or opioids can be donated to some authorized collectors, such as hospitals, non-profit clinics, law enforcement collection sites, pharmacies and prescription drug collection programs.</p>
 
-<p>3. Flushing: some medications are labeled good for flushing down the sink or toilet. Check the <a href="https://www.fda.gov/drugs/disposal-unused-medicines-what-you-should-know/drug-disposal-flush-potentially-dangerous-medicine#FlushList" target="_blank" rel="noreferrer noopener">FDA flush list</a> if the unused medication can be flushed. </p>
+<p>3. Flushing: some medications are labeled safe to flush down the sink or toilet. Check the <a href="https://www.fda.gov/drugs/disposal-unused-medicines-what-you-should-know/drug-disposal-flush-potentially-dangerous-medicine#FlushList" target="_blank" rel="noreferrer noopener">FDA flush list</a> to see whether a medication can be flushed. </p>
 
-<p>4. Dispose of in the trash: follow these steps for proper trash disposal</p>
+<p>4. Trash disposal: follow these steps</p>
 
 <ul>
-<li>Do not crush the pills. Keep the medications in its original container to help identify the contents if they are accidentally ingested.</li>
-<li>Remove or mark out your personal information to make it unreadable, but leave the name and dose of the medication on the container. Blacken your name and prescription number for safety. This will protect your identity and the privacy of your health information.</li>
-<li>Add some inedible substance to the medication and then replace the lid.</li>
-<li>For pills: add some soda or water to dissolve the pills.</li>
-<li>For liquid: add something inedible like cayenne pepper, dirt, or cat litter.</li>
-<li>Put the medicines in a leak-proof container like a coffee can.</li>
-<li>Place the bottle or blister packs inside an opaque container like plastic laundry bottle or coffee can.</li>
-<li>Close the lid and secure with packaging or duct tape</li>
+<li>Don't crush pills. Keep medications in their original container so the contents can be identified if they're accidentally swallowed.</li>
+<li>Black out your name and prescription number so they're unreadable, but leave the medication name and dose on the container. This protects your identity and the privacy of your health information.</li>
+<li>Add an inedible substance to the medication and replace the lid.</li>
+<li>For pills: add soda or water to dissolve them.</li>
+<li>For liquids: add something inedible, such as cayenne pepper, dirt or cat litter.</li>
+<li>Put the medicines in a leak-proof container, such as a coffee can.</li>
+<li>Place bottles or blister packs inside an opaque container, such as a plastic laundry bottle or coffee can.</li>
+<li>Close the lid and seal it with packing or duct tape</li>
 <li>Hide the container in the trash</li>
-<li>Dispose of the trash as close to pick-up day as possible.</li>
+<li>Put the trash out as close to pick-up day as possible.</li>
 </ul>
 
 
-<h2 id="Week-12-–-Liquidating-Assets-After-Your-Death" class="as-h3"><strong><strong>STEP </strong>12: LIQUIDATING ASSETS AFTER YOUR DEATH</strong></h2>
+<h2 id="Week-12-–-Liquidating-Assets-After-Your-Death" class="as-h3"><strong>Step 12: Distributing your assets after death</strong></h2>
 
-<p>Liquidating assets after your death can be a problem with your beneficiaries. It is important to leave instructions on your funeral planning guide on how you want your assets to be distributed to your beneficiaries to avoid this issue.</p>
+<p>Liquidating your assets can cause problems among your beneficiaries. Avoid that by recording in your funeral planning guide how you want your assets distributed.</p>
 
-<p><strong>Tips on how to liquidate your assets after you pass away:</strong></p>
+<p><strong>How to plan the liquidation of your assets:</strong></p>
 
-<p>1. Prepare a will. A will can guide your beneficiaries on the proper estate liquidation. If you have real properties and vehicles, the will dictates who takes it.</p>
+<p>1. Prepare a will. A will guides your beneficiaries through liquidating your estate and dictates who receives your real property and vehicles.</p>
 
-<p>2. Create detailed instructions on what you want to do with your properties. Come up with an objective way to divide your properties without creating a rift between your family members.</p>
+<p>2. Write detailed instructions for your property, with an objective way to divide it that won't create a rift among family members.</p>
 
-<p>3. Appoint an executor on your will.</p>
+<p>3. Name an executor in your will.</p>
 
-<p>4. Leave detailed instructions on what to do with your unwanted stuff.</p>
+<p>4. Leave detailed instructions for your unwanted belongings.</p>
 
 
-<p id="Bonus-Content-–-Selecting-Bible-Verses-For-Your-Funeral"><strong>BONUS CONTENT: SELECTING BIBLE VERSES FOR YOUR FUNERAL</strong></p>
+<p id="Bonus-Content-–-Selecting-Bible-Verses-For-Your-Funeral"><strong>BONUS: SELECTING BIBLE VERSES FOR YOUR FUNERAL</strong></p>
 
-<p>You can select the bible verses you want to be read at your funeral or memorial service. When selecting the bible verses, look for words that can give comfort to your loved ones upon your passing.</p>
+<p>Choose the Bible verses you want read at your funeral or memorial service, looking for words that will comfort your loved ones after your passing.</p>
 
-<p><strong>Here are some bible verses that can give comfort:</strong></p>
+<p><strong>Comforting Bible verses for a funeral:</strong></p>
 
 <p><strong>Ecclesiastes 3:1-4</strong>: For everything, there is a season, and a time for every matter under heaven: a time to be born, and a time to die; a time to plant, and a time to pluck up what is planted; a time to kill, and a time to heal; a time to break down, and a time to build up; a time to weep, and a time to laugh; a time to mourn, and a time to dance.</p>
 
@@ -526,8 +523,6 @@ search: true
 <p><strong>Exodus 33:14</strong>: My presence will go with you, and I will give you rest.</p>
 
 <p><strong>Isaiah 26: 3-4</strong>: Those of steadfast mind you keep in peace, because they trust in you. Trust in the Lord forever, for, in the Lord God, you have an everlasting rock.</p>
-
-<p><strong>Isaiah 41:10</strong>: So do not fear, for I am with you; do not be dismayed, for I am your God. I will strengthen you and help you; I will uphold you with my righteous right hand.</p>
 
 <p><strong>Nehemiah 8:10 </strong>: Do not grieve, for the joy of the Lord is your strength.</p>
 
