@@ -1,15 +1,15 @@
 ---
-title: "How much Burial Insurance Do I Need? [WHAT WILL IT COST?]"
-description: "We are often asked, \"How much burial insurance do I need? Your burial life insurance needs will vary depending on your personal and financial"
+title: "How Much Burial Insurance Do I Need? Coverage and Cost Guide"
+description: "Calculate how much burial insurance you need: NFDA funeral costs of $8,755, a $2,000 burial plot, debts and inflation, with policies from $5,000 to $25,000."
 robots: "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/how-much-burial-insurance-do-i-need/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"How much Burial Insurance Do I Need? [WHAT WILL IT COST?]"},{"property":"og:description","content":"We are often asked, \"How much burial insurance do I need? Your burial life insurance needs will vary depending on your personal and financial"},{"property":"og:url","content":"https://funeralfunds.com/how-much-burial-insurance-do-i-need/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Uncategorized"},{"property":"og:updated_time","content":"2026-04-20T13:16:57-05:00"},{"property":"article:published_time","content":"2026-04-20T13:16:52-05:00"},{"property":"article:modified_time","content":"2026-04-20T13:16:57-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"How much Burial Insurance Do I Need? [WHAT WILL IT COST?]"},{"name":"twitter:description","content":"We are often asked, \"How much burial insurance do I need? Your burial life insurance needs will vary depending on your personal and financial"},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"16 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/\",\"name\":\"How Much Burial Insurance Do I Need?\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/#webpage\",\"url\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/\",\"name\":\"How much Burial Insurance Do I Need? [WHAT WILL IT COST?]\",\"datePublished\":\"2026-04-20T13:16:52-05:00\",\"dateModified\":\"2026-04-20T13:16:57-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"How much Burial Insurance Do I Need? [WHAT WILL IT COST?]\",\"keywords\":\"how much burial insurance do I need\",\"datePublished\":\"2026-04-20T13:16:52-05:00\",\"dateModified\":\"2026-04-20T13:16:57-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"We are often asked, &quot;How much burial insurance do I need? Your burial life insurance needs will vary depending on your personal and financial\",\"name\":\"How much Burial Insurance Do I Need? [WHAT WILL IT COST?]\",\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/#webpage\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/#webpage\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"How Much Burial Insurance Do I Need? Coverage and Cost Guide"},{"property":"og:description","content":"Calculate how much burial insurance you need: NFDA funeral costs of $8,755, a $2,000 burial plot, debts and inflation, with policies from $5,000 to $25,000."},{"property":"og:url","content":"https://funeralfunds.com/how-much-burial-insurance-do-i-need/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Uncategorized"},{"property":"og:updated_time","content":"2026-04-20T13:16:57-05:00"},{"property":"article:published_time","content":"2026-04-20T13:16:52-05:00"},{"property":"article:modified_time","content":"2026-04-20T13:16:57-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"How Much Burial Insurance Do I Need? Coverage and Cost Guide"},{"name":"twitter:description","content":"Calculate how much burial insurance you need: NFDA funeral costs of $8,755, a $2,000 burial plot, debts and inflation, with policies from $5,000 to $25,000."},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"16 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/\",\"name\":\"How Much Burial Insurance Do I Need?\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/#webpage\",\"url\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/\",\"name\":\"How Much Burial Insurance Do I Need? Coverage and Cost Guide\",\"datePublished\":\"2026-04-20T13:16:52-05:00\",\"dateModified\":\"2026-04-20T13:16:57-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"How Much Burial Insurance Do I Need? Coverage and Cost Guide\",\"keywords\":\"how much burial insurance do I need\",\"datePublished\":\"2026-04-20T13:16:52-05:00\",\"dateModified\":\"2026-04-20T13:16:57-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"Calculate how much burial insurance you need: NFDA funeral costs of $8,755, a $2,000 burial plot, debts and inflation, with policies from $5,000 to $25,000.\",\"name\":\"How Much Burial Insurance Do I Need? Coverage and Cost Guide\",\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/#webpage\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/how-much-burial-insurance-do-i-need/#webpage\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>How Much Burial Insurance Do I Need?</h1>
+<h1>How Much Burial Insurance Do I Need? Calculate Your Coverage</h1>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img fetchpriority="high" decoding="async" loading="eager" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="Final Expense Guy"></picture>
 
@@ -21,7 +21,7 @@ sidebar: true
 
 <p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Most people underestimate funeral costs and end up underinsured<br>• Basic burial insurance usually ranges from $5,000 to $25,000<br>• Funerals can easily cost $7,000 to $10,000 or more<br>• Medical bills and debts can push your needed coverage even higher<br>• Buying too little leaves your family paying out of pocket<br>• Guessing your number instead of calculating it leads to mistakes</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Most people underestimate funeral costs and buy too little burial insurance<br>• Burial insurance face amounts usually range from $5,000 to $25,000<br>• A funeral easily costs $7,000 to $10,000 or more<br>• Medical bills and debts raise the coverage amount you need<br>• An underinsured policy leaves your family paying the difference out of pocket<br>• Calculating your number, not guessing it, prevents a coverage shortfall</p>
 
 <p>How much burial insurance you need depends on what you want covered. Burial insurance, a type of whole life insurance, is designed to cover funeral and final expenses. The average funeral costs around $7,000 to $10,000, depending on whether it’s a burial or a cremation. That’s why most policies fall between $5,000 and $25,000 in coverage. If you also want to cover medical bills, credit cards, or leave extra money behind, you’ll need more. Most people don’t think this through, and their family ends up short.</p>
 
@@ -38,17 +38,17 @@ sidebar: true
 <td>
 <ul>
 <li><a href="#what-is-burial-insurance">What Is Burial Insurance?</a></li>
-<li><a href="#types-of-burial-insurance">Types Of Burial Insurance</a></li>
-<li><a href="#how-much-does-a-funeral-cost">How Much Does A Funeral Cost?</a></li>
-<li><a href="#guide-questions-to-calculate-your-final-expenses">Guide Questions To Calculate Your Final Expenses</a></li>
+<li><a href="#types-of-burial-insurance">Simplified Issue and Guaranteed Issue Burial Insurance</a></li>
+<li><a href="#how-much-does-a-funeral-cost">How Much Does a Funeral Cost?</a></li>
+<li><a href="#guide-questions-to-calculate-your-final-expenses">Questions to Calculate Your Final Expenses</a></li>
 </ul>
 </td>
 <td>
 <ul>
 <li><a href="#how-much-burial-insurance-do-i-need">How Much Burial Insurance Do I Need?</a></li>
-<li><a href="#burial-insurance-costs">Burial Insurance Costs</a></li>
+<li><a href="#burial-insurance-costs">Burial Insurance Premiums and Rate Factors</a></li>
 <li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
-<li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+<li><a href="#frequently-asked-questions">Burial Insurance Coverage FAQs</a></li>
 </ul>
 </td>
 </tr>
@@ -57,42 +57,40 @@ sidebar: true
 
 <h2 id="what-is-burial-insurance"><strong>What is burial insurance? </strong></h2>
 
-<p>Burial insurance is also called funeral insurance, cremation insurance, or final expense insurance, and it is meant to cover the cost of a funeral, burial, and other end-of-life expenses. After you pass away, buying burial insurance will not leave your family with a mountain of debt.</p>
+<p>Burial insurance, also sold as funeral insurance, cremation insurance and final expense insurance, pays for a funeral, burial or cremation and other end-of-life expenses, so your family isn’t left with a mountain of debt after you pass away.</p>
 
-<p>Most families don’t have the funds to pay for the funeral and burial. One study shows that approximately 62% of Americans have less than $1,000 in their savings account, which is insufficient to cover funeral expenses.</p>
+<p>Most families can’t pay for a funeral and burial out of savings. One study shows that approximately 62% of Americans have less than $1,000 in a savings account, far short of typical funeral expenses, which is why a final expense policy matters.</p>
 
-<p>That’s the reason why final expense insurance is so important. Burial insurance can protect your family from a financial disaster upon your passing.</p>
+<p>Burial insurance is easy to <a href="/the-importance-of-burial-insurance/" target="_blank" rel="noreferrer noopener">qualify</a> for because it uses simplified underwriting: no medical exam, just a set of health questions, so most people with pre-existing medical conditions qualify.</p>
 
-<p>You can easily <a href="/the-importance-of-burial-insurance/" target="_blank" rel="noreferrer noopener">qualify</a> for burial insurance because it has an easy underwriting process (easy health questions). Most people with pre-existing medical conditions qualify because there is no medical exam. </p>
+<p>You can apply online or over the phone, and approval comes quickly, not after a month or two of waiting to learn whether you’re covered.</p>
 
-<p>You only need to answer some health questions. Your application can be submitted online or over the phone. Approval is quick, with no need to wait a month or two to know if you are covered.</p>
+<p>Burial insurance is a strong alternative for people who can’t qualify for traditional term or whole life insurance because of health issues. Some burial plans ask no health questions at all, so a medical condition doesn’t stop you from getting covered.</p>
 
-<p>Burial insurance can be a great alternative for people who won’t qualify for traditional or whole life insurance because of health issues. You can qualify for burial plans regardless of a medical condition because there are plans that do not ask health questions.</p>
+<p>Coverage amounts run from $2,000 to $50,000, so you can match the face amount to the final expenses you need to cover.</p>
 
-<p>Burial insurance has a wide range of coverage options. You can choose between $2,000 and $50,000, depending on the coverage you need. </p>
-
-<p>Funeral insurance is whole life insurance that works this way:</p>
+<p>Funeral insurance is whole life insurance with these features:</p>
 
 <ul>
 <li>Fixed monthly premiums for life</li>
-<li>The policy will never expire when you reach 80 years old</li>
-<li>The death benefit amount is guaranteed never to decrease</li>
-<li>Accumulates cash value</li>
+<li>No expiration at age 80</li>
+<li>A guaranteed death benefit that never decreases</li>
+<li>Cash value accumulation</li>
 </ul>
 
-<p>If you do not expect to have enough funds to cover your burial and final expenses at the end of your life, then a burial insurance policy might make sense for you. </p>
+<p>If you don’t expect to have enough money to cover your burial and final expenses at the end of your life, a burial insurance policy might make sense for you. </p>
 
-<p>Even if you expect to leave enough money for your funeral budget, you may not want your estate to be depleted by your funeral expenses. Having a final expense insurance policy is one way to ensure that your entire estate will be available to your loved ones.</p>
+<p>Even if you expect to leave enough for your funeral budget, you may not want funeral expenses to drain your estate. A final expense insurance policy is one way to keep your entire estate available to your loved ones.</p>
 
-<h2 id="types-of-burial-insurance"><br><strong>Types of burial insurance</strong> </h2>
+<h2 id="types-of-burial-insurance"><br><strong>Types of burial insurance: simplified issue and guaranteed issue</strong> </h2>
 
 <p><strong>SIMPLIFIED ISSUE BURIAL INSURANCE</strong></p>
 
-<p>Simplified issue whole life insurance offers immediate coverage. This plan is burial insurance with <a href="/burial-insurance/life-insurance-with-no-waiting-period/" target="_blank" rel="noreferrer noopener">no waiting period</a>. Coverage starts from the very first day! It does not require a medical exam, and the company underwrites your health based on your answer to several health questions.</p>
+<p>Simplified issue whole life insurance is burial insurance with <a href="/burial-insurance/life-insurance-with-no-waiting-period/" target="_blank" rel="noreferrer noopener">no waiting period</a>: coverage starts on the very first day. There’s no medical exam; the insurance company underwrites your health from your answers to several health questions.</p>
 
-<p>Simplified issue insurance has a lower face amount or coverage than term insurance. </p>
+<p>Simplified issue insurance carries a lower face amount than term insurance. </p>
 
-<p>The underwriting is relaxed, but you can be denied coverage because of some pre-existing medical conditions, terminal illness, smoking, or taking part in risky activities or occupations.</p>
+<p>Underwriting is relaxed, but some pre-existing medical conditions, terminal illness, smoking, or risky activities or occupations can still get you denied.</p>
 
 <p><strong>Possible questions you might see on the application include:</strong></p>
 
@@ -106,21 +104,21 @@ sidebar: true
 <li>Do you need help with activities of daily living such as eating, bathing, dressing, toileting, continence, and transferring?</li>
 </ul>
 
-<p>Minor health issues like high cholesterol or high blood pressure are considered normal and non-issue. </p>
+<p>Minor health issues such as high cholesterol or high blood pressure are considered normal and aren’t an issue. </p>
 
-<p>The main point of health questions in simplified issue insurance is to rule out potentially high-risk applicants, like those with terminal illnesses like cancer.</p>
+<p>Simplified issue health questions exist to screen out potentially high-risk applicants, such as people with a terminal illness like cancer.</p>
 
-<p>Simplified issue burial insurance is the best option for people over 50 up to 85 years old, who may have some health issues that could prevent them from getting coverage through the traditional way. </p>
+<p>Simplified issue burial insurance is the best option for people over 50 up to 85 years old who may have health issues that could keep them from getting coverage the traditional way. </p>
 
-<p>This is an excellent option if you’re not in perfect health or are too busy to take a medical exam, or simply have a fear of needles.</p>
+<p>It’s an excellent choice if you’re not in perfect health, are too busy for a medical exam, or simply fear needles.</p>
 
 <p><br><strong>GUARANTEED ISSUE BURIAL INSURANCE</strong></p>
 
-<p>If you are between 50-85, guaranteed issue whole life insurance will provide your family with up to $25,000 of coverage without a medical exam or health questions. Your approval is guaranteed!</p>
+<p>If you’re between 50-85, guaranteed issue whole life insurance gives your family up to $25,000 of coverage with no medical exam and no health questions. Your approval is guaranteed!</p>
 
-<p>A Guaranteed Issue (GI) policy provides insurance coverage regardless of your health, age, or any other risk factors. A GI policy is life insurance for the elderly or people who cannot qualify for any type of life insurance due to high-risk factors; almost anyone who can enter into a legal contract can be eligible.</p>
+<p>A guaranteed issue (GI) policy covers you regardless of your health, age or any other risk factor. GI life insurance serves the elderly and people who can’t qualify for any other type of life insurance because of high-risk factors; almost anyone who can enter into a legal contract is eligible.</p>
 
-<p>Here are some examples of the most common medical conditions where a guaranteed issue burial life expense policy is your only option:</p>
+<p>These are the most common medical conditions where a guaranteed issue burial policy is your only option:</p>
 
 <ul>
 <li>Alzheimer’s or dementia</li>
@@ -129,45 +127,44 @@ sidebar: true
 <li>Organ transplants</li>
 <li>Oxygen use</li>
 <li>Terminal illness</li>
-<li>Wheelchair-bound because of chronic disease</li>
-<li>Mobility issue, needing help with any activities of daily living</li>
+<li>Wheelchair use because of chronic disease</li>
+<li>Mobility issues, including needing help with any activity of daily living</li>
 </ul>
 
-<p>Guaranteed issue policies will accept applicants with these medical issues. </p>
+<p>Guaranteed issue policies accept applicants with these medical issues. </p>
 
-<p>Since insurance companies assume a higher risk in providing coverage, the cost of guaranteed acceptance policies is higher than first-day coverage for the same applicant and coverage amount.</p>
+<p>Because the insurance company takes on more risk, a guaranteed acceptance policy costs more than first-day coverage for the same applicant and the same coverage amount.</p>
 
-<p>Guaranteed issue life insurance has a graded benefit for the first two years. The two-year waiting period applies to the natural cause of death. If you pass away due to natural causes during the two-year waiting period, your beneficiary will receive only the premiums you paid plus 7-10% interest. </p>
+<p>Guaranteed issue life insurance has a graded benefit for the first two years. The two-year waiting period applies to death from natural causes: if you die of natural causes during those two years, your beneficiary receives only the premiums you paid plus 7-10% interest. </p>
 
-<p>A covered accidental death can be paid in full even during the two-year waiting period, with your beneficiary receiving 100% of the death benefit. After the waiting period, you are covered for life, and your beneficiary will receive a 100% death benefit if you die for any reason.</p>
+<p>A covered accidental death can be paid in full even during the two-year waiting period, with your beneficiary receiving 100% of the death benefit. After the waiting period, you’re covered for life, and your beneficiary receives the 100% death benefit if you die for any reason.</p>
 
 <h2 id="how-much-does-a-funeral-cost"><br><strong>How much does a funeral cost? </strong></h2>
 
-<p>Your first step is determining how much burial insurance you will need to know your end-of-life expenses. </p>
+<p>The first step in sizing burial insurance is knowing your end-of-life expenses. </p>
 
-<p>Your <a href="/how-much-does-final-expense-insurance-cost/" target="_blank" rel="noreferrer noopener">funeral cost</a> is the first thing that will come to your mind because it’s often the biggest single expense. Other “final expenses” to consider: outstanding medical bills, living expenses, legal costs, and credit card bills, to name a few.</p>
+<p><a href="/how-much-does-final-expense-insurance-cost/" target="_blank" rel="noreferrer noopener">Funeral cost</a> comes to mind first because it’s often the single biggest expense. Other final expenses to count include outstanding medical bills, living expenses, legal costs and credit card bills.</p>
 
 <p>According to the National Funeral Directors Association (NFDA) website, the average cost of an adult funeral today is $8,755. </p>
 
-<p>This amount only includes the most commonly used items for a traditional funeral. It doesn’t include the cost of the cemetery. A burial plot can cost about $2,000, so the average funeral and burial cost could be over $10,000.</p>
+<p>That figure covers only the items most commonly used for a traditional funeral, not cemetery costs. A burial plot can cost about $2,000, which can push the average funeral and burial cost over $10,000.</p>
 
-<p><strong>Here is the funeral
-cost breakdown from NFDA: </strong></p>
+<p><strong>NFDA funeral cost breakdown: </strong></p>
 
 <p><strong>AVERAGE COST OF AN ADULT FUNERAL WITH VIEWING AND BURIAL </strong></p>
 
 <ul>
 <li>$2,100: Basic services fee</li>
-<li>$325: Removal of remains to funeral home</li>
+<li>$325: Transfer of remains to the funeral home</li>
 <li>$725: Embalming</li>
 <li>$250: Other preparation of the body</li>
-<li>$500: Use of funeral facilities and staff for a funeral ceremony</li>
-<li>$435: Use of funeral facilities and staff for viewing</li>
+<li>$500: Funeral home facilities and staff for the funeral ceremony</li>
+<li>$435: Funeral home facilities and staff for the viewing</li>
 <li>$325: Hearse </li>
 <li>$150: Service car</li>
-<li>$160: Basic memorial printed package</li>
-<li>$2,400: Metal Casket</li>
-<li>$1,395: Vault</li>
+<li>$160: Basic printed memorial package</li>
+<li>$2,400: Metal casket</li>
+<li>$1,395: Burial vault</li>
 <li><strong>$8,755: TOTAL</strong></li>
 </ul>
 
@@ -175,222 +172,203 @@ cost breakdown from NFDA: </strong></p>
 
 <ul>
 <li>$2,100: Non-declinable basic services fee</li>
-<li>$325: Removal of remains to funeral home</li>
+<li>$325: Transfer of remains to the funeral home</li>
 <li>$725: Embalming</li>
 <li>$250: Other preparation of the body</li>
-<li>$500: Use of funeral facilities and staff for a funeral ceremony</li>
-<li>$435: Use of funeral facilities and staff for viewing</li>
+<li>$500: Funeral home facilities and staff for the funeral ceremony</li>
+<li>$435: Funeral home facilities and staff for the viewing</li>
 <li>$150: Service car</li>
-<li>$160: Basic memorial printed package</li>
+<li>$160: Basic printed memorial package</li>
 <li>$350: Cremation fee</li>
-<li>$1,000: Cremation Casket</li>
+<li>$1,000: Cremation casket</li>
 <li>$275: Urn </li>
 <li><strong>$6,260: TOTAL</strong></li>
 </ul>
 
-<p>There may be other funeral and burial expenses depending on the funeral service you choose and the type of casket, headstone, services, and miscellaneous items you want to be included. </p>
+<p>Your funeral service, casket, headstone, services and other items you choose can add more funeral and burial expenses. </p>
 
-<p>Prices can also differ depending on the location of the funeral and burial. For example, a chapel service can be more expensive, particularly if the funeral service is conducted at a chapel far from the funeral home.</p>
+<p>Location also changes prices. A chapel service, for example, can cost more, particularly when the chapel is far from the funeral home.</p>
 
 <h2 id="guide-questions-to-calculate-your-final-expenses"><br><strong>Guide questions to calculate your final expenses</strong></h2>
 
-<p>The amount of burial insurance you need will depend upon your final wishes. </p>
+<p>Your final wishes set the amount of burial insurance you need. </p>
 
-<p><strong>Use these guide questions to help you determine how much burial insurance you need:</strong></p>
+<p><strong>Answer these questions to work out your burial insurance amount:</strong></p>
 
 <ol>
 <li>Do you want to be embalmed?</li>
-<li>Do you want to be cremated or buried?</li>
+<li>Do you want burial or cremation?</li>
 <li>What type of casket do you want?</li>
-<li>Would you have a viewing? How many days?</li>
+<li>Will you have a viewing, and for how many days?</li>
 <li>What kind of headstone do you want?</li>
 <li>How far is the funeral home from your house?</li>
-<li>What kind of service will you use for transportation?</li>
-<li>What type of funeral home facilities will your family need to use?</li>
-<li>How many death certificates will your family need to close your estate?</li>
-<li>How much allowance will you allot for other final expenses?</li>
+<li>What transportation service will you use?</li>
+<li>Which funeral home facilities will your family need?</li>
+<li>How many death certificates will your family need to settle your estate?</li>
+<li>How much will you set aside for other final expenses?</li>
 </ol>
 
-<p>You can request a general price list from your nearest funeral home to know how much each service costs. Add up all these funeral costs to determine how much burial insurance you need.</p>
+<p>Ask your nearest funeral home for its general price list to see what each service costs, then add up those funeral costs to find your burial insurance amount.</p>
 
 <h2 id="how-much-burial-insurance-do-i-need"><br><strong>How much burial insurance do I need? </strong></h2>
 
-<p>Once you understand the importance of buying burial insurance, you’ll want to figure out how much coverage you will need. </p>
+<p>Once you know why burial insurance matters, the next step is choosing your coverage amount. </p>
 
-<p><strong>You can do so by doing the following:</strong></p>
+<p><strong>Calculate it in four steps:</strong></p>
 
 <ol>
-<li>Determine how much insurance you need to cover your final expenses. </li>
-<li>Compute the cost of everything you need for the funeral and burial to determine how much insurance coverage you need. You should do some online research to determine the funeral cost in your area.</li>
-<li>Include other costs such as medical bills and any outstanding debts on the computation. Other end-of-life expenses you will need to consider include remaining medical bills, legal costs, living expenses, credit card bills, and other past-due accounts.</li>
-<li>Factor the inflation in your computation. The average funeral and burial cost is around $10,000, and it’s wise to plan on at least $15,000 to cover inflation.</li>
+<li>Set the amount of insurance needed to cover your final expenses. </li>
+<li>Add up the cost of everything you want for your funeral and burial; research funeral prices in your area online.</li>
+<li>Include remaining medical bills, legal costs, living expenses, credit card bills and other past-due accounts or outstanding debts.</li>
+<li>Factor in inflation. The average funeral and burial cost is around $10,000, and it’s wise to plan on at least $15,000 to cover inflation.</li>
 </ol>
 
-<p>Considering all these things will enable you to calculate
-how much burial insurance coverage you should buy. </p>
+<p>Together, these figures give you the burial insurance coverage amount to buy. </p>
 
-<h2 id="burial-insurance-costs"><br><strong>Burial insurance costs </strong></h2>
+<h2 id="burial-insurance-costs"><br><strong>Burial insurance costs and rate factors </strong></h2>
 
-<p>The average premium for seniors’ burial insurance is typical $50 per month, and the most common coverage is $10,000. You can pay your premium weekly, monthly, semi-annually, or annually. Some insurance companies give a discount if you pay your policy annually. </p>
+<p>The average senior burial insurance premium is typically $50 per month, and the most common coverage amount is $10,000. You can pay weekly, monthly, semi-annually or annually, and some insurance companies discount annual payment. </p>
 
-<p><strong>Your monthly premium amount might be higher or lower depending on some factors such as:</strong></p>
+<p><strong>These factors raise or lower your monthly premium:</strong></p>
 
 <ul>
 <li>Age</li>
 <li>Gender</li>
-<li>Face Amount</li>
-<li>Tobacco usage</li>
+<li>Face amount</li>
+<li>Tobacco use</li>
 <li>Health condition</li>
-<li>Pre-existing condition</li>
+<li>Pre-existing conditions</li>
 </ul>
 
 <p><strong>AGE</strong></p>
 
-<p>Every life insurance company has a set price for every specific age. Some have a price for ages 50, 51, 52, and so on. While other companies set their price according to age band. For example, 50-55 have the same pricing, increasing when you reach 56.</p>
+<p>Every life insurance company prices by age. Some set a rate for each age (50, 51, 52 and so on); others price by age band, for example one rate for ages 50-55 that rises at 56.</p>
 
-<p>If you buy burial insurance when you are 50, you’ll pay less than if you wait until you’re 80 before purchasing a policy. The older you are, the higher premium you’ll pay because you present a higher risk to the insurance companies. </p>
+<p>Buy burial insurance at 50 and you’ll pay less than if you wait until 80: the older you are, the higher the risk to the insurance company and the higher your premium. </p>
 
-<p>Insurance providers charge higher premiums the older you
-get, but you lock in the premium at the age when you bought the policy, and the
-amount will remain that way for life.</p>
+<p>Your premium locks in at the age you buy the policy and stays the same for life.</p>
 
 <p><strong>FACE AMOUNT</strong></p>
 
-<p>The amount of coverage you need will also determine the amount you have to pay. </p>
+<p>Your coverage amount also sets your premium. </p>
 
-<p>For example, your cost per $1,000 is $5.57 per month. If you want $10,000 in coverage, your total monthly premium would be $55.70 per month. The higher the face amount, the higher the premium will be.</p>
+<p>For example, at $5.57 per month per $1,000, $10,000 of coverage costs $55.70 per month. The higher the face amount, the higher the premium.</p>
 
 <p><br><strong>TOBACCO USAGE</strong></p>
 
-<p>Each burial insurance company has a specific rate for tobacco and non-tobacco users. They have different premiums for each, and they usually charge higher to applicants who use tobacco.</p>
+<p>Each burial insurance company sets separate tobacco and non-tobacco rates and usually charges tobacco users more.</p>
 
-<p>Cigarette smoking is a major health risk that can significantly reduce life expectancy. This is the reason why tobacco users pay more for life insurance.</p>
+<p>Cigarette smoking is a major health risk that can significantly reduce life expectancy, which is why tobacco users pay more for life insurance.</p>
 
-<p>It is important to understand that some insurance companies
-give a non-tobacco rating if you chew, smoke cigars, smoke a pipe, or smoke
-e-cigarettes. Cigarette smoking has a tobacco rating.</p>
+<p>Some insurance companies give a non-tobacco rating if you chew, smoke cigars, smoke a pipe or use e-cigarettes. Cigarette smoking gets a tobacco rating.</p>
 
 <p><br><strong>YOUR HEALTH AND PRE-EXISTING CONDITION</strong></p>
 
-<p>Your health condition also factors in the cost of burial insurance. Your current health determines your risk classification. The riskier you are to insure, the more expensive the premium.</p>
+<p>Your current health sets your risk classification: the riskier you are to insure, the more expensive the premium.</p>
 
-<p>A pre-existing medical condition can cost you more because medical conditions can significantly affect your life expectancy. Some pre-existing conditions can be so high-risk that getting immediate coverage is impossible.</p>
+<p>A pre-existing medical condition can cost more because it can significantly affect life expectancy, and some pre-existing conditions are so high-risk that immediate coverage is impossible.</p>
 
-<p>The best part about buying burial insurance in your 50s or younger is that you lock in a lower premium for the rest of your life. Being younger means, you are less likely to have any serious illness that could prevent you from qualifying for immediate coverage with no waiting period.</p>
+<p>Buying burial insurance in your 50s or younger locks in a lower premium for the rest of your life, and you’re less likely to have a serious illness that would keep you from qualifying for immediate coverage with no waiting period.</p>
 
-<p>Serious illnesses usually manifest when you are older. So you’ll want to take immediate action and buy burial insurance protection to cover your final expenses. If you want an accurate quote, click on the instant quote tool on this page.</p>
+<p>Serious illnesses usually appear later in life, so take action now and buy burial insurance to cover your final expenses. For an accurate quote, use the instant quote tool on this page.</p>
 
-<h2 id="frequently-asked-questions"><strong>   Frequently asked questions </strong></h2>
+<h2 id="frequently-asked-questions"><strong>   Frequently asked questions about burial insurance coverage </strong></h2>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><strong>Do I really need burial insurance?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">This is a question we get a lot. Yes, you do need burial insurance. Here’s why:</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">We hear this question a lot. Yes, you do need burial insurance, because:</p>
 
 <ul>
 <li>The average funeral costs between $8,000 and $12,000.</li>
 <li>Most people have less than $500 saved for their funerals.</li>
-<li>Social Security may only pay $255 towards your final expenses.</li>
-<li>Your family will be left with the burden of paying for your funeral.</li>
+<li>Social Security may only pay $255 toward your final expenses.</li>
+<li>Without coverage, your family carries the cost of your funeral.</li>
 </ul>
 
 <p id="ee85e7bd-cfd7-414f-9f36-7e40981ca246"><br><strong>Do people have enough life insurance?</strong></p>
 
-<p id="ee85e7bd-cfd7-414f-9f36-7e40981ca246">Most people do not have enough life insurance to cover their final expenses and leave their loved ones financially stable.</p>
+<p id="ee85e7bd-cfd7-414f-9f36-7e40981ca246">Most people don’t carry enough life insurance to cover their final expenses and leave their loved ones financially stable.</p>
 
-<p id="ee85e7bd-cfd7-414f-9f36-7e40981ca246"><br><strong>What are some of the benefits of having life insurance?</strong></p>
+<p id="ee85e7bd-cfd7-414f-9f36-7e40981ca246"><br><strong>What are the benefits of having life insurance?</strong></p>
 
-<p id="ee85e7bd-cfd7-414f-9f36-7e40981ca246">Some benefits of having life insurance include peace of mind, knowing your family will be taken care of financially in the event of your death, and leaving a legacy.</p>
+<p id="ee85e7bd-cfd7-414f-9f36-7e40981ca246">Life insurance gives you peace of mind that your family is taken care of financially when you die, and it lets you leave a legacy.</p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>What is the right amount of insurance coverage?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">That’s different for everyone, but here are some factors to consider:</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">It’s different for everyone. Weigh these factors:</p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Final Expenses: This includes the cost of your funeral, transportation, legal fees, and other end-of-life costs.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Final expenses: your funeral, transportation, legal fees and other end-of-life costs.</p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Debt Payoff: If you have credit card debt, a mortgage, or other loans, you may want your policy to cover these expenses so your family isn’t left with the bill.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Debt payoff: credit card debt, a mortgage or other loans you may want the policy to pay so your family isn’t left with the bill.</p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>How do I decide how much burial insurance I need?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><a href="/burial-insurance-calculator/" target="_blank" rel="noreferrer noopener">Calculate your final expenses</a>: This includes the cost of your funeral, transportation, legal fees, and any other end-of-life costs.</p>
-
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Add up your debts: If you have credit card debt, a mortgage, or other loans, you may want your policy to cover these expenses so your family doesn’t have to pay for them.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><a href="/burial-insurance-calculator/" target="_blank" rel="noreferrer noopener">Calculate your final expenses</a> with the burial insurance calculator, then add your debts using the two factors above.</p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>What is the average cost of life insurance?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">The average cost of life insurance will vary based on age, gender, location, and health.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">The average cost of life insurance varies with age, gender, location and health.</p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>How much burial insurance does the average person need?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">This is different for everyone, but most experts recommend purchasing enough burial insurance to cover funeral, burial, and final expenses.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">It differs for each person, but most experts recommend buying enough burial insurance to cover funeral, burial and final expenses.</p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>What is the best way to calculate how much coverage you need?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">The best way to calculate your coverage is to speak with a life insurance agent. </p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Add up your final expense needs, then speak with a Funeral Funds life insurance agent. </p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>How much do you pay monthly for insurance?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">This differs for everyone, but your life insurance premium will be based on age, gender, coverage amount, and health.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">It differs for everyone: your life insurance premium is based on age, gender, coverage amount and health.</p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>How much should I budget for insurance?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">You should budget for insurance based on your needs and the coverage you want to ensure that your family is taken care of financially during your death.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Budget for the coverage you need to make sure your family is taken care of financially when you die.</p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>How much should you budget monthly to cover your insurance?</strong></p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>How is the death benefit calculated?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Based on your needs, you should budget for insurance coverage to ensure that your family is taken care of financially during your death.</p>
-
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>How is death benefit calculated?</strong></p>
-
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">The insurance company calculates the death benefit based on age, health, and the coverage amount.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">The insurance company calculates the death benefit based on age, health and the coverage amount.</p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>How much does the average senior need for burial insurance?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">This is different for everyone, but most experts recommend purchasing enough burial insurance to cover your funeral, burial, and final expenses and leaving something for your family.</p>
-
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>What is the average cost of life insurance for a senior?</strong></p>
-
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">The average cost of life insurance will vary based on age, gender, location, coverage amount, and health.</p>
-
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>What is the best way to find out how much life insurance you need?</strong></p>
-
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">The best way to calculate how much coverage you need is to consider your final expense needs and then speak with a life insurance agent from Funeral Funds.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Most experts recommend enough burial insurance to cover your funeral, burial and final expenses, with something left for your family.</p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>How much burial insurance do I need for my spouse?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Most experts recommend purchasing enough burial insurance to cover your funeral, burial, and final expenses and leaving something for your family.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Use the same rule for a spouse: enough to cover the funeral, burial and final expenses, plus something for the family.</p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>What is the average cost of life insurance for a couple?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">The average cost of life insurance will vary based on age, coverage amount, gender, location, and health.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">A couple’s life insurance cost depends on each person’s age, coverage amount, gender, location and health.</p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>How much does a life insurance policy cost for a senior?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">The average cost of life insurance for seniors will vary based on their age, health, gender, location, and the needed coverage.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Senior life insurance rates depend on age, health, gender, location and the coverage needed.</p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>What is the best way to get life insurance for seniors?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">The best way to get life insurance for seniors is to speak with an experienced final-expense life insurance agent who can find you a policy that fits your budget.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Work with an experienced final expense life insurance agent who can find a policy that fits your budget.</p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>What is the best way to find affordable insurance?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">The best way to find affordable insurance is to work with a qualified agent to help you compare rates and find the best coverage for your needs.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Have a qualified agent compare rates across insurance companies and find the best coverage for your needs.</p>
 
 <p id="f6a30f7f-4ca6-421a-80ff-bed897c92159"><br><strong>How do I get started?</strong></p>
 
-<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">The best way to start is to talk to a licensed insurance agent at Funeral Funds, who can help you find out how much insurance you need and find something that fits your budget.</p>
+<p id="f6a30f7f-4ca6-421a-80ff-bed897c92159">Talk to a licensed insurance agent at Funeral Funds, who can work out how much insurance you need and find coverage that fits your budget.</p>
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate founded Funeral Funds to give people clear, simple help with life insurance. He’s licensed in most states and helps clients with whole life, burial, cremation, funeral coverage, term life, disability insurance, and IUL. Randy uses every modern tool available to help clients qualify for the lowest rates, and he works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos written in plain language, with accurate details and practical steps for making smart financial decisions. Learn more about me, my NPN (National Producer Number) and my state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>, and read my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
 <div><a href="/finding-affordable-burial-insurance/">
-<h3 class="as-h5">Key to finding affordable burial insurance</h3>
+<h3 class="as-h5">The key to finding affordable burial insurance</h3>
 </a>  <a href="/life-insurance-for-hiv-positive/">
-<h3 class="as-h5">Life insurance for HIV positive [use caution]</h3>
+<h3 class="as-h5">Life insurance for HIV positive applicants [use caution]</h3>
 </a>  <a href="/how-much-does-final-expense-insurance-cost/">
 <h3 class="as-h5">How much does final expense insurance cost?</h3>
 </a>  <a href="/funeral-plan-insurance-policies/">
