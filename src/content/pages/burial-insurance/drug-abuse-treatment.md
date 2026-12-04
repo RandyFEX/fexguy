@@ -1,17 +1,17 @@
 ---
-title: "Burial Insurance with Drug Abuse or Treatment"
-description: "Burial insurance, final expense, or life insurance with drug abuse or treatment is available with no medical questions. Compare prices here!"
+title: "Burial Insurance After Drug Abuse Treatment: Options and Rates"
+description: "Compare burial insurance after drug abuse or rehab: first-day coverage after 2+ years sober, guaranteed issue with a 2-year wait, and no medical exam."
 robots: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/burial-insurance/drug-abuse-treatment/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance with Drug Abuse or Treatment"},{"property":"og:description","content":"Burial insurance, final expense, or life insurance with drug abuse or treatment is available with no medical questions. Compare prices here!"},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-26T12:08:47-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance with Drug Abuse or Treatment"},{"name":"twitter:description","content":"Burial insurance, final expense, or life insurance with drug abuse or treatment is available with no medical questions. Compare prices here!"},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"21 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/\",\"name\":\"Burial Insurance with Drug Abuse or Treatment\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/\",\"name\":\"Burial Insurance with Drug Abuse or Treatment\",\"datePublished\":\"2026-05-26T12:06:23-05:00\",\"dateModified\":\"2026-05-26T12:08:47-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance with Drug Abuse or Treatment\",\"description\":\"Burial insurance, final expense, or life insurance with drug abuse or treatment is available with no medical questions. Compare prices here!\",\"keywords\":\"burial insurance with drug abuse,burial insurance with drug abuse treatment,final expense life insurance substance abuse history,fexguy burial insurance drug rehabilitation,narcotics addiction life insurance underwriting,first day coverage final expense sobriety period,no medical exam burial insurance drug history,guaranteed issue life insurance substance abuse,methadone suboxone treatment final expense,two year waiting period burial insurance addiction,alcohol and drug abuse lookup life insurance,prescription history check illegal drug use,graded death benefit plans drug abuse rehabilitation,average funeral cost viewing and burial,cremation cost breakdown final expense guy,best way to pay burial insurance premiums bank draft,terminal illness rider final expense policy,nursing home care add on benefit rider,whole life insurance cash value build up,independent life insurance agency high risk clients,fexguy phone number quotes contact,burial insurance plans to avoid teaser rates,prepaid funeral contracts vs final expense guy,term life insurance for seniors age limitations,level premium whole life insurance benefits,tax free death benefit beneficiary rules,mortgage payment protection plan rehabilitation history,deceased spouse income replacement final expense,legacy insurance gift plan seniors substance recovery,medical bill life insurance coverage seniors,postponing life insurance application health risks,fexguy randy vandervaate licenses npn,same day approval life insurance no exam,direct express bank draft lapse rate insurance,medical records mib drug treatment history,hospitalization for overdose underwriting questions,felony record drug charges life insurance eligibility,fexguy editorial guidelines verified articles,funeral home insurance plan recovery history,overpaying for final expense coverage advice,clean time sobriety look back period insurance\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Burial Insurance with Drug Abuse or Treatment\",\"subjectOf\":[{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I get life, burial, or final expense insurance if I have a history of drug abuse?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, individuals with a history of drug abuse or substance use disorders can qualify for burial, funeral, or cremation insurance. Eligibility for immediate coverage depends entirely on the specific type of substance used and your current duration of sobriety.\"}},{\"@type\":\"Question\",\"name\":\"How long do I need to be sober to qualify for an immediate first-day coverage plan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most final expense life insurance companies require a minimum of two years of continuous sobriety following the completion of drug abuse treatment or rehabilitation to offer a first-day coverage plan with no waiting period.\"}},{\"@type\":\"Question\",\"name\":\"What are my life insurance options if I am currently using hard drugs or undergoing active treatment?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"If you are currently using hard drugs or are undergoing active substance abuse treatment, you will not qualify for a standard simplified first-day coverage plan. However, you can secure a guaranteed issue life insurance policy, which asks zero health questions and guarantees approval regardless of active drug use or medical history.\"}},{\"@type\":\"Question\",\"name\":\"How do insurance companies view medical or recreational marijuana use?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Recreational marijuana users can generally qualify for first-day coverage plans, though most carriers will classify them under a smoker premium rate tier. For medical marijuana users, underwriting approval and final rates depend on the severity of the underlying health condition the cannabis is prescribed to treat.\"}},{\"@type\":\"Question\",\"name\":\"Do I have to disclose my history of substance abuse or treatment on an insurance application?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you must fully disclose any history of drug abuse, specialized treatment, or rehabilitation on the application. Intentionally concealing a history of substance abuse constitutes material misrepresentation, which can result in the insurer denying a future death benefit claim or canceling the policy entirely.\"}},{\"@type\":\"Question\",\"name\":\"Is a physical medical exam required to secure burial insurance with a history of drug abuse?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No physical medical exam or fluid sample is required to qualify for final expense or burial insurance. Underwriting is completed entirely through a simplified health questionnaire and automated database checks regarding your medical and prescription history.\"}}]}],\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/#schema-755550\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance After Drug Abuse Treatment: Options and Rates"},{"property":"og:description","content":"Compare burial insurance after drug abuse or rehab: first-day coverage after 2+ years sober, guaranteed issue with a 2-year wait, and no medical exam."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-26T12:08:47-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance After Drug Abuse Treatment: Options and Rates"},{"name":"twitter:description","content":"Compare burial insurance after drug abuse or rehab: first-day coverage after 2+ years sober, guaranteed issue with a 2-year wait, and no medical exam."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"21 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/\",\"name\":\"Burial Insurance After Drug Abuse Treatment: Options and Rates\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/\",\"name\":\"Burial Insurance After Drug Abuse Treatment: Options and Rates\",\"datePublished\":\"2026-05-26T12:06:23-05:00\",\"dateModified\":\"2026-05-26T12:08:47-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance After Drug Abuse Treatment: Options and Rates\",\"description\":\"Compare burial insurance after drug abuse or rehab: first-day coverage after 2+ years sober, guaranteed issue with a 2-year wait, and no medical exam.\",\"keywords\":\"burial insurance with drug abuse,burial insurance with drug abuse treatment,final expense life insurance substance abuse history,fexguy burial insurance drug rehabilitation,narcotics addiction life insurance underwriting,first day coverage final expense sobriety period,no medical exam burial insurance drug history,guaranteed issue life insurance substance abuse,methadone suboxone treatment final expense,two year waiting period burial insurance addiction,alcohol and drug abuse lookup life insurance,prescription history check illegal drug use,graded death benefit plans drug abuse rehabilitation,average funeral cost viewing and burial,cremation cost breakdown final expense guy,best way to pay burial insurance premiums bank draft,terminal illness rider final expense policy,nursing home care add on benefit rider,whole life insurance cash value build up,independent life insurance agency high risk clients,fexguy phone number quotes contact,burial insurance plans to avoid teaser rates,prepaid funeral contracts vs final expense guy,term life insurance for seniors age limitations,level premium whole life insurance benefits,tax free death benefit beneficiary rules,mortgage payment protection plan rehabilitation history,deceased spouse income replacement final expense,legacy insurance gift plan seniors substance recovery,medical bill life insurance coverage seniors,postponing life insurance application health risks,fexguy randy vandervaate licenses npn,same day approval life insurance no exam,direct express bank draft lapse rate insurance,medical records mib drug treatment history,hospitalization for overdose underwriting questions,felony record drug charges life insurance eligibility,fexguy editorial guidelines verified articles,funeral home insurance plan recovery history,overpaying for final expense coverage advice,clean time sobriety look back period insurance\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Burial Insurance After Drug Abuse Treatment: Options and Rates\",\"subjectOf\":[{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I get life, burial, or final expense insurance if I have a history of drug abuse?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, individuals with a history of drug abuse or substance use disorders can qualify for burial, funeral, or cremation insurance. Eligibility for immediate coverage depends entirely on the specific type of substance used and your current duration of sobriety.\"}},{\"@type\":\"Question\",\"name\":\"How long do I need to be sober to qualify for an immediate first-day coverage plan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most final expense life insurance companies require a minimum of two years of continuous sobriety following the completion of drug abuse treatment or rehabilitation to offer a first-day coverage plan with no waiting period.\"}},{\"@type\":\"Question\",\"name\":\"What are my life insurance options if I am currently using hard drugs or undergoing active treatment?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"If you are currently using hard drugs or are undergoing active substance abuse treatment, you will not qualify for a standard simplified first-day coverage plan. However, you can secure a guaranteed issue life insurance policy, which asks zero health questions and guarantees approval regardless of active drug use or medical history.\"}},{\"@type\":\"Question\",\"name\":\"How do insurance companies view medical or recreational marijuana use?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Recreational marijuana users can generally qualify for first-day coverage plans, though most carriers will classify them under a smoker premium rate tier. For medical marijuana users, underwriting approval and final rates depend on the severity of the underlying health condition the cannabis is prescribed to treat.\"}},{\"@type\":\"Question\",\"name\":\"Do I have to disclose my history of substance abuse or treatment on an insurance application?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you must fully disclose any history of drug abuse, specialized treatment, or rehabilitation on the application. Intentionally concealing a history of substance abuse constitutes material misrepresentation, which can result in the insurer denying a future death benefit claim or canceling the policy entirely.\"}},{\"@type\":\"Question\",\"name\":\"Is a physical medical exam required to secure burial insurance with a history of drug abuse?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No physical medical exam or fluid sample is required to qualify for final expense or burial insurance. Underwriting is completed entirely through a simplified health questionnaire and automated database checks regarding your medical and prescription history.\"}}]}],\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/#schema-755550\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/drug-abuse-treatment/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Burial Insurance with Drug Abuse or Treatment</h1>
+<h1>Burial Insurance After Drug Abuse or Treatment</h1>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Recent drug rehab can get your life insurance application denied<br>• Most companies want 2 to 5 years clean before better options open<br>• Guaranteed issue plans cost more and delay payouts for 2 years<br>• Relapse history or ongoing treatment raises rates or limits coverage<br>• Lying about rehab can cancel your policy and deny your claim<br>• Not comparing companies can trap you in overpriced, weak policies</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Recent drug rehab can get a life insurance application declined<br>• Most companies want 2 to 5 years clean before first-day coverage opens up<br>• Guaranteed issue plans cost more and delay the full payout for 2 years<br>• Relapses or ongoing treatment raise rates or limit your coverage options<br>• Lying about rehab can void the policy and get the claim denied<br>• Skipping a company comparison can lock you into an overpriced, weaker policy</p>
 
 <p>Burial insurance after drug abuse treatment depends on timing and recovery. If you’re still in treatment or have recently finished, most companies will decline traditional policies and push you toward guaranteed-issue whole life insurance, which costs more and delays full payouts. If you’ve been clean for a few years and can show stability, your options improve, and you may qualify for better whole life or even term life insurance at lower rates. Insurance companies focus on how long you’ve been sober, your health, and your track record since rehab. The biggest mistake is assuming you have no options or hiding your history.</p>
 
@@ -27,24 +27,24 @@ sidebar: true
 <tr>
 <td>
 <ul>
-<li><a href="#best-insurance-option-if-you-have-drug-abuse-history">Best Insurance Option If You Have Drug Abuse History</a></li>
-<li><a href="#what-types-of-burial-insurance-should-i-avoid">What Types of Burial Insurance Should I Avoid?</a></li>
-<li><a href="#what-type-of-burial-insurance-is-best">What Type of Burial Insurance Is Best?</a></li>
-<li><a href="#do-i-need-medical-exam-to-qualify">Do I Need Medical Exam To Qualify?</a></li>
-<li><a href="#insurance-underwriting-for-drug-abuse">Insurance Underwriting For Drug Abuse</a></li>
-<li><a href="#determining-your-insurance-coverage-needs">Determining Your Insurance Coverage Needs</a></li>
-<li><a href="#best-way-to-pay-your-premiums">Best Way To Pay Your Premiums</a></li>
-<li><a href="#drug-abuse-and-burial-insurance-riders">Drug Abuse and Burial Insurance Riders</a></li>
+<li><a href="#best-insurance-option-if-you-have-drug-abuse-history">Best Coverage Options by Drug History</a></li>
+<li><a href="#what-types-of-burial-insurance-should-i-avoid">Burial Insurance Plans to Avoid</a></li>
+<li><a href="#what-type-of-burial-insurance-is-best">Best Type of Burial Insurance</a></li>
+<li><a href="#do-i-need-medical-exam-to-qualify">Is a Medical Exam Required?</a></li>
+<li><a href="#insurance-underwriting-for-drug-abuse">How Insurers Underwrite Drug Abuse</a></li>
+<li><a href="#determining-your-insurance-coverage-needs">How Much Coverage You Need</a></li>
+<li><a href="#best-way-to-pay-your-premiums">Best Way to Pay Premiums</a></li>
+<li><a href="#drug-abuse-and-burial-insurance-riders">Burial Insurance Riders</a></li>
 </ul>
 </td>
 <td>
 <ul>
-<li><a href="#information-we-need-if-you-have-drug-abuse-history">Information We Need If You Have Drug Abuse History</a></li>
-<li><a href="#what-if-i’m-rejected-for-coverage">What If I’m Rejected For Coverage?</a></li>
-<li><a href="#getting-approved-for-burial-insurance">Getting Approved For Burial Insurance</a></li>
-<li><a href="#benefits-of-burial-&-funeral-insurance">Benefits Of Burial &amp; Funeral Insurance</a></li>
-<li><a href="#uses-of-final-expense-insurance">Uses Of Final Expense Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help?</a></li>
+<li><a href="#information-we-need-if-you-have-drug-abuse-history">Questions Your Agent Will Ask</a></li>
+<li><a href="#what-if-i’m-rejected-for-coverage">Declined Because of Drug History?</a></li>
+<li><a href="#getting-approved-for-burial-insurance">How to Get Approved</a></li>
+<li><a href="#benefits-of-burial-&-funeral-insurance">Benefits of Burial and Funeral Insurance</a></li>
+<li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
+<li><a href="#how-can-final-expense-guy-help">How Funeral Funds Can Help</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -52,80 +52,76 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="best-insurance-option-if-you-have-drug-abuse-history"><br><strong>What is my best insurance option if I have a history of drug abuse?</strong></h2>
+<h2 id="best-insurance-option-if-you-have-drug-abuse-history"><br><strong>Best burial insurance option for your drug abuse history</strong></h2>
 
 <p><br><strong>MARIJUANA USE</strong></p>
 
-<p>Medical and recreational marijuana use has been legalized in 33 states (when this article was written). Because of this, life insurance companies have become more lenient in their underwriting procedures for marijuana users.</p>
-
-<p>Life insurance is now available for medical marijuana at smoker rates and for recreational use.</p>
+<p>Medical and recreational marijuana use was legal in 33 states when this article was written, and life insurance companies have relaxed their underwriting for marijuana users as a result. Recreational users and medical marijuana users can both buy life insurance, with medical use priced at smoker rates.</p>
 
 <p><strong>Best Option:</strong> Level death benefit plan with first-day coverage</p>
 
 <p><br><strong>Recreational Marijuana Use</strong></p>
 
-<p>Most frequent marijuana users can still qualify for reasonable rates, but they will likely be classified the same as tobacco smokers with higher premiums.</p>
+<p>Frequent recreational marijuana users can still qualify for reasonable rates, but most carriers will classify them like tobacco smokers and charge smoker premiums.</p>
 
 <p><strong><strong>Best Option:</strong> Level death benefit plan with first-day coverage</strong></p>
 
 <p><br><strong>Medical Marijuana Use</strong></p>
 
-<p>Medical marijuana users may have to pay higher rates if they have underlying health problems that are severe enough to raise their level of risk for premature death.</p>
+<p>Your burial insurance eligibility with medical marijuana depends on the condition the marijuana treats. Rates may run higher when that underlying condition is severe enough to raise your risk of premature death.</p>
 
-<p>Your burial insurance eligibility if you use medical marijuana will depend on the medical condition treated with marijuana.</p>
-
-<p>Medical marijuana may be used for common illnesses like high blood pressure, high cholesterol, or obesity</p>
+<p>Medical marijuana may be used for common conditions such as high blood pressure, high cholesterol or obesity.</p>
 
 <p><strong>Best Option:</strong>&#160;Level death benefit plan with first-day coverage</p>
 
 <p><br><strong>Medical marijuana use for chronic and terminal illness</strong></p>
 
-<p>If you are using medical marijuana to treat chronic and terminal illnesses, your best insurance option is guaranteed issue burial insurance.</p>
+<p>If medical marijuana treats a chronic or terminal illness, guaranteed issue burial insurance is your best option.</p>
 
-<p>This plan does not go into effect immediately like the level death benefit. You must live for two years before your beneficiary will receive your full death benefit if you pass away from a natural cause.</p>
+<p>Unlike a level death benefit plan, guaranteed issue coverage doesn’t start immediately: you must live two years before your beneficiary receives the full death benefit for a natural-cause death.</p>
 
-<p>If you die from natural causes during the two-year waiting period, your beneficiary will only receive a refund of all the premiums you paid plus an additional amount set by the contract, typically 7% to 10%.</p>
+<p>A natural-cause death during that two-year waiting period pays your beneficiary a refund of every premium paid plus an additional amount set by the contract, typically 7% to 10%.</p>
 
 <p><strong>Best Option:</strong>&#160;Guaranteed issue burial insurance</p>
 
 <p><br><strong>HARD DRUGS</strong></p>
 
-<p>In the past, it was difficult to qualify for traditional life insurance if you currently use illegal drugs like methamphetamine, cocaine, and heroin. If you currently use hard drugs or painkillers that your doctor hasn’t prescribed, you will not qualify for a first-day coverage plan.</p>
+<p>Current use of illegal drugs such as methamphetamine, cocaine and heroin has long made traditional life insurance hard to get. If you currently use hard drugs, or painkillers your doctor hasn’t prescribed, you will not qualify for a first-day coverage plan.</p>
 
-<p>Before offering first-day coverage, most companies will require you to have a minimum of two to five years drug-free, without any relapse or hospitalization.</p>
+<p>Most companies require a minimum of two to five years drug-free, with no relapse or hospitalization, before they offer first-day coverage.</p>
 
 <p><strong>Best Option:</strong>&#160;Guaranteed issue burial insurance</p>
 
 <p><br><strong>SOBRIETY FOR 2 YEARS AND LONGER</strong></p>
 
-<p>Most life insurance companies strictly insure people with a history of drug abuse unless they have remained clean and sober for a minimum of two years.</p>
+<p>Most life insurance companies won’t insure a history of drug abuse unless you’ve stayed clean and sober for a minimum of two years.</p>
 
-<p>Suppose you are a former drug addict and have maintained sobriety for longer than two years. In that case, you can easily qualify for level death benefit with immediate coverage and no waiting period.</p>
+<p>If you’re a former drug user with more than two years of sobriety, you can easily qualify for a level death benefit plan with immediate coverage and no waiting period.</p>
 
-<p>It is important to remember that whether or not you may qualify for a level death benefit is completely up to the individual company. Every life insurance carrier has a different requirement than others. It is best to seek professional advice from an independent life insurance agency like Funeral Funds about your specific case.</p>
+<p>Whether you qualify for a level death benefit is still up to each insurance company, because every carrier sets its own requirements. An independent life insurance agency like Funeral Funds can compare those requirements for your specific case.</p>
 
 <p><strong>Best Option:</strong> Level death benefit plan with first-day coverage</p>
 
 <p><br><strong>ILLEGAL DRUG ABUSE OR TREATMENT WITHIN THE LAST 2 YEARS</strong></p>
 
-<p>Suppose you are currently using cocaine, heroin, or crystal meth. In that case, it is going to be very difficult for you to secure first-day coverage burial insurance with current drug abuse or treatment. One of the most important factors the company will consider is if you’re still using drugs and the type of drugs you’re using.</p>
+<p>If you currently use cocaine, heroin or crystal meth, first-day coverage burial insurance will be very difficult to secure. The insurance company weighs two factors most heavily: whether you’re still using, and which drugs you use.</p>
 
-<p>If you’ve been diagnosed, received treatment, hospitalized, or recommended counseling or treatment within the last 2 years, guaranteed issue burial insurance is usually your option.</p>
+<p>If you’ve been diagnosed, treated, hospitalized, or advised to get counseling or treatment within the last 2 years, guaranteed issue burial insurance is usually your option.</p>
 
-<p>It asks no health questions. The full death benefit for natural death starts after a two-year waiting period, and a natural death before then refunds your premiums plus the interest the contract specifies.</p>
+<p>Guaranteed issue asks no health questions. The full death benefit for natural death starts after a two-year waiting period, and a natural death before then refunds your premiums plus the interest the contract specifies.</p>
 
 <p><strong>Best Option:</strong> Guaranteed issue burial insurance</p>
 
-<p>If you’re currently using drugs, do not lie on your life insurance application. It is considered fraud to lie about your drug use. If you have a drug-related death within the two years contestability period, there is a good chance your insurance company will thoroughly investigate your past.</p>
+<p>Never lie about current drug use on a life insurance application: it is considered fraud. If a drug-related death happens within the two-year contestability period, the insurance company is likely to investigate your past thoroughly.</p>
 
-<p><strong>If they find out that you lied on your application, they will not pay out your death benefit to your beneficiary.</strong></p>
+<p><strong>If the insurer finds a lie on your application, it will not pay the death benefit to your beneficiary.</strong></p>
 
-<h2 id="what-types-of-burial-insurance-should-i-avoid"><br><strong>What types of burial insurance should I avoid?</strong></h2>
+<h2 id="what-types-of-burial-insurance-should-i-avoid"><br><strong>Burial insurance plans to avoid</strong></h2>
 
 <table class="table-wrap" id="tablepress-23">
 <thead>
 <tr>
-<th>PLANS TO AVOID</th><th>WHY?</th>
+<th>PLANS TO AVOID</th><th>REASON</th>
 </tr>
 </thead>
 <tbody>
@@ -159,7 +155,7 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="what-type-of-burial-insurance-is-best"><br><strong>What type of burial insurance is best?</strong></h2>
+<h2 id="what-type-of-burial-insurance-is-best"><br><strong>Best type of burial insurance</strong></h2>
 
 <table>
 <thead>
@@ -208,19 +204,19 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="do-i-need-medical-exam-to-qualify"><br><strong>If I have a drug abuse history, do I need a medical exam to qualify for burial insurance?</strong></h2>
+<h2 id="do-i-need-medical-exam-to-qualify"><br><strong>Do you need a medical exam for burial insurance with a drug abuse history?</strong></h2>
 
-<p>You are NOT required to take a medical exam to qualify for burial insurance with drug abuse history.</p>
+<p>No. Burial insurance with a drug abuse history requires NO medical exam.</p>
 
-<p>When you apply for burial insurance, you only have to answer basic questions about your health. The application process is simple; you don’t need to provide medical records or blood and urine samples.</p>
+<p>The application asks basic health questions only: no medical records, no blood sample and no urine sample.</p>
 
-<p>You’ll get the official approval from the insurance company often within minutes!</p>
+<p>The insurance company’s official approval often comes within minutes!</p>
 
-<h2 id="insurance-underwriting-for-drug-abuse"><br><strong>Burial insurance underwriting if you have a drug abuse history</strong></h2>
+<h2 id="insurance-underwriting-for-drug-abuse"><br><strong>Burial insurance underwriting for a drug abuse history</strong></h2>
 
-<p>Underwriting is the process used by life insurance companies to determine your level of risk and how much they will charge you for your policy. It is part of the insurance companies’ “fact-finding” process.</p>
+<p>Underwriting is how a life insurance company measures your risk and sets your premium. It is the insurer’s “fact-finding” process.</p>
 
-<p><strong>Commonly used illegal drugs</strong> <strong>the insurance companies want to know about:</strong></p>
+<p><strong>Common illegal drugs</strong> <strong>insurance companies ask about:</strong></p>
 
 <ol>
 <li><a href="/burial-insurance/marijuana-use/" target="_blank" rel="noreferrer noopener">Marijuana</a></li>
@@ -230,12 +226,11 @@ sidebar: true
 <li>Cocaine</li>
 <li>Methadone</li>
 <li>Opium</li>
-<li>Methamphetamine</li>
 <li>Heroin</li>
 <li>Crack cocaine</li>
 </ol>
 
-<p><strong>Commonly used legal drugs:</strong></p>
+<p><strong>Common legal drugs:</strong></p>
 
 <ol>
 <li>Barbiturates</li>
@@ -251,13 +246,13 @@ sidebar: true
 <li>Dextromethorphan</li>
 </ol>
 
-<p>There are two ways burial insurance companies underwrite your application:</p>
+<p>Burial insurance companies underwrite your application two ways:</p>
 
 <p><strong>#1. HEALTH QUESTIONS</strong></p>
 
-<p>Every burial insurance company with underwriting has health questions about current or past drug abuse.</p>
+<p>Every burial insurance company that underwrites asks health questions about current or past drug abuse.</p>
 
-<p><strong>For example, some insurance companies may ask about drug abuse this way:</strong></p>
+<p><strong>Here is how some insurance companies word the drug abuse question:</strong></p>
 
 <ul>
 <li>Within the last 2 years, have you been treated for, been advised by a medical professional to have treatment for, or excessively used, alcohol or any drugs of abuse?</li>
@@ -265,21 +260,21 @@ sidebar: true
 <li>Within the past 2 years, have you had, or been diagnosed with, or received or been advised to receive treatment for medication for alcohol or drug abuse, or have used illegal drugs?</li>
 </ul>
 
-<p>If you answer yes, give the name, amount, frequency, and long you have been taking these drugs and when you last used them.</p>
+<p>If you answer yes, list each drug’s name, the amount, how often and how long you took it, and when you last used it.</p>
 
-<p><strong>All the information you disclosed on the application is strictly private and confidential.</strong></p>
+<p><strong>Everything you disclose on the application is strictly private and confidential.</strong></p>
 
 <p><br><strong>#2. PRESCRIPTION CHECK</strong></p>
 
-<p>Insurance companies will electronically review your prescription history to see what medications you are taking to identify any “red flags” that could indicate you are abusing your medications.</p>
+<p>Insurance companies run an electronic review of your prescription history, looking for “red flags” that could indicate medication abuse.</p>
 
-<h2 id="determining-your-insurance-coverage-needs"><br><strong>How much insurance do I need if I have a drug abuse history?</strong></h2>
+<h2 id="determining-your-insurance-coverage-needs"><br><strong>How much burial insurance you need with a drug abuse history</strong></h2>
 
-<p>The amount of burial insurance you should buy varies depending on your personal and financial circumstances. However, burial insurance should cover the cost of your funeral, burial, and final expenses.</p>
+<p>The right amount of burial insurance depends on your personal and financial situation, but the policy should at least cover your funeral, burial and final expenses.</p>
 
-<p>The first step to figuring out how much burial insurance you need is to know your end-of-life expenses. Your funeral cost is often the biggest single expense you need to pay. Other end-of-life expenses to consider are your outstanding medical bills, living expenses, credit card bills, and other debts.</p>
+<p>Start by adding up your end-of-life expenses. The funeral is often the largest single cost; also count outstanding medical bills, living expenses, credit card balances and other debts.</p>
 
-<p>Here’s an example of a funeral cost breakdown from the National Funeral Directors Association.</p>
+<p>Here’s a funeral cost breakdown from the National Funeral Directors Association.</p>
 
 <p><br>
 </p>
@@ -333,104 +328,102 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="best-way-to-pay-your-premiums"><br><strong>How should I pay my premiums?</strong></h2>
+<h2 id="best-way-to-pay-your-premiums"><br><strong>Best way to pay your burial insurance premiums</strong></h2>
 
-<p>The best way to pay your premium is through a savings or checking account. We recommend you set a bank draft from your savings or checking account. That way, the bank will automatically pay your premium each month, and you don’t need to worry about your policy lapsing due to non-payment.</p>
+<p>Pay your premium by automatic bank draft from a checking or savings account. The bank pays the premium each month, so the policy won’t lapse for non-payment.</p>
 
-<h2 id="drug-abuse-and-burial-insurance-riders"><br><strong>Drug abuse and burial insurance riders</strong></h2>
+<h2 id="drug-abuse-and-burial-insurance-riders"><br><strong>Burial insurance riders with a drug abuse history</strong></h2>
 
-<p>Insurance policy riders add benefits to your policy. Adding insurance riders will enhance your policy to fit your needs. Some riders are built into your policy, while others can be added at an additional cost. Most riders are affordable, and it involves little to no underwriting.</p>
+<p>Riders add benefits that tailor a burial insurance policy to your needs. Some riders come built into the policy and others cost extra; most are affordable and involve little or no underwriting.</p>
 
-<p>Here’s a list of common burial insurance riders:</p>
+<p>Common burial insurance riders include:</p>
 
 <p><br>
 </p>
 
-<h2 id="information-we-need-if-you-have-drug-abuse-history"><br><strong>Information we need if you have a drug abuse history</strong></h2>
+<h2 id="information-we-need-if-you-have-drug-abuse-history"><br><strong>Questions we ask about your drug abuse history</strong></h2>
 
-<p>When applying for burial or funeral insurance for drug abuse, our agent will ask you a few questions about your past. We want to know more if you’ve tried hard drugs before.</p>
+<p>When you apply for burial or funeral insurance with a drug abuse history, our agent asks a few questions about your past, with more detail if you’ve used hard drugs.</p>
 
-<p><strong>To find you the best policy and pricing, we will need to ask you a few questions:</strong></p>
+<p><strong>To match you with the best policy and price, we need to know:</strong></p>
 
 <ol>
-<li>How long have you been using illegal drugs?</li>
-<li>What type of drugs have you used?</li>
-<li>How long have you been living a drug-free life?</li>
-<li>Have you ever been hospitalized due to drugs?</li>
-<li>Have you sought professional help or treatment to ensure sobriety?</li>
-<li>Have you gone to rehab? How long were you there?</li>
-<li>Did you relapse? If so, how many times?</li>
-<li>Do you have medical issues caused by drugs (heart disease or HIV)?</li>
+<li>How long did you use illegal drugs?</li>
+<li>Which drugs did you use?</li>
+<li>How long have you been drug-free?</li>
+<li>Have you ever been hospitalized because of drugs?</li>
+<li>Have you sought professional help or treatment to stay sober?</li>
+<li>Have you gone to rehab, and for how long?</li>
+<li>Have you relapsed, and how many times?</li>
+<li>Do you have medical issues caused by drug use, such as heart disease or HIV?</li>
 </ol>
 
-<p>It is important you answer these questions honestly. Your answer will help us determine which burial insurance company will best fit your needs and offer you the lowest price.</p>
+<p>Honest answers let us pick the burial insurance company that fits your situation and offers you the lowest price.</p>
 
-<h2 id="what-if-i’m-rejected-for-coverage"><br><strong>What if a life insurance company rejected my application due to my drug history?</strong></h2>
+<h2 id="what-if-i’m-rejected-for-coverage"><br><strong>What if a life insurance company declined you for drug history?</strong></h2>
 
-<p>A life insurance company may deny your life insurance application because of your past drug history.</p>
+<p>A life insurance company may decline your application because of past drug use, especially if drug abuse caused major organ damage or you had treatment followed by several relapses. In that case, your best path to coverage is burial insurance or final expense life insurance with no health questions and no medical exam.</p>
 
-<p>This may happen if you have major organ damage because of drug abuse or if you have the treatment and several relapses. If this is the case with you, your best option to get insurance coverage is burial insurance or final expense life insurance without any health questions or medical exams.</p>
+<p>A past decline for drug addiction doesn’t mean you’ll be declined again. Life insurance for people in recovery is possible, and every additional sober year since your last decline strengthens your record.</p>
 
-<p>If you’ve been denied a life insurance policy because of your drug addiction, it doesn’t necessarily mean you will be denied again. Life insurance for recovering drug addicts is possible. If more time has passed since your last rejection and you remain sober, you have more time to prove your sobriety.</p>
+<p><strong>You may have a better chance of approval now than when you last applied.</strong></p>
 
-<p><strong>You may have a better chance of getting approved for coverage now than when you previously applied.</strong></p>
+<h2 id="getting-approved-for-burial-insurance"><br><strong>How to get approved for burial insurance with a drug abuse history</strong></h2>
 
-<h2 id="getting-approved-for-burial-insurance"><br><strong>How to get approved if you have a history of drug abuse</strong></h2>
+<p>Be honest about your drug use on the application, and disclose any past declines.</p>
 
-<p>When applying for life insurance, be honest about your drug use. If you’ve been declined in the past, admit it.</p>
+<p>If you were declined a few years ago and have stayed clean and sober since, you may now qualify for a level death benefit.</p>
 
-<p>If you had been rejected a few years ago, but now you’ve been clean and sober, you may be able to qualify for a level death benefit.</p>
+<p>Most burial and life insurance companies require at least two years drug-free. If you’ve been sober for several years, apply for new burial or life insurance without hesitation, because your approval odds are better.</p>
 
-<p>Most burial and life insurance companies require applicants to be drug-free or maintain sobriety for a minimum of two years.&#160;If you’ve been sober for several years, do not hesitate to apply for a new burial or life insurance because you have a better chance of getting approved.</p>
+<p>For drug abuse within the last two years, guaranteed issue burial insurance is usually your option.</p>
 
-<p>For recent drug abuse, and within less than two years, guaranteed issue burial insurance is usually your option.</p>
+<p>If you’re currently using drugs, work with an independent life insurance agency that can shop your case to multiple life insurance companies for the best deal.</p>
 
-<p>If you’re currently using drugs, you’ll need an independent life insurance agency that can shop your case to multiple life insurance companies to get the best deal.</p>
-
-<p>The best way to go is to work with a competent insurance agent regarding your drug abuse history. One of our agents in Funeral Funds will guide you to a company that is more lenient with your case.</p>
+<p>A Funeral Funds agent who knows drug abuse underwriting will guide you to a company that is more lenient with your case.</p>
 
 <h2 id="benefits-of-burial-&-funeral-insurance"><br><strong>Benefits of burial &amp; funeral insurance</strong></h2>
 
-<p><strong>Here are some of the benefits of purchasing a burial or funeral policy:</strong></p>
+<p><strong>A burial or funeral insurance policy gives you:</strong></p>
 
 <ul>
-<li>No medical exam or doctor’s visit is required: easy to get approved.</li>
-<li>Ease of issue: easy to qualify and get insurance coverage.</li>
-<li>No Money Down to get approved: have your policy start whenever you want.</li>
-<li>Level premium: your premium will never increase.</li>
-<li>Fixed death benefit: your death benefit will never decrease for any reason.</li>
-<li>Permanent protection: your policy can not be canceled by the life insurance company if you continue to pay your premiums.</li>
-<li>Tax-free: the death benefit is directly paid to your beneficiary tax-free upon your death.</li>
-<li>Cash value builds up: burial insurance is a whole life policy that builds cash value over time.</li>
+<li>No medical exam or doctor’s visit: approval is easy.</li>
+<li>Ease of issue: simple qualification for coverage.</li>
+<li>No money down to get approved: start the policy whenever you want.</li>
+<li>Level premium: your premium never increases.</li>
+<li>Fixed death benefit: your death benefit never decreases for any reason.</li>
+<li>Permanent protection: the life insurance company can’t cancel the policy while you keep paying premiums.</li>
+<li>Tax-free: the death benefit goes directly to your beneficiary tax-free.</li>
+<li>Cash value growth: burial insurance is whole life coverage that builds cash value over time.</li>
 </ul>
 
-<h2 id="uses-of-final-expense-insurance"><br><strong>Other common uses for final expense life insurance with drug abuse history</strong></h2>
+<h2 id="uses-of-final-expense-insurance"><br><strong>Other uses for final expense life insurance with a drug abuse history</strong></h2>
 
-<p><strong>All of these examples are appropriate uses for Final Expense Life Insurance:</strong></p>
+<p><strong>Final expense life insurance with a drug abuse history can fund any of these plans:</strong></p>
 
 <ul>
-<li>Burial insurance plan with a drug abuse history</li>
-<li>Cremation insurance plan with a drug abuse history</li>
-<li>Funeral home insurance plan with a drug abuse history</li>
-<li>Final Expense insurance plan with a drug abuse history</li>
-<li>Prepaid funeral plan insurance with a drug abuse history</li>
-<li>Mortgage payment protection plan with a drug abuse history Mortgage payoff life insurance plan with a drug abuse history</li>
-<li>Deceased spouse’s income replacement plan with a drug abuse history</li>
-<li>Legacy insurance gift plan to family or loved ones with a drug abuse history</li>
-<li>Medical or doctor bill life insurance plan with a drug abuse history</li>
+<li>Burial insurance plan</li>
+<li>Cremation insurance plan</li>
+<li>Funeral home insurance plan</li>
+<li>Final expense insurance plan</li>
+<li>Prepaid funeral plan insurance</li>
+<li>Mortgage payment protection plan or mortgage payoff life insurance plan</li>
+<li>Income replacement plan for a surviving spouse</li>
+<li>Legacy insurance gift plan for family or loved ones</li>
+<li>Medical or doctor bill life insurance plan</li>
 </ul>
 
-<p>We can help you with any of the plans above. Your pricing will depend on your age, health, and coverage amount for each program option.</p>
+<p>We can help with any of these plans. Your price for each depends on your age, health and coverage amount.</p>
 
 <h2 id="frequently-asked-questions"><strong>   Frequently asked questions</strong></h2>
 
-<p><strong>What is considered drug abuse in insurance?</strong></p>
+<p><strong>What counts as drug abuse for insurance purposes?</strong></p>
 
-<p>In insurance, drug abuse is considered the excessive and unnecessary use of drugs. It can also refer to using drugs in a way that is not medically prescribed. Drug abuse can lead to addiction and other health problems. In some cases, it can also lead to criminal activity.</p>
+<p>Insurers treat drug abuse as the excessive or unnecessary use of drugs, including any use that isn’t medically prescribed. It can lead to addiction, other health problems and, in some cases, criminal activity.</p>
 
-<p><br><strong>What are the types of substance abuse disorders in insurance?</strong></p>
+<p><br><strong>Which substance use disorders do insurers recognize?</strong></p>
 
-<p>There are many different types of substance abuse disorders in insurance. Some of the most common include:</p>
+<p>The most common substance use disorders in insurance underwriting include:</p>
 
 <ul>
 <li>Opioid Use Disorder.</li>
@@ -442,57 +435,49 @@ sidebar: true
 <li>Alcohol Use Disorder.&#160;</li>
 </ul>
 
-<p><br><strong>Do I qualify for life insurance if I have a history of drug abuse?</strong></p>
+<p><br><strong>Can I get life insurance with a history of drug abuse?</strong></p>
 
-<p>It depends on the insurance company and the type of life insurance policy you have. Some companies will not offer life insurance to someone with a history of drug abuse. Others may offer it, but with a higher premium. It is important to speak with an insurance agent to determine your options.</p>
+<p>It depends on the insurance company and the type of life insurance policy. Some companies won’t insure a history of drug abuse; others will, at a higher premium. An insurance agent can tell you which applies to you.</p>
 
-<p><br><strong>What are the consequences of drug abuse in insurance?</strong></p>
+<p><br><strong>How does drug abuse affect insurance?</strong></p>
 
-<p>The consequences of drug abuse in insurance can be serious. Drug abuse can lead to addiction and other health problems. It can also lead to criminal activity. In some cases, it can also lead to loss of employment.&#160;</p>
+<p>The consequences can be serious. Drug abuse can lead to addiction, other health problems, criminal activity and, in some cases, loss of employment.&#160;</p>
 
-<p><br><strong>Do I qualify for life insurance if I’m undergoing drug abuse treatment?</strong></p>
+<p><br><strong>Can I get life insurance while in drug abuse treatment?</strong></p>
 
-<p>It depends on the insurance company and the type of life insurance policy you have. Some companies will not offer life insurance to someone who is undergoing drug abuse treatment. Others may offer it, but with a higher premium. It is important to speak with an insurance agent to determine your options.</p>
+<p>It depends on the insurance company and the policy type. Some companies won’t insure anyone currently in drug abuse treatment; others will, at a higher premium.</p>
 
-<p><br><strong>Do I qualify for burial insurance if I have a history of drug abuse?</strong></p>
+<p><br><strong>Can I get burial, final expense, funeral or cremation insurance with a history of drug abuse?</strong></p>
 
-<p>Yes, you may qualify for burial insurance if you have a history of drug abuse. You may even qualify for a first-day coverage plan if you’ve been sober for two years or longer. It is important to speak with an insurance agent to determine your options.&#160;</p>
+<p>Yes, you may qualify for burial, final expense, funeral or cremation insurance with a history of drug abuse, and you may even qualify for a first-day coverage plan after two years or more of sobriety. An insurance agent can confirm your options.&#160;</p>
 
-<p><br><strong>Do I need to tell insurance about my drug abuse?</strong></p>
+<p><br><strong>Do I have to tell the insurance company about my drug abuse and treatment?</strong></p>
 
-<p>Yes, you need to tell insurance about your drug abuse. This is important because it will help them determine if you are eligible for coverage. It is also important to tell them about any treatment or rehabilitation programs you have been a part of.</p>
+<p>Yes. The insurer uses your drug abuse history, including any treatment or rehabilitation program, to decide your eligibility, so disclose all of it.</p>
 
 <p><br><strong>What happens if I don’t disclose my drug abuse?</strong></p>
 
-<p>If you do not disclose your drug abuse, you may be denied coverage or have to pay a higher premium. It is important to disclose all your health information to insurance so they can make an accurate decision about your coverage.</p>
-
-<p><br><strong>Do I need to take a medical exam if I have a history of drug abuse?</strong></p>
-
-<p>No, you do not need to take a medical exam if you have a history of drug abuse. &#160;</p>
+<p>Failing to disclose drug abuse can get you declined or charged a higher premium. Disclose all your health information so the insurer can make an accurate coverage decision.</p>
 
 <p><br><strong>Is there an age limit for burial insurance with drug abuse?</strong></p>
 
 <p>You must be 18-85 years old to qualify for burial insurance.</p>
 
-<p><br><strong>What are the benefits of burial insurance if I use drugs?</strong></p>
+<p><br><strong>What are the benefits of burial or funeral insurance if I use drugs?</strong></p>
 
-<p>Burial insurance with drug abuse can provide peace of mind, knowing that your loved ones are taken care of financially after you die. It can also help them cover the costs of your burial or cremation.</p>
+<p>Burial or funeral insurance gives you peace of mind that your loved ones are financially protected after you die, and it helps them pay for your funeral, burial or cremation.</p>
 
-<p><br><strong>Is there a waiting period for burial insurance if I use drugs?</strong></p>
+<p><br><strong>Is there a waiting period for burial or funeral insurance if I use drugs?</strong></p>
 
-<p>Yes, insurance companies typically want you to have sobriety for at least two years or longer before they offer a first-day coverage plan.&#160;</p>
+<p>Yes. Insurance companies typically want at least two years of sobriety before they offer a first-day coverage plan.&#160;</p>
 
-<p><br><strong>Can you get first-day coverage insurance if I’m undergoing drug abuse treatment?</strong></p>
+<p><br><strong>Can I get first-day coverage while in drug abuse treatment?</strong></p>
 
-<p>No, most life insurance companies will require you to be sober for two years or longer before they offer a first-day coverage plan.</p>
-
-<p><br><strong>Do I qualify for final expense insurance if I have a history of drug abuse?</strong></p>
-
-<p>Yes, you may qualify for final expense insurance if you have a history of drug abuse. You may even qualify for a first-day coverage plan if you’ve been sober for two years or longer. It is important to speak with an insurance agent to determine your options.</p>
+<p>No. Most life insurance companies require two years or more of sobriety before they offer a first-day coverage plan.</p>
 
 <p><br><strong>What is my best insurance option if I use marijuana?</strong></p>
 
-<p>Your best insurance option, if you use marijuana, is a first-day coverage plan at a smoker rate.</p>
+<p>A first-day coverage plan at a smoker rate.</p>
 
 <p><br><strong>What is my best insurance option if I use recreational marijuana?</strong></p>
 
@@ -500,80 +485,40 @@ sidebar: true
 
 <p><br><strong>What is my best insurance option if I use medical marijuana?</strong></p>
 
-<p>If you use medical marijuana, the insurance company will need to know what it is for to determine what plan you will qualify for.</p>
+<p>The insurance company needs to know which condition the medical marijuana treats before it decides which plan you qualify for.</p>
 
 <p><br><strong>What is my best insurance option if I use hard drugs?</strong></p>
 
-<p>If you use hard drugs, you can qualify for guaranteed issue life insurance.</p>
+<p>Hard drug users can qualify for guaranteed issue life insurance.</p>
 
-<p><br><strong>Does current drug abuse affect life insurance?</strong></p>
+<p><br><strong>Does current drug abuse or drug abuse treatment affect life insurance?</strong></p>
 
-<p>Yes, current drug abuse can affect life insurance. This is because drug abuse can lead to health problems that may make you ineligible for coverage. It is important to disclose all of your health information to insurance so they can make an accurate decision about your coverage.</p>
-
-<p><br><strong>Do I qualify for funeral insurance if I have a history of drug abuse?</strong></p>
-
-<p>Yes, you may qualify for funeral insurance if you have a history of drug abuse. You may even qualify for a first-day coverage plan if you’ve been sober for two years or longer. It is crucial to speak with an insurance agent to determine your options.</p>
-
-<p><br><strong>What are the benefits of funeral insurance if I use drugs?</strong></p>
-
-<p>Funeral insurance with drug abuse can provide you with peace of mind, knowing that your loved ones are taken care of financially after you die. It can also help them cover the costs of your funeral or cremation.</p>
-
-<p><br><strong>Is there a waiting period for funeral insurance if I use drugs?</strong></p>
-
-<p>Yes, insurance companies typically want you to have sobriety for at least two years or longer before they offer a first-day coverage plan.</p>
-
-<p><br><strong>Can you get first-day coverage insurance if I’m undergoing drug abuse treatment?</strong></p>
-
-<p>No, most life insurance companies will require you to be sober for two years or longer before they offer a first-day coverage plan.</p>
-
-<p><br><strong>Does drug abuse treatment affect life insurance?</strong></p>
-
-<p>Yes, drug abuse treatment can affect life insurance. Drug abuse treatment can lead to health problems that may make you ineligible for coverage. It is important to disclose all of your health information to insurance so they can make an accurate decision about your coverage.</p>
+<p>Yes. Current drug abuse and drug abuse treatment can lead to health problems that make you ineligible for coverage.</p>
 
 <p><br><strong>How long do I need to be sober to qualify for a first-day coverage plan?</strong></p>
 
-<p>Most life insurance companies want you to be sober for two years or longer before they offer a first-day coverage plan. Speak with an insurance agent to find out what your options are.</p>
+<p>Most life insurance companies want two years or more of sobriety, including after current drug abuse treatment, before they offer a first-day coverage plan. An insurance agent can tell you which options are open to you.</p>
 
-<p><br><strong>What are the things that may affect my eligibility I use drugs?</strong></p>
+<p><br><strong>What affects my eligibility if I use drugs?</strong></p>
 
-<p>The type of drugs you use, treatment, and years of sobriety will affect your life insurance eligibility.</p>
+<p>The type of drugs you use, your treatment and your years of sobriety all affect life insurance eligibility.</p>
 
-<p><br><strong>Does using drugs disqualify me from getting life insurance?</strong></p>
+<p><br><strong>Does using drugs disqualify me from life insurance?</strong></p>
 
-<p>Yes, using drugs may disqualify you from getting life insurance. This is because drug abuse can lead to health problems that may make you ineligible for coverage.</p>
-
-<p><br><strong>Do I need to tell the insurance company about my drug abuse treatment?</strong></p>
-
-<p>Yes, you need to disclose all of your health information to insurance so they can make an accurate decision about your coverage. Treatment for drug abuse may affect your eligibility for life insurance.</p>
-
-<p><br><strong>What is the waiting period for life insurance if I’m currently on drug abuse treatment?</strong></p>
-
-<p>Most life insurance companies want you to be sober for two years or longer before they offer a first-day coverage plan. Speak with an insurance agent to find out what your options are.</p>
+<p>Yes, drug use may disqualify you from life insurance because it can cause health problems that make you ineligible for coverage.</p>
 
 <p><br><strong>Can drug abuse affect my life insurance rates?</strong></p>
 
-<p>Yes, drug abuse can affect your life insurance rates. Some life insurance companies will charge you a smoker rate if you use drugs.</p>
+<p>Yes. Some life insurance companies charge a smoker rate if you use drugs.</p>
 
-<p><br><strong>What are the premiums for burial insurance with drug abuse?</strong></p>
+<p><br><strong>What does burial insurance cost with drug abuse?</strong></p>
 
-<p>The premiums for burial insurance with drug abuse vary depending on the insurance company you choose. It is important to speak with an agent to determine your rates.</p>
-
-<p><br><strong>Do I qualify for cremation insurance if I have a history of drug abuse?</strong></p>
-
-<p>Yes, you may qualify for cremation insurance if you have a history of drug abuse. You may even qualify for a first-day coverage plan if you’ve been sober for two years or longer. It is important to speak with an insurance agent to determine your options.</p>
-
-<p><br><strong>What is the average cost of life insurance for someone with a drug abuse history?</strong></p>
-
-<p>The average cost of life insurance for someone with a drug abuse history depends on the company you choose. It is important to speak with an agent to get an accurate quote.</p>
-
-<p><br><strong>What are the best life insurance companies for drug abusers?</strong></p>
-
-<p>The best life insurance companies for drug abusers vary depending on your needs. It is important to speak with an agent to determine your options.</p>
+<p>Premiums for burial insurance with drug abuse vary by insurance company. An agent can quote your exact rates and find the best life insurance company for your needs.</p>
 
 <p><br><strong>Can I cancel my life insurance policy?</strong></p>
 
-<p>Yes, you can cancel your life insurance policy. You should speak with an agent to determine the cancellation process.</p>
+<p>Yes, you can cancel your life insurance policy. An agent can walk you through the cancellation process.</p>
 
-<p><br><strong>What are the tips for getting life insurance with drug abuse?</strong></p>
+<p><br><strong>How can I improve my chances of getting life insurance with drug abuse?</strong></p>
 
-<p>The tips for getting life insurance for drug abuse are speaking with an agent, being honest about your history, and disclosing your health information. It is also important to choose an insurance company that covers those with a history of drug abuse.</p>
+<p>Work with an agent, be honest about your history, disclose all your health information, and choose an insurance company that covers people with a history of drug abuse.</p>

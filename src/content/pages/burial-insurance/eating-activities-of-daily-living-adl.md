@@ -1,17 +1,17 @@
 ---
-title: "Burial Insurance if You Need Help with Eating or ADL - FREE QUOTE"
-description: "Burial insurance, final expense, or life insurance if you need help with eating or other activities of daily living (ADL) is available..."
+title: "Burial Insurance If You Need Help Eating (ADL): GI Options"
+description: "Need help eating or with another ADL? Guaranteed issue burial insurance is your option: ages 50 to 85, no health questions, a 2-year wait and fixed rates."
 robots: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/burial-insurance/eating-activities-of-daily-living-adl/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance if You Need Help with Eating or ADL - FREE QUOTE"},{"property":"og:description","content":"Burial insurance, final expense, or life insurance if you need help with eating or other activities of daily living (ADL) is available..."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-29T09:32:39-05:00"},{"property":"article:published_time","content":"2026-05-29T09:28:53-05:00"},{"property":"article:modified_time","content":"2026-05-29T09:32:39-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance if You Need Help with Eating or ADL - FREE QUOTE"},{"name":"twitter:description","content":"Burial insurance, final expense, or life insurance if you need help with eating or other activities of daily living (ADL) is available..."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"13 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/\",\"name\":\"Burial Insurance if You Need Help with Eating &#8211; Activities of Daily Living\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/\",\"name\":\"Burial Insurance if You Need Help with Eating or ADL - FREE QUOTE\",\"datePublished\":\"2026-05-29T09:28:53-05:00\",\"dateModified\":\"2026-05-29T09:32:39-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance if You Need Help with Eating or ADL - FREE QUOTE\",\"keywords\":\"burial insurance if you need help with eating,burial insurance help with eating activities of daily living adl,final expense life insurance eating assistance underwriting,fexguy burial insurance eating adl,activities of daily living limitations burial insurance,first day coverage final expense adl help,no medical exam burial insurance feeding assistance,guaranteed issue life insurance adl limitations,two year waiting period burial insurance adl assistance,nursing home care add on benefit rider,assisted living eligibility final expense guy,home health care adl life insurance lookup,graded death benefit plans eating issues,average funeral cost viewing and burial,cremation cost breakdown final expense guy,best way to pay burial insurance premiums bank draft,terminal illness rider final expense policy,whole life insurance cash value build up,independent life insurance agency high risk,fexguy phone number quotes contact,burial insurance plans to avoid teaser rates,prepaid funeral contracts vs final expense guy,term life insurance for seniors age limitations,level premium whole life insurance benefits,tax free death benefit beneficiary rules,mortgage payment protection plan adl limitations,deceased spouse income replacement final expense,legacy insurance gift plan seniors health issues,medical bill life insurance coverage seniors,postponing life insurance application health risks,fexguy randy vandervaate licenses npn,same day approval life insurance no exam,direct express bank draft lapse rate insurance,electronic prescription history check underwriting,feeding tube life insurance underwriting questions,parkinsons disease and eating assistance burial insurance,cognitive impairment and adl assistance final expense,wheelchair dependency and feeding insurance lookup,fexguy editorial guidelines verified articles,funeral home insurance plan high risk clients,overpaying for final expense coverage advice\",\"datePublished\":\"2026-05-29T09:28:53-05:00\",\"dateModified\":\"2026-05-29T09:32:39-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"Burial insurance, final expense, or life insurance if you need help with eating or other activities of daily living (ADL) is available...\",\"name\":\"Burial Insurance if You Need Help with Eating or ADL - FREE QUOTE\",\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/#webpage\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/#webpage\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance If You Need Help Eating (ADL): GI Options"},{"property":"og:description","content":"Need help eating or with another ADL? Guaranteed issue burial insurance is your option: ages 50 to 85, no health questions, a 2-year wait and fixed rates."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-29T09:32:39-05:00"},{"property":"article:published_time","content":"2026-05-29T09:28:53-05:00"},{"property":"article:modified_time","content":"2026-05-29T09:32:39-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance If You Need Help Eating (ADL): GI Options"},{"name":"twitter:description","content":"Need help eating or with another ADL? Guaranteed issue burial insurance is your option: ages 50 to 85, no health questions, a 2-year wait and fixed rates."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"13 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/\",\"name\":\"Burial Insurance If You Need Help With Eating\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/\",\"name\":\"Burial Insurance If You Need Help Eating (ADL): GI Options\",\"datePublished\":\"2026-05-29T09:28:53-05:00\",\"dateModified\":\"2026-05-29T09:32:39-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance If You Need Help Eating (ADL): GI Options\",\"keywords\":\"burial insurance if you need help with eating,burial insurance help with eating activities of daily living adl,final expense life insurance eating assistance underwriting,fexguy burial insurance eating adl,activities of daily living limitations burial insurance,first day coverage final expense adl help,no medical exam burial insurance feeding assistance,guaranteed issue life insurance adl limitations,two year waiting period burial insurance adl assistance,nursing home care add on benefit rider,assisted living eligibility final expense guy,home health care adl life insurance lookup,graded death benefit plans eating issues,average funeral cost viewing and burial,cremation cost breakdown final expense guy,best way to pay burial insurance premiums bank draft,terminal illness rider final expense policy,whole life insurance cash value build up,independent life insurance agency high risk,fexguy phone number quotes contact,burial insurance plans to avoid teaser rates,prepaid funeral contracts vs final expense guy,term life insurance for seniors age limitations,level premium whole life insurance benefits,tax free death benefit beneficiary rules,mortgage payment protection plan adl limitations,deceased spouse income replacement final expense,legacy insurance gift plan seniors health issues,medical bill life insurance coverage seniors,postponing life insurance application health risks,fexguy randy vandervaate licenses npn,same day approval life insurance no exam,direct express bank draft lapse rate insurance,electronic prescription history check underwriting,feeding tube life insurance underwriting questions,parkinsons disease and eating assistance burial insurance,cognitive impairment and adl assistance final expense,wheelchair dependency and feeding insurance lookup,fexguy editorial guidelines verified articles,funeral home insurance plan high risk clients,overpaying for final expense coverage advice\",\"datePublished\":\"2026-05-29T09:28:53-05:00\",\"dateModified\":\"2026-05-29T09:32:39-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"Need help eating or with another ADL? Guaranteed issue burial insurance is your option: ages 50 to 85, no health questions, a 2-year wait and fixed rates.\",\"name\":\"Burial Insurance If You Need Help Eating (ADL): GI Options\",\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/#webpage\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/eating-activities-of-daily-living-adl/#webpage\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Burial Insurance if You Need Help with Eating: Activities of Daily Living</h1>
+<h1>Burial Insurance If You Need Help With Eating</h1>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Needing help eating signals serious health risk to insurance companies<br>• Most policies will decline you or limit coverage heavily<br>• Guaranteed issue plans cost more and delay payouts for 2 years<br>• You’ll get less coverage while paying higher monthly premiums<br>• Waiting to apply only makes approval harder and more expensive<br>• Not understanding ADL rules can lead to buying the wrong policy</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Needing help eating signals a serious health risk to insurance companies<br>• Policies with health questions decline you or sharply limit coverage<br>• Guaranteed issue plans cost more and delay the full payout for 2 years<br>• You get less coverage for a higher monthly premium<br>• Waiting to apply only makes approval harder and more expensive<br>• Misunderstanding ADL rules leads people to buy the wrong policy</p>
 
 <p>Burial insurance with help eating ADL is one of the hardest situations to get approved. Needing help with eating is a major red flag because it shows a high level of physical or cognitive decline. Most traditional life insurance policies, including term and simplified issue whole life, will decline you. That leaves burial insurance, which is a type of whole life insurance, in guaranteed issue form. These plans are easier to qualify for, but they cost more and come with a 2-year waiting period before full benefits pay out. That tradeoff catches a lot of people off guard.</p>
 
@@ -29,82 +29,82 @@ sidebar: true
 <tr>
 <td>
 <ul>
-<li><a href="#best-insurance-option-if-you-need-help-with-eating">Best Insurance Option If You Need Help With Eating</a></li>
-<li><a href="#why-are-the-activities-of-daily-living-important-in-life-insurance">Why Are the Activities of Daily Living Important In Life Insurance?</a></li>
-<li><a href="#what-types-of-burial-insurance-should-i-avoid">What Types of Burial Insurance Should I Avoid?</a></li>
-<li><a href="#what-type-of-burial-insurance-is-best">What Type of Burial Insurance Is Best?</a></li>
-<li><a href="#do-i-need-medical-exam-to-qualify">Do I Need Medical Exam To Qualify?</a></li>
-<li><a href="#insurance-underwriting-for-people-needing-help-with-eating">Insurance Underwriting For People Needing Help With Eating</a></li>
-<li><a href="#determining-your-insurance-coverage-needs">Determining Your Insurance Coverage Needs</a></li>
-<li><a href="#best-way-to-pay-your-premiums">Best Way To Pay Your Premiums</a></li>
+<li><a href="#best-insurance-option-if-you-need-help-with-eating">Best Coverage Option If You Need Help Eating</a></li>
+<li><a href="#why-are-the-activities-of-daily-living-important-in-life-insurance">Why ADLs Matter in Life Insurance</a></li>
+<li><a href="#what-types-of-burial-insurance-should-i-avoid">Burial Insurance Plans to Avoid</a></li>
+<li><a href="#what-type-of-burial-insurance-is-best">Best Type of Burial Insurance</a></li>
+<li><a href="#do-i-need-medical-exam-to-qualify">Is a Medical Exam Required?</a></li>
+<li><a href="#insurance-underwriting-for-people-needing-help-with-eating">How Insurers Underwrite Help With Eating</a></li>
+<li><a href="#determining-your-insurance-coverage-needs">How Much Coverage You Need</a></li>
+<li><a href="#best-way-to-pay-your-premiums">Best Way to Pay Premiums</a></li>
 </ul>
 </td>
 <td>
 <ul>
-<li><a href="#needing-help-with-eating-and-burial-insurance-riders">Needing Help With Eating and Burial Insurance Riders</a></li>
-<li><a href="#information-we-need-if-you-need-help-with-eating">Information We Need If You Need Help With Eating</a></li>
-<li><a href="#why-you-need-guaranteed-issue-burial-insurance">Why You Need Guaranteed Issue Burial Insurance</a></li>
+<li><a href="#needing-help-with-eating-and-burial-insurance-riders">Burial Insurance Riders</a></li>
+<li><a href="#information-we-need-if-you-need-help-with-eating">Questions Your Agent Will Ask</a></li>
+<li><a href="#why-you-need-guaranteed-issue-burial-insurance">Why Guaranteed Issue Is Your Option</a></li>
 <li><a href="#benefits-of-guaranteed-issue-insurance">Benefits of Guaranteed Issue Insurance</a></li>
-<li><a href="#the-best-guaranteed-issue-life-insurance-policy">The Best Guaranteed Issue Life Insurance Policy</a></li>
-<li><a href="#uses-for-final-expense-life-insurance">Uses for Final Expense Life Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help?</a></li>
+<li><a href="#the-best-guaranteed-issue-life-insurance-policy">The Best Guaranteed Issue Policy</a></li>
+<li><a href="#uses-for-final-expense-life-insurance">Uses of Final Expense Insurance</a></li>
+<li><a href="#how-can-final-expense-guy-help">How Funeral Funds Can Help</a></li>
 </ul>
 </td>
 </tr>
 </tbody>
 </table>
 
-<h2 id="best-insurance-option-if-you-need-help-with-eating"><br><strong>What is my best insurance option if I need help with eating?</strong></h2>
+<h2 id="best-insurance-option-if-you-need-help-with-eating"><br><strong>Best burial insurance option if you need help with eating</strong></h2>
 
-<p><a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">Activities of daily living</a> are the fundamental <a href="https://en.wikipedia.org/wiki/Activities_of_daily_living" target="_blank" rel="noreferrer noopener">skills</a> needed to manage basic physical needs. </p>
+<p><a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">Activities of daily living</a> are the basic <a href="https://en.wikipedia.org/wiki/Activities_of_daily_living" target="_blank" rel="noreferrer noopener">skills</a> you need to manage your physical needs. </p>
 
-<p>Eating is one of the activities of daily living that you must do on your own to qualify for life insurance. Insurance companies require that each applicant be able to do this as a key part of functional independence.</p>
+<p>Eating is one of the activities of daily living you must perform on your own to qualify for life insurance, because insurers treat it as a key part of functional independence.</p>
 
-<p>Life insurance companies define eating as the process of putting food into the body which includes reaching for, picking up, and grasping a utensil or food container. Getting food on the utensil and bringing food from the utensil into the mouth and manipulating food on the plate and cleaning hands and face following meals is also included in ADLs.</p>
+<p>Life insurance companies define eating as putting food into the body: reaching for, picking up and grasping a utensil or food container, getting food onto the utensil and into the mouth, manipulating food on the plate, and cleaning your hands and face after meals.</p>
 
-<p>If you need assistance from another person to eat, you are dependent on eating, and the only life insurance available for you is a guaranteed issue burial insurance.</p>
+<p>If you need another person’s help to eat, you are dependent in eating, and guaranteed issue burial insurance is the only life insurance available to you.</p>
 
-<p>Guaranteed Issue (GI) policies do not require you to answer any underwriting questions, meaning your health is not taken into account at all. The insurance company will accept your application without asking for any details about your health.</p>
+<p>Guaranteed Issue (GI) policies ask no underwriting questions, so your health isn’t considered at all: the insurance company accepts your application without any health details.</p>
 
-<p>While it cost a bit more than insurance with underwriting, you will not have to worry about the possibility of being denied coverage because of not being able to perform eating or other activities of daily living on your own.</p>
+<p>GI costs a bit more than underwritten insurance, but you can’t be declined for being unable to eat or perform other activities of daily living on your own.</p>
 
-<p>Guaranteed issue life insurance has a death benefit limitation for a natural cause of death during the first two years of the policy. After the two years waiting period, you are fully protected for life. At this point, the insurance provider will pay 100% of the death benefit if you pass away for any reason.</p>
+<p>Guaranteed issue life insurance limits the death benefit for a natural cause of death during the policy’s first two years. After that two-year waiting period, you’re fully protected for life, and the insurer pays 100% of the death benefit for death from any cause.</p>
 
 <p><strong>Best Option:</strong> Guaranteed issue burial insurance</p>
 
-<p id="REQUIREMENTS-TO-QUALIFY-FOR-GUARANTEED-ISSUE-BURIAL-INSURANCE"><br><strong>REQUIREMENTS TO QUALIFY FOR GUARANTEED ISSUE BURIAL INSURANCE</strong></p>
+<p id="REQUIREMENTS-TO-QUALIFY-FOR-GUARANTEED-ISSUE-BURIAL-INSURANCE"><br><strong>REQUIREMENTS FOR GUARANTEED ISSUE BURIAL INSURANCE</strong></p>
 
 <p><strong>AGE REQUIREMENT</strong></p>
 
-<p>Every final expense company has their own age availability, but most guaranteed issue burial insurance companies accept applicants who are 50 to 85 years old.</p>
+<p>Each final expense company sets its own issue ages, but most guaranteed issue burial insurance companies accept applicants 50 to 85 years old.</p>
 
 <p><br><strong>STATE AVAILABILITY</strong></p>
 
-<p>Not every insurance company have their products licensed in every state. Make sure the company has guaranteed acceptance life insurance policy available in your state before applying.</p>
+<p>Not every insurance company licenses its products in every state, so confirm the company’s guaranteed acceptance life insurance policy is available in your state before you apply.</p>
 
 <p><br><strong>ABILITY TO ENTER A LEGAL CONTRACT</strong></p>
 
-<p>You must possess a mental capacity to enter into a legal contract. For example, if you have advanced dementia or Alzheimer’s disease and you are not able to legally consent to an agreement, the company may reject your application.</p>
+<p>You must have the mental capacity to enter a legal contract. If advanced dementia or Alzheimer’s disease leaves you unable to legally consent to an agreement, the company may reject your application.</p>
 
-<h2 id="why-are-the-activities-of-daily-living-important-in-life-insurance"><br><strong>Why are the activities of daily living important in life insurance?</strong></h2>
+<h2 id="why-are-the-activities-of-daily-living-important-in-life-insurance"><br><strong>Why activities of daily living matter in life insurance</strong></h2>
 
-<p><strong>If you cannot perform any of the activities of daily living, it will impact your life insurance eligibility and may result in:</strong></p>
+<p><strong>If you can’t perform any one of the activities of daily living, your life insurance eligibility changes:</strong></p>
 
 <ul>
 <li>You may not be approved for a new policy</li>
-<li>If you’ve already purchased insurance, you may now qualify for long-term care benefits.</li>
+<li>If you already own insurance, you may now qualify for its long-term care benefits.</li>
 </ul>
 
-<p>Insurance companies only ask if you need help with ADL’s because when a person cannot perform any of the ADL’s, they will usually need long-term care like in-home care, nursing, or assisted living facility care which is a “knock-out” for a first-day coverage insurance plan. </p>
+<p>Insurers ask about ADLs because a person who can’t perform any one of them usually needs long-term care, such as in-home care, nursing or an assisted living facility, which is a “knock-out” for a first-day coverage insurance plan. </p>
 
-<p>It’s critical that you work with an independent life insurance agency before it’s too late because when you need help with any of the activities of daily living, the best life insurance option for you is to take a guaranteed issue burial insurance.</p>
+<p>That is why it’s critical to work with an independent life insurance agency before it’s too late.</p>
 
-<h2 id="what-types-of-burial-insurance-should-i-avoid"><br><strong>What types of burial insurance should I avoid?</strong></h2>
+<h2 id="what-types-of-burial-insurance-should-i-avoid"><br><strong>Burial insurance plans to avoid</strong></h2>
 
 <table class="table-wrap" id="tablepress-23">
 <thead>
 <tr>
-<th>PLANS TO AVOID</th><th>WHY?</th>
+<th>PLANS TO AVOID</th><th>REASON</th>
 </tr>
 </thead>
 <tbody>
@@ -138,7 +138,7 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="what-type-of-burial-insurance-is-best"><br><strong>What type of burial insurance is best?</strong></h2>
+<h2 id="what-type-of-burial-insurance-is-best"><br><strong>Best type of burial insurance</strong></h2>
 
 <table>
 <thead>
@@ -183,27 +183,27 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="do-i-need-medical-exam-to-qualify"><br><strong>If I need help with eating, do I need a medical exam to qualify for burial insurance?</strong></h2>
+<h2 id="do-i-need-medical-exam-to-qualify"><br><strong>Do you need a medical exam for burial insurance if you need help eating?</strong></h2>
 
-<p>You are NOT required to take a medical exam to qualify for burial insurance if you need help with eating.</p>
+<p>No. Burial insurance requires NO medical exam if you need help with eating.</p>
 
-<p>When you apply for burial insurance, you only have to answer some basic questions about your health. The application process is simple, and you don’t need to provide medical records or blood and urine samples.</p>
+<p>The application asks a few basic health questions only: no medical records, no blood sample and no urine sample.</p>
 
-<p>You’ll get the official approval from the insurance company often within minutes!</p>
+<p>The insurance company’s official approval often comes within minutes!</p>
 
 <h2 id="insurance-underwriting-for-people-needing-help-with-eating"><br><strong><strong>Burial insurance underwriting if you need help with eating</strong></strong></h2>
 
-<p><strong>Burial insurance companies have two ways of underwriting:</strong></p>
+<p><strong>Burial insurance companies underwrite two ways:</strong></p>
 
-<p><strong>FIRST</strong>: They may ask you a series of health questions. Your answers to their questions will determine your eligibility.</p>
+<p><strong>FIRST</strong>: They may ask a series of health questions, and your answers determine your eligibility.</p>
 
-<p><strong>SECOND</strong>: They will electronically review your prescription history to verify your health.</p>
+<p><strong>SECOND</strong>: They run an electronic review of your prescription history to verify your health.</p>
 
 <p><br><strong>HEALTH QUESTIONS:</strong></p>
 
-<p>Every burial insurance company that has health questions will ask if you need help with activities of daily living in their application.</p>
+<p>Every burial insurance company with health questions asks on its application whether you need help with activities of daily living.</p>
 
-<p><strong>Common life insurance questions about eating and other ADL</strong>:</p>
+<p><strong>Common life insurance application questions about eating and other ADLs</strong>:</p>
 
 <ul>
 <li>Do you need help in performing activities of daily living such as eating, bathing, dressing, transferring, toileting or continence?</li>
@@ -211,13 +211,13 @@ sidebar: true
 <li>Do you require a wheelchair due to chronic illness or disease, or do you require assistance from anyone with activities of daily living such as eating, bathing, dressing, toileting, transferring, or continence?</li>
 </ul>
 
-<p>If you answer “yes” to any of these questions, your application will be automatically declined for traditional life or burial insurance. However, you have another option for coverage, and that is by getting a guaranteed issue burial insurance that does not have any health questions.</p>
+<p>A “yes” to any of these questions automatically declines your application for traditional life or burial insurance. Your other route to coverage is guaranteed issue burial insurance, which has no health questions.</p>
 
 <p><br><strong>HOW DOES NEEDING HELP WITH EATING AFFECT LIFE INSURANCE?</strong></p>
 
-<p>Needing help from somebody to eat will significantly affect your ability to qualify for the best-priced insurance coverage.</p>
+<p>Needing someone’s help to eat significantly limits your ability to qualify for the best-priced coverage.</p>
 
-<p><strong>Needing help with eating may arise from many reasons and are closely related to other health problems such as:</strong></p>
+<p><strong>Needing help with eating has many causes, often tied to health problems such as:</strong></p>
 
 <ul>
 <li>Alzheimer’s disease</li>
@@ -235,19 +235,19 @@ sidebar: true
 <li>Stroke</li>
 </ul>
 
-<p>Any of these medical conditions, when serious enough, can cause you to prevent eating independently. In some cases, the inability to eat may be due to forgetting the process because of some cognitive impairment.</p>
+<p>Any of these conditions, when serious enough, can keep you from eating independently. In some cases, cognitive impairment causes a person to forget how to eat.</p>
 
-<p>The inability to eat independently may be caused by physical and mental health. These conditions can cause the applicant to have a premature death. Anything that can cause premature death is considered high risk by life insurance companies.</p>
+<p>Whether the cause is physical or mental, these conditions can lead to premature death, and life insurance companies consider anything that can cause premature death high risk.</p>
 
-<p>Needing help with eating is one of the determining factors of the insurance company whether they will provide coverage or decline your application. Needing help with eating is a decline for first-day coverage life insurance, and the only coverage you will qualify for is guaranteed issue burial insurance.</p>
+<p>Needing help with eating is a decline for first-day coverage life insurance, and guaranteed issue burial insurance is the only coverage you will qualify for.</p>
 
-<h2 id="determining-your-insurance-coverage-needs"><br><strong>How much insurance do I need if I need help with eating?</strong></h2>
+<h2 id="determining-your-insurance-coverage-needs"><br><strong>How much burial insurance you need if you need help eating</strong></h2>
 
-<p>The amount of burial insurance you should buy varies depending on your personal and financial circumstances. However, burial insurance should cover the cost of your funeral, burial, and final expenses.</p>
+<p>The right amount of burial insurance depends on your personal and financial situation, but the policy should at least cover your funeral, burial and final expenses.</p>
 
-<p>The first step to figuring out how much burial insurance you need is to know your end-of-life expenses. Your funeral cost is often the biggest single expense you need to pay. Other end-of-life expenses to consider are your outstanding medical bills, living expenses, credit card bills, and other debts.</p>
+<p>Start by adding up your end-of-life expenses. The funeral is often the largest single cost; also count outstanding medical bills, living expenses, credit card balances and other debts.</p>
 
-<p>Here’s an example of a funeral cost breakdown from the National Funeral Directors Association.</p>
+<p>Here are funeral cost breakdowns from the National Funeral Directors Association.</p>
 
 <table>
 <thead>
@@ -349,15 +349,15 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="best-way-to-pay-your-premiums"><br><strong>How should I pay my premiums?</strong></h2>
+<h2 id="best-way-to-pay-your-premiums"><br><strong>Best way to pay your burial insurance premiums</strong></h2>
 
-<p>The best way to pay your premium is through a savings or checking account. We recommend you set a bank draft from your savings or checking account. That way, the bank will automatically pay your premium each month, and you don’t need to worry about your policy lapsing due to non-payment.</p>
+<p>Pay your premium by automatic bank draft from a checking or savings account. The bank pays the premium each month, so the policy won’t lapse for non-payment.</p>
 
-<h2 id="needing-help-with-eating-and-burial-insurance-riders"><br><strong>Needing help with eating and burial insurance riders</strong></h2>
+<h2 id="needing-help-with-eating-and-burial-insurance-riders"><br><strong>Burial insurance riders if you need help with eating</strong></h2>
 
-<p>Insurance policy riders add benefits to your policy. Adding insurance riders will enhance your policy to fit your needs. Some riders are built into your policy, while other riders can be added at an additional cost. Most riders are affordable, and it involves little to no underwriting.</p>
+<p>Riders add benefits that tailor a burial insurance policy to your needs. Some riders come built into the policy and others cost extra; most are affordable and involve little or no underwriting.</p>
 
-<p><strong>Here’s a list of common burial insurance riders:</strong></p>
+<p><strong>Common burial insurance riders:</strong></p>
 
 <table>
 <thead>
@@ -378,61 +378,61 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="information-we-need-if-you-need-help-with-eating"><br><strong><strong>Information we need if you need help with eating</strong></strong></h2>
+<h2 id="information-we-need-if-you-need-help-with-eating"><br><strong><strong>Questions we ask if you need help with eating</strong></strong></h2>
 
-<p>When applying for burial insurance, we will need information about your current health and functionality. Your information will help us understand your condition better. To give you an accurate quote, we need to know your medical condition before we can recommend the type of plan you qualify for.</p>
+<p>To quote you accurately and recommend the plan you qualify for, we need to understand your current health and functional ability:</p>
 
 <ol>
 <li>Do you need help with eating, bathing, dressing, toileting, transferring or continence?</li>
-<li>Are you currently confined, or ever been confined to a wheelchair?</li>
+<li>Are you currently confined, or have you ever been confined, to a wheelchair?</li>
 <li>Are you currently confined to a bed?</li>
 <li>Are you receiving home health care?</li>
 <li>Are you in an assisted living facility?</li>
 </ol>
 
-<p>Give an honest response to the questions. We will review this information to determine the best insurance company for you.&#160; We are experts in securing affordable burial insurance for those who need help with eating and other ADLs.</p>
+<p>Answer honestly, and we’ll use your answers to choose the best insurance company for you.&#160; We specialize in affordable burial insurance for people who need help with eating and other ADLs.</p>
 
-<h2 id="why-you-need-guaranteed-issue-burial-insurance"><br><strong>Why do you need guaranteed issue burial insurance if you need help with eating?</strong></h2>
+<h2 id="why-you-need-guaranteed-issue-burial-insurance"><br><strong>Why guaranteed issue burial insurance is your option if you need help eating</strong></h2>
 
-<p>We recommend buying guaranteed burial insurance if you need help eating and doing any of the ADLs because it’s the only life insurance you will qualify for. If you are relatively healthy and only need help with eating, you can have an average life expectancy and easily outlive the two-year waiting period.</p>
+<p>We recommend guaranteed issue burial insurance if you need help eating or with any other ADL, because it’s the only life insurance you will qualify for. If you’re otherwise relatively healthy and only need help with eating, you can have an average life expectancy and easily outlive the two-year waiting period.</p>
 
-<p>Postponing your application for coverage is not a wise decision, as your health may worsen at any moment.</p>
+<p>Don’t postpone your application: your health may worsen at any moment.</p>
 
-<p>Guaranteed life insurance for seniors may be a little more expensive than plans with underwriting, but your approval is guaranteed. Buying a guaranteed issue burial insurance if you need help with eating is worth it, you won’t lose money with this plan, and it costs much less in the long run than having no insurance coverage at all.</p>
+<p>Guaranteed life insurance for seniors costs a little more than underwritten plans, but approval is guaranteed. It’s worth it: you won’t lose money with this plan, and it costs far less in the long run than having no coverage at all.</p>
 
 <h2 id="benefits-of-guaranteed-issue-insurance"><br><strong>Benefits of guaranteed issue burial insurance</strong></h2>
 
 <ol>
-<li><strong>Ease of issue</strong>. Qualifying for a guaranteed issue burial insurance is easy. You are not required to take a physical exam or answer any health-related questions. You will be approved even if you need help eating or doing any of the ADLs as long as you meet the age requirements and the policy is available in your state.</li>
-<li>The monthly premium will never increase. Your monthly insurance premium is fixed, and the rate will never go up. Your premium is computed at your present age, and it is guaranteed to stay that way regardless of your advancing age or declining medical condition.</li>
-<li>Your death benefit will never decrease. Your death benefit is fixed and will never decrease. Your beneficiaries will receive 100% of your policy when you pass away.</li>
-<li>Your policy will never expire. Guaranteed issue burial insurance is whole life insurance that will last your lifetime. The policy will never end if you pay the monthly premiums on time.</li>
-<li>Your policy is not cancelable. Your policy can’t be canceled by the life insurance carrier as long as you pay your premium on time.</li>
-<li>The death benefit is tax-free. Your beneficiaries will receive your death benefit free of tax when you pass away.</li>
-<li>Cash value accumulation. Guaranteed issue life insurance is whole life insurance that accumulates a cash value you can withdraw or borrow against.</li>
+<li><strong>Ease of issue</strong>. No physical exam and no health questions: you’re approved even if you need help eating or with any other ADL, as long as you meet the age requirements and the policy is available in your state.</li>
+<li>The monthly premium never increases. Your premium is fixed at your issue age and guaranteed to stay there despite advancing age or a declining medical condition.</li>
+<li>Your death benefit never decreases. Your beneficiaries receive 100% of the policy’s death benefit when you pass away.</li>
+<li>Your policy never expires. Guaranteed issue burial insurance is whole life insurance that lasts your lifetime as long as you pay the monthly premiums on time.</li>
+<li>Your policy can’t be canceled. The life insurance carrier can’t cancel it while you pay your premium on time.</li>
+<li>The death benefit is tax-free. Your beneficiaries receive it free of tax when you pass away.</li>
+<li>Cash value accumulation. Guaranteed issue whole life insurance builds cash value you can withdraw or borrow against.</li>
 </ol>
 
 <h2 id="the-best-guaranteed-issue-life-insurance-policy"><br><strong>The best guaranteed issue life insurance policy</strong></h2>
 
-<p>The best-guaranteed-issue life insurance policy will not have you wait more than two years to take effect. Some plans have three or even four-year waiting periods. 3-4-year waiting period plans are terrible, and you should avoid these plans.</p>
+<p>The best guaranteed issue life insurance policy won’t make you wait more than two years for full coverage. Some plans carry three- or four-year waiting periods; those plans are terrible, and you should avoid them.</p>
 
-<p id="The-Best-Guaranteed-Issue-Life-Insurance-Policy">Two years is the best ADL waiting period before your coverage is fully effect. NEVER accept a waiting period longer than two years!</p>
+<p id="The-Best-Guaranteed-Issue-Life-Insurance-Policy">Two years is the best ADL waiting period before your coverage takes full effect. NEVER accept a waiting period longer than two years!</p>
 
-<p>If you need help with eating, then GI policy is your best choice. Your application will be easy because there are no medical exams or health questions. You can even get approved for coverage in 15 minutes!</p>
+<p>If you need help with eating, a GI policy is your best choice. The application is easy, with no medical exam or health questions, and you can be approved in as little as 15 minutes!</p>
 
-<h2 id="uses-for-final-expense-life-insurance"><br><strong>Other common uses for final expense life insurance if you need help with eating</strong></h2>
+<h2 id="uses-for-final-expense-life-insurance"><br><strong>Other uses for final expense life insurance if you need help with eating</strong></h2>
 
-<p><strong>All of these examples are appropriate uses for Final Expense Life Insurance:</strong></p>
+<p><strong>Final expense life insurance can fund any of these plans if you need help with eating:</strong></p>
 
 <ul>
-<li>Burial insurance plan if you need help with eating</li>
-<li>Cremation insurance plan if you need help with eating</li>
-<li>Funeral home insurance plan you need help with eating Final Expense insurance plan with if you need help with eating</li>
-<li>Prepaid funeral plan insurance if you need help with eating Mortgage payment protection plan if you need help with eating</li>
-<li>Mortgage payoff life insurance plan if you need help with eating</li>
-<li>Deceased spouse’s income replacement plan if you need help with eating</li>
-<li>Legacy insurance gift plan to family or loved ones if you need help with eating</li>
-<li>Medical or doctor bill life insurance plan if you need help with eating</li>
+<li>Burial insurance plan</li>
+<li>Cremation insurance plan</li>
+<li>Funeral home insurance plan or final expense insurance plan</li>
+<li>Prepaid funeral plan insurance or mortgage payment protection plan</li>
+<li>Mortgage payoff life insurance plan</li>
+<li>Income replacement plan for a surviving spouse</li>
+<li>Legacy insurance gift plan for family or loved ones</li>
+<li>Medical or doctor bill life insurance plan</li>
 </ul>
 
-<p>We can help you with any of the plans above. Your pricing will depend on your age, health, and coverage amount for each program option.</p>
+<p>We can help with any of these plans. Your price for each depends on your age, health and coverage amount.</p>
