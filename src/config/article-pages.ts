@@ -27,7 +27,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     crumb: 'COPD',
     // Wording supplied by Randy (October 2026).
     quickAnswer:
-      'People with COPD can still get burial insurance, and many can qualify for first-day coverage. Your options depend on the severity of your COPD, the medications you take, whether you use oxygen, and any recent hospitalizations. More severe COPD can limit your options and may require a two-year waiting period.',
+      'People with COPD can still get burial insurance, and many qualify for first-day coverage. Your options depend on how severe your COPD is, which medications you take, whether you use oxygen and any recent hospitalizations. More severe COPD can limit your options and may require a plan with a two-year waiting period.',
     related: [
       { title: 'Emphysema Burial Insurance', href: '/burial-insurance/emphysema/' },
       { title: 'Chronic Bronchitis Burial Insurance', href: '/burial-insurance/chronic-bronchitis/' },
@@ -57,7 +57,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     ],
     relatedHub: { title: 'All company reviews', href: '/a-z-companies/' },
     quickAnswer:
-      'Aetna offers first-day coverage through its level benefit plan, and many applicants who pass its health questions can get immediate coverage at competitive prices. Applicants with certain health issues may be offered a modified plan instead, which has a 2-year waiting period for a natural death: during that time it returns the premiums paid plus 10%, and the full benefit applies from the third policy year.',
+      'Aetna offers first-day coverage through its Level Benefit Plan, and many applicants who pass its health questions can get immediate coverage at competitive prices. Applicants with certain health issues may be offered the Aetna modified plan instead, which has a 2-year waiting period for a natural death: during that time it returns the premiums paid plus 10%, and the full benefit applies from the third policy year.',
   },
 
   // C. Primary pillar.
@@ -65,7 +65,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     section: 'none',
     crumb: 'Burial Insurance',
     quickAnswer:
-      'Burial insurance is a permanent whole life policy that pays your chosen beneficiary when you die, to cover funeral costs, medical bills, and other final expenses. Your premium stays the same for life, and coverage typically ranges from $5,000 to $25,000. You qualify by answering health questions instead of taking a medical exam. The most valuable policies give first-day coverage, while guaranteed acceptance plans with no health questions include a two-year waiting period for natural death.',
+      'Burial insurance is permanent whole life insurance that pays your chosen beneficiary when you die, covering funeral costs, medical bills and other final expenses. Your premium stays the same for life, and coverage typically ranges from $5,000 to $25,000. You qualify by answering health questions instead of taking a medical exam. The most valuable policies give first-day coverage, while guaranteed acceptance plans with no health questions include a two-year waiting period for natural death.',
     related: [
       { href: '/how-much-does-final-expense-insurance-cost/' },
       { href: '/burial-insurance/for-seniors/' },
@@ -97,9 +97,10 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   // structures before the wider health rollout. Breadcrumb: Home › Health
   // Conditions › H1 (explicit `crumb` only where the H1 is too long).
   '/burial-insurance-substance-abuse-drug-abuse/': {
+    crumb: 'Substance Abuse',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with a history of substance abuse, but your options depend mostly on how long you’ve been sober and what each company’s application asks. If you are currently using, first-day coverage depends on whether you can truthfully answer that company’s questions, and if you can’t, guaranteed acceptance burial insurance, which asks no health questions and has a 2-year waiting period, is the option. Recent treatment or hospitalization limits your options. Most companies look for about two years (24 months) of sobriety before offering first-day coverage, although exact lookback requirements vary by company.',
+      'Yes, you can get burial insurance with a substance abuse history, but your options depend mostly on how long you’ve been sober and what each insurance company’s application asks. If you’re currently using, first-day coverage depends on whether you can truthfully answer that company’s health questions; if you can’t, guaranteed acceptance burial insurance, which asks no health questions and has a 2-year waiting period, is your option. Recent treatment or hospitalization limits your choices. Most companies look for about two years (24 months) of sobriety before offering first-day coverage, although exact lookback requirements vary by company.',
   },
   '/burial-insurance/transferring-activities-of-daily-living-adl/': {
     family: 'health',
@@ -131,7 +132,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/blood-thinner/': {
     family: 'health',
     quickAnswer:
-      'Blood thinners don’t automatically disqualify you from burial insurance, and coverage is often available even if you take warfarin or other anticoagulants. The real factor is why you’re taking it: insurance companies look at your condition, stability, and history, not just the drug itself. If things are well controlled, you may still qualify for coverage with no waiting period. If not, you’ll likely be pushed into more expensive plans with delays.',
+      'Taking a blood thinner doesn’t automatically disqualify you from burial insurance, and coverage is often available on warfarin or other anticoagulants. What matters is why you take it: insurance companies weigh your underlying condition, its stability and your history, not just the drug itself. If your condition is well controlled, you may still qualify for coverage with no waiting period; if it isn’t, you’ll likely be pushed into higher-priced plans with delays.',
   },
   '/burial-insurance/sarcoidosis/': {
     family: 'health',
@@ -147,362 +148,406 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   // Health rollout (October 2026): every remaining health-condition and
   // health-category page. Same breadcrumb rule as the pilot.
   '/burial-insurance-breast-cancer/': {
+    crumb: 'Breast Cancer',
     family: 'health',
     // Summarized from the article's own text (October 2026 pilot).
     quickAnswer:
-      'If you currently have breast cancer, are in remission, or are in treatment because the cancer is still present, traditional coverage isn’t available, and guaranteed acceptance, with higher costs and a two-year waiting period, is the option. Hormone therapy you continue after successful treatment does not by itself mean the cancer is active, and how it’s treated depends on the company. If you’ve finished treatment, you’re cancer-free, and it’s been more than 24 months since your last treatment, you can honestly answer “no” to the breast cancer question. Then you’re eligible for a level death benefit plan with first-day coverage from companies with only a two-year look-back period on breast cancer.',
+      'If you currently have breast cancer, are in remission, or are in treatment because the cancer is still present, traditional burial insurance isn’t available, and guaranteed acceptance coverage, with higher premiums and a two-year waiting period, is the option. Hormone therapy you continue after successful treatment does not by itself mean the cancer is active, and how it’s treated depends on the insurance company. If you’ve finished treatment, you’re cancer-free, and it’s been more than 24 months since your last treatment, you can honestly answer “no” to the breast cancer question. You’re then eligible for a level death benefit plan with first-day coverage from insurance companies with only a two-year look-back period on breast cancer.',
   },
   '/burial-insurance-defibrillator/': {
     family: 'health',
     quickAnswer:
-      'Yes, burial insurance with a defibrillator is still possible, but insurance companies see it as a sign of serious cardiac risk, and your options depend on when it was implanted and how stable your heart condition is. If it was implanted within the last two years, many carriers will only offer guaranteed issue whole life insurance with a two-year waiting period. First-day coverage may still be available with the right company in some states if you otherwise qualify, and an ICD in place for over 24 months can qualify for first-day coverage with many companies.',
+      'Yes, you can still get burial insurance with a defibrillator, but insurance companies treat an implanted defibrillator (ICD) as a sign of serious cardiac risk, so your options depend on when it was implanted and how stable your heart condition is. With an implant in the last two years, many carriers will only offer guaranteed issue whole life insurance with a two-year waiting period. First-day coverage may still be available with the right company in some states if you otherwise qualify, and an ICD in place for over 24 months can qualify for first-day coverage with many companies.',
   },
   '/burial-insurance-diabetic-complications/': {
     family: 'health',
     crumb: 'Diabetic Complications',
     quickAnswer:
-      'Yes, you can get burial insurance with diabetic complications like amputation, diabetic coma, insulin shock, neuropathy, nephropathy, or retinopathy. What you qualify for depends on which complications you have, whether you can handle your daily activities (ADLs) on your own, and your full health history. A diabetic amputation or a recent diabetic coma is a significant underwriting issue, and needing another person’s help with ADLs such as bathing, dressing, eating, toileting or transferring means a guaranteed acceptance plan with a 2-year wait. Depending on your complications, some companies can still offer first-day coverage.',
+      'Yes, you can get burial insurance with diabetic complications such as amputation, diabetic coma, insulin shock, neuropathy, nephropathy or retinopathy. Your options depend on which complications you have, whether you handle your activities of daily living (ADLs) on your own, and your full health history. A diabetic amputation or a recent diabetic coma is a significant underwriting issue, and needing another person’s help with ADLs such as bathing, dressing, eating, toileting or transferring means a guaranteed acceptance plan with a 2-year wait. Depending on your complications, some companies can still offer first-day coverage.',
   },
   '/burial-insurance-kidney-failure/': {
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with kidney failure, but your options can be limited. If you are on dialysis, most companies will only offer guaranteed issue policies with a 2-year waiting period. A narrow first-day exception may exist in certain states if you are following your doctor’s treatment plan, taking your prescribed medication, and otherwise meet the company’s underwriting requirements. If your kidney condition is less severe, you may have better options.',
+      'Yes, you can get burial insurance with kidney failure, but your options can be limited. On dialysis, most companies will only offer guaranteed issue policies with a 2-year waiting period. A narrow first-day exception may exist in certain states if you follow your doctor’s treatment plan, take your prescribed medication and otherwise meet the company’s underwriting requirements. With a less severe kidney condition, you may have better options.',
   },
   '/burial-insurance-with-lung-cancer/': {
     family: 'health',
     quickAnswer:
-      'If you currently have lung cancer or are in remission, you need guaranteed acceptance whole life insurance, which has a two-year waiting period. If you die of lung cancer or another illness in those first two years, it refunds your premiums plus an additional amount set by the policy, typically 7% to 10%. If your doctor has declared you cancer-free but you were treated within the last 24 months, most companies will only offer a graded or guaranteed acceptance plan with a waiting period, but one insurance company may offer first-day coverage, depending on its eligibility rules and your state. Once you’ve been done with treatment for over two years and are cancer-free, you’re eligible for first-day coverage with companies that only look back two years for lung cancer.',
+      'If you currently have lung cancer or are in remission, you need guaranteed acceptance whole life insurance, which has a two-year waiting period. If you die of lung cancer or another illness in those first two years, the policy refunds your premiums plus an additional amount set by the policy, typically 7% to 10%. If your doctor has declared you cancer-free but you were treated within the last 24 months, most companies will only offer a graded or guaranteed acceptance plan with a waiting period, but one insurance company may offer first-day coverage, depending on its eligibility rules and your state. Once you’ve finished treatment for over two years and are cancer-free, you’re eligible for first-day coverage with companies that only look back two years for lung cancer.',
   },
   '/burial-insurance/adl-activities-of-daily-living/': {
     family: 'health', crumb: 'Activities of Daily Living',
     quickAnswer:
-      'If you need help with activities of daily living, such as eating, bathing, dressing, or using the bathroom, you will not qualify for first-day coverage. The only plan you will qualify for is guaranteed issue burial insurance, which asks no health questions. It costs a bit more and limits the death benefit for natural causes during the first two years, then pays 100% for any cause of death.',
+      'If you need help with activities of daily living, such as eating, bathing, dressing or using the bathroom, you will not qualify for first-day coverage. The only plan you will qualify for is guaranteed issue burial insurance, which asks no health questions. It costs a bit more and limits the death benefit for natural causes during the first two years, then pays 100% for any cause of death.',
   },
   '/burial-insurance/afib/': {
+    crumb: 'AFib Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with AFib, and well-controlled, stable AFib can qualify for first-day coverage with the right carrier. Insurers focus on medical control rather than how long you’ve had AFib, so your treatment and your broader heart and health history matter. If your AFib is recent, uncontrolled, or tied to other heart issues, you’re more likely to be placed into a higher-cost policy with a waiting period.',
+      'Yes, you can get burial insurance with AFib, and well-controlled, stable atrial fibrillation can qualify for first-day coverage with the right carrier. Insurers focus on medical control rather than how long you’ve had AFib, so your treatment and broader heart and health history matter. If your AFib is recent, uncontrolled or tied to other heart conditions, you’re more likely to be placed in a higher-cost policy with a waiting period.',
   },
   '/burial-insurance/aids-hiv/': {
     family: 'health',
     crumb: 'AIDS or HIV',
     quickAnswer:
-      'Yes, you can get burial insurance with AIDS or HIV, but you will not qualify for a plan with first-day coverage. Your option is guaranteed issue life insurance, which has a mandatory two-year waiting period. If you die of natural causes during that time, the policy refunds the premiums paid plus interest instead of the full death benefit. A stable, undetectable viral load does not change the 2-year waiting period on burial insurance.',
+      'Yes, you can get burial insurance with AIDS or HIV, but you will not qualify for a plan with first-day coverage. Your option is guaranteed issue whole life insurance, which has a mandatory two-year waiting period: if you die of natural causes during that time, the policy refunds the premiums paid plus interest instead of paying the full death benefit. A stable, undetectable viral load does not change the 2-year waiting period on burial insurance.',
   },
   '/burial-insurance/alcohol-or-drug-abuse/': {
+    crumb: 'Alcohol or Drug Abuse',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with a history of alcohol or drug abuse, but timing and recovery matter. If abuse is recent or ongoing, you’ll likely be limited to guaranteed issue burial insurance with higher costs and a waiting period. Most companies look for about 2 years (24 months) of sobriety before approving better policies, although exact lookback questions vary by company. With 1 to 2 years of sobriety, it depends on timing and the company: some offer graded coverage, while guaranteed issue may still be the realistic option.',
+      'Yes, you can get burial insurance with a history of alcohol or drug abuse, but timing and recovery matter. Recent or ongoing abuse will likely limit you to guaranteed issue burial insurance, with higher premiums and a waiting period. Most companies look for about 2 years (24 months) of sobriety before approving better policies, although exact lookback questions vary by company. With 1 to 2 years of sobriety, it depends on timing and the company: some offer graded coverage, while guaranteed issue may still be the realistic option.',
   },
   '/burial-insurance/aneurysm/': {
+    crumb: 'Aneurysm Burial Insurance',
     family: 'health',
     quickAnswer:
-      'You can often get burial insurance after an aneurysm, but there is no single cutoff. Carrier lookbacks vary, commonly from 6 to 24 months after diagnosis, treatment, or surgery. A repaired aneurysm, or a small, stable aneurysm your doctor is monitoring, may qualify for first-day coverage with certain companies in some states. Recent, growing, or high-risk aneurysms, pending repairs, and other health conditions can lead to a graded, modified, or guaranteed issue plan with a waiting period.',
+      'You can often get burial insurance after an aneurysm, but no single cutoff applies. Carrier look-backs vary, commonly from 6 to 24 months after diagnosis, treatment or surgery. A repaired aneurysm, or a small, stable aneurysm your doctor is monitoring, may qualify for first-day coverage with certain companies in some states. A recent, growing or high-risk aneurysm, a pending repair or other health conditions can lead to a graded, modified or guaranteed issue plan with a waiting period.',
   },
   '/burial-insurance/angina/': {
+    crumb: 'Angina Burial Insurance',
     family: 'health',
     quickAnswer:
-      'You can often get burial insurance with angina, but timing and medications matter. Some carriers consider first-day coverage after more than a year without chest pain or certain medications, while others look back 24 months. Current use of long-acting nitrates such as isosorbide can restrict your options, and an old nitroglycerin prescription you no longer use is viewed differently from recent use. Recent angina may lead to a graded, modified, or guaranteed issue plan, although a narrow first-day exception may exist in some states for otherwise qualifying applicants.',
+      'You can often get burial insurance with angina, but timing and medications matter. Some carriers consider first-day coverage after more than a year without chest pain or certain medications, while others look back 24 months. Current use of a long-acting nitrate such as isosorbide can restrict your options, and an old nitroglycerin prescription you no longer use is viewed differently from recent use. Recent angina may lead to a graded, modified, or guaranteed issue plan, although a narrow first-day exception may exist in some states for otherwise qualifying applicants.',
   },
   '/burial-insurance/arrhythmia/': {
+    crumb: 'Arrhythmia Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Yes, arrhythmia won’t automatically disqualify you from burial insurance. Insurance companies look at the type, severity, and your overall heart health. If your arrhythmia is mild or well-managed, you may still get first-day coverage, and some companies don’t ask about it at all. If it’s severe or tied to other heart problems, you’ll likely face higher costs or be pushed into guaranteed issue plans with waiting periods.',
+      'Yes, arrhythmia won’t automatically disqualify you from burial insurance. Carriers look at the type and severity of your irregular heartbeat and your overall heart health. If your arrhythmia is mild or well-managed, you may still get first-day coverage, and some companies don’t ask about it at all. If it’s severe or tied to other heart problems, you’ll likely face higher premiums or be pushed into guaranteed issue plans with waiting periods.',
   },
   '/burial-insurance/asthma/': {
+    crumb: 'Asthma Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with asthma is usually easier than people think. Asthma is often considered a lower-risk condition, especially when it’s well managed, so many people still qualify for burial insurance with immediate coverage. Insurers look at how often you have attacks, what medications you use, and whether you’ve been hospitalized. If your asthma is severe or uncontrolled, you could end up with higher costs or a waiting period policy.',
+      'Getting burial insurance with asthma is usually easier than people think. Carriers often consider asthma a lower-risk condition, especially when it’s well managed, so many people still qualify for burial insurance with immediate coverage. Underwriters look at how often you have attacks, which medications you use, and whether you’ve been hospitalized. Severe or uncontrolled asthma could mean higher premiums or a waiting period policy.',
   },
   '/burial-insurance/autism/': {
+    crumb: 'Autism Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Autism doesn’t automatically disqualify you from burial insurance. Insurance companies look at independence, stability, and overall health, not just the diagnosis itself. Many people with mild or well-managed autism can qualify for immediate coverage and normal rates. More complex cases may be limited to higher-cost options or guaranteed issue policies with waiting periods.',
+      'Autism doesn’t automatically disqualify you from burial insurance. Carriers look at independence, stability, and overall health, not just the diagnosis. Many people with mild or well-managed autism can qualify for immediate coverage at normal rates. More complex cases may be limited to higher-cost options or guaranteed issue policies with waiting periods.',
   },
   '/burial-insurance/basal-cell-squamous-cell-carcinoma/': {
     family: 'health',
     crumb: 'Basal Cell & Squamous Cell Carcinoma',
     quickAnswer:
-      'Basal cell and squamous cell skin cancers that have been treated generally don’t prevent first-day burial insurance coverage. Many applications leave these skin cancers out of their cancer questions, so they are treated very differently from melanoma or internal cancers. An active lesion, a scheduled removal, or pending treatment can affect your eligibility, so it is usually best to finish treatment first. Repeat occurrences are usually manageable, but some carriers ask about multiple cancer occurrences during your lifetime.',
+      'Treated basal cell and squamous cell skin cancers generally don’t prevent first-day burial insurance coverage. Many final expense applications, including Aetna’s, Aflac’s and Mutual of Omaha’s, leave these skin cancers out of their cancer questions, so insurers treat them very differently from melanoma or internal cancers. An active lesion, a scheduled removal or pending treatment can affect your eligibility, so it is usually best to finish treatment first. Repeat occurrences are usually manageable, but some carriers ask about multiple cancer occurrences during your lifetime.',
   },
   '/burial-insurance/bathing-disability-adl/': {
     family: 'health',
     crumb: 'Help with Bathing',
     quickAnswer:
-      'If another person currently helps you bathe, guaranteed acceptance burial insurance is the only option among the plans this site recommends. Plans with health questions decline applicants who currently need help with bathing or any other activity of daily living. Guaranteed acceptance asks no health questions, but it has a two-year waiting period for the full natural-death benefit. A natural death during that time returns your premiums plus the interest set by the contract, typically 7% to 10%, while a covered accidental death can pay the full benefit right away.',
+      'If another person currently helps you bathe, guaranteed acceptance burial insurance is the only option among the plans this site recommends. Plans with health questions decline applicants who currently need help with bathing or any other activity of daily living (ADL). Guaranteed acceptance asks no health questions but has a two-year waiting period for the full natural-death benefit: a natural death during that time returns your premiums plus the interest set by the contract, typically 7% to 10%, while a covered accidental death can pay the full benefit right away.',
   },
   '/burial-insurance/bipolar-disorder/': {
+    crumb: 'Bipolar Disorder',
     family: 'health',
     quickAnswer:
-      'Bipolar disorder doesn’t automatically disqualify you from burial insurance. Coverage is often available if you’re consistent with treatment and haven’t had recent severe episodes. Insurance companies look at medication use, hospital history, and overall stability, not just the diagnosis. If everything is controlled, you may qualify for immediate coverage at reasonable rates. If not, you may be pushed into higher-cost plans with waiting periods.',
+      'Bipolar disorder doesn’t automatically disqualify you from burial insurance. Coverage is often available if you’re consistent with treatment and haven’t had recent severe episodes, because insurance companies look at medication use, hospital history and overall stability, not just the diagnosis. If everything is controlled, you may qualify for immediate first-day coverage at reasonable rates. If not, you may be pushed into higher-cost plans with waiting periods.',
   },
   '/burial-insurance/bladder-cancer/': {
+    crumb: 'Bladder Cancer',
     family: 'health',
     quickAnswer:
-      'Burial insurance is still available to many people with bladder cancer, especially if it was early-stage and treated successfully. Insurance companies focus on recurrence risk, stability, and time since treatment, not just the diagnosis. Many require around 2 years of being cancer-free before offering better coverage options. If you currently have bladder cancer, are in remission, or are in treatment, you need a guaranteed acceptance policy, which has a two-year waiting period.',
+      'Burial insurance is still available to many people with bladder cancer, especially when the cancer was early-stage and treated successfully. Insurance companies focus on recurrence risk, stability and time since treatment, not just the diagnosis, and many require around 2 years cancer-free before offering better coverage options. If you currently have bladder cancer, are in remission or are in treatment, you need a guaranteed acceptance policy, which has a two-year waiting period.',
   },
   '/burial-insurance/blind/': {
+    crumb: 'Burial Insurance for the Blind',
     family: 'health',
     quickAnswer:
-      'Burial insurance for the blind is more accessible than most people think. Blindness by itself usually isn’t considered a high-risk factor, so many people can still qualify. What matters is your overall health, any underlying conditions, and how stable things are, and your options are limited if you need help with daily activities like bathing or dressing. Some applicants can qualify for first-day coverage with no waiting period, while others may be pushed into more expensive guaranteed issue plans.',
+      'Blindness alone usually isn’t treated as a high-risk factor by burial insurance companies, so many blind applicants still qualify for whole life burial coverage. Underwriters focus on your overall health, any underlying condition, and how stable it is, and your options narrow if you need help with activities of daily living such as bathing or dressing. Some blind applicants qualify for first-day coverage with no waiting period, while others may be pushed into higher-priced guaranteed issue plans.',
   },
   '/burial-insurance/blood-cancer-leukemia/': {
+    crumb: 'Leukemia Burial Insurance',
     family: 'health',
     quickAnswer:
-      'You can get burial insurance with leukemia or another blood cancer, but remission is not the same as being declared cured. If you currently have leukemia, are in remission, or are receiving ongoing treatment, including maintenance therapy, you need a guaranteed acceptance plan with a two-year waiting period. After your doctor declares you cancer-free and you pass the company’s cancer-free period, often two years, you can qualify for first-day coverage.',
+      'Burial insurance is available with leukemia or another blood cancer, but insurers don’t treat remission as being declared cured. If you currently have leukemia, are in remission, or receive ongoing treatment, including maintenance therapy, you need a guaranteed acceptance plan with a two-year waiting period. Once your doctor declares you cancer-free and you pass the insurance company’s cancer-free period, often two years, you can qualify for first-day coverage.',
   },
   '/burial-insurance/blood-clot/': {
     family: 'health',
     quickAnswer:
-      'A blood clot doesn’t automatically disqualify you from burial insurance. Clots treated with medication alone are viewed more favorably than clots that needed circulatory surgery, and many people in that situation can qualify for first-day coverage with some insurance companies. If you had clot surgery, such as a thrombectomy, the best options usually open up two years after the surgery, so a recent procedure often means a graded plan or guaranteed issue. A graded plan gives first-day benefits, not full first-day coverage.',
+      'A blood clot doesn’t automatically disqualify you from burial insurance. Insurers view clots treated with medication alone more favorably than clots that needed circulatory surgery, and many people in that situation can qualify for first-day coverage with some insurance companies. After clot surgery such as a thrombectomy, the best options usually open up two years after the procedure, so a recent surgery often means a graded plan or guaranteed issue. A graded plan gives first-day benefits, not full first-day coverage.',
   },
   '/burial-insurance/brain-cancer/': {
+    crumb: 'Brain Cancer Burial Insurance',
     family: 'health',
     quickAnswer:
-      'You can get burial insurance with brain cancer, but your options depend on where you are in treatment. If you currently have brain cancer or are in remission, you need a guaranteed acceptance plan, which has a two-year waiting period for the full natural-death benefit. Remission is not the same as being cured. After treatment and a documented cure, certain companies may consider first-day coverage, depending on your state and your tumor type.',
+      'You can get burial insurance with brain cancer, and your treatment stage decides which plan. If you currently have brain cancer or are in remission, you need a guaranteed acceptance plan, which has a two-year waiting period before the full natural-death benefit pays. Remission is not the same as being cured. After treatment ends and your doctor documents a cure, certain companies may consider first-day coverage, depending on your state and your tumor type.',
   },
   '/burial-insurance/brain-tumor/': {
+    crumb: 'Brain Tumor Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Burial insurance is still available in many cases with a brain tumor, depending on the type, treatment, and time since diagnosis. Insurance companies look closely at whether the tumor was removed, if there are ongoing symptoms, and how stable your health is today. If a tumor is benign and treatment was finished over two years ago, first-day coverage is usually available. If your tumor is active or cancerous, a guaranteed-approval policy is still an option, with a 2-year waiting period.',
+      'Burial insurance is still available in many cases with a brain tumor, depending on the tumor type, treatment, and time since diagnosis. Insurance companies look closely at whether the tumor was removed, whether symptoms continue, and how stable your health is today. If the tumor is benign and treatment ended over two years ago, first-day coverage is usually available. If the tumor is active or cancerous, a guaranteed-approval policy with a 2-year waiting period is still an option.',
   },
   '/burial-insurance/breast-cancer/': {
+    crumb: 'Breast Cancer Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Burial insurance is still available for many people with breast cancer, but companies care most about how long you’ve been cancer-free. Most insurance companies require you to be cancer-free for at least 24 months before offering first-day coverage. If your diagnosis is recent or treatment is ongoing, you’ll likely be limited to higher-cost policies with waiting periods.',
+      'Burial insurance is still available for many people with breast cancer, and the deciding factor is how long you’ve been cancer-free. Most insurance companies require at least 24 months cancer-free before offering first-day coverage. If your diagnosis is recent or treatment is ongoing, you’ll likely be limited to higher-cost policies with waiting periods.',
   },
   '/burial-insurance/burial-insurance-arthritis/': {
+    crumb: 'Arthritis',
     family: 'health',
     quickAnswer:
-      'Yes. Getting burial insurance with arthritis is usually easier than people expect, especially if your condition is mild or well-controlled. Taking arthritis medication won’t keep you from securing the best policy. Most applicants with arthritis can still qualify for first-day coverage if they can handle daily activities on their own. If severe arthritis means you need another person’s help with bathing, dressing, eating, toileting or transferring, first-day coverage isn’t available, and you need guaranteed acceptance coverage with a two-year waiting period.',
+      'Yes. Burial insurance with arthritis is usually easier to get than people expect, especially when the condition is mild or well-controlled. Taking arthritis medication won’t keep you from securing the best policy, and most applicants with arthritis who can handle daily activities on their own still qualify for a level death benefit plan with first-day coverage. If severe arthritis means you need another person’s help with bathing, dressing, eating, toileting or transferring, first-day coverage isn’t available, and you need guaranteed acceptance coverage with a two-year waiting period.',
   },
   '/burial-insurance/burial-insurance-with-diverticulitis/': {
+    crumb: 'Diverticulitis',
     family: 'health',
     quickAnswer:
-      'Ordinary, controlled diverticulitis generally isn’t a major underwriting issue, and most people with it can qualify for first-day burial insurance coverage. Recent severe flare-ups, hospital stays or complications can limit your options, depending on the company, your state and your other health history. If a doctor has recommended surgery, it’s usually best to complete it, recover and get medical clearance before applying for first-day coverage. Approval is never automatic, so comparing companies matters.',
+      'Ordinary, controlled diverticulitis generally isn’t a major underwriting issue, and most people with it can qualify for a level death benefit burial insurance plan with first-day coverage. Recent severe flare-ups, hospital stays or complications can limit your options, depending on the insurance company, your state and your other health history. If a doctor has recommended surgery, such as a bowel resection, it’s usually best to complete it, recover and get medical clearance before applying for first-day coverage. Approval is never automatic, so comparing insurance companies matters.',
   },
   '/burial-insurance/burial-insurance-with-gout/': {
+    crumb: 'Burial Insurance With Gout',
     family: 'health',
     quickAnswer:
-      'Yes. Burial insurance with gout is one of the easier approvals. Gout by itself is usually a non-issue, so most people can qualify for first-day coverage with no waiting period. What matters is everything around it. If severe gout means you need help with daily activities like bathing or dressing, your only option is guaranteed issue coverage, which costs more and has a two-year waiting period.',
+      'Yes. Burial insurance with gout is one of the easier approvals: gout by itself is usually a non-issue, so most people qualify for a first-day coverage, level death benefit plan with no waiting period. What matters is everything around it. If severe gout means you need help with daily activities such as bathing or dressing, guaranteed issue coverage is your only option, at a higher premium and with a two-year waiting period.',
   },
   '/burial-insurance/cancer/': {
+    crumb: 'Cancer Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Most carriers use a 24-month lookback, and some use three years: once you’ve been cancer-free and treatment-free for that period, you can qualify for a policy that pays in full from day one, depending on your cancer type and state. If your treatment ended 12 to 24 months ago, some carriers may offer a graded plan. If you have active cancer, are in remission, or are still being treated, including with daily maintenance pills, before your doctor documents a cure, guaranteed acceptance with a two-year waiting period for natural death is the only coverage you qualify for. Medication you keep taking after a documented cure, such as hormone therapy, is treated differently by each company, and basal and squamous cell skin cancers are underwritten as their own category.',
+      'Most carriers use a 24-month lookback, and some use three years: once you’ve been cancer-free and treatment-free for that period, you can qualify for a level policy that pays in full from day one, depending on your cancer type and state. If your treatment ended 12 to 24 months ago, some carriers may offer a graded plan. With active cancer, in remission, or still in treatment, including daily maintenance pills, before your doctor documents a cure, guaranteed acceptance with a two-year waiting period for natural death is the only coverage you qualify for. Medication you keep taking after a documented cure, such as hormone therapy, is treated differently by each company, and basal and squamous cell skin cancers are underwritten as their own category.',
   },
   '/burial-insurance/cardiomyopathy/': {
     family: 'health',
     quickAnswer:
-      'Yes. Your options depend heavily on how stable your cardiomyopathy is and when you apply. If your condition is stable, you’re following your treatment, and you haven’t had recent complications, you may qualify for first-day coverage. If it’s recent or severe, most companies will limit you to plans with a two-year waiting period or higher costs. With two hospital stays in the past two years, first-day coverage might be hard to get, but guaranteed issue coverage is always there.',
+      'Yes. Your burial insurance options with cardiomyopathy depend heavily on how stable it is and when you apply. If your cardiomyopathy is stable, you follow your treatment and you\'ve had no recent complications, you may qualify for first-day coverage. If it\'s recent or severe, most companies will limit you to plans with a two-year waiting period or higher premiums. With two hospital stays in the past two years, first-day coverage might be hard to get, but guaranteed issue coverage is always available.',
   },
   '/burial-insurance/cbd-oil/': {
+    crumb: 'CBD Oil Users',
     family: 'health',
     quickAnswer:
-      'Yes. CBD itself, especially products without THC, usually doesn’t impact your approval or rates much, and most companies never ask about it. What matters is the health condition you’re using it for. If it’s a minor condition and you’re otherwise healthy, you can qualify for first-day coverage. If it’s a severe condition like a recent cancer diagnosis or terminal illness, you’ll be declined for first-day coverage, but you can still get guaranteed issue coverage with a two-year waiting period.',
+      'Yes. CBD itself, especially THC-free products, usually doesn’t affect burial insurance approval or rates much, and most final expense carriers never ask about it. What underwriters price is the health condition you use CBD for. With a minor condition and otherwise good health, you can qualify for first-day coverage on a level death benefit plan. With a severe condition such as a recent cancer diagnosis or terminal illness, you’ll be declined for first-day coverage, but you can still get guaranteed issue coverage with a two-year waiting period.',
   },
   '/burial-insurance/cerebral-palsy/': {
+    crumb: 'Cerebral Palsy',
     family: 'health',
     quickAnswer:
-      'Yes. It depends on how independent and stable your condition is today. Insurance companies look at your ability to walk, handle daily tasks, and manage your health, not just the diagnosis. Many people with mild or controlled cerebral palsy can qualify for immediate coverage. If mobility is limited or you need help, you may be pushed into higher-cost plans with waiting periods. If your mobility is very limited, a guaranteed issue plan accepts everyone, with a two-year waiting period.',
+      'Yes. Approval depends on how independent and stable your cerebral palsy is today: carriers weigh your ability to walk, handle daily tasks and manage your health, not just the diagnosis. Many people with mild or controlled cerebral palsy can qualify for immediate first-day coverage. If mobility is limited or you need help, you may be pushed into higher-cost plans with waiting periods. If your mobility is very limited, a guaranteed issue plan accepts everyone, with a two-year waiting period.',
   },
   '/burial-insurance/cervical-cancer/': {
+    crumb: 'Cervical Cancer',
     family: 'health',
     quickAnswer:
-      'Yes. It depends on timing, stage, and recovery, and companies care most about how long it’s been since treatment ended. Most of the best insurance companies want more than two years since you were last diagnosed or treated before offering first-day coverage. Some carriers may offer immediate protection sooner if you’ve been declared cancer-free. If you’re currently in treatment, a guaranteed issue plan still covers you, with a two-year waiting period.',
+      'Yes. Approval depends on timing, stage and recovery, and carriers care most about how long it’s been since treatment ended. Most of the best insurance companies want more than two years since you were last diagnosed or treated before offering first-day coverage. Some carriers may offer immediate protection sooner if you’ve been declared cancer-free. If you’re in treatment now, a guaranteed issue plan still covers you, with a two-year waiting period.',
   },
   '/burial-insurance/chronic-bronchitis/': {
     family: 'health',
     quickAnswer:
-      'Many people with chronic bronchitis can get burial insurance, and some companies accept uncomplicated, stable cases for first-day coverage. Your options depend on how severe your condition is, how often you use oxygen, your medications, recent hospital stays and your other health conditions. Depending on those factors, you may qualify for first-day coverage or need a graded, modified or guaranteed issue plan. If you are in the hospital now or have a test or procedure pending, it’s usually best to finish and recover before applying.',
+      'Many people with chronic bronchitis can get burial insurance, and some companies accept uncomplicated, stable chronic bronchitis for first-day coverage. Severity, how often you use oxygen, your medications, recent hospital stays and your other health conditions determine whether you may qualify for first-day coverage or need a graded, modified or guaranteed issue plan. If you’re in the hospital now or have a test or procedure pending, it’s usually best to finish and recover before you apply.',
   },
   '/burial-insurance/cirrhosis/': {
     family: 'health',
     quickAnswer:
-      'Yes, but it depends on how severe your cirrhosis is and how well it’s managed. If it’s stable and you’re following treatment, you may still qualify for first-day coverage with some companies, though most companies won’t offer first-day coverage if you’re still actively drinking. If it’s advanced or recent, you’ll likely be limited to graded or guaranteed issue plans with a two-year waiting period. If you’ve been told you need a liver transplant, guaranteed issue might be your only option.',
+      'Yes, but it depends on how severe your cirrhosis is and how well it’s managed. If it’s stable and you’re following treatment, you may still qualify for first-day coverage with some companies, though most companies won’t offer first-day coverage if you’re still actively drinking. Advanced or recent cirrhosis will likely limit you to graded or guaranteed issue plans with a two-year waiting period. If you’ve been told you need a liver transplant, guaranteed issue might be your only option.',
   },
   '/burial-insurance/colorectal-cancer/': {
     family: 'health',
     quickAnswer:
-      'Yes, but it depends heavily on timing and your current health. If you have colorectal cancer now, are in remission, or are in active treatment, first-day coverage isn’t available, so you need guaranteed acceptance coverage, which has a two-year waiting period and a higher cost. Colorectal cancer survivors can qualify for first-day coverage once they’ve been cancer-free and treatment-free for at least two years.',
+      'Yes, but your options depend heavily on timing and your current health. If you have colorectal cancer now, are in remission or are in active treatment, first-day coverage isn’t available, so you need guaranteed acceptance coverage, which has a two-year waiting period and a higher premium. Colorectal cancer survivors can qualify for first-day coverage once they’ve been cancer-free and treatment-free for at least two years.',
   },
   '/burial-insurance/congestive-heart-failure/': {
+    crumb: 'CHF Burial Insurance',
     family: 'health',
     quickAnswer:
-      'People with congestive heart failure can get burial insurance, but most companies decline CHF for first-day coverage. If your CHF is controlled and it’s your only significant health issue, a very limited number of companies in certain states may offer first-day coverage. Otherwise, a graded, modified or guaranteed issue plan with a waiting period is more likely. Your medications, including nitrates, any heart procedures, recent hospital stays and other conditions all affect your options.',
+      'People with congestive heart failure can get burial insurance, but most companies decline CHF for first-day coverage. If your CHF is controlled and it’s your only significant health issue, a very limited number of companies in certain states may offer first-day coverage; otherwise, a graded, modified or guaranteed issue plan with a waiting period is more likely. Your medications, including nitrates, any heart procedures, recent hospital stays and other health conditions all affect your options.',
   },
   '/burial-insurance/continence-activities-of-daily-living-adl/': {
     family: 'health',
     crumb: 'Help with Continence',
     quickAnswer:
-      'Needing another person’s help with toileting or transferring is an activity of daily living (ADL) limitation, and for the options recommended on this site that means guaranteed acceptance burial insurance only. Guaranteed acceptance plans ask no health questions but have a 2-year waiting period: a natural death in that time refunds premiums plus a contract-set extra amount, typically 7% to 10%, while a covered accidental death can pay the full benefit. Occasional leakage, absorbent underwear or a catheter you manage yourself is not the same as needing another person’s help with toileting, so your options then depend on your health and each company’s questions.',
+      'Needing another person’s help with toileting or transferring is an activity of daily living (ADL) limitation, and for the options recommended on this site that means guaranteed acceptance burial insurance only. Guaranteed acceptance plans ask no health questions but carry a 2-year waiting period: a natural death during that time refunds premiums plus a contract-set extra amount, typically 7% to 10%, while a covered accidental death can pay the full benefit. Occasional leakage, absorbent underwear or a catheter you manage yourself is not the same as needing another person’s help with toileting, so your options then depend on your health and each company’s application questions.',
   },
   '/burial-insurance/coronary-artery-disease/': {
+    crumb: 'Coronary Artery Disease',
     family: 'health',
     quickAnswer:
-      'Many people with coronary artery disease can get burial insurance, and stable applicants often qualify for first-day coverage. After a heart attack, stent or bypass, many companies use a lookback of about 24 months before offering first-day coverage, but other companies use different rules. Until then, you may be offered a graded or modified plan, be postponed, or need guaranteed issue. If coronary artery disease is your only significant condition, certain companies in some states may offer first-day coverage sooner if you otherwise qualify.',
+      'Many people with coronary artery disease can get burial insurance, and stable applicants often qualify for first-day coverage. After a heart attack, stent or bypass, many companies use a lookback of about 24 months before offering first-day coverage, though other companies use different rules. Until then, you may be offered a graded or modified plan, be postponed, or need guaranteed issue. If coronary artery disease is your only significant condition, certain companies in some states may offer first-day coverage sooner if you otherwise qualify.',
   },
   '/burial-insurance/crohns-disease/': {
+    crumb: 'Crohn’s Disease',
     family: 'health',
     quickAnswer:
-      'Many people with controlled Crohn’s disease can qualify for first-day burial insurance coverage, and some companies don’t ask about Crohn’s at all. A recent colectomy or other surgery, a recent hospitalization, or complications can limit your options, and some companies will want two years to pass after surgery before offering a level plan. In some cases, guaranteed issue burial insurance with a waiting period is the only option. Your other health conditions also matter.',
+      'Many people with controlled Crohn’s disease can qualify for first-day burial insurance, and some insurance companies don’t ask about Crohn’s on the application at all. A recent colectomy or other surgery, a recent hospitalization, or complications can limit your options, and some companies will want two years to pass after surgery before offering a level death benefit plan. In some cases, guaranteed issue burial insurance with a waiting period is the only option. Your other health conditions also matter.',
   },
   '/burial-insurance/cystic-fibrosis/': {
+    crumb: 'Cystic Fibrosis',
     family: 'health',
     quickAnswer:
-      'Yes. It comes down to how stable your cystic fibrosis is right now. Some people can still qualify for whole life insurance with immediate coverage, and you may qualify for first-day coverage if you don’t use supplemental oxygen daily. Taking cystic fibrosis medications won’t make you ineligible. If you use supplemental oxygen or have other medical conditions, you’ll qualify for guaranteed issue coverage, which has higher premiums and a two-year waiting period.',
+      'Yes. It comes down to how stable your cystic fibrosis is right now. Some people still qualify for whole life insurance with immediate coverage, and you may qualify for first-day coverage if you don’t use supplemental oxygen daily. Cystic fibrosis medications won’t make you ineligible. If you use supplemental oxygen or have other medical conditions, you’ll qualify for guaranteed issue coverage, which carries higher premiums and a two-year waiting period.',
   },
   '/burial-insurance/dementia-alzheimers/': {
+    crumb: 'Dementia and Alzheimer’s',
     family: 'health',
     quickAnswer:
-      'Once someone has been diagnosed with dementia or Alzheimer’s, guaranteed acceptance burial insurance is the only option; first-day and graded plans are not available. Guaranteed acceptance plans ask no health questions, so memory medications like Aricept or Namenda don’t block approval. They have a 2-year waiting period: a natural death in that time refunds premiums plus a contract-set extra amount, typically 7% to 10%, while a covered accidental death can pay the full benefit. The person must still be able to understand and sign the application, so applying early matters.',
+      'Once someone has been diagnosed with dementia or Alzheimer’s, guaranteed acceptance burial insurance is the only option; first-day and graded plans are not available. Guaranteed acceptance plans ask no health questions, so memory medications such as Aricept or Namenda don’t block approval. They carry a 2-year waiting period: a natural death in that time refunds the premiums plus a contract-set extra amount, typically 7% to 10%, while a covered accidental death can pay the full benefit. The person must still be able to understand and sign the application, so applying early matters.',
   },
   '/burial-insurance/depression/': {
+    crumb: 'Depression',
     family: 'health',
     quickAnswer:
-      'Yes. Getting burial insurance with depression is usually much easier than people think. Most policies don’t treat depression as a major issue if it’s controlled and you’re functioning normally day to day, and many people still qualify for first-day coverage with no waiting period. Staying consistent with common antidepressants like Zoloft or Lexapro is viewed positively. The real factors are severity, medications, and whether you’ve been hospitalized; if you’re not stable, your choices narrow.',
+      'Yes. Getting burial insurance with depression is usually much easier than people think. Most policies don’t treat depression as a major issue if it’s controlled and you’re functioning normally day to day, and many people still qualify for first-day coverage with no waiting period. Staying consistent with common antidepressants such as Zoloft or Lexapro is viewed positively. The real factors are severity, medications, and whether you’ve been hospitalized; if you’re not stable, your choices narrow.',
   },
   '/burial-insurance/diabetes/': {
     family: 'health',
     // Summarized from the article's own text (October 2026 pilot).
     quickAnswer:
-      'Getting burial insurance with diabetes is very doable. Burial insurance and whole life policies look closely at your A1C levels, medications, and how well your condition is managed. If your diabetes is stable, you can often qualify for first-day coverage with decent rates. If it’s uncontrolled or comes with complications, you’ll likely be pushed into higher-cost plans or waiting periods.',
+      'Getting burial insurance with diabetes is very doable. Burial insurance and whole life carriers look closely at your A1C levels, diabetes medications and how well your condition is managed. If your diabetes is stable, you can often qualify for first-day coverage at decent rates. If it’s uncontrolled or comes with complications such as neuropathy, retinopathy or nephropathy, you’ll likely be pushed into higher-cost plans or waiting periods.',
   },
   '/burial-insurance/diabetic-amputation/': {
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with a diabetic amputation is possible, and timing is the most critical factor. Insurers see an amputation as a sign of long-term circulation and diabetes complications. If your surgery was recent or you’re still recovering, most companies will push you into a plan with a 2-year waiting period. If it was more than 24 months ago and your health is stable, you may still qualify for first-day coverage with the right company.',
+      'Getting burial insurance after a diabetic amputation is possible, and timing is the most critical factor. Insurers see an amputation as a sign of long-term circulation and diabetes complications. If your surgery was recent or you’re still recovering, most companies will push you into a plan with a 2-year waiting period. If it was more than 24 months ago and your health is stable, you may still qualify for first-day coverage with the right company.',
   },
   '/burial-insurance/diabetic-coma/': {
     family: 'health',
     quickAnswer:
-      'You can get burial insurance after a diabetic coma, but insurers flag it hard because it suggests your diabetes may be unstable. Underwriters focus heavily on your history over the last two years. If your last coma was over two years ago and your diabetes is stable, carriers like Family Benefit Life and Trinity Life offer first-day coverage. If the coma happened within the last 24 months, you’ll usually face a waiting period of up to two years.',
+      'You can get burial insurance after a diabetic coma, but insurers flag it hard because it suggests your diabetes may be unstable, so underwriters focus on your last two years. If your last coma was more than two years ago and your diabetes is stable, carriers like Family Benefit Life and Trinity Life offer first-day coverage. If the coma happened within the last 24 months, you’ll usually face a waiting period of up to two years.',
   },
   '/burial-insurance/diabetic-insulin-shock/': {
     family: 'health',
     quickAnswer:
-      'Burial insurance is still possible after diabetic insulin shock, but a recent episode is a serious underwriting factor. If your last episode was more than about two years ago and your diabetes is stable, you may qualify for first-day coverage. After a more recent episode, certain companies in some states may still offer first-day coverage; otherwise a graded, modified or guaranteed issue plan may apply. Hospital stays, other diabetic complications and medications all affect the outcome, so approval is never guaranteed.',
+      'Burial insurance is still possible after diabetic insulin shock, but a recent episode is a serious underwriting factor. If your last episode was more than about two years ago and your diabetes is stable, you may qualify for first-day coverage. After a more recent episode, certain companies in some states may still offer first-day coverage; otherwise a graded, modified or guaranteed issue plan may apply. Hospital stays, other diabetic complications and diabetes medications all affect the outcome, so approval is never guaranteed.',
   },
   '/burial-insurance/diabetic-nephropathy/': {
+    crumb: 'Diabetic Nephropathy',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with diabetic nephropathy depends on how advanced your condition is and how stable your health has been. If it’s mild and controlled, you may still qualify for first-day coverage, which only a few insurance companies offer. If it’s more advanced or recent, you’ll likely be limited to plans with a 2-year waiting period or higher costs. Insurers judge stability by checking your prescriptions for dosage changes and any hospital stays in the last 24 months.',
+      'Burial insurance with diabetic nephropathy depends on how advanced the kidney damage is and how stable your health has been. Mild, controlled nephropathy may still qualify for first-day coverage, which only a few insurance companies offer. Advanced or recent nephropathy will likely limit you to plans with a 2-year waiting period or higher premiums. Carriers judge stability by checking your prescriptions for dosage changes and any hospital stays in the last 24 months.',
   },
   '/burial-insurance/diabetic-neuropathy/': {
+    crumb: 'Diabetic Neuropathy',
     family: 'health',
     quickAnswer:
-      'Diabetic neuropathy is difficult to underwrite, but you can still get burial insurance. A limited number of companies in some states may offer first-day coverage, depending on how stable your diabetes is and your other health issues; many others offer a graded or modified plan, and guaranteed issue remains an option. Taking Gabapentin or Lyrica alone doesn’t prove you have diabetic neuropathy, but when those drugs appear with diabetes medications, insurers may look into it.',
+      'Diabetic neuropathy is difficult to underwrite, but you can still get burial insurance. A limited number of companies in some states may offer first-day coverage, depending on how stable your diabetes is and your other health issues; many other carriers offer a graded or modified plan, and guaranteed issue remains an option. Gabapentin or Lyrica alone doesn’t prove diabetic neuropathy, but when those drugs appear alongside diabetes medications, insurers may look into it.',
   },
   '/burial-insurance/diabetic-retinopathy/': {
+    crumb: 'Diabetic Retinopathy',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with diabetic retinopathy, and it isn’t a reason for a flat-out denial. If your condition is stable, one insurance company may offer first-day coverage for this complication. If you also take anxiety or depression medications, a graded plan from Guarantee Trust Life is the backup. If retinopathy is your only major concern, you can often find immediate coverage without a two-year wait, so avoid guaranteed issue plans.',
+      'Yes, you can get burial insurance with diabetic retinopathy, and it isn’t a reason for a flat-out denial. If your condition is stable, one insurance company may offer first-day coverage for this complication. If you also take anxiety or depression medications, a graded plan from Guarantee Trust Life is the backup. If retinopathy is your only major concern, skip guaranteed issue plans: you can often get immediate coverage without a two-year wait.',
   },
   '/burial-insurance/dialysis-patients/': {
+    crumb: 'Dialysis Patients',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance while on dialysis. Most life insurance companies won’t offer immediate coverage to someone receiving dialysis. However, there is an insurance company that may approve dialysis patients for first-day coverage in certain states, depending on their eligibility, such as being under a doctor’s care and taking prescribed medications. If you don’t qualify, a guaranteed acceptance policy asks no health questions but has a two-year waiting period: a natural death in that time returns the premiums paid plus an additional amount set by the policy, typically 7% to 10%.',
+      'Yes, you can get burial insurance on dialysis. Most life insurance companies won’t offer immediate coverage to dialysis patients, but one insurance company may approve them for first-day coverage in certain states, depending on eligibility, such as being under a doctor’s care and taking prescribed medications. If you don’t qualify, a guaranteed acceptance policy asks no health questions but has a two-year waiting period: a natural death in that time returns the premiums paid plus an additional amount set by the policy, typically 7% to 10%.',
   },
   '/burial-insurance/disability/': {
+    crumb: 'Burial Insurance With Disability',
     family: 'health',
     quickAnswer:
-      'You can get burial insurance with a disability, and receiving Social Security disability or VA disability benefits is not an automatic denial. Your options depend on what caused your disability and how it limits you. Many people with chronic pain, diabetes, mental health conditions or heart conditions can qualify for first-day coverage. If you currently need another person’s help with activities of daily living, such as bathing, dressing or eating, guaranteed issue burial insurance with a two-year waiting period is your option.',
+      'You can get burial insurance with a disability, and collecting Social Security Disability Insurance (SSDI) or VA disability benefits is not an automatic denial. Your options depend on what caused your disability and how it limits you. Many applicants with chronic pain, diabetes, mental health conditions or heart conditions can qualify for first-day coverage. If you currently need another person’s help with activities of daily living, such as bathing, dressing or eating, guaranteed issue burial insurance with a two-year waiting period is your option.',
   },
   '/burial-insurance/disabled-persons/': {
+    crumb: 'Disabled Persons',
     family: 'health',
     quickAnswer:
-      'Burial insurance for disabled persons is more accessible than most people think. Most companies don’t treat a disability itself as a problem unless you need another person’s help with daily activities like eating, bathing, dressing, toileting or transferring. If your disability is stable, you may qualify for immediate coverage with simple health questions and no medical exam. If you need help with any of those activities, you need a guaranteed acceptance plan, which costs more and has a two-year waiting period for natural death.',
+      'Burial insurance for disabled persons is more accessible than most people think. Most final expense companies don’t treat a disability itself as a problem unless you need another person’s help with daily activities like eating, bathing, dressing, toileting or transferring. With a stable disability, you may qualify for immediate coverage with simple health questions and no medical exam. If you need help with any of those activities, you need a guaranteed acceptance plan, which costs more and has a two-year waiting period for natural death.',
   },
   '/burial-insurance/down-syndrome/': {
+    crumb: 'Down Syndrome',
     family: 'health',
     quickAnswer:
-      'Guaranteed acceptance burial insurance is the option for someone with Down syndrome. Insurance companies don’t offer first-day or graded coverage for Down syndrome. A guaranteed acceptance plan asks no health questions, but it has a two-year waiting period: a natural death during that time refunds the premiums paid plus an additional amount set by the policy, typically 7% to 10%, and the full benefit is paid after that. The person being insured must be able to understand and sign the application.',
+      'Guaranteed acceptance burial insurance is the option for someone with Down syndrome, because insurance companies don’t offer first-day or graded coverage for Down syndrome. A guaranteed acceptance plan asks no health questions but has a two-year waiting period: a natural death during that time refunds the premiums paid plus an additional amount set by the policy, typically 7% to 10%, and the full benefit is paid after that. The person being insured must be able to understand and sign the application.',
   },
   '/burial-insurance/drug-abuse-treatment/': {
+    crumb: 'Drug Abuse Treatment',
     family: 'health',
     quickAnswer:
-      'If you are currently using drugs, in treatment, or were treated within the last two years, guaranteed issue burial insurance is usually your option, with a two-year waiting period for natural death. About two years clean is a common benchmark for first-day coverage, and some companies want up to five years after hard-drug use. Your treatment history, any hospitalizations, relapses and other health conditions still matter. Always answer drug and treatment questions honestly.',
+      'If you currently use drugs, are in treatment, or were treated within the last two years, guaranteed issue burial insurance is usually your option, with a two-year waiting period for natural death. About two years clean is a common benchmark for first-day coverage, and some companies want up to five years after hard-drug use. Your treatment history, hospitalizations, relapses and other health conditions still matter, so answer every drug and treatment question honestly.',
   },
   '/burial-insurance/drug-alcohol-abuse/': {
     family: 'health',
     quickAnswer:
-      'Current or recent drug or alcohol abuse usually means guaranteed issue burial insurance, which has a two-year waiting period for natural death. About two years of sobriety and being out of treatment is a common benchmark for first-day coverage, but some companies require longer. Reaching two years sober doesn’t guarantee approval: maintenance medications, organ damage, hospitalizations and other health conditions still count. Being honest on the application protects your family’s claim.',
+      'Current or recent drug or alcohol abuse usually means guaranteed issue burial insurance, with a two-year waiting period for natural death. About two years sober and out of treatment is a common benchmark for first-day coverage, but some companies require longer. Two years sober doesn’t guarantee approval: maintenance medications, organ damage, hospitalizations and other health conditions still count. An honest application protects your family’s claim.',
   },
   '/burial-insurance/eating-activities-of-daily-living-adl/': {
     family: 'health',
     crumb: 'Help with Eating',
     quickAnswer:
-      'If you currently need another person’s help to eat, guaranteed issue burial insurance is your only option. Policies that ask health questions decline applicants who need help with eating or any other activity of daily living. A guaranteed issue plan asks no health questions, but it costs more and has a two-year waiting period for a natural cause of death. After the two years, it pays 100% of the death benefit for any cause.',
+      'If you currently need another person’s help to eat, guaranteed issue burial insurance is your only option. Policies with health questions decline applicants who need help with eating or any other activity of daily living. Guaranteed issue asks no health questions, but it costs more and has a two-year waiting period for a natural cause of death; after those two years, it pays 100% of the death benefit for any cause.',
   },
   '/burial-insurance/emphysema/': {
+    crumb: 'Emphysema Burial Insurance',
     family: 'health',
     // Summarized from the article's own text (October 2026 pilot).
     quickAnswer:
-      'Getting burial insurance with emphysema depends on how advanced and stable your condition is. If your symptoms are mild and well-managed, you may still qualify for burial insurance or whole life with immediate coverage. If it’s severe or requires 24/7 oxygen, you’ll likely be pushed into a higher-cost graded plan, which limits what it pays during its first years, or a guaranteed acceptance plan, which has a two-year waiting period for natural death. Not all companies treat emphysema the same.',
+      'Burial insurance with emphysema depends on how advanced and stable the disease is. If your symptoms are mild and well-managed, you may still qualify for burial insurance or whole life with immediate, first-day coverage. If your emphysema is severe or requires 24/7 oxygen, you’ll likely be pushed into a higher-cost graded plan, which limits what it pays during its first years, or a guaranteed acceptance plan with a two-year waiting period for natural death. Not all insurance companies treat emphysema the same, so comparing carriers matters.',
   },
   '/burial-insurance/endocarditis-heart-infection/': {
+    crumb: 'Endocarditis Burial Insurance',
     family: 'health',
     quickAnswer:
-      'You can get burial insurance after endocarditis, but timing matters. With an active infection, guaranteed issue with a two-year waiting period is your option. Many insurers look back 12 to 24 months after treatment, so a recent infection may mean a graded or modified plan instead of first-day coverage. Once you have finished treatment, recovered and been cleared by your doctor, first-day coverage may become available, depending on your state, the company and your other health conditions.',
+      'You can get burial insurance after endocarditis, but timing decides the plan. With an active heart infection, guaranteed issue burial insurance with a two-year waiting period is your option. Many insurers look back 12 to 24 months after treatment, so a recent infection may mean a graded or modified plan instead of first-day coverage. Once you have finished treatment, recovered and been cleared by your doctor, first-day coverage may become available, depending on your state, the insurance company and your other health conditions.',
   },
   '/burial-insurance/epilepsy-seizures/': {
+    crumb: 'Epilepsy Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with epilepsy or seizures, and how well your condition is managed matters most. Insurers look at seizure type, how often you have them, and how long it’s been since your last one. If your seizures are controlled and it’s been a while, you may qualify for first-day coverage with better pricing. If they’re frequent or recent, you’ll likely face higher premiums or a waiting period plan. If you need help dressing or bathing, a guaranteed issue plan is the only way to protect your family.',
+      'Yes, you can get burial insurance with epilepsy or seizures, and how well the condition is managed matters most. Insurers look at seizure type, seizure frequency and the time since your last seizure. If your seizures are controlled and it’s been a while, you may qualify for first-day coverage at better prices. If they’re frequent or recent, you’ll likely face higher premiums or a waiting period plan. If you need help dressing or bathing, a guaranteed issue plan is the only way to protect your family.',
   },
   '/burial-insurance/esophageal-cancer/': {
+    crumb: 'Esophageal Cancer Burial Insurance',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with esophageal cancer depends almost entirely on timing and recovery. If you’re fighting the disease or undergoing chemotherapy, you must use a guaranteed issue plan, which pays out fully after two years. Once a doctor declares you cured, certain companies may offer a rare chance at first-day coverage. Most major carriers require a 24-month treatment-free period before offering their best plans.',
+      'Burial insurance with esophageal cancer depends almost entirely on timing and recovery. While you’re fighting the disease or undergoing chemotherapy, you must use a guaranteed issue plan, which pays out fully after two years. Once a doctor declares you cured, certain companies may offer a rare chance at first-day coverage. Most major carriers require a 24-month treatment-free period before offering their best plans.',
   },
   '/burial-insurance/fatty-liver-disease/': {
+    crumb: 'Fatty Liver Disease',
     family: 'health',
     quickAnswer:
-      'Mild, uncomplicated fatty liver disease may qualify for first-day coverage through certain insurance companies, depending on how they ask about liver disease and your other health conditions. Cirrhosis or other advanced liver disease makes first-day coverage much harder, and you may be offered a graded or modified plan or guaranteed issue instead. If your fatty liver is alcohol-related and you are still drinking or abused alcohol within the last two years, guaranteed issue is usually your best option.',
+      'Mild, uncomplicated fatty liver disease may qualify for first-day burial insurance coverage through certain insurance companies, depending on how each one asks about liver disease and on your other health conditions. Cirrhosis or other advanced liver disease makes first-day coverage much harder to get, and you may be offered a graded or modified plan, or guaranteed issue, instead. With alcohol-related fatty liver, if you still drink or abused alcohol within the last two years, guaranteed issue whole life insurance is usually your best option.',
   },
   '/burial-insurance/fibromyalgia/': {
+    crumb: 'Fibromyalgia',
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with fibromyalgia is usually easier than people expect. Most burial insurance companies don’t ask about fibromyalgia, and insurers focus more on how it affects your daily life than on the diagnosis itself. With mild or moderate fibromyalgia, you can still qualify for first-day coverage with no two-year waiting period. If it keeps you from doing daily activities like bathing or dressing, guaranteed issue insurance with a two-year waiting period is the only option.',
+      'Burial insurance with fibromyalgia is usually easier to get than people expect. Most burial insurance companies don’t ask about fibromyalgia, and insurers weigh how it affects your daily life more than the diagnosis itself. Mild or moderate fibromyalgia still qualifies for a level, first-day coverage plan with no two-year waiting period. If fibromyalgia keeps you from daily activities such as bathing or dressing, guaranteed issue insurance with a two-year waiting period is the only option.',
   },
   '/burial-insurance/for-smokers/': {
     family: 'health',
     crumb: 'Smokers',
     quickAnswer:
-      'Smokers can get burial insurance, and you don’t have to quit to qualify. Most companies charge tobacco users higher premiums, but some don’t, so comparing companies matters. Most companies look at tobacco or nicotine use in the last 12 months, but what counts varies: some include chewing tobacco, vaping and nicotine products, and some exclude occasional cigar or pipe use. After 12 months tobacco-free, most companies offer nonsmoker rates. Always answer the tobacco question honestly.',
+      'Smokers can get burial insurance, and you don’t have to quit to qualify. Most insurance companies charge tobacco users higher premiums, but some don’t, so comparing insurance companies matters. Most insurers look at tobacco or nicotine use in the last 12 months, but what counts varies: some include chewing tobacco, vaping and nicotine products, and some exclude occasional cigar or pipe use. After 12 months tobacco-free, most insurance companies offer nonsmoker rates. Always answer the tobacco question honestly.',
   },
   '/burial-insurance/graves-disease/': {
+    crumb: 'Graves’ Disease',
     family: 'health',
     quickAnswer:
-      'Yes, most people with Graves’ disease can get burial insurance, and uncomplicated, well-controlled Graves’ disease generally does not prevent first-day coverage. Taking thyroid medications such as methimazole does not automatically lead to a denial, although some companies look more closely at your prescription history. A recent thyroidectomy may limit you to a graded plan with some companies for a while. Your other health conditions and each company’s rules still affect which plan you qualify for.',
+      'Yes, most people with Graves’ disease can get burial insurance, and uncomplicated, well-controlled Graves’ disease generally does not stand in the way of first-day coverage. Taking thyroid medications such as methimazole does not automatically lead to a denial, although some companies look more closely at your prescription history. A recent thyroidectomy may limit you to a graded plan with some companies for a while. Your other health conditions and each company’s underwriting rules still decide which plan you qualify for.',
   },
   '/burial-insurance/heart-attack/': {
     family: 'health',
     // Summarized from the article's own text (October 2026 pilot).
     quickAnswer:
-      'Getting burial insurance after a heart attack comes down to timing and how well your health has stabilized. Policies look closely at when it happened, any procedures like stents or bypass, and your current medications. If it’s been at least 1 to 2 years with no issues, you may qualify for immediate coverage with better rates. If it’s recent, you’ll likely be pushed into guaranteed issue plans with higher costs and a 2-year waiting period.',
+      'Burial insurance after a heart attack comes down to timing and how well your health has stabilized. Carriers look closely at when the heart attack happened, any stents or bypass surgery, and your current heart medications. If it’s been at least 1 to 2 years with no issues, you may qualify for immediate first-day coverage at better rates. If the heart attack is recent, you’ll likely be pushed into a guaranteed issue plan with higher premiums and a 2-year waiting period.',
   },
   '/burial-insurance/heart-bypass-surgery/': {
+    crumb: 'Heart Bypass Surgery',
     family: 'health',
     quickAnswer:
-      'Burial insurance after heart bypass surgery depends almost entirely on timing and recovery. Most insurance companies will decline or restrict coverage if the surgery happened within the last 12 months, and you’ll often be pushed into guaranteed-issue plans with higher costs and a 2-year waiting period. You might still get first-day coverage with some companies if you haven’t been hospitalized two or more times in the past two years and the right plan is offered where you live.',
+      'Burial insurance after heart bypass surgery depends almost entirely on timing and recovery. Most insurance companies will decline or restrict coverage if the bypass happened within the last 12 months, and you’ll often be pushed into a guaranteed issue plan with higher premiums and a 2-year waiting period. You might still get first-day coverage with some companies if you haven’t been hospitalized two or more times in the past two years and the right plan is offered where you live.',
   },
   '/burial-insurance/heart-conditions/': {
     family: 'health',
     // Written from the article after its recent-event conflict was resolved
     // (Randy, October 2026).
     quickAnswer:
-      'Many people with heart conditions can still get burial insurance, and many heart conditions can qualify for first-day coverage if they’ve been under control for at least 1 to 2 years. If a heart event or surgery is recent, you’ll likely be limited to a graded plan or a guaranteed issue plan with a waiting period, so your options depend on the condition, its severity, your medications and how recently it happened.',
+      'Many people with heart conditions can still get burial insurance, and many heart conditions can qualify for first-day coverage once they’ve been under control for at least 1 to 2 years. After a recent heart event or heart surgery, you’ll likely be limited to a graded plan or a guaranteed issue plan with a waiting period, so your options depend on the condition, its severity, your medications and how recently it happened.',
   },
   '/burial-insurance/heart-disease/': {
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance with heart disease, and it comes down to how stable your condition is today. If your condition is well-managed and it’s been some time since a major event, you may qualify for immediate coverage. If it’s recent or more severe, you’ll likely be placed in a graded or guaranteed-issue policy with higher costs and a 2-year waiting period. No medical exam is needed, just a few basic health questions.',
+      'Yes, you can get burial insurance with heart disease, and approval comes down to how stable your condition is today. If your heart disease is well managed and some time has passed since a major event, you may qualify for immediate coverage. If the event is recent or the condition more severe, you’ll likely be placed in a graded or guaranteed issue policy with higher premiums and a 2-year waiting period. No medical exam is needed, just a few basic health questions.',
   },
   '/burial-insurance/heart-failure/': {
     family: 'health',
     quickAnswer:
-      'Getting burial insurance with heart failure is possible, but your options are limited and depend on how serious your condition is. Depending on your health and what’s available in your zip code, you might even get first-day coverage with no waiting period. If you’re currently hospitalized or need another person’s help with bathing, dressing, eating, toileting or transferring, first-day coverage isn’t available, and guaranteed acceptance is the option. Many people end up in guaranteed acceptance plans with higher costs and a 2-year waiting period.',
+      'Burial insurance with heart failure is possible, but your options are limited and depend on how serious your condition is. Depending on your health and the plans available in your zip code, you might even get first-day coverage with no waiting period. If you’re currently hospitalized or need another person’s help with bathing, dressing, eating, toileting or transferring, first-day coverage isn’t available, and guaranteed acceptance is the option. Many heart failure applicants end up in guaranteed acceptance plans with higher premiums and a 2-year waiting period.',
   },
   '/burial-insurance/heart-murmur/': {
     family: 'health',
@@ -801,7 +846,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/aig-life-insurance-company-review/': {
     family: 'review', crumb: 'AIG',
     quickAnswer:
-      'AIG’s former life insurance business, now Corebridge Financial, offers three whole life burial plans for people aged 50 to 85. SimpliNow Legacy Max is the first-day coverage plan, and it asks a few health questions instead of a medical exam. The graded SimpliNow Legacy plan and the guaranteed issue plan both have a 2-year waiting period that pays 110% of premiums for a natural death. AIG is expensive for significant health issues, so it’s rarely your best choice.',
+      'AIG’s former life insurance business, now Corebridge Financial, offers three whole life burial plans for ages 50 to 85. SimpliNow Legacy Max is the first-day coverage plan, and it asks a few health questions instead of requiring a medical exam. The graded SimpliNow Legacy plan and the guaranteed issue plan both carry a 2-year waiting period that pays 110% of premiums for a natural death. AIG is expensive for significant health issues, so it’s rarely your best choice.',
   },
   '/oxford-life-burial-insurance-review/': {
     family: 'review',
@@ -847,7 +892,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/americo-life-insurance-quit-smoking-advantage/': {
     family: 'review', crumb: 'Americo Quit Smoking Advantage',
     quickAnswer:
-      'Americo’s Quit Smoking Advantage gives smokers non-smoker rates on select final expense policies for the first three years. By the third policy anniversary, you must prove you’ve been nicotine-free for at least 12 straight months with a cotinine test from an Americo-approved lab. If you miss the deadline or fail the test, Americo cuts your death benefit starting in year four, by up to 30% in some cases, while your premium stays the same. Keeping your original death benefit means calling before the deadline and paying a premium up to 30% higher.',
+      'Americo’s Quit Smoking Advantage charges smokers non-smoker rates on select final expense policies for the first three years. By the third policy anniversary, you must prove you’ve been nicotine-free for at least 12 straight months with a cotinine test from an Americo-approved lab. Miss the deadline or fail the test, and Americo cuts your death benefit starting in year four, by up to 30% in some cases, while your premium stays the same. Keeping your original death benefit means calling Americo before the deadline and paying a premium up to 30% higher.',
   },
 
   // Review rollout (October 2026): the remaining company-review pages, with
@@ -856,34 +901,34 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/5-reasons-you-should-be-worried-about-aarp-life-insurance/': {
     family: 'review', crumb: 'AARP',
     quickAnswer:
-      'AARP life insurance is underwritten by New York Life, not AARP, and you must be an AARP member to buy it. Its term life premiums go up every 5 years, and the coverage ends at age 80. You need to be in great health to pass its health questions. If your health isn’t strong, you may only qualify for guaranteed issue, which costs more and has a 2-year waiting period before full benefits pay out.',
+      'AARP life insurance is underwritten by New York Life, not AARP, and only AARP members can buy it. AARP term life premiums go up every 5 years, and term coverage ends at age 80. Passing AARP\'s health questions takes great health. If your health isn’t strong, you may only qualify for guaranteed issue, which costs more and has a 2-year waiting period before the full death benefit pays out.',
   },
   '/aarp-burial-insurance-review/': {
     family: 'review', crumb: 'AARP',
     quickAnswer:
-      'AARP burial insurance is a New York Life group policy sold under the AARP name, and you must be an AARP member to buy it. Its term life premiums jump every five years, and the term coverage ends at age 80. If you don’t pass its health questions, you’re pushed toward the Guaranteed Acceptance plan, which costs more and pays only your premiums plus 10% interest if you die of natural causes in the first 2 years.',
+      'AARP burial insurance is a New York Life group policy sold under the AARP name, and only AARP members can buy it. AARP term life premiums jump every five years, and term coverage ends at age 80. If you don’t pass AARP\'s health questions, you’re pushed toward the Guaranteed Acceptance plan, which costs more and pays only your premiums plus 10% interest if you die of natural causes in the first 2 years.',
   },
   '/aarp-life-insurance-review/': {
     family: 'review', crumb: 'AARP',
     quickAnswer:
-      'For most people, AARP life insurance delivers less coverage at a higher price than first-day coverage options elsewhere. Its term life premiums rise every 5 years, and the coverage ends at age 80. Permanent Life can pay the full benefit from day one, but it costs more per dollar of coverage. Guaranteed Acceptance has a mandatory two-year waiting period, and if death occurs during that time, the company refunds only premiums plus a small amount of interest.',
+      'For most buyers, AARP life insurance, issued by New York Life, delivers less coverage at a higher price than first-day coverage from other carriers. AARP Level Benefit Term Life premiums rise every 5 years, and the coverage ends at age 80. AARP Permanent Life can pay the full benefit from day one, but it costs more per dollar of coverage. Guaranteed Acceptance has a mandatory two-year waiting period: if death occurs during that time, the policy refunds only the premiums paid plus a small amount of interest.',
   },
   '/aflac-burial-insurance-review/': {
     family: 'review', crumb: 'Aflac',
     // The article's own opening paragraph (V17).
     quickAnswer:
-      'Aflac burial insurance is a whole life policy designed to cover funeral and final expenses, with coverage typically ranging from $2,000 to $50,000. If you qualify for their level benefit plan, you get full coverage from day one at competitive rates. The problem is that if you don’t qualify for that top tier, you get offered its Modified Plan with delays. Compared to other burial insurance options, Aflac sits in the middle. It’s solid, but not the cheapest or most flexible choice.',
+      'Aflac burial insurance is whole life coverage for funeral and final expenses, typically from $2,000 to $50,000. If you qualify for the Aflac Level Plan, you get full coverage from day one at competitive rates; if you don’t qualify for that top tier, you’re offered the Modified Plan with its delayed benefits. Among burial insurance options, Aflac sits in the middle: solid, but not the cheapest or most flexible choice.',
   },
   '/baltimore-life-burial-insurance-review/': { family: 'review', crumb: 'Baltimore Life' },
   '/big-lou-term-life-insurance-review/': {
     family: 'review', crumb: 'Big Lou',
     quickAnswer:
-      'Big Lou isn’t an insurance company. Lou is a marketing character for TermProvider Life Insurance, a licensed brokerage that sells term life from other insurers. It isn’t a scam, but every policy goes through health underwriting that can take weeks, and the coverage expires when the term ends. Big Lou can make sense for healthy people under about 55 who only want temporary coverage, though most seniors are better served elsewhere.',
+      'Big Lou isn’t an insurance company. Lou is a marketing character for TermProvider Life Insurance, a licensed brokerage that sells term life policies from other insurers. Big Lou isn’t a scam, but every policy goes through health underwriting that can take weeks, and the coverage expires when the term ends. Big Lou can make sense for healthy people under about 55 who only want temporary coverage, though most seniors are better served elsewhere.',
   },
   '/burial-insurance/american-amicable-life-insurance-review/': {
     family: 'review', crumb: 'American Amicable',
     quickAnswer:
-      'American Amicable is a legitimate insurer founded in 1910 and rated A (Excellent) by AM Best. It sells no-exam final expense whole life insurance (Senior Choice and Platinum Solution) and no-exam term life insurance (Term Made Simple and Easy Term). In my experience, its final expense coverage is expensive, and its underwriting is stricter than many carriers I work with. If your health answers put you in a Graded or Return of Premium plan, your family gets a reduced payout or just a refund of premiums for at least the first two years.',
+      'American Amicable is a legitimate insurer founded in 1910 and rated A (Excellent) by AM Best. It sells no-exam final expense whole life insurance (Senior Choice and Platinum Solution) and no-exam term life insurance (Term Made Simple and Easy Term). In my experience, its final expense coverage is expensive, and its underwriting is stricter than many carriers I work with. If your health answers place you in a Graded or Return of Premium plan, your family gets a reduced payout or only a refund of premiums for at least the first two years.',
   },
   '/cica-life-burial-insurance-review/': {
     family: 'review',
@@ -1005,68 +1050,76 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/5-ways-to-get-burial-insurance-with-first-day-coverage/': {
     section: 'burialInsurance', crumb: '5 Ways to Get First-Day Coverage',
     quickAnswer:
-      'To get burial insurance with first-day coverage, apply for a policy that asks basic health questions. If you do, you can often get immediate coverage at a lower cost. Avoid burial insurance sold through the mail, which never asks health questions and comes with a two-year waiting period, and most companies advertising on TV, which typically offer insurance with a two-year waiting period. Every company has different underwriting rules, so the key is knowing which one will accept your health issues, and an independent agency can help you find it.',
+      'To get burial insurance with first-day coverage, apply for a policy that asks basic health questions: answering them can often get you immediate coverage at a lower cost. Avoid burial insurance sold through the mail, which never asks health questions and comes with a two-year waiting period, and most companies advertising on TV, which typically offer insurance with a two-year waiting period. Every insurance company has different underwriting rules, so the key is knowing which one will accept your health issues, and an independent agency can help you find it.',
   },
   '/burial-insurance-calculator/': {
+    crumb: 'Burial Insurance Calculator',
     section: 'burialInsurance',
     quickAnswer:
-      'To figure out how much burial insurance you need, add up the cost of the funeral you want, such as burial or cremation, the casket, a viewing, the headstone, and transportation. Then add other end-of-life costs like remaining medical bills, living expenses, legal costs, credit card bills, and past-due accounts. Because of inflation, it’s wise to plan on at least $10,000 to $15,000 for funeral expenses.',
+      'To calculate how much burial insurance you need, total the funeral you want: burial or cremation, the casket, a viewing, the headstone and transportation. Then add other end-of-life costs such as remaining medical bills, living expenses, legal costs, credit card bills and past-due accounts. Because of inflation, it’s wise to plan on at least $10,000 to $15,000 for funeral expenses.',
   },
   '/burial-insurance/and-coronavirus/': {
     section: 'burialInsurance',
     crumb: 'Burial Insurance and Coronavirus',
     quickAnswer:
-      'Burial insurance pays for a COVID-19 death like any other natural death, subject to the policy’s terms and any waiting period. While you are in the hospital with COVID, ordinary first-day underwriting has to wait, and a guaranteed issue policy with a two-year waiting period may be your only option. After you are discharged, have recovered, and your doctor has cleared you, a past COVID infection generally has no underwriting impact on its own. Many insurers still ask about recent hospital stays, so how recently you were hospitalized and your other health conditions matter.',
+      'Burial insurance pays a COVID-19 death like any other natural death, subject to the policy’s terms and any waiting period. While you’re hospitalized with COVID-19, ordinary first-day underwriting has to wait, and a guaranteed issue policy with a two-year waiting period may be your only option. Once you’ve been discharged, have recovered and your doctor has cleared you, a past COVID-19 infection generally has no underwriting impact on its own. Many insurers still ask about recent hospital stays, so how recently you were hospitalized and your other health conditions matter.',
   },
   '/burial-insurance/and-suicide/': {
     section: 'burialInsurance',
     quickAnswer:
-      'Burial insurance does cover suicide, but only after the policy’s suicide exclusion period ends. The standard exclusion lasts two years from the date the policy is issued, although a few states require a shorter period, such as one year. If death by suicide happens during that period, the death benefit is not paid, and any refund of premiums is set by the policy. After the exclusion ends, suicide is covered according to the policy terms, but it is not an accidental death, so accidental death benefits don’t apply.',
+      'Burial insurance covers death by suicide, but only after the policy’s suicide exclusion period ends. The standard exclusion runs two years from the date the policy is issued, although a few states require a shorter period, such as one year. If death by suicide happens during the exclusion period, the death benefit isn’t paid, and the policy sets any refund of premiums. Once the exclusion ends, suicide is covered under the policy terms, but it isn’t an accidental death, so accidental death benefits don’t apply.',
   },
   '/burial-insurance/borrowing-against-cash-value/': {
+    crumb: 'Borrowing Against Cash Value',
     section: 'burialInsurance',
     quickAnswer:
-      'Borrowing against cash value comes down to access versus risk. You can borrow from whole life, universal life, or IUL policies once they build enough cash value. The upside is speed and flexibility: there’s no credit check, and you can use the money for anything. The downside is that the loan reduces your death benefit, adds interest, and can cause the policy to lapse if it grows too large. If that happens, you could even owe taxes on the money you took out.',
+      'Borrowing against cash value trades fast access for real risk. Whole life, universal life, and IUL policies let you borrow once they build enough cash value. A policy loan is quick and flexible: there’s no credit check, and you can spend the money on anything. The trade-off is that the loan reduces your death benefit, adds interest, and can make the policy lapse if it grows too large, and a lapse could leave you owing taxes on the money you took out.',
   },
   '/burial-insurance/build-chart/': {
     section: 'burialInsurance', crumb: 'Height & Weight Build Charts',
     quickAnswer:
-      'A life insurance build chart is a height-and-weight guideline insurance companies use to determine your risk level and pricing. Your build places you into a risk class that directly controls how much you pay, and being over or under a company’s limits can mean higher rates or a decline. Every company uses its own chart, so one might approve you at a good rate while another charges more or declines you completely. Burial insurance and simplified-issue whole life policies are usually more lenient than term life.',
+      'A life insurance build chart is the height-and-weight guideline insurance companies use to set your risk level and pricing. Your build places you in a risk class, such as Preferred, Standard, or table-rated, that directly controls your premium, and falling over or under a company’s limits can mean higher rates or a decline. Every company uses its own chart, so one might approve you at a good rate while another charges more or declines you completely. Burial insurance and simplified-issue whole life policies are usually more lenient than term life.',
   },
   '/burial-insurance/burial-insurance-application-process/': {
+    crumb: 'Application Process',
     section: 'burialInsurance',
     quickAnswer:
-      'The burial insurance application process is straightforward. You start by getting a quote, choosing a policy, and filling out basic personal and health information. Then most people complete a short phone interview and wait for underwriting to approve the policy. Some plans offer same-day approval with no exam, while others add waiting periods if your health is higher risk. Applying with the right company from the start keeps you from getting stuck with worse coverage.',
+      'The burial insurance application process is straightforward. You get a free quote, choose a simplified issue or guaranteed issue policy, and fill out the application with your basic personal and health information. Most people then complete a short phone interview with the insurance company and wait for underwriting to approve the policy. Some plans offer same-day approval with no medical exam, while others add a waiting period if your health is higher risk. Applying with the right insurance company from the start keeps you from getting stuck with worse coverage.',
   },
   '/burial-insurance/burial-insurance-near-me/': {
+    crumb: 'Burial Insurance Near Me',
     section: 'burialInsurance',
     quickAnswer:
-      'Affordable burial insurance near you isn’t about location; it’s about how you apply and who you apply with. Every company underwrites health differently, so the wrong match can cost you more or limit your coverage. Most people can qualify without a medical exam. If you answer “no” to all the health questions, you qualify for a level plan with no waiting period, but cheaper plans often come with trade-offs like waiting periods or lower payouts.',
+      'Affordable burial insurance near you depends on how you apply and which insurance company you apply with, not on your location. Every company underwrites health differently, so the wrong match can cost you more or limit your coverage. Most people can qualify without a medical exam, and if you answer “no” to all the health questions, you qualify for a level death benefit plan with no waiting period. Cheaper plans often come with trade-offs like waiting periods or lower payouts.',
   },
   '/burial-insurance/cheap/': {
     section: 'burialInsurance',
     quickAnswer:
-      'Cheap burial insurance exists, but you have to understand what “cheap” actually means. The cheapest plans require answering health questions and qualifying for better rates. If you skip that, you’ll pay more and face a two-year waiting period before full benefits take effect. Policies sold through TV and magazine ads are always more expensive than shopping through a final expense specialist; depending on your age and health, you may overpay by 35% to 100% buying that way.',
+      'Cheap burial insurance exists, but you have to understand what “cheap” really means. The lowest rates require answering health questions and qualifying for a better rate class. Skip the health questions and you’ll pay more and wait two years before full benefits take effect. Policies sold through TV and magazine ads are always more expensive than shopping through a final expense specialist; depending on your age and health, you may overpay by 35% to 100% buying that way.',
   },
   '/burial-insurance/contestability-period/': {
+    crumb: 'Contestability Period',
     section: 'burialInsurance',
     quickAnswer:
-      'The contestability period is usually the first two years after your burial insurance policy starts. During that time, the insurance company can review your application and investigate a claim to see whether you were honest about your health and lifestyle. If they find missing or incorrect information, they can delay, reduce, or deny the payout. After two years, your policy becomes much harder to challenge, and claims are usually paid without issue unless there’s clear fraud.',
+      'The burial insurance contestability period is usually the first two years after your policy starts. During those two years, the insurance company can review your application and investigate a death claim to check whether you answered honestly about your health and lifestyle. If it finds missing or incorrect information, it can delay, reduce or deny the payout. After two years, the policy becomes much harder to challenge, and claims are usually paid without issue unless there’s clear fraud.',
   },
   '/burial-insurance/dui-dwi/': {
+    crumb: 'DUI or DWI',
     section: 'burialInsurance',
     quickAnswer:
-      'You can get burial insurance with a DUI or DWI. Some companies don’t ask about DUIs, and older offenses are often treated differently from recent ones. A recent DUI can lead to a decline with companies that ask, especially if it is tied to alcohol or drug treatment or other medical history, which can limit you to guaranteed issue. Always answer every application question truthfully. You don’t have to volunteer a DUI the application doesn’t ask about.',
+      'You can get burial insurance with a DUI or DWI. Some companies don’t ask about DUIs, and older offenses are often treated differently from recent ones. With companies that ask, a recent DUI can lead to a decline, especially when it’s tied to alcohol or drug treatment or other medical history, which can limit you to guaranteed issue. Answer every application question truthfully, but you don’t have to volunteer a DUI the application doesn’t ask about.',
   },
   '/burial-insurance/felony-conviction/': {
+    crumb: 'Felony Conviction',
     section: 'burialInsurance',
     quickAnswer:
-      'Yes, you can get burial insurance with a felony conviction, and it’s more available than most people think. Few insurance companies ask about felony convictions, and some don’t ask at all. If you’re generally healthy, you can easily qualify for a level death benefit with first-day coverage. Timing and severity still matter: if your conviction is recent, violent, or you’re still on probation, many companies will decline you or delay approval.',
+      'Yes. Burial insurance with a felony conviction is more available than most people think: few insurance companies ask about felony convictions, and some don’t ask at all. If you’re generally healthy, you can easily qualify for a level death benefit plan with first-day coverage. Timing and severity still matter: if your conviction is recent or violent, or you’re still on probation, many companies will decline you or delay approval.',
   },
   '/burial-insurance/final-expense-life-insurance-dave-ramsey/': {
+    crumb: 'Dave Ramsey Advice',
     section: 'burialInsurance',
     quickAnswer:
-      'Dave Ramsey recommends term life insurance and tells people to “buy term and invest the difference” instead of buying whole life insurance, which he criticizes as a poor investment. That advice can work for younger people who need to replace their income for a set number of years. Applied broadly to seniors who need coverage for funeral costs and final bills, it falls short: term life ends, and new coverage at older ages can be expensive or impossible to get. Final expense whole life insurance is permanent, with premiums that never increase, so the coverage is still there when your family needs it.',
+      'Dave Ramsey recommends term life insurance and tells people to “buy term and invest the difference” instead of buying whole life insurance, which he criticizes as a poor investment. That advice can work for younger people who need to replace their income for a set number of years. Applied broadly to seniors who need coverage for funeral costs and final bills, it falls short: term life expires, and new coverage at older ages can be expensive or impossible to get. Final expense whole life insurance is permanent coverage with premiums that never increase, so the death benefit is still there when your family needs it.',
   },
   '/burial-insurance/how-to-apply-for-burial-insurance/': {
     section: 'burialInsurance',
@@ -1161,9 +1214,10 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
       'No policy pays automatically because of a Rapture-style disappearance, but a claim isn’t automatically denied either. Life insurance pays when death is legally established, and a disappearance alone isn’t proof of death. Under state law, a court can eventually declare a missing person legally dead, and that declaration, along with the insurer’s claim paperwork, may allow the beneficiary to file a claim under the policy. How long that takes depends on the state and the circumstances.',
   },
   '/burial-insurance/brother/': {
+    crumb: 'Burial Insurance for Brother',
     section: 'burialInsurance',
     quickAnswer:
-      'Yes, you can own and pay for a burial insurance policy on your brother, subject to the insurance company’s insurable-interest, consent, and policy rules. Your brother must know about the policy, agree to it, and complete whatever signature or authorization process the insurance company requires. If he is healthy, first-day coverage may be available. If his health is poor, graded, modified, or guaranteed acceptance plans may be options, and guaranteed acceptance has a two-year waiting period for the full natural-death benefit.',
+      'Yes, you can own and pay for a burial insurance policy on your brother, subject to the insurance company’s insurable-interest, consent, and policy rules. Your brother must know about the policy, agree to it, and complete whatever signature or authorization process the insurer requires. If he’s healthy, a simplified issue plan with first-day coverage may be available. If his health is poor, graded, modified, or guaranteed acceptance plans may be options, and guaranteed acceptance has a two-year waiting period for the full natural-death benefit.',
   },
   '/burial-insurance/sister/': {
     section: 'burialInsurance',
@@ -1178,7 +1232,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/can-i-buy-life-insurance-on-my-mother/': {
     section: 'burialInsurance',
     quickAnswer:
-      'Yes, you can buy life insurance on your mother, but there are rules. She has to give her consent and sign the application; buying a policy without her knowledge is illegal. You also need insurable interest, which means her death would cost you money, like funeral expenses or medical bills. If her health is poor, a guaranteed acceptance policy will still accept her, but it has a two-year waiting period and a limited death benefit.',
+      'Yes, you can buy life insurance on your mother, within two rules. She must consent and sign the application, because buying a policy without her knowledge is illegal. And you need insurable interest: her death would cost you money, such as funeral expenses or medical bills. If her health is poor, a guaranteed acceptance policy still accepts her, but with a two-year waiting period and a limited death benefit.',
   },
   '/burial-insurance/on-someone-else/': {
     section: 'burialInsurance',
@@ -1196,19 +1250,22 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
       'When your spouse dies without life insurance, there’s no payout coming in, so funeral costs, medical bills and debts have to be covered by savings, the estate, or family out of pocket. If there isn’t enough money, people take loans, use credit cards or sell assets just to get through it. Some help exists, like Social Security’s one-time $255 death benefit, VA burial benefits for veterans’ families and local indigent burial programs, but government help is small and won’t cover full funeral costs.',
   },
   '/burial-insurance/for-seniors/': {
+    crumb: 'Burial Policies for Seniors',
     section: 'burialInsurance',
     quickAnswer:
-      'Burial policies for seniors are small whole life insurance plans designed to cover funeral costs. They’re popular because approval is easier and coverage lasts your entire life. With a simplified issue plan, you answer a few health questions and get first-day coverage. Guaranteed acceptance plans ask no health questions, but they come with a two-year waiting period before your beneficiary would receive the full death benefit for a natural death.',
+      'Burial policies for seniors are small whole life insurance plans designed to pay funeral costs. Seniors choose them because approval is easier and coverage lasts for life. A simplified issue plan asks a few health questions and gives you first-day coverage. A guaranteed acceptance plan asks no health questions, but it has a two-year waiting period before your beneficiary receives the full death benefit for a natural death.',
   },
   '/burial-insurance/funeral-insurance-for-seniors/': {
+    crumb: 'Funeral Insurance for Seniors',
     section: 'burialInsurance',
     quickAnswer:
-      'Funeral insurance for seniors is a type of whole life insurance designed to cover final expenses like funerals, medical bills, and small debts, usually for people between 50 and 85. Simplified issue plans ask basic health questions, and most health conditions will be approved with no waiting period. Guaranteed acceptance plans ask no health questions, but they have a two-year waiting period before paying the full death benefit for a natural death.',
+      'Funeral insurance for seniors is whole life insurance built to pay final expenses such as the funeral, medical bills and small debts, usually sold to people ages 50 to 85. Simplified issue plans ask basic health questions, and most health conditions will be approved with no waiting period. Guaranteed acceptance plans ask no health questions, but they carry a two-year waiting period before the full death benefit pays for a natural death.',
   },
   '/burial-insurance/guaranteed-issue-life-insurance-for-seniors/': {
+    crumb: 'Guaranteed Issue Life Insurance',
     section: 'burialInsurance',
     quickAnswer:
-      'Guaranteed acceptance life insurance, sometimes called guaranteed issue, is a small whole life policy that accepts you without health questions or a medical exam. With the guaranteed acceptance plans we recommend, the full natural-death benefit has a two-year waiting period. If you die of natural causes in that time, your family receives the premiums you paid plus an extra amount set by the contract, typically 7% to 10%, while a covered accidental death can pay the full benefit from day one. Because these plans cost more, it makes sense to check whether you qualify for first-day coverage first.',
+      'Guaranteed acceptance life insurance, also called guaranteed issue, is a small whole life policy that accepts you with no health questions and no medical exam. On the guaranteed acceptance plans we recommend, the full natural-death benefit has a two-year waiting period: if you die of natural causes in that time, your family receives the premiums you paid plus an extra amount set by the contract, typically 7% to 10%, while a covered accidental death can pay the full benefit from day one. Because these plans cost more, check first whether you qualify for first-day coverage.',
   },
   '/burial-insurance/life-insurance-for-seniors/': {
     section: 'burialInsurance', crumb: 'Life Insurance for Seniors',
@@ -1299,7 +1356,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/donating-your-body-to-science/': {
     section: 'none', crumb: 'Donating Your Body to Science',
     quickAnswer:
-      'To donate your body to science, you pre-register with a medical school, university, or whole-body donation program before death and sign a consent form. Tell your family and put instructions in your will so they know who to contact. Many programs cover transportation and cremation, but some don’t cover transportation, and a program may reject your donation. That’s why you still need a backup plan, such as burial insurance, for final expenses your family can still face.',
+      'To donate your body to science, pre-register with a medical school, university or whole body donation program before death and sign its consent form. Tell your family and put instructions in your will so they know whom to contact. Many programs cover transportation and cremation, but some don’t cover transportation, and a program may reject your donation. That’s why you still need a backup plan, such as burial insurance, for the final expenses your family can still face.',
   },
   '/flameless-cremation-burial-insurance/': {
     section: 'burialInsurance',
@@ -1311,7 +1368,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/final-expense-insurance-for-pastors-and-congregations/': {
     section: 'burialInsurance', crumb: 'Pastors and Congregations',
     quickAnswer:
-      'Final expense insurance for pastors and congregations is a type of whole life insurance that covers funeral costs, medical bills, and small debts after someone dies. Many small congregations don’t offer personal life insurance for pastors, and when a pastor dies, many churches have to fundraise to pay final expenses. A policy gives your family and church immediate cash so they’re not scrambling during a crisis. It doesn’t require a medical exam, and every year you wait, the premium goes up.',
+      'Final expense insurance for pastors and congregations is whole life insurance that pays funeral costs, medical bills and small debts after a death. Many small congregations don’t include personal life insurance in a pastor’s benefits, so when a pastor dies, many churches have to fundraise for final expenses. A final expense policy gives the family and the church immediate cash instead. It requires no medical exam, and every year you wait, the premium goes up.',
   },
   '/burial-insurance/native-americans/': {
     section: 'burialInsurance',
@@ -1329,9 +1386,10 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
       'Yes. Most retired truckers can get final expense life insurance, and many qualify for first-day coverage even with common conditions like controlled diabetes, high blood pressure, sleep apnea, mild COPD, or past heart procedures. Your options depend on how well your conditions are controlled, recent hospitalizations or procedures, the company, and your state. Serious conditions such as continuous oxygen use, dialysis, or a recent heart attack usually lead to a graded, modified, or guaranteed acceptance plan, with only narrow exceptions, and current cancer means a guaranteed acceptance plan. Comparing companies helps you avoid a two-year waiting period you don’t need.',
   },
   '/american-legion-life-insurance/': {
+    crumb: 'American Legion Life Insurance',
     section: 'burialInsurance',
     quickAnswer:
-      'American Legion insurance isn’t full life insurance. The no-cost LegionCare benefit is accidental death coverage only: it pays up to $5,000 for a covered accident tied to a Legion event, $1,000 for other covered accidents, and nothing for illness. The Auxiliary senior term plan is guaranteed acceptance, but it caps out at $25,000 under age 65 and $10,000 at 65 or older, premiums rise every five years, and coverage over $5,000 drops to $5,000 at age 80.',
+      'American Legion insurance isn’t full life insurance. The no-cost LegionCare benefit is accidental death coverage only: it pays up to $5,000 for a covered accident tied to a Legion event, $1,000 for other covered accidents and nothing for illness. The Auxiliary senior term plan, underwritten by Hartford Life and Accident Insurance Company, is guaranteed acceptance but caps coverage at $25,000 under age 65 and $10,000 at 65 or older; its premiums rise every five years, and coverage over $5,000 drops to $5,000 at age 80.',
   },
   '/elks-lodge-life-insurance-options/': { section: 'burialInsurance' },
   '/lions-club-member-life-insurance/': {
