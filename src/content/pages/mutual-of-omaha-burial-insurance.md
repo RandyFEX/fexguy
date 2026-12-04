@@ -1,19 +1,19 @@
 ---
-title: "Mutual of Omaha Burial Insurance Plan [Pros, Cons, Pricing Secrets]"
-description: "A review of Mutual of Omaha burial insurance: the pros and cons, pricing information and what to consider before you apply."
+title: "Mutual of Omaha Burial Insurance: Living Promise Rates"
+description: "Mutual of Omaha Living Promise review: Level plan with first-day coverage, Graded plan with a 2-year wait, $2,000-$50,000, health questions and monthly rates."
 robots: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/mutual-of-omaha-burial-insurance/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Mutual of Omaha Burial Insurance Plan [Pros, Cons, Pricing Secrets]"},{"property":"og:description","content":"A review of Mutual of Omaha burial insurance: the pros and cons, pricing information and what to consider before you apply."},{"property":"og:url","content":"https://funeralfunds.com/mutual-of-omaha-burial-insurance/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-13T10:25:31-05:00"},{"property":"og:image","content":"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg"},{"property":"og:image:secure_url","content":"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg"},{"property":"og:image:alt","content":"Mutual of Omaha burial insurance"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Mutual of Omaha Burial Insurance Plan [Pros, Cons, Pricing Secrets]"},{"name":"twitter:description","content":"A review of Mutual of Omaha burial insurance: the pros and cons, pricing information and what to consider before you apply."},{"name":"twitter:image","content":"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg"},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"17 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg\",\"url\":\"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg\",\"width\":\"300\",\"height\":\"125\",\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/\",\"name\":\"Mutual of Omaha Burial Insurance Review\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/#webpage\",\"url\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/\",\"name\":\"Mutual of Omaha Burial Insurance Plan [Pros, Cons, Pricing Secrets]\",\"datePublished\":\"2026-05-13T09:02:37-05:00\",\"dateModified\":\"2026-05-13T10:25:31-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Mutual of Omaha Burial Insurance Plan [Pros, Cons, Pricing Secrets]\",\"description\":\"A review of Mutual of Omaha burial insurance: the pros and cons, pricing information and what to consider before you apply.\",\"keywords\":\"Mutual of Omaha burial insurance,Mutual of Omaha burial insurance review,Mutual of Omaha Living Promise review,Mutual of Omaha final expense insurance,Mutual of Omaha life insurance for seniors,burial insurance for seniors reviews,Mutual of Omaha Living Promise rates,Mutual of Omaha burial insurance pros and cons,best burial insurance for seniors reviews,Mutual of Omaha senior life insurance cost,Mutual of Omaha burial insurance payout,final expense whole life insurance reviews,Mutual of Omaha insurance for funeral expenses,burial insurance for seniors over 70 reviews,Mutual of Omaha Living Promise underwriting,Mutual of Omaha burial insurance complaints,Mutual of Omaha life insurance for 80 year olds,affordable burial insurance reviews,Mutual of Omaha Living Promise health questions,Mutual of Omaha burial insurance riders,senior life insurance with no medical exam reviews,Mutual of Omaha insurance for cremation costs,Mutual of Omaha Living Promise terminal illness rider,senior final expense planning reviews,burial insurance with first day coverage reviews,Mutual of Omaha insurance policy options,Mutual of Omaha burial insurance vs Colonial Penn,Mutual of Omaha insurance phone number,senior burial insurance comparison,Mutual of Omaha Living Promise cash value,Mutual of Omaha final expense insurance login\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Mutual of Omaha Burial Insurance Plan [Pros, Cons, Pricing Secrets]\",\"subjectOf\":[{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Mutual of Omaha Life Insurance still in business?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, Mutual of Omaha remains a leading provider in the insurance industry in 2026. They offer a full suite of products including life insurance, Medicare supplement plans, and mortgage services.\"}},{\"@type\":\"Question\",\"name\":\"Is Mutual of Omaha Life Insurance legitimate?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, Mutual of Omaha is a highly reputable and legitimate insurance company. As of April 2026, AM Best has affirmed their Financial Strength Rating at A+ (Superior), reflecting excellent financial stability and a strong ability to pay claims.\"}},{\"@type\":\"Question\",\"name\":\"Is United of Omaha the same as Mutual of Omaha?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"United of Omaha Life Insurance Company is a wholly-owned subsidiary of Mutual of Omaha. While they are part of the same corporate family, specific insurance products may be issued under the United of Omaha name.\"}},{\"@type\":\"Question\",\"name\":\"How long has Mutual of Omaha been in business?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Founded in 1909, Mutual of Omaha has been in business for 117 years as of 2026.\"}},{\"@type\":\"Question\",\"name\":\"Can you get first-day coverage with Mutual of Omaha?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Mutual of Omaha's 'Living Promise' Level Benefit Plan provides first-day coverage for death due to all causes. This means there is no waiting period for natural death benefits if you qualify based on the health questions.\"}},{\"@type\":\"Question\",\"name\":\"What is Living Promise Insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Living Promise is Mutual of Omaha's specialized whole life insurance product designed to cover final expenses. It is specifically tailored for seniors and individuals looking for burial insurance.\"}},{\"@type\":\"Question\",\"name\":\"How old do you have to be to apply for Mutual of Omaha insurance coverage?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"For the Living Promise whole life product, the issue ages generally range from 45 to 85 for the Level Benefit Plan and 45 to 80 for the Graded Benefit Plan. Other products, like term life or children's whole life, have different age requirements ranging from 14 days old to age 85.\"}},{\"@type\":\"Question\",\"name\":\"How much life insurance can you get with Mutual of Omaha?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"For burial insurance (Living Promise), coverage amounts range from $2,000 to $50,000. For traditional whole life or term policies, coverage can exceed $1,000,000 depending on underwriting and financial needs.\"}},{\"@type\":\"Question\",\"name\":\"What is the difference between the Level and Graded Benefit plans?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The Level Benefit Plan offers immediate (first-day) coverage for all causes of death. The Graded Benefit Plan is for applicants with higher health risks and includes a 2-year waiting period for natural death; during this time, a refund of premiums plus 10% interest is paid instead of the full death benefit.\"}},{\"@type\":\"Question\",\"name\":\"What are the pros and cons of Mutual of Omaha life insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Pros: Superior financial ratings (A+), competitive pricing for seniors, first-day coverage options, and a simple application process without a medical exam for many products. Cons: Strict 'build charts' for height and weight, and certain severe health conditions may lead to denial or a required waiting period (Graded Plan).\"}}]}],\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/#schema-754806\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"image\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Mutual of Omaha Burial Insurance: Living Promise Rates"},{"property":"og:description","content":"Mutual of Omaha Living Promise review: Level plan with first-day coverage, Graded plan with a 2-year wait, $2,000-$50,000, health questions and monthly rates."},{"property":"og:url","content":"https://funeralfunds.com/mutual-of-omaha-burial-insurance/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-13T10:25:31-05:00"},{"property":"og:image","content":"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg"},{"property":"og:image:secure_url","content":"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg"},{"property":"og:image:alt","content":"Mutual of Omaha burial insurance"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Mutual of Omaha Burial Insurance: Living Promise Rates"},{"name":"twitter:description","content":"Mutual of Omaha Living Promise review: Level plan with first-day coverage, Graded plan with a 2-year wait, $2,000-$50,000, health questions and monthly rates."},{"name":"twitter:image","content":"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg"},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"17 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg\",\"url\":\"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg\",\"width\":\"300\",\"height\":\"125\",\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/\",\"name\":\"Mutual of Omaha Burial Insurance Review\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/#webpage\",\"url\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/\",\"name\":\"Mutual of Omaha Burial Insurance: Living Promise Rates\",\"datePublished\":\"2026-05-13T09:02:37-05:00\",\"dateModified\":\"2026-05-13T10:25:31-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Mutual of Omaha Burial Insurance: Living Promise Rates\",\"description\":\"Mutual of Omaha Living Promise review: Level plan with first-day coverage, Graded plan with a 2-year wait, $2,000-$50,000, health questions and monthly rates.\",\"keywords\":\"Mutual of Omaha burial insurance,Mutual of Omaha burial insurance review,Mutual of Omaha Living Promise review,Mutual of Omaha final expense insurance,Mutual of Omaha life insurance for seniors,burial insurance for seniors reviews,Mutual of Omaha Living Promise rates,Mutual of Omaha burial insurance pros and cons,best burial insurance for seniors reviews,Mutual of Omaha senior life insurance cost,Mutual of Omaha burial insurance payout,final expense whole life insurance reviews,Mutual of Omaha insurance for funeral expenses,burial insurance for seniors over 70 reviews,Mutual of Omaha Living Promise underwriting,Mutual of Omaha burial insurance complaints,Mutual of Omaha life insurance for 80 year olds,affordable burial insurance reviews,Mutual of Omaha Living Promise health questions,Mutual of Omaha burial insurance riders,senior life insurance with no medical exam reviews,Mutual of Omaha insurance for cremation costs,Mutual of Omaha Living Promise terminal illness rider,senior final expense planning reviews,burial insurance with first day coverage reviews,Mutual of Omaha insurance policy options,Mutual of Omaha burial insurance vs Colonial Penn,Mutual of Omaha insurance phone number,senior burial insurance comparison,Mutual of Omaha Living Promise cash value,Mutual of Omaha final expense insurance login\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Mutual of Omaha Burial Insurance: Living Promise Rates\",\"subjectOf\":[{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Mutual of Omaha Life Insurance still in business?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, Mutual of Omaha remains a leading provider in the insurance industry in 2026. They offer a full suite of products including life insurance, Medicare supplement plans, and mortgage services.\"}},{\"@type\":\"Question\",\"name\":\"Is Mutual of Omaha Life Insurance legitimate?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, Mutual of Omaha is a highly reputable and legitimate insurance company. As of April 2026, AM Best has affirmed their Financial Strength Rating at A+ (Superior), reflecting excellent financial stability and a strong ability to pay claims.\"}},{\"@type\":\"Question\",\"name\":\"Is United of Omaha the same as Mutual of Omaha?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"United of Omaha Life Insurance Company is a wholly-owned subsidiary of Mutual of Omaha. While they are part of the same corporate family, specific insurance products may be issued under the United of Omaha name.\"}},{\"@type\":\"Question\",\"name\":\"How long has Mutual of Omaha been in business?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Founded in 1909, Mutual of Omaha has been in business for 117 years as of 2026.\"}},{\"@type\":\"Question\",\"name\":\"Can you get first-day coverage with Mutual of Omaha?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Mutual of Omaha's 'Living Promise' Level Benefit Plan provides first-day coverage for death due to all causes. This means there is no waiting period for natural death benefits if you qualify based on the health questions.\"}},{\"@type\":\"Question\",\"name\":\"What is Living Promise Insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Living Promise is Mutual of Omaha's specialized whole life insurance product designed to cover final expenses. It is specifically tailored for seniors and individuals looking for burial insurance.\"}},{\"@type\":\"Question\",\"name\":\"How old do you have to be to apply for Mutual of Omaha insurance coverage?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"For the Living Promise whole life product, the issue ages generally range from 45 to 85 for the Level Benefit Plan and 45 to 80 for the Graded Benefit Plan. Other products, like term life or children's whole life, have different age requirements ranging from 14 days old to age 85.\"}},{\"@type\":\"Question\",\"name\":\"How much life insurance can you get with Mutual of Omaha?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"For burial insurance (Living Promise), coverage amounts range from $2,000 to $50,000. For traditional whole life or term policies, coverage can exceed $1,000,000 depending on underwriting and financial needs.\"}},{\"@type\":\"Question\",\"name\":\"What is the difference between the Level and Graded Benefit plans?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The Level Benefit Plan offers immediate (first-day) coverage for all causes of death. The Graded Benefit Plan is for applicants with higher health risks and includes a 2-year waiting period for natural death; during this time, a refund of premiums plus 10% interest is paid instead of the full death benefit.\"}},{\"@type\":\"Question\",\"name\":\"What are the pros and cons of Mutual of Omaha life insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Pros: Superior financial ratings (A+), competitive pricing for seniors, first-day coverage options, and a simple application process without a medical exam for many products. Cons: Strict 'build charts' for height and weight, and certain severe health conditions may lead to denial or a required waiting period (Graded Plan).\"}}]}],\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/#schema-754806\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"image\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/mutual-of-omaha-burial-insurance/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Mutual of Omaha Burial Insurance Review</h1>
+<h1>Mutual of Omaha Burial Insurance Review: Living Promise</h1>
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• Mutual of Omaha offers decent coverage, but only if you qualify<br>• Buying direct from Mutual of Omaha locks you into a terrible 2-year waiting period plan<br>• Requires answering health questions &amp; they can be more stringent than other companies I work with<br>• Graded plans cost more and only refund premiums in the first 1-2 years<br>• Prices can be competitive, but I often have access to better rates with higher approvals<br>• Applying wrong can mean delayed 2-year waiting periods and higher monthly costs</p>
+<p>• Mutual of Omaha’s Living Promise Level Benefit plan offers decent first-day coverage, but only if you qualify<br>• Buying direct from Mutual of Omaha locks you into a 2-year waiting period plan<br>• Living Promise requires health questions that can be stricter than other companies I work with<br>• The Graded Benefit plan costs more and only refunds premiums in the first 1-2 years<br>• Level Benefit rates can be competitive, but I often have access to better rates with higher approvals<br>• Applying the wrong way can mean a 2-year waiting period and higher monthly premiums</p>
 
 <p>Mutual of Omaha burial insurance is a whole life policy designed to cover final expenses, typically ranging from $2,000 to $50,000. The key difference is how you apply. If you go through an agent and qualify, you can get full coverage from day one with no waiting period. If you apply directly or have certain health issues, you’ll likely be placed into a plan that delays the payout for 2 years and costs more. That’s where most people get it wrong and overpay.</p>
 
@@ -29,23 +29,23 @@ sidebar: true
 <tr>
 <td>
 <ul>
-<li><a href="#does-moo-offer-first-day-coverage">Does MOO Offer First-day Coverage</a></li>
-<li><a href="#pros-of-mutual-of-omaha">Pros Of Mutual Of Omaha</a></li>
-<li><a href="#cons-of-mutual-of-omaha">Cons Of Mutual Of Omaha</a></li>
-<li><a href="#moo-burial-insurance-products">MOO Burial Insurance Products</a></li>
-<li><a href="#mutual-of-omaha-riders">Mutual Of Omaha Riders</a></li>
-<li><a href="#when-moo-makes-sense">When MOO Makes Sense</a></li>
-<li><a href="#moo-underwriting-guidelines">MOO Underwriting Guidelines</a></li>
+<li><a href="#does-moo-offer-first-day-coverage">Does Mutual of Omaha Offer First-Day Coverage?</a></li>
+<li><a href="#pros-of-mutual-of-omaha">Living Promise Pros</a></li>
+<li><a href="#cons-of-mutual-of-omaha">Living Promise Cons</a></li>
+<li><a href="#moo-burial-insurance-products">Living Promise Level and Graded Plans</a></li>
+<li><a href="#mutual-of-omaha-riders">Living Promise Riders and Policy Loans</a></li>
+<li><a href="#when-moo-makes-sense">When Mutual of Omaha Makes Sense</a></li>
+<li><a href="#moo-underwriting-guidelines">Mutual of Omaha Underwriting and Health Questions</a></li>
 </ul>
 </td>
 <td>
 <ul>
-<li><a href="#moo-pricing-examples">MOO Pricing Examples</a></li>
-<li><a href="#getting-approved-for-moo">Getting Approved For MOO</a></li>
-<li><a href="#best-payment-option">Best Payment Option</a></li>
-<li><a href="#moo-company-overview">MOO Company Overview</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help</a></li>
-<li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+<li><a href="#moo-pricing-examples">Living Promise Level Benefit Rates</a></li>
+<li><a href="#getting-approved-for-moo">How to Apply and Get Approved</a></li>
+<li><a href="#best-payment-option">Best Way to Pay Premiums</a></li>
+<li><a href="#moo-company-overview">Mutual of Omaha Company Overview</a></li>
+<li><a href="#how-can-final-expense-guy-help">How Funeral Funds Can Help</a></li>
+<li><a href="#frequently-asked-questions">Mutual of Omaha FAQs</a></li>
 </ul>
 </td>
 </tr>
@@ -54,42 +54,38 @@ sidebar: true
 
 <h2 id="does-moo-offer-first-day-coverage"><strong>Does Mutual of Omaha offer first-day coverage?</strong></h2>
 
-<p>Yes, Mutual of Omaha has a burial insurance plan with first-day coverage for their <strong>“Level Death Benefit”</strong> plan.  If you qualify, you will be fully covered from the first day.</p>
+<p>Yes. Mutual of Omaha’s burial insurance, the Living Promise whole life plan, comes in two versions: the <strong>“Level Death Benefit”</strong> plan pays full coverage from the first day if you qualify, while the <strong>“Graded Benefit”</strong> plan has a 2-year waiting period.</p>
 
-<p>Unfortunately, their <strong>“Graded Benefit”</strong> plan has a 2-year waiting period. </p>
-
-<p>Their burial insurance plan is called the Living Promise plan. It has a level death benefit that can be used for burial, cremation, final expenses, or basic life insurance needs.  They have fairly lenient underwriting, and you can qualify for first-day coverage if you have some health issues.</p>
+<p>The Level Death Benefit pays for burial, cremation, final expenses or basic life insurance needs. Underwriting is fairly lenient, so you can qualify for first-day coverage with some health issues.</p>
 
 <h2 id="pros-of-mutual-of-omaha"><strong>Pros of Mutual of Omaha burial insurance</strong></h2>
 
-<p><strong>First-day coverage </strong>: The Living Promise level benefit plan comes with first-day coverage and no waiting period.</p>
+<p><strong>First-day coverage</strong>: the Living Promise Level Benefit plan has no waiting period.</p>
 
-<p><strong>Competitive pricing</strong>: their level benefit plan has low pricing.</p>
+<p><strong>Competitive pricing</strong>: Level Benefit premiums are low.</p>
 
-<p><strong>Accelerated death benefit rider: </strong>available with level benefit plan.</p>
+<p><strong>Accelerated death benefit rider</strong>: available with the Level Benefit plan.</p>
 
-<p><strong>Application process</strong>: In-person or digital online application completed by a licensed agent.</p>
+<p><strong>Application process</strong>: a licensed agent completes an in-person or digital online application with you.</p>
 
-<h2 id="cons-of-mutual-of-omaha"><strong>Cons of Mutual of Omaha </strong></h2>
+<h2 id="cons-of-mutual-of-omaha"><strong>Cons of Mutual of Omaha burial insurance</strong></h2>
 
-<p><strong>Has build chart</strong>: You may not qualify if you are on the heavy side (obese or morbidly obese).</p>
+<p><strong>Build chart</strong>: you may not qualify if your height and weight put you in the obese or morbidly obese range.</p>
 
-<p><strong>Waiting period</strong>: The graded benefit plan comes with a 2-year waiting period.</p>
+<p><strong>Waiting period</strong>: the Graded Benefit plan has a 2-year waiting period.</p>
 
-<p><strong>Not all health issues will qualify</strong>: significant medical conditions can be denied even with the graded plan.</p>
+<p><strong>Not every health issue qualifies</strong>: Mutual of Omaha can deny significant medical conditions even for the Graded Benefit plan.</p>
 
-<h2 id="moo-burial-insurance-products"><br><strong>Mutual of Omaha burial insurance products</strong></h2>
+<h2 id="moo-burial-insurance-products"><br><strong>Mutual of Omaha Living Promise level and graded plans</strong></h2>
 
-<p>This section of the Mutual of Omaha review will cover the different burial policies offered by Mutual of Omaha. There are two types of burial insurance offered by Mutual of Omaha.</p>
+<p>Mutual of Omaha sells two types of burial insurance, and your health decides which one you qualify for:</p>
 
 <ol>
-<li>The <strong>Living Promise</strong> with LEVEL death benefit </li>
-<li>The <strong>Living Promise</strong> with GRADED death benefit (2-year waiting period plan)</li>
+<li><strong>Living Promise</strong> with a LEVEL death benefit</li>
+<li><strong>Living Promise</strong> with a GRADED death benefit (2-year waiting period plan)</li>
 </ol>
 
-<p> Your health will determine which plan you will qualify for.</p>
-
-<p id="Mutual-of-Omaha-Burial-Insurance:-The-Living-Promise-Level-Death-Benefit"><br><strong>MUTUAL OF OMAHA BURIAL INSURANCE</strong>: <strong>THE LIVING PROMISE LEVEL DEATH BENEFIT </strong></p>
+<p id="Mutual-of-Omaha-Burial-Insurance:-The-Living-Promise-Level-Death-Benefit"><br><strong>MUTUAL OF OMAHA BURIAL INSURANCE</strong>: <strong>LIVING PROMISE LEVEL DEATH BENEFIT</strong></p>
 
 <table class="table-wrap" id="tablepress-36">
 <thead>
@@ -119,9 +115,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p>The Living Promise level death benefit plan requires you to answer some health questions to determine if you are insurable. </p>
-
-<p>You are eligible for this plan if you say “no” to all the health questions. If you are eligible for this plan, you get first-day full coverage.</p>
+<p>To qualify for the Living Promise Level Death Benefit with first-day full coverage, you must answer “no” to all of its health questions.</p>
 
 <p id="Mutual-Of-Omaha-Burial-Insurance:-Living-Promise-Graded-Benefit-Plan"><br><strong>MUTUAL OF OMAHA BURIAL INSURANCE</strong>: <strong>LIVING PROMISE GRADED BENEFIT PLAN</strong></p>
 
@@ -142,7 +136,7 @@ sidebar: true
 <td>Graded Benefit </td><td>2 year waiting period</td>
 </tr>
 <tr>
-<td>Level Premium </td><td>Price never increase</td>
+<td>Level Premium </td><td>Price never increases</td>
 </tr>
 <tr>
 <td>Level Benefit </td><td>Coverage never decreases</td>
@@ -154,27 +148,25 @@ sidebar: true
 
 <p><strong>Living Promise Level Benefit Plan Only</strong></p>
 
-<p>Accelerated death benefit for terminal illness or nursing home confinement rider (not available in New York) can be accessed under these circumstances:</p>
+<p>The accelerated death benefit for terminal illness or nursing home confinement rider (not available in New York) pays out early when:</p>
 
 <ul>
-<li>If the insured is diagnosed with a terminal illness, that will result in death within 12 months or less.</li>
-<li>If the insured is confined to a nursing home for 90 consecutive days and expected to be confined their whole life.</li>
-<li>If the insured cannot perform at least two of the activities of daily living because of chronic illness.</li>
+<li>the insured is diagnosed with a terminal illness expected to cause death within 12 months or less;</li>
+<li>the insured is confined to a nursing home for 90 consecutive days and expected to stay confined for life;</li>
+<li>the insured can’t perform at least two activities of daily living because of a chronic illness.</li>
 </ul>
 
 <p><br><strong>Optional:</strong> Accidental Death Benefit Rider</p>
 
-<p>This rider would double the death benefit value if the insured died from an accident.</p>
+<p>This rider doubles the death benefit if the insured dies in an accident.</p>
 
 <p><br><strong>OTHER BENEFITS:</strong></p>
 
-<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by state.</p>
+<p><strong>POLICY LOANS</strong>: you can borrow up to 100% of your cash value tax-free. A loan reduces your cash value and is subtracted from the death benefit, and policy loan interest varies by state.</p>
 
 <h2 id="when-moo-makes-sense"><br><strong>When does Mutual of Omaha make the most sense?</strong></h2>
 
-<p>Mutual of Omaha Living Promise level benefit plan can be one of your best burial insurance options if you can answer no to all the health questions. </p>
-
-<p>If you have minor health issues like:</p>
+<p>The Living Promise Level Benefit plan can be one of your best burial insurance options if you can answer no to every health question. Mutual of Omaha still issues the Level Benefit plan, at competitive rates, with minor health issues such as:</p>
 
 <ul>
 <li>High cholesterol</li>
@@ -185,32 +177,26 @@ sidebar: true
 <li>Strokes over 2 years ago</li>
 </ul>
 
-<p>Mutual of Omaha will still issue this level benefit plan.</p>
-
-<p>Their level benefit plan is competitively priced.</p>
-
-<p>We do not recommend the GRADED plan for most people because we can often find better options with other companies.</p>
-
-<p>A graded plan should be your last option. You should only apply for this policy if you have significant health issues. Other than that, let our agents at Funeral Funds review your health history to get a reasonable price and full first-day coverage!</p>
+<p>We don’t recommend the Graded Benefit plan for most people, because other companies often offer better options. Treat it as a last resort, only for significant health issues; otherwise, let Funeral Funds review your health history to find a reasonable price with full first-day coverage.</p>
 
 <h2 id="moo-underwriting-guidelines"><br><strong>Mutual of Omaha underwriting guidelines</strong></h2>
 
-<p><strong>Mutual of Omaha will determine your eligibility through the following:</strong></p>
+<p><strong>Mutual of Omaha decides your eligibility from:</strong></p>
 
 <ul>
-<li>Your answers to their health questions</li>
+<li>Your answers to its health questions</li>
 <li>Medical Information Bureau (MIB) records</li>
 <li>Your height and weight</li>
 <li>Your prescription history</li>
 </ul>
 
-<p>There are two sets of health questions with Omaha Mutual Life Insurance Company.</p>
+<p>The application asks two sets of health questions.</p>
 
-<p><strong>The “knockout” questions can be found in the first part of the application.</strong> A yes answer to the knockout questions will disqualify you from the level death benefit plan.</p>
+<p><strong>The “knockout” questions come first on the application.</strong> One yes answer disqualifies you from the Level Death Benefit plan.</p>
 
-<p>The second set of health questions is for the graded benefit plan. If you answer yes to any of these conditions, you will be approved for the graded benefit plan.</p>
+<p>The second set decides the Graded Benefit plan: a yes to any of these conditions gets you approved for the Graded Benefit plan.</p>
 
-<p><br><strong>THE KNOCKOUT QUESTIONS FOR MUTUAL OF OMAHA ARE</strong>:</p>
+<p><br><strong>MUTUAL OF OMAHA LIVING PROMISE KNOCKOUT QUESTIONS</strong>:</p>
 
 <p><strong>Is the applicant currently:</strong></p>
 
@@ -238,9 +224,7 @@ sidebar: true
 <li>In the past 2 years, has the Proposed Insured been diagnosed with, been treated for, or advised by a physician or health care provider to receive treatment for any form of cancer (except basal or squamous cell skin cancer)</li>
 </ul>
 
-<p>Your reply to these health questions will determine if you will qualify for the level death benefit plan.</p>
-
-<p>Mutual of Omaha will also examine your prescription history and MIB records as part of their risk analysis.</p>
+<p>Your answers to these knockout questions decide whether you qualify for the Level Death Benefit plan.</p>
 
 <p><br><strong>LIVING PROMISE GRADED BENEFIT PLAN HEALTH QUESTIONS:</strong></p>
 
@@ -280,11 +264,11 @@ sidebar: true
 
 <p><strong>In the past 12 months</strong>, has the Proposed Insured consulted a physician for a chronic cough, unexplained weight loss greater than 10 pounds, fatigue, or unexplained gastrointestinal bleeding?</p>
 
-<p>This policy provides a graded benefit. If the insured dies of natural causes during the first 2 years of the policy, the beneficiary will only receive all the premiums paid plus 10% interest. After the two-year waiting period, the full amount of the death benefit will be paid to the beneficiary, regardless of the insured’s cause of death.</p>
+<p>The Graded Benefit plan pays a graded death benefit: if the insured dies of natural causes during the first 2 policy years, the beneficiary receives only the premiums paid plus 10% interest. After the two-year waiting period, Mutual of Omaha pays the full death benefit for any cause of death.</p>
 
-<p>This policy is whole life insurance. Mutual of Omaha whole life insurance plan will never expire as long as premiums are paid. The monthly premiums are locked in and will never increase. The death benefit cannot decrease for any reason. </p>
+<p>Both Living Promise plans are whole life insurance: coverage never expires while premiums are paid, monthly premiums are locked in and never increase, and the death benefit can’t decrease for any reason.</p>
 
-<h2 id="moo-pricing-examples"><br><strong>Mutual of Omaha level benefit pricing examples</strong></h2>
+<h2 id="moo-pricing-examples"><br><strong>Mutual of Omaha Living Promise level benefit rates</strong></h2>
 
 <table class="table-wrap" id="tablepress-42">
 <thead>
@@ -432,23 +416,23 @@ sidebar: true
 </tbody>
 </table>
 
-<p>*Pricing for illustration purposes only and are subject to change without notice.</p>
+<p>*Monthly rates are for illustration only and can change without notice.</p>
 
 <h2 id="getting-approved-for-moo"><br><strong>Getting approved for Mutual of Omaha burial insurance</strong></h2>
 
-<p>Applying for burial insurance with Mutual of Omaha is straightforward. It can be done through the Mutual Omaha life insurance phone number or via your computer with a licensed agent.</p>
+<p>You can apply for Mutual of Omaha burial insurance by phone or online with a licensed agent:</p>
 
 <ol>
-<li>Your independent agent will pre-qualify you over the phone and will assist you in filling out your e-application. Your agent will ask you for basic information such as date of birth and social security number.</li>
-<li>Your agent will ask for your beneficiary information</li>
-<li>You will be required to submit your payment information</li>
-<li>You will need to provide a voice signature or email signature</li>
-<li>They will verify your payment options</li>
-<li>After you make your first premium payment, your policy is active</li>
-<li>You will receive your policy in the mail within 7-10 business days after you pay your first premium. Your agent can also provide a digital copy of your policy.</li>
+<li>Your independent agent pre-qualifies you over the phone and helps you fill out the e-application, starting with basics such as your date of birth and Social Security number.</li>
+<li>Your agent asks for your beneficiary information.</li>
+<li>You submit your payment information.</li>
+<li>You sign by voice signature or email signature.</li>
+<li>Mutual of Omaha verifies your payment option.</li>
+<li>Your policy becomes active after your first premium payment.</li>
+<li>Your policy arrives in the mail within 7-10 business days after your first premium payment, and your agent can also send a digital copy.</li>
 </ol>
 
-<p>The entire application process can be completed electronically in several minutes. To make your application quicker, have your important information readily available such as your social security number, beneficiary, and payment information.</p>
+<p>The whole electronic application takes several minutes; have your Social Security number, beneficiary and payment information ready to speed it up.</p>
 
 <h2 id="best-payment-option"><br><strong>The best payment option</strong></h2>
 
@@ -520,13 +504,11 @@ sidebar: true
 
 <h2 id="moo-company-overview"><br><br><strong>Mutual of Omaha company overview</strong></h2>
 
-<figure><img fetchpriority="high" decoding="async" loading="eager" src="/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg" alt=""></figure>
+<figure><img fetchpriority="high" decoding="async" loading="eager" src="/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg" alt="Mutual of Omaha logo"></figure>
 
-<p>Mutual of Omaha Life Insurance Company was established on March 5, 1909. It is a privately owned, full-service Fortune 500 company based in Omaha, Nebraska. </p>
+<p>Mutual of Omaha Life Insurance Company was established on March 5, 1909, and is a privately owned, full-service Fortune 500 company based in Omaha, Nebraska.</p>
 
-<p>Mutual of Omaha Insurance companies have several subsidiaries that provide insurance products, banking, and financial services to individuals and businesses in the United States. </p>
-
-<p>These subsidiaries include the following:</p>
+<p>Its subsidiaries provide insurance products, banking and financial services to individuals and businesses in the United States, including:</p>
 
 <ul>
 <li>United of Omaha Life Insurance Company</li>
@@ -537,7 +519,7 @@ sidebar: true
 <li>East Campus Realty, LLC</li>
 </ul>
 
-<p><br><strong>MUTUAL OF OMAHA FINANCIAL RATINGS</strong></p>
+<p><br><strong>MUTUAL OF OMAHA FINANCIAL STRENGTH RATINGS AND BBB GRADE</strong></p>
 
 <ul>
 <li>A+ (Superior): A.M. Best</li>
@@ -546,63 +528,63 @@ sidebar: true
 <li>A+: Better Business Bureau</li>
 </ul>
 
-<h2 id="frequently-asked-questions"><strong>  Frequently asked questions </strong></h2>
+<h2 id="frequently-asked-questions"><strong>Frequently asked questions</strong></h2>
 
 <p id="Additional-Questions-&-Answers-On-Mutual-Of-Omaha"><strong>Is Mutual of Omaha Life Insurance still in business?</strong></p>
 
-<p>Yes, Mutual of Omaha Life Insurance is still in business today. They continue to provide life insurance, Medicare supplement insurance, finance, and mortgage products.</p>
+<p>Yes. Mutual of Omaha still sells life insurance, Medicare supplement insurance, finance and mortgage products.</p>
 
 <p><br><strong>What is Mutual of Omaha?</strong></p>
 
-<p>Mutual of Omaha is an insurance company based in Omaha, Nebraska.</p>
+<p>Mutual of Omaha is an insurance company headquartered in Omaha, Nebraska, founded in 1909.</p>
 
 <p><br><strong>Is Mutual of Omaha Life Insurance legitimate?</strong></p>
 
-<p>Yes, Mutual of Omaha is a legitimate life insurance company in America.</p>
+<p>Yes, Mutual of Omaha is a legitimate American life insurance company.</p>
 
 <p><br><strong>Is Mutual of Omaha a good insurance company?</strong></p>
 
-<p>Yes, Mutual of Omaha is a good insurance company offering competitively priced life insurance products.</p>
+<p>Yes, Mutual of Omaha is a good insurance company with competitively priced life insurance products.</p>
 
 <p><br><strong>Is United of Omaha the same as Mutual of Omaha?</strong></p>
 
-<p>United of Omaha Life Insurance Company is a Mutual of Omaha company. It underwrites Living Promise Whole Life Insurance.</p>
+<p>United of Omaha Life Insurance Company is a Mutual of Omaha company, and it underwrites Living Promise Whole Life Insurance.</p>
 
 <p><br><strong>Is Mutual of Omaha owned by policyholders?</strong></p>
 
-<p>Mutual of Omaha is owned by its policyholders. In April 2026 it reorganized under a mutual holding company, Mutual of Omaha Holding Company.</p>
+<p>Yes. Mutual of Omaha is owned by its policyholders, and in April 2026 it reorganized under a mutual holding company, Mutual of Omaha Holding Company.</p>
 
 <p><br><strong>How long has Mutual of Omaha been in business?</strong></p>
 
-<p>Mutual of Omaha was founded in 1909.</p>
+<p>Since its founding in 1909.</p>
 
 <p><br><strong>What is the Mutual of Omaha financial rating?</strong></p>
 
-<p>A.M. Best gave Mutual of Omaha an A+ or superior rating.</p>
+<p>A.M. Best rates Mutual of Omaha A+ (Superior).</p>
 
 <p><br><strong>What is the Mutual of Omaha website?</strong></p>
 
-<p>Check out Mutual of Omaha at https://www.mutualofomaha.com. You can find the Mutual of Omaha new logo there.</p>
+<p>Mutual of Omaha’s website, which also shows its new logo, is https://www.mutualofomaha.com.</p>
 
 <p><br><strong>What is the Mutual of Omaha life insurance phone number?</strong></p>
 
-<p>Mutual of Omaha provider phone number: (800) 775-6000<br>Mutual of Omaha contact number</p>
+<p>Mutual of Omaha’s contact phone number: (800) 775-6000</p>
 
 <p><br><strong>What is the Mutual of Omaha fax number?</strong></p>
 
-<p>Mutual of Omaha fax number: (866) 799-9076</p>
+<p>Mutual of Omaha’s fax number: (866) 799-9076</p>
 
 <p><br><strong>What is the Mutual of Omaha customer service number?</strong></p>
 
-<p>Mutual of Omaha customer access number (800) 775-6000</p>
+<p>Mutual of Omaha customer access: (800) 775-6000</p>
 
 <p><br><strong>What is Mutual of Omaha email address?</strong></p>
 
-<p>Mutual of Omaha email address: customercare@mutualofomaha.com</p>
+<p>Mutual of Omaha’s customer care email address: customercare@mutualofomaha.com</p>
 
 <p><br><strong>What is the Mutual of Omaha members’ login?</strong></p>
 
-<p>Mutual of Omaha sign-in for members. Check out your account <a href="https://accounts.mutualofomaha.com/" target="_blank" rel="noreferrer noopener nofollow">here</a>. </p>
+<p>Members sign in to their Mutual of Omaha account <a href="https://accounts.mutualofomaha.com/" target="_blank" rel="noreferrer noopener nofollow">here</a>.</p>
 
 <p><br><strong>Where is Mutual of Omaha located?</strong></p>
 
@@ -610,35 +592,35 @@ sidebar: true
 
 <p><br><strong>What is the Mutual of Omaha corporate address?</strong></p>
 
-<p>Mutual of Omaha corporate headquarters <br>Mutual of Omaha address</p>
+<p>Mutual of Omaha’s corporate headquarters address:</p>
 
 <p>3300 Mutual of Omaha Plaza Omaha, NE 68175</p>
 
 <p><br><strong>Where can I find Mutual of Omaha life insurance reviews?</strong></p>
 
-<p>Read Mutual Of Omaha reviews here </p>
+<p>Read Mutual of Omaha customer reviews here.</p>
 
 <p><br><strong>Where can I find Mutual of Omaha BBB reviews?</strong></p>
 
-<p>Read Mutual of Omaha BBB reviews <a href="https://www.bbb.org/us/ne/omaha/profile/insurance-companies/mutual-of-omaha-companies-0714-104000434" target="_blank" rel="noreferrer noopener nofollow">here</a>. <br><br><strong>How can I make Mutual of Omaha insurance online payment?</strong></p>
+<p>Read Mutual of Omaha’s Better Business Bureau reviews <a href="https://www.bbb.org/us/ne/omaha/profile/insurance-companies/mutual-of-omaha-companies-0714-104000434" target="_blank" rel="noreferrer noopener nofollow">here</a>. <br><br><strong>How can I make Mutual of Omaha insurance online payment?</strong></p>
 
-<p>Mutual of Omaha life insurance payments can be made online. If you want to make Mutual of Omaha payments, you will need to provide your policy or coverage ID number to verify your identity. Mutual of Omaha pay bill <a href="https://www3.mutualofomaha.com/customer-access/welcome" target="_blank" rel="noreferrer noopener nofollow">online</a>.</p>
+<p>You can pay Mutual of Omaha life insurance premiums <a href="https://www3.mutualofomaha.com/customer-access/welcome" target="_blank" rel="noreferrer noopener nofollow">online</a> with your policy or coverage ID number to verify your identity.</p>
 
 <p><br><strong>How can I access the Mutual of Omaha life insurance claim form?</strong></p>
 
-<p>Start the Mutual of Omaha Life Insurance claims process by filling out the form on this <a href="https://www.mutualofomaha.com/support/claims" target="_blank" rel="noreferrer noopener nofollow">page</a> </p>
+<p>Start a Mutual of Omaha life insurance claim with the form on this <a href="https://www.mutualofomaha.com/support/claims" target="_blank" rel="noreferrer noopener nofollow">page</a>.</p>
 
 <p><br><strong>Where can I check Mutual of Omaha life insurance complaints?</strong></p>
 
-<p>Check out Mutual of Omaha complaints <a href="https://www.bbb.org/us/ne/omaha/profile/insurance-companies/mutual-of-omaha-companies-0714-104000434/complaints" target="_blank" rel="noreferrer noopener nofollow">here</a> </p>
+<p>See Mutual of Omaha’s Better Business Bureau complaints <a href="https://www.bbb.org/us/ne/omaha/profile/insurance-companies/mutual-of-omaha-companies-0714-104000434/complaints" target="_blank" rel="noreferrer noopener nofollow">here</a>.</p>
 
 <p><br><strong>Looking for a Mutual of Omaha career?</strong></p>
 
-<p>Check this out for job Mutual of Omaha <a href="https://www.mutualofomaha.com/careers/" target="_blank" rel="noreferrer noopener nofollow">job</a> opportunities.</p>
+<p>See Mutual of Omaha’s current <a href="https://www.mutualofomaha.com/careers/" target="_blank" rel="noreferrer noopener nofollow">job</a> openings.</p>
 
 <p><br><strong>What is the Mutual of Omaha Agent portal?</strong></p>
 
-<p>Mutual of Omaha producer portal and Mutual of Omaha producer login <a href="https://producer.mutualofomaha.com/enterprise/mycontenthandler/!ut/p/digest!MCLGr7kmoj249VSz32nadg/" target="_blank" rel="noreferrer noopener nofollow">link</a>. <br></p>
+<p>Agents use the Mutual of Omaha producer portal and producer login at this <a href="https://producer.mutualofomaha.com/enterprise/mycontenthandler/!ut/p/digest!MCLGr7kmoj249VSz32nadg/" target="_blank" rel="noreferrer noopener nofollow">link</a>. <br></p>
 
 <p>What is the Mutual of Omaha address for claims?</p>
 
@@ -646,7 +628,7 @@ sidebar: true
 
 <p><br><strong>MUTUAL OF OMAHA LIFE INSURANCE PRODUCTS</strong></p>
 
-<p><strong>What are the different life insurance products offered by Mutual of Omaha?</strong></p>
+<p><strong>What life insurance products does Mutual of Omaha offer?</strong></p>
 
 <ul>
 <li>Mutual of Omaha Accidental Insurance</li>
@@ -662,35 +644,19 @@ sidebar: true
 
 <p><strong>How old do you have to be to apply for Mutual of Omaha insurance coverage?</strong></p>
 
-<p>You must be 45-85 years old to qualify for Mutual Of Omaha insurance.</p>
+<p>You must be 45-85 years old to qualify for Mutual of Omaha insurance.</p>
 
 <p><br><strong>Can you get first-day coverage with Mutual of Omaha?</strong></p>
 
-<p>Yes, their level death benefit comes with first-day coverage.</p>
+<p>Yes, with the Living Promise Level Death Benefit.</p>
 
 <p><br><strong>What is Living Promise Insurance?</strong></p>
 
-<p>The Living Promise is Mutual of Omaha’s burial insurance for seniors.</p>
+<p>Living Promise is Mutual of Omaha’s burial insurance for seniors.</p>
 
 <p><br><strong>What are the pros and cons of Mutual of Omaha life insurance?</strong></p>
 
-<p><strong>Pros:</strong></p>
-
-<ul>
-<li>First-day coverage: The Living Promise level benefit plan comes with first-day coverage and no waiting period.</li>
-<li>Competitive pricing: their level benefit plan has low pricing.</li>
-<li>Accelerated death benefit rider: available with level benefit plan.</li>
-<li>Application process: In-person or digital online application completed by a licensed agent.</li>
-</ul>
-
-<p><strong>Cons:</strong></p>
-
-<ul>
-<li>Living Promise Whole Life Insurance is underwritten by United of Omaha Life Insurance Company, a Mutual of Omaha company. Product availability and provisions vary by state.</li>
-<li>Has build chart: You may not qualify if you are on the heavy side (obese or morbidly obese).</li>
-<li>Waiting period: The graded benefit plan comes with a 2-year waiting period.</li>
-<li>Not all health issues qualify: significant medical conditions can be denied even with the graded plan.</li>
-</ul>
+<p>The pros and cons are listed at the top of this review. One more point: Living Promise Whole Life Insurance is underwritten by United of Omaha Life Insurance Company, a Mutual of Omaha company, and product availability and provisions vary by state.</p>
 
 <p><br><strong>How much life insurance can you get with Mutual of Omaha life insurance?</strong></p>
 
@@ -698,206 +664,60 @@ sidebar: true
 
 <p><br><strong>What does Mutual of Omaha life insurance cost?</strong></p>
 
-<p>The cost of Mutual of Omaha life insurance for seniors varies by age, gender, state, tobacco use, and face amount. Get accurate Mutual Of Omaha life insurance costs from the Mutual of Omaha whole life insurance calculator.</p>
+<p>Mutual of Omaha life insurance rates for seniors depend on age, gender, state, tobacco use and face amount; Mutual of Omaha’s whole life insurance calculator gives accurate costs.</p>
 
 <p><br><strong>Where can I get Mutual of Omaha insurance pricing?</strong></p>
 
-<p>Check out the Mutual of Omaha rates here:</p>
-
-<table class="table-wrap" id="tablepress-42-no-2">
-<thead>
-<tr>
-<th>FEMALE AGE<br>
-</th><th>$5,000 <br>
-</th><th>$10,000 <br>
-</th><th>$15,000 <br>
-</th><th>$20,000 <br>
-</th><th>$25,000 <br>
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>50<br>
-</td><td> $13.75 <br>
-</td><td> $24.31 <br>
-</td><td> $34.86 <br>
-</td><td> $45.41 <br>
-</td><td> $55.96 <br>
-</td>
-</tr>
-<tr>
-<td>55<br>
-</td><td> $15.45 <br>
-</td><td> $27.71 <br>
-</td><td> $39.96 <br>
-</td><td> $52.21 <br>
-</td><td> $64.46 <br>
-</td>
-</tr>
-<tr>
-<td>60</td><td> $18.04 <br>
-</td><td> $32.87 <br>
-</td><td> $47.70 <br>
-</td><td> $62.53 <br>
-</td><td> $77.36 <br>
-</td>
-</tr>
-<tr>
-<td>65</td><td> $22.11 <br>
-</td><td> $41.01 <br>
-</td><td> $59.91 <br>
-</td><td> $78.82 <br>
-</td><td> $97.72 <br>
-</td>
-</tr>
-<tr>
-<td>70</td><td> $28.22 <br>
-</td><td> $53.24 <br>
-</td><td> $78.26 <br>
-</td><td> $103.28 <br>
-</td><td> $128.29 <br>
-</td>
-</tr>
-<tr>
-<td>75</td><td> $37.81 <br>
-</td><td> $72.41 <br>
-</td><td> $107.01 <br>
-</td><td> $141.62 <br>
-</td><td> $176.22 <br>
-</td>
-</tr>
-<tr>
-<td>80</td><td> $50.82 <br>
-</td><td> $98.43 <br>
-</td><td> $146.05 <br>
-</td><td> $193.66 <br>
-</td><td> $241.28 <br>
-</td>
-</tr>
-</tbody>
-</table>
-
-<table class="table-wrap" id="tablepress-46-no-2">
-<thead>
-<tr>
-<th>MALE AGE<br>
-</th><th>$5,000 <br>
-</th><th>$10,000 <br>
-</th><th>$15,000 <br>
-</th><th>$20,000 <br>
-</th><th>$25,000 <br>
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>50</td><td> $16.94 <br>
-</td><td> $30.68 <br>
-</td><td> $44.42 <br>
-</td><td> $58.15 <br>
-</td><td> $71.89 <br>
-</td>
-</tr>
-<tr>
-<td>55</td><td> $19.58 <br>
-</td><td> $35.95 <br>
-</td><td> $52.32 <br>
-</td><td> $68.69 <br>
-</td><td> $85.06 <br>
-</td>
-</tr>
-<tr>
-<td>60</td><td> $23.48 <br>
-</td><td> $43.76 <br>
-</td><td> $64.04 <br>
-</td><td> $84.32 <br>
-</td><td> $104.60 <br>
-</td>
-</tr>
-<tr>
-<td>65</td><td> $29.84 <br>
-</td><td> $56.48 <br>
-</td><td> $83.12 <br>
-</td><td> $109.75 <br>
-</td><td> $136.39 <br>
-</td>
-</tr>
-<tr>
-<td>70</td><td> $38.91 <br>
-</td><td> $74.61 <br>
-</td><td> $110.31 <br>
-</td><td> $146.01 <br>
-</td><td> $181.72 <br>
-</td>
-</tr>
-<tr>
-<td>75</td><td> $51.59 <br>
-</td><td> $99.97 <br>
-</td><td> $148.36 <br>
-</td><td> $196.74 <br>
-</td><td> $245.13 <br>
-</td>
-</tr>
-<tr>
-<td>80</td><td> $71.47 <br>
-</td><td> $139.73 <br>
-</td><td> $207.99 <br>
-</td><td> $276.26 <br>
-</td><td> $344.52 <br>
-</td>
-</tr>
-</tbody>
-</table>
+<p>See the Living Promise Level Benefit rate tables for women and men in the <a href="#moo-pricing-examples">rates section</a> above.</p>
 
 <p><br><strong>Is Mutual of Omaha insurance expensive?</strong></p>
 
-<p>Mutual of Omaha has competitive burial insurance rates compared with other life insurance companies.</p>
+<p>Mutual of Omaha’s burial insurance rates are competitive with other life insurance companies.</p>
 
 <p><br><strong>MUTUAL OF OMAHA LIFE INSURANCE ELIGIBILITY</strong></p>
 
 <p><strong>Do you need a medical exam to qualify for Mutual of Omaha life insurance?</strong></p>
 
-<p>No, you don’t need a medical exam to qualify for coverage.</p>
+<p>No medical exam is required.</p>
 
 <p><br><strong>Does Mutual of Omaha ask health questions?</strong></p>
 
-<p>Yes, Mutual of Omaha asks health questions to qualify for a first-day coverage plan.</p>
+<p>Yes, health questions decide whether you qualify for the first-day coverage plan.</p>
 
 <p><br><strong>MUTUAL OF OMAHA LIFE INSURANCE WAITING PERIOD</strong></p>
 
 <p><strong>Does Mutual of Omaha have a waiting period?</strong></p>
 
-<p>The Living Promise with level death benefit does not have a waiting period. However, the Living Promise with graded death benefit has a two-year waiting period.</p>
+<p>The Living Promise Level Death Benefit has no waiting period; the Living Promise Graded Death Benefit has a two-year waiting period.</p>
 
 <p><br><strong>What does the waiting period mean?</strong></p>
 
-<p>A waiting period means that Mutual of Omaha will not pay the beneficiary the full death benefit amount if the policyholder dies from natural causes during the two-year waiting period.</p>
+<p>During the two-year waiting period, Mutual of Omaha won’t pay the beneficiary the full death benefit if the policyholder dies from natural causes.</p>
 
 <p><br><strong>MUTUAL OF OMAHA LIFE INSURANCE BENEFITS</strong></p>
 
 <p><strong>Does Mutual of Omaha life insurance accumulate cash value?</strong></p>
 
-<p>Yes, Mutual of Omaha’s whole life insurance policies accumulates cash value. Mutual of Omaha life insurance cash value can be borrowed for any purpose.</p>
+<p>Yes, Mutual of Omaha’s whole life policies build cash value, and you can borrow it for any purpose.</p>
 
 <p><br><strong>What other benefits does Mutual of Omaha offers?</strong></p>
 
-<p>The Living Promise level plan has an accelerated death benefit ride for terminal illness or nursing home confinement.</p>
+<p>The Living Promise Level plan has the accelerated death benefit rider for terminal illness or nursing home confinement.</p>
 
 <p><br><strong>MUTUAL OF OMAHA LIFE INSURANCE LENGTH OF COVERAGE</strong></p>
 
 <p><strong>Does Mutual of Omaha life insurance expire?</strong></p>
 
-<p>No, Mutual of Omaha Living Promise is whole life insurance that never expires.</p>
+<p>No. Living Promise is whole life insurance that never expires.</p>
 
 <p><br><strong>MUTUAL OF OMAHA LIFE INSURANCE POLICY REPLACEMENT</strong></p>
 
 <p><strong>How can I find a replacement for my Mutual of Omaha insurance policy?</strong></p>
 
-<p>You can find a replacement for your MOO policy by working with an independent life insurance agent who can price shop for you and recommend the best insurance policy at the best price.</p>
+<p>Work with an independent life insurance agent who can price shop several companies and recommend the best policy at the best price.</p>
 
-<p>Ensure your MOO policy is still active while looking for a replacement policy. When your replacement policy is active, you can cancel your Mutual of Omaha insurance by calling the customer service hotline.</p>
+<p>Keep your Mutual of Omaha policy active while you shop, and cancel it only after the replacement policy is active.</p>
 
 <p><br><strong>How do I cancel my Mutual of Omaha life insurance policy?</strong></p>
 
-<p>You can cancel your&#160;Mutual of Omaha&#160;senior life insurance by calling the customer service hotline at (800) 775-6000. You will need to speak with a representative, provide your personal information and policy number, and request they cancel your plan. You will receive a confirmation email about the cancellation afterward.</p>
+<p>Call Mutual of Omaha’s customer service hotline at (800) 775-6000, give the representative your personal information and policy number, and ask to cancel your plan. Mutual of Omaha then sends a cancellation confirmation email.</p>
