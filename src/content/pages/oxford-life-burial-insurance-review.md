@@ -1,15 +1,15 @@
 ---
-title: "Oxford Life Burial Insurance Review [Pros, Cons, Pricing Secrets]"
-description: "Our Oxford Life burial, cremation, and final expense life insurance review will help you decide if Oxford Life is the best coverage for..."
+title: "Oxford Life Burial Insurance Review: Rates, Pros and Cons"
+description: "Oxford Life Assurance burial insurance review: first-day coverage for ages 50-85, $5,000-$30,000 face amounts, sample rates, riders and health questions."
 robots: "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/oxford-life-burial-insurance-review/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Oxford Life Burial Insurance Review [Pros, Cons, Pricing Secrets]"},{"property":"og:description","content":"Our Oxford Life burial, cremation, and final expense life insurance review will help you decide if Oxford Life is the best coverage for..."},{"property":"og:url","content":"https://funeralfunds.com/oxford-life-burial-insurance-review/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Company Reviews Final Expense Whole Life Insurance"},{"property":"og:updated_time","content":"2026-04-16T17:42:48-05:00"},{"property":"article:published_time","content":"2026-04-16T17:40:52-05:00"},{"property":"article:modified_time","content":"2026-04-16T17:42:48-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Oxford Life Burial Insurance Review [Pros, Cons, Pricing Secrets]"},{"name":"twitter:description","content":"Our Oxford Life burial, cremation, and final expense life insurance review will help you decide if Oxford Life is the best coverage for..."},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"14 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/\",\"name\":\"Oxford Life Burial Insurance Review &#8211; Pros &amp; Cons\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/#webpage\",\"url\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/\",\"name\":\"Oxford Life Burial Insurance Review [Pros, Cons, Pricing Secrets]\",\"datePublished\":\"2026-04-16T17:40:52-05:00\",\"dateModified\":\"2026-04-16T17:42:48-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Oxford Life Burial Insurance Review [Pros, Cons, Pricing Secrets]\",\"keywords\":\"Oxford Life burial insurance review\",\"datePublished\":\"2026-04-16T17:40:52-05:00\",\"dateModified\":\"2026-04-16T17:42:48-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"Our Oxford Life burial, cremation, and final expense life insurance review will help you decide if Oxford Life is the best coverage for...\",\"name\":\"Oxford Life Burial Insurance Review [Pros, Cons, Pricing Secrets]\",\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/#webpage\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/#webpage\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Oxford Life Burial Insurance Review: Rates, Pros and Cons"},{"property":"og:description","content":"Oxford Life Assurance burial insurance review: first-day coverage for ages 50-85, $5,000-$30,000 face amounts, sample rates, riders and health questions."},{"property":"og:url","content":"https://funeralfunds.com/oxford-life-burial-insurance-review/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Company Reviews Final Expense Whole Life Insurance"},{"property":"og:updated_time","content":"2026-04-16T17:42:48-05:00"},{"property":"article:published_time","content":"2026-04-16T17:40:52-05:00"},{"property":"article:modified_time","content":"2026-04-16T17:42:48-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Oxford Life Burial Insurance Review: Rates, Pros and Cons"},{"name":"twitter:description","content":"Oxford Life Assurance burial insurance review: first-day coverage for ages 50-85, $5,000-$30,000 face amounts, sample rates, riders and health questions."},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"14 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/\",\"name\":\"Oxford Life Burial Insurance Review &#8211; Pros &amp; Cons\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/#webpage\",\"url\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/\",\"name\":\"Oxford Life Burial Insurance Review: Rates, Pros and Cons\",\"datePublished\":\"2026-04-16T17:40:52-05:00\",\"dateModified\":\"2026-04-16T17:42:48-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Oxford Life Burial Insurance Review: Rates, Pros and Cons\",\"keywords\":\"Oxford Life burial insurance review\",\"datePublished\":\"2026-04-16T17:40:52-05:00\",\"dateModified\":\"2026-04-16T17:42:48-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"Oxford Life Assurance burial insurance review: first-day coverage for ages 50-85, $5,000-$30,000 face amounts, sample rates, riders and health questions.\",\"name\":\"Oxford Life Burial Insurance Review: Rates, Pros and Cons\",\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/#webpage\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/oxford-life-burial-insurance-review/#webpage\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Oxford Life Burial Insurance Review: Pros &amp; Cons</h1>
+<h1>Oxford Life Burial Insurance Review: Pros and Cons</h1>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img fetchpriority="high" decoding="async" loading="eager" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="Final Expense Guy"></picture>
 
@@ -21,7 +21,7 @@ sidebar: true
 
 <p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Oxford Life’s health questions are relatively strict, and it’s not always cheapest<br>• Applicants who don’t qualify need a 2-year waiting period plan from another company<br>• Coverage amounts are smaller compared to other companies<br>• Rates can be higher depending on your health and age<br>• The wrong plan can limit payouts in the first 2 years</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Oxford Life’s Assurance health questions are relatively strict, and its rates aren’t always the lowest<br>• Applicants who don’t qualify need a 2-year waiting period plan from another insurance company<br>• Oxford Life’s coverage amounts are smaller than other companies offer<br>• Assurance premiums can run higher depending on your health and age<br>• The wrong burial plan can limit the death benefit paid in the first 2 years</p>
 
 <p>Oxford Life burial insurance is a type of whole life insurance designed for people who want simple approval with immediate coverage. The company offers first-day coverage plans, but we found no graded policies with a waiting period. The catch is, many applicants don’t qualify and end up in a 2-year delay option from another company where full benefits don’t pay right away. If you don’t understand the differences, you can pay more for coverage that doesn’t fully protect your family early on.</p>
 
@@ -37,66 +37,66 @@ sidebar: true
 <tr>
 <td>
 <ul>
-<li><a href="#does-oxford-life-offer-first-day-coverage">Does Oxford Life Offer First-day Coverage?</a></li>
-<li><a href="#pros-of-oxford-life-burial-insurance">Pros of Oxford Life Burial Insurance</a></li>
-<li><a href="#cons-of-oxford-life-burial-insurance">Cons of Oxford Life Burial Insurance</a></li>
-<li><a href="#oxford-life-burial-insurance-products">Oxford Life Burial Insurance Products</a></li>
-<li><a href="#oxford-life-burial-insurance-riders">Oxford Life Burial Insurance Riders</a></li>
-<li><a href="#when-does-oxford-life-make-sense">When Does Oxford Life Make Sense?</a></li>
-<li><a href="#oxford-life-underwriting-guidelines">Oxford Life Underwriting Guidelines</a></li>
+<li><a href="#does-oxford-life-offer-first-day-coverage">Does Oxford Life Offer First-Day Coverage?</a></li>
+<li><a href="#pros-of-oxford-life-burial-insurance">Advantages of Oxford Life Burial Insurance</a></li>
+<li><a href="#cons-of-oxford-life-burial-insurance">Disadvantages of Oxford Life Burial Insurance</a></li>
+<li><a href="#oxford-life-burial-insurance-products">Oxford Life Assurance and Assurance One Plans</a></li>
+<li><a href="#oxford-life-burial-insurance-riders">Optional Riders on Oxford Life Burial Insurance</a></li>
+<li><a href="#when-does-oxford-life-make-sense">When Is Oxford Life the Best Fit?</a></li>
+<li><a href="#oxford-life-underwriting-guidelines">Oxford Life Assurance Underwriting Guidelines</a></li>
 </ul>
 </td>
 <td>
 <ul>
-<li><a href="#oxford-life-pricing-examples">Oxford Life Pricing Examples</a></li>
-<li><a href="#getting-approved-for-burial-insurance">Getting Approved for Burial Insurance</a></li>
-<li><a href="#the-best-payment-option">The Best Payment Option</a></li>
-<li><a href="#oxford-life-company-overview">Oxford Life Company Overview</a></li>
+<li><a href="#oxford-life-pricing-examples">Oxford Life Assurance Sample Rates</a></li>
+<li><a href="#getting-approved-for-burial-insurance">How to Get Approved for Oxford Life Coverage</a></li>
+<li><a href="#the-best-payment-option">The Best Way to Pay Your Premium</a></li>
+<li><a href="#oxford-life-company-overview">Oxford Life Insurance Company Overview</a></li>
 <li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
-<li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+<li><a href="#frequently-asked-questions">Oxford Life Frequently Asked Questions</a></li>
 </ul>
 </td>
 </tr>
 </tbody>
 </table>
 
-<h2 id="does-oxford-life-offer-first-day-coverage"><br><strong>Does Oxford Life offer first-day coverage?</strong>  </h2>
+<h2 id="does-oxford-life-offer-first-day-coverage"><br><strong>Does Oxford Life offer first-day burial coverage?</strong>  </h2>
 
-<p><strong>YES</strong>, Oxford Life offers burial insurance plans with first-day coverage; they are competitively priced with other companies.   </p>
+<p><strong>YES</strong>, Oxford Life sells burial insurance with first-day coverage, priced competitively against other final expense insurance companies.</p>
 
-<p>If you qualify, their Assurance whole life insurance plans come with immediate first-day coverage. You will be 100% covered from the first day, and your beneficiary will receive your full death benefit when you pass away.     </p>
+<p>Applicants who qualify for Oxford Life’s Assurance whole life plans are 100% covered from the first day, so your beneficiary receives the full death benefit whenever you pass away.</p>
 
-<h2 id="pros-of-oxford-life-burial-insurance"><strong>Pros of Oxford Life burial insurance</strong></h2>
+<h2 id="pros-of-oxford-life-burial-insurance"><strong>Advantages of Oxford Life burial insurance</strong></h2>
 
-<p><strong>First-day coverage: </strong>Assurance and Assurance One both have first-day coverage.</p>
+<p><strong>First-day coverage: </strong>Assurance and Assurance One both pay the full death benefit from day one.</p>
 
-<p><strong>Immediate decision</strong>: you will instantly know if you qualify after submitting your application.</p>
+<p><strong>Immediate decision</strong>: you learn whether you qualify as soon as your application is submitted.</p>
 
-<p><strong>Competitively priced</strong>: affordable premiums</p>
+<p><strong>Competitively priced</strong>: affordable Oxford Life burial insurance premiums, especially for healthy applicants who qualify</p>
 
-<h2 id="cons-of-oxford-life-burial-insurance"><strong>Cons of Oxford Life burial insurance</strong></h2>
+<h2 id="cons-of-oxford-life-burial-insurance"><strong>Disadvantages of Oxford Life burial insurance</strong></h2>
 
-<p><strong>Strict underwriting </strong>: only healthier people can qualify for this coverage</p>
+<p><strong>Strict underwriting </strong>: only healthier applicants qualify for Assurance coverage</p>
 
-<p><strong>No backup plan</strong>: we found no graded, modified, or guaranteed issue plan from Oxford, so if you don’t qualify, you’ll need another company</p>
+<p><strong>No backup plan</strong>: we found no graded, modified or guaranteed issue plan from Oxford Life, so applicants who don’t qualify need another insurance company</p>
 
-<p><strong>Not available online:</strong> insurance agents must visit your home to sell this insurance.</p>
+<p><strong>Not available online:</strong> Oxford Life coverage is sold by insurance agents who must visit your home.</p>
 
-<h2 id="oxford-life-burial-insurance-products"><br><strong>Oxford Life burial insurance products</strong></h2>
+<h2 id="oxford-life-burial-insurance-products"><br><strong>Oxford Life Assurance and Assurance One burial plans</strong></h2>
 
-<p>Oxford Life calls their burial insurance plans Assurance and Assurance One. The two plans have the same benefits except for how you choose to pay the premiums. <gwmw></gwmw></p>
+<p>Oxford Life sells two burial insurance plans, Assurance and Assurance One. Both carry the same benefits; the only difference is how you pay the premium. <gwmw></gwmw></p>
 
-<p>With Oxford’s Assurance whole life plan, you can pay the premium monthly, quarterly, or annually. This is a final expense life insurance, no exam,</p>
+<p>Assurance is a no-exam final expense whole life plan with premiums paid monthly, quarterly or annually.</p>
 
-<p>Assurance One, it’s a single-premium policy, so you need to pay one premium to fund the policy.</p>
+<p>Assurance One is a single-premium policy: one payment funds the coverage.</p>
 
-<p><strong>ASSURANCE: </strong> <strong>Policy Features</strong><br>
+<p><strong>ASSURANCE: </strong> <strong>Plan Features</strong><br>
 </p>
 
 <table class="table-wrap" id="tablepress-137">
 <thead>
 <tr>
-<th colspan="2">OXFORD LIFE BURIAL INSURANCE FEATURES</th>
+<th colspan="2">OXFORD LIFE ASSURANCE PLAN FEATURES</th>
 </tr>
 </thead>
 <tbody>
@@ -133,60 +133,58 @@ sidebar: true
 </tbody>
 </table>
 
-<p>Assurance burial insurance comes with immediate first-day coverage, which means the benefit payout will be 100% of the face amount, whether you die one day or three years after buying the policy.</p>
+<p>Assurance pays 100% of the face amount from the first day, whether death occurs one day or three years after the policy is bought.</p>
 
-<p><br><strong>ASSURANCE ONE </strong>: <strong>Single-Premium Burial Insurance</strong><br>“Assurance One” is a single premium whole life insurance policy offered by Oxford Life. Single premium life (SPL) requires one lump-sum payment for the coverage to be fully paid. In return, you get a guaranteed full death benefit that will pay your beneficiary when you pass away.</p>
+<p><br><strong>ASSURANCE ONE </strong>: <strong>Single-Premium Burial Insurance</strong><br>Assurance One is Oxford Life’s single premium whole life insurance policy. Single premium life (SPL) is fully paid with one lump-sum payment, and in return your beneficiary receives a guaranteed full death benefit when you pass away.</p>
 
-<p>One of the most significant advantages of Assurance One is that the cash value builds up quickly because your policy is fully funded. <br><br>Another notable benefit of Oxford Life’s Assurance One is that your single premium will give you first-day full coverage.</p>
+<p>Because the policy is fully funded on day one, Assurance One builds cash value quickly. <br><br>That single premium also buys full first-day coverage.</p>
 
-<h2 id="oxford-life-burial-insurance-riders"><br><strong>Oxford Life burial insurance riders</strong></h2>
+<h2 id="oxford-life-burial-insurance-riders"><br><strong>Optional riders on Oxford Life burial insurance</strong></h2>
 
 <ul>
-<li><strong>Terminal Illness Rider</strong>: paid in when a physician has diagnosed you to have a terminal illness that may cause death within 12 months.</li>
-<li><strong>Common Carrier Rider</strong>: paid in the event of accidental death while riding as a fare-paying passenger on a common carrier conveyance (plane, train, bus, or Uber)</li>
-<li>Nursing Home Rider: This benefit allows you to collect a monthly benefit if you are confined to a nursing home and expected to stay there forever. The amount you can get determines how many years the policy is in force before you make a claim.</li>
-<li>Chronic Illness Rider: This benefit allows you to collect a monthly benefit if ever you were diagnosed with a chronic illness. Your monthly benefit amount equals the lesser of $2,000 or 1% of your death benefit.</li>
+<li><strong>Terminal Illness Rider</strong>: pays when a physician diagnoses you with a terminal illness that may cause death within 12 months.</li>
+<li><strong>Common Carrier Rider</strong>: pays for accidental death while you ride as a fare-paying passenger on a common carrier (plane, train, bus or Uber)</li>
+<li>Nursing Home Rider: pays a monthly benefit if you’re confined to a nursing home and expected to stay there permanently. The amount you can collect is tied to how many years the policy is in force before you make a claim.</li>
+<li>Chronic Illness Rider: pays a monthly benefit if you’re diagnosed with a chronic illness, equal to the lesser of $2,000 or 1% of your death benefit.</li>
 </ul>
 
-<h2 id="when-does-oxford-life-make-sense"><br><strong>When does Oxford Life burial insurance make the most sense?</strong></h2>
+<h2 id="when-does-oxford-life-make-sense"><br><strong>When is Oxford Life burial insurance the best fit?</strong></h2>
 
-<p><strong>Oxford Life burial insurance products make the most sense in these instances:</strong></p>
+<p><strong>Oxford Life’s Assurance plans make the most sense in these situations:</strong></p>
 
-<p><strong>Oxford Life is diabetic-friendly</strong>: as long as you do not have diabetes before age 30, you will qualify for coverage even if you take insulin.</p>
+<p><strong>Oxford Life is diabetic-friendly</strong>: you will qualify for coverage even if you take insulin, as long as you did not have diabetes before age 30.</p>
 
-<p><strong>Liberal on cancer</strong>: you will qualify for coverage if you’ve had no cancer or treatment for two years or longer.</p>
+<p><strong>Liberal on cancer</strong>: you will qualify for coverage once you’ve gone two years or longer with no cancer or cancer treatment.</p>
 
-<p><strong>Liberal on some heart issues</strong>: heart attacks, stents, and strokes would qualify for coverage if they occurred for two years or longer. Atrial fibrillation is not an issue.</p>
+<p><strong>Liberal on some heart issues</strong>: a heart attack, stent or stroke that occurred two years or longer ago would qualify for coverage, and atrial fibrillation (AFib) is not an issue.</p>
 
-<p><strong>Marijuana use</strong>: is not an issue, and you will still qualify for first-day coverage.</p>
+<p><strong>Marijuana use</strong>: not an issue; marijuana users will still qualify for first-day coverage.</p>
 
-<p>Oxford Life also has competitive prices when it comes to burial insurance, especially if you are healthy and can qualify for their plans. </p>
+<h2 id="oxford-life-underwriting-guidelines"><br><strong><strong>Oxford Life Assurance underwriting guidelines</strong></strong></h2>
 
-<h2 id="oxford-life-underwriting-guidelines"><br><strong><strong>Oxford Life underwriting guidelines </strong></strong></h2>
+<p>Oxford Life requires your height and weight to fall within its standard build range, and your agent checks this before submitting the application.</p>
 
-<p>Oxford Life requires you to be within their standard height and weight range. Your agent will check this before they apply. </p>
+<p>Your answers to the health questionnaire then decide whether you’re eligible for coverage.</p>
 
-<p>Most importantly, your answer to the health questionnaire will determine if you will be eligible for coverage. </p>
-
-<p><strong>Here’s a copy of the health questions you will see on the application:</strong></p>
+<p><strong>These are the health questions on the Oxford Life application:</strong></p>
 
 <p><strong>HEALTH QUESTIONS:</strong><br>If any question in this section is answered, “Yes,” or your application will be declined if height and weight exceed the maximum range.</p>
 
 <ol>
-<li>What is the proposed insured’s height and weight? (Yes – No)</li>
-<li>Have you had, or been advised by a member of the medical profession as having a terminal illness an illness that would reasonably be expected to cause death within 12 months), or have you been diagnosed, treated (including dialysis) or taken medication for chronic kidney disease or kidney (renal) insufficiency or kidney or liver failure or do you have paralysis of two or more extremities? (Yes – No)</li>
-<li>Have you tested positive for exposure to the HIV <gwmw>infection HIV</gwmw> antibodies in a test taken for the purpose of obtaining insurance or have you been diagnosed by a physician as having Acquired Immune Deficiency Syndrome (<a href="/burial-insurance/aids-hiv/" target="_blank" rel="noreferrer noopener">AIDS</a>), AIDS-related complex (ARC) caused by HIV infection or other sickness or condition derived from such infection? (Yes – No)</li>
-<li>Are you currently: <a href="/burial-insurance/hospitalized/" target="_blank" rel="noreferrer noopener">hospitalized</a>, confined to a bed or nursing facility, or using oxygen equipment to assist in breathing, or receiving Hospice Care? (Yes – No)</li>
-<li>Have you been diagnosed by a member of the medical profession with diabetes prior to age 30 or have you been treated by a member of the medical profession for: <a href="/burial-insurance/diabetic-insulin-shock/" target="_blank" rel="noreferrer noopener">insulin shock</a>, <a href="/burial-insurance/diabetic-coma/" target="_blank" rel="noreferrer noopener">diabetic coma</a>, retinopathy, or diabetic neuropathy? (Yes – No)</li>
-<li>Have you ever been medically diagnosed, treated, or taken medication for <a href="/burial-insurance/congestive-heart-failure/" target="_blank" rel="noreferrer noopener">congestive heart failure</a> (CHF), cardiomyopathy, <a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">Alzheimer’s</a>, <a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">dementia</a>, organic brain syndrome, <a href="/burial-insurance/schizophrenia/" target="_blank" rel="noreferrer noopener">schizophrenia</a>, <a href="/burial-insurance/bipolar-disorder/" target="_blank" rel="noreferrer noopener">bipolar disorder</a>, organic brain syndrome (acute or chronic mental dysfunction or mental incapacity, Lou Gehrig’s disease (ALS), or Huntington’s disease? (Yes – No)</li>
-<li>Within the past 24 months, have you been confined more than twice to a hospital, nursing facility, convalescent care facility, assisted living facility, mental facility, or Hospice Care? (Yes – No)</li>
-<li>Within the past 24 months, have you been diagnosed or treated by a member of the medical profession for:  internal cancer or melanoma, leukemia, lymphoma, stroke, transient ischemic attack (TIA), or have you had an amputation caused by any disease? (Yes – No)</li>
-<li>Have you been diagnosed or treated by a member of the medical profession for more than one occurrence or any metastasis of any cancer in your lifetime (excluding basal or squamous cell skin cancer), or are you currently being treated for cancer or recurrence of cancer? (Yes – No)</li>
-<li>Within the past 24 months have you:<br>a<gwmw>. </gwmw><gwmw>been</gwmw> medically diagnosed, treated by a member of the medical profession or taken medication for angina, chronic hepatitis, cystic fibrosis, Pulmonary Fibrosis, chronic obstructive pulmonary disease (COPD), chronic bronchitis, emphysema, respiratory failure or required oxygen equipment to assist in breathing<gwmw>?</gwmw> (Yes – No)<br>b. <gwmw>been</gwmw> medically diagnosed as having, been treated by a member of the medical profession or hospitalized for: heart attack, heart disease, heart or circulatory surgery (including pacemaker, by-pass, heart valve replacement, angioplasty or stent implant), uncontrolled high blood pressure or any procedure to improve circulation to the heart or brain? (Yes – No)<br>c. been medically diagnosed or treated by a member of the medical profession for: Hodgkin’s Disease, cirrhosis, liver disease, or systemic lupus (SLE) any neuromuscular disease, cerebral palsy, multiple sclerosis, or Parkinson’s disease)? (Yes – No)</li>
-<li>Within the past 10 years, have you been convicted of a felony, or are you currently on parole or on probation? (Yes – No) </li>
-<li>Within the last 5 years have you been treated for, been advised by a medical professional to have treatment for, or excessively used, alcohol or any drugs of abuse, or have you been convicted of operating a vehicle while impaired or under the influence of alcohol or any drugs, or had your driver’s license suspended or revoked, or attempted suicide? (Yes – No)</li>
-<li>Have you been declined or postponed for life or health insurance in the past two years? (Yes – No)</li>
-<li>Do you currently require human assistance or supervision with any specified activities such as: eating, bathing<gwmw>, ,</gwmw> bathing, transferring from bed to chair, walking or maintaining continence? (Yes – No)</li>
+<li>What is the proposed insured’s height and weight? (Yes - No)</li>
+<li>Have you had, or been advised by a member of the medical profession as having a terminal illness an illness that would reasonably be expected to cause death within 12 months), or have you been diagnosed, treated (including dialysis) or taken medication for chronic kidney disease or kidney (renal) insufficiency or kidney or liver failure or do you have paralysis of two or more extremities? (Yes - No)</li>
+<li>Have you tested positive for exposure to the HIV <gwmw>infection HIV</gwmw> antibodies in a test taken for the purpose of obtaining insurance or have you been diagnosed by a physician as having Acquired Immune Deficiency Syndrome (<a href="/burial-insurance/aids-hiv/" target="_blank" rel="noreferrer noopener">AIDS</a>), AIDS-related complex (ARC) caused by HIV infection or other sickness or condition derived from such infection? (Yes - No)</li>
+<li>Are you currently: <a href="/burial-insurance/hospitalized/" target="_blank" rel="noreferrer noopener">hospitalized</a>, confined to a bed or nursing facility, or using oxygen equipment to assist in breathing, or receiving Hospice Care? (Yes - No)</li>
+<li>Have you been diagnosed by a member of the medical profession with diabetes prior to age 30 or have you been treated by a member of the medical profession for: <a href="/burial-insurance/diabetic-insulin-shock/" target="_blank" rel="noreferrer noopener">insulin shock</a>, <a href="/burial-insurance/diabetic-coma/" target="_blank" rel="noreferrer noopener">diabetic coma</a>, retinopathy, or diabetic neuropathy? (Yes - No)</li>
+<li>Have you ever been medically diagnosed, treated, or taken medication for <a href="/burial-insurance/congestive-heart-failure/" target="_blank" rel="noreferrer noopener">congestive heart failure</a> (CHF), cardiomyopathy, <a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">Alzheimer’s</a>, <a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">dementia</a>, organic brain syndrome, <a href="/burial-insurance/schizophrenia/" target="_blank" rel="noreferrer noopener">schizophrenia</a>, <a href="/burial-insurance/bipolar-disorder/" target="_blank" rel="noreferrer noopener">bipolar disorder</a>, organic brain syndrome (acute or chronic mental dysfunction or mental incapacity, Lou Gehrig’s disease (ALS), or Huntington’s disease? (Yes - No)</li>
+<li>Within the past 24 months, have you been confined more than twice to a hospital, nursing facility, convalescent care facility, assisted living facility, mental facility, or Hospice Care? (Yes - No)</li>
+<li>Within the past 24 months, have you been diagnosed or treated by a member of the medical profession for:  internal cancer or melanoma, leukemia, lymphoma, stroke, transient ischemic attack (TIA), or have you had an amputation caused by any disease? (Yes - No)</li>
+<li>Have you been diagnosed or treated by a member of the medical profession for more than one occurrence or any metastasis of any cancer in your lifetime (excluding basal or squamous cell skin cancer), or are you currently being treated for cancer or recurrence of cancer? (Yes - No)</li>
+<li>Within the past 24 months have you:<br>a<gwmw>. </gwmw><gwmw>been</gwmw> medically diagnosed, treated by a member of the medical profession or taken medication for angina, chronic hepatitis, cystic fibrosis, Pulmonary Fibrosis, chronic obstructive pulmonary disease (COPD), chronic bronchitis, emphysema, respiratory failure or required oxygen equipment to assist in breathing<gwmw>?</gwmw> (Yes - No)<br>b. <gwmw>been</gwmw> medically diagnosed as having, been treated by a member of the medical profession or hospitalized for: heart attack, heart disease, heart or circulatory surgery (including pacemaker, by-pass, heart valve replacement, angioplasty or stent implant), uncontrolled high blood pressure or any procedure to improve circulation to the heart or brain? (Yes - No)<br>c. been medically diagnosed or treated by a member of the medical profession for: Hodgkin’s Disease, cirrhosis, liver disease, or systemic lupus (SLE) any neuromuscular disease, cerebral palsy, multiple sclerosis, or Parkinson’s disease)? (Yes - No)</li>
+<li>Within the past 10 years, have you been convicted of a felony, or are you currently on parole or on probation? (Yes - No) </li>
+<li>Within the last 5 years have you been treated for, been advised by a medical professional to have treatment for, or excessively used, alcohol or any drugs of abuse, or have you been convicted of operating a vehicle while impaired or under the influence of alcohol or any drugs, or had your driver’s license suspended or revoked, or attempted suicide? (Yes - No)</li>
+<li>Have you been declined or postponed for life or health insurance in the past two years? (Yes - No)</li>
+<li>Do you currently require human assistance or supervision with any specified activities such as: eating, bathing<gwmw>, ,</gwmw> bathing, transferring from bed to chair, walking or maintaining continence? (Yes - No)</li>
 </ol>
 
 <p><strong>STANDARD SECTION</strong>: If any question in this section is answered “Yes,” it may not necessarily exclude coverage.</p>
@@ -194,15 +192,15 @@ sidebar: true
 <p><strong>Other eligibility considerations:</strong></p>
 
 <ol>
-<li>Are you taking or have you been prescribed medication by a member of the medical profession for any impairment mentioned above? (Yes – No)</li>
-<li>Within the past 12 months, have you used any nicotine-based products, any form of electronic cigarette<gwmw> </gwmw>(including nicotine-free electronic cigarettes), or marijuana? (Yes – No)</li>
-<li>Have you applied for life insurance with other insurance companies in the last two years? (Yes – No)</li>
+<li>Are you taking or have you been prescribed medication by a member of the medical profession for any impairment mentioned above? (Yes - No)</li>
+<li>Within the past 12 months, have you used any nicotine-based products, any form of electronic cigarette<gwmw> </gwmw>(including nicotine-free electronic cigarettes), or marijuana? (Yes - No)</li>
+<li>Have you applied for life insurance with other insurance companies in the last two years? (Yes - No)</li>
 <li>Proposed Insured’s driver’s license number_______________</li>
 </ol>
 
-<h2 id="oxford-life-pricing-examples"><br><strong>Oxford Life pricing examples</strong></h2>
+<h2 id="oxford-life-pricing-examples"><br><strong>Oxford Life Assurance sample rates</strong></h2>
 
-<p>These are sample monthly rates for Oxford’s Assurance plan from when we reviewed it. Rates and plan availability can change, so ask for a current quote.</p>
+<p>These sample monthly Assurance premiums were current when we reviewed the plan. Oxford Life rates and plan availability can change, so request a current quote.</p>
 
 <table class="table-wrap" id="tablepress-139">
 <thead>
@@ -384,7 +382,7 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="getting-approved-for-burial-insurance"><br><strong>Getting approved for Oxford Life burial insurance</strong></h2>
+<h2 id="getting-approved-for-burial-insurance"><br><strong>How to get approved for Oxford Life burial insurance</strong></h2>
 
 <table class="table-wrap" id="tablepress-60">
 <thead>
@@ -417,7 +415,7 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="the-best-payment-option"><br><strong>The best payment option</strong></h2>
+<h2 id="the-best-payment-option"><br><strong>The best way to pay your burial insurance premium</strong></h2>
 
 <table class="table-wrap" id="tablepress-17">
 <thead>
@@ -485,197 +483,185 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="oxford-life-company-overview"><br><strong><strong>Oxford Life company overview </strong></strong></h2>
+<h2 id="oxford-life-company-overview"><br><strong><strong>Oxford Life Insurance Company overview</strong></strong></h2>
 
-<p>Oxford Life Insurance Company was organized and incorporated as a limited capital stock life and disability <a href="https://www.oxfordlife.com/" target="_blank" rel="noreferrer noopener">insurer</a> in Arizona on July 27, 1965. They are a wholly-owned subsidiary of AMERCO. </p>
+<p>Oxford Life Insurance Company was organized and incorporated in Arizona on July 27, 1965, as a limited capital stock life and disability <a href="https://www.oxfordlife.com/" target="_blank" rel="noreferrer noopener">insurer</a>. It is a wholly-owned subsidiary of AMERCO.</p>
 
-<p>On November 21, 1997, Oxford Life purchased 100% of the share of Encore Financial Inc., the parent company of North American Insurance Company. NAI merged with Encore Financial, becoming a subsidiary of Oxford Life.</p>
+<p>On November 21, 1997, Oxford Life bought 100% of the shares of Encore Financial Inc., parent company of North American Insurance Company (NAI). NAI merged with Encore Financial and became an Oxford Life subsidiary.</p>
 
-<p>In November 2000, Oxford Life purchased Christian Fidelity Life Insurance Company. Oxford life is licensed in 48 states and DC. Oxford Life and its subsidiaries North American Insurance and Christian Fidelity Life offer products to the senior market, including burial insurance whole life, single premium whole life, fixed indexed annuities, and Medicare supplement products.</p>
+<p>In November 2000, Oxford Life acquired Christian Fidelity Life Insurance Company. Oxford Life is licensed in 48 states and DC. With its subsidiaries North American Insurance and Christian Fidelity Life, it sells to the senior market: burial whole life insurance, single premium whole life, fixed indexed annuities and Medicare supplement plans.</p>
 
-<p><br><strong>OXFORD LIFE FINANCIAL STRENGTH</strong></p>
+<p><br><strong>OXFORD LIFE FINANCIAL STRENGTH RATING</strong></p>
 
-<p>A.M. Best awarded Oxford Life Insurance an A (Excellent) rating. This means the company is financially solvent and has enough reserves to pay its policyholder’s claims in due time.</p>
+<p>A.M. Best rates Oxford Life Insurance Company A (Excellent), meaning the company is financially solvent and holds enough reserves to pay policyholder claims on time.</p>
 
-<p>A.M. Best is a well-respected financial agency. That’s why we always look at their rating when reviewing the financial strength of insurance companies. A good score from A.M. Best shows that a company is financially stable and can continue operations in the future.</p>
+<p>We always check A.M. Best, a well-respected financial rating agency, when reviewing an insurance company’s financial strength, because a good A.M. Best score shows the company is financially stable and able to keep operating.</p>
 
-<h2 id="frequently-asked-questions"><strong>  Frequently asked questions </strong></h2>
+<h2 id="frequently-asked-questions"><strong>Oxford Life frequently asked questions</strong></h2>
 
-<p><strong>Is Oxford Life Insurance still in business?</strong></p>
+<p><strong>Is Oxford Life Insurance Company still in business?</strong></p>
 
-<p>Yes, Oxford Life Insurance is still in business.</p>
+<p>Yes, Oxford Life Insurance Company is still in business.</p>
 
 <p><br><strong>Is Oxford Life Insurance legitimate?</strong></p>
 
-<p>Yes, Oxford Life Insurance is a legitimate company providing insurance and financial services.</p>
+<p>Yes. Oxford Life is a legitimate insurance and financial services company.</p>
 
-<p><br><strong>Who owns Oxford life insurance?</strong></p>
+<p><br><strong>Who owns Oxford Life Insurance?</strong></p>
 
-<p>Oxford Life Insurance Company is owned by AMERCO, a publicly-traded financial holding company.</p>
+<p>AMERCO, a publicly traded financial holding company, owns Oxford Life Insurance Company.</p>
 
-<p><br><strong>How long has Oxford been in business?</strong></p>
+<p><br><strong>How long has Oxford Life been in business?</strong></p>
 
-<p>Oxford Life Insurance has been in business for 57 years, the company was founded in 1965.</p>
+<p>Oxford Life was founded in 1965 and has been in business for 57 years.</p>
 
-<p><br><strong>What is Oxford’s financial rating?</strong></p>
+<p><br><strong>What is Oxford Life’s financial strength rating?</strong></p>
 
-<p>Oxford Life Insurance has a financial rating of A (Excellent) from A.M. Best, one of the leading independent insurance rating agencies.</p>
+<p>A.M. Best, one of the leading independent insurance rating agencies, rates Oxford Life Insurance A (Excellent).</p>
 
-<p><br><strong>What is Oxford’s website?</strong></p>
+<p><br><strong>What is Oxford Life’s website?</strong></p>
 
-<p>The Oxford Life Insurance website is https://www.oxfordlife.com/.</p>
+<p>Oxford Life Insurance Company’s website is https://www.oxfordlife.com/.</p>
 
-<p><br><strong>What are the company’s hours of operation?</strong></p>
+<p><br><strong>What are Oxford Life’s customer service hours?</strong></p>
 
-<p>The Oxford Life Insurance customer service department is open from Monday through Friday, 8:00 a.m. to 7:00 p.m.</p>
+<p>Oxford Life’s customer service department is open Monday through Friday, 8:00 a.m. to 7:00 p.m.</p>
 
-<p><br><strong>What is Oxford life insurance phone number?</strong></p>
+<p><br><strong>What is Oxford Life’s phone number?</strong></p>
 
-<p>The Oxford Life Insurance phone number is 866-641-9999.</p>
+<p>Call Oxford Life Insurance at 866-641-9999.</p>
 
-<p><br><strong>What is the company’s mailing address?</strong></p>
+<p><br><strong>What is Oxford Life’s mailing and corporate address?</strong></p>
 
-<p>The mailing address for Oxford Life Insurance is:</p>
+<p>Oxford Life Insurance Company’s mailing address is:</p>
 
 <p>Oxford Life Insurance Company <br>2721 N Central Ave <br>Phoenix, AZ 85004</p>
 
-<p><br><strong>What is Oxford’s fax number??</strong></p>
+<p><br><strong>What is Oxford Life’s fax number?</strong></p>
 
-<p>Oxford’s fax number is 877-584-2777.</p>
+<p>Oxford Life’s fax number is 877-584-2777.</p>
 
-<p><br><strong>What is Oxford’s email address?</strong></p>
+<p><br><strong>What is Oxford Life’s email address?</strong></p>
 
-<p>Oxford’s email address is oxfordphs@oxfordlife.com</p>
+<p>Oxford Life’s email address is oxfordphs@oxfordlife.com</p>
 
-<p><br><strong>What is Oxford’s members’ login?</strong></p>
+<p><br><strong>Where is the Oxford Life member login?</strong></p>
 
-<p>The Oxford Life Insurance members’ login is https://www.oxfordlife.com/Login.aspx.</p>
+<p>Oxford Life policyholders log in at https://www.oxfordlife.com/Login.aspx.</p>
 
-<p><br><strong>Where is Oxford located?</strong></p>
+<p><br><strong>Where is Oxford Life located?</strong></p>
 
-<p>Oxford is headquartered in Phoenix, Arizona.</p>
+<p>Oxford Life Insurance Company is headquartered in Phoenix, Arizona.</p>
 
-<p><br><strong>What are Oxford’s products?</strong></p>
+<p><br><strong>What life insurance products does Oxford Life offer?</strong></p>
 
-<p>Oxford offers a variety of life insurance products, including term life, whole life, universal life, and variable life insurance policies.</p>
+<p>Oxford Life offers term life, whole life, universal life and variable life insurance policies.</p>
 
-<p><br><strong>What is Oxford’s corporate address?</strong></p>
+<p><br><strong>Where can I find Oxford Life insurance reviews?</strong></p>
 
-<p>Oxford corporate address is: Oxford Life Insurance Company 2721 N Central Ave Phoenix, AZ 85004</p>
+<p>This review shows how Oxford Life measures up against other burial insurance companies.</p>
 
-<p><br><strong>Where can I find Oxford life insurance reviews?</strong></p>
+<p><br><strong>Where can I find Oxford Life’s BBB reviews?</strong></p>
 
-<p>Keep reading to find out how Oxford measures up from other insurance companies.</p>
+<p>Oxford Life’s Better Business Bureau (BBB) reviews are at https://www.bbb.org/us/az/phoenix/profile/life-insurance-companies/oxford-life-insurance-company-0443-90023851.</p>
 
-<p><br><strong>Where can I find Oxford BBB reviews?</strong></p>
+<p><br><strong>How can I get an Oxford Life insurance quote or pricing?</strong></p>
 
-<p>The Oxford BBB reviews can be found here: https://www.bbb.org/us/az/phoenix/profile/life-insurance-companies/oxford-life-insurance-company-0443-90023851.</p>
+<p>To compare final expense quotes and rates, select Male or Female in the Get Pricing box on this page.</p>
 
-<p><br><strong>How can I get an Oxford life insurance quote?</strong></p>
+<p><br><strong>How do I pay my Oxford Life premium online?</strong></p>
 
-<p>To compare final expense quotes, select Male or Female in the Get Pricing box on this page.</p>
+<p>Log in to your account on the Oxford Life website and click the “Make a Payment” link.</p>
 
-<p><br><strong>How can I make Oxford insurance online payment?</strong></p>
+<p><br><strong>Where is Oxford Life’s life insurance claim form?</strong></p>
 
-<p>You can make an Oxford insurance online payment by logging into your account on the Oxford website and clicking on the “Make a Payment” link.</p>
+<p>Log in to your account on the Oxford Life website and click the “File a Claim” link.</p>
 
-<p><br><strong>How can I access Oxford’s life insurance claim form?</strong></p>
+<p><br><strong>Where can I check complaints against Oxford Life?</strong></p>
 
-<p>You can access Oxford’s life insurance claim form by logging into your account on the Oxford website and clicking on the “File a Claim” link.</p>
+<p>Search for Oxford Life Insurance by name on the National Association of Insurance Commissioners (NAIC) complaint search at https://www.naic.org/complaint_search.htm.</p>
 
-<p><br><strong>Where can I check Oxford’s life insurance complaints?</strong></p>
+<p><br><strong>What is the minimum age to apply for Oxford Life coverage?</strong></p>
 
-<p>You can check Oxford’s life insurance complaints by visiting the National Association of Insurance Commissioners (NAIC) website. The website is https://www.naic.org/complaint_search.htm, and you can search for Oxford Life Insurance by name.</p>
+<p>You must be at least 18 to apply for Oxford Life insurance coverage.</p>
 
-<p><br><strong>What are the different life insurance products offered by Oxford?</strong></p>
+<p><br><strong>Can I buy Oxford Life insurance if I’m not a U.S. citizen?</strong></p>
 
-<p>Oxford offers a variety of life insurance products, including term life, whole life, universal life, and variable life insurance policies.</p>
+<p>No. Oxford Life insurance is available only to U.S. citizens and permanent residents.</p>
 
-<p><br><strong>How old do you have to be to apply for Oxford insurance coverage?</strong></p>
+<p><br><strong>Can you get first-day coverage with Oxford Life?</strong></p>
 
-<p>The minimum age to apply for Oxford insurance coverage is 18.</p>
+<p>Yes, Oxford Life offers first-day coverage to applicants who qualify.</p>
 
-<p><br><strong>Can I get life insurance with Oxford if I am not a U.S. citizen?</strong></p>
+<p><br><strong>What are the pros and cons of Oxford Life insurance?</strong></p>
 
-<p>No, Oxford insurance is available only to U.S. citizens and permanent residents.</p>
+<p>The advantages and disadvantages sections of this review cover what people like and don’t like about Oxford Life insurance.</p>
 
-<p><br><strong>Can you get first-day coverage with Oxford?</strong></p>
+<p><br><strong>How much does Oxford Life insurance cost?</strong></p>
 
-<p>Yes, you can get first-day coverage with Oxford.</p>
+<p>Oxford Life premiums depend on your age, gender, coverage amount and location.</p>
 
-<p><br><strong>What are the pros and cons of Oxford life insurance?</strong></p>
+<p><br><strong>Is Oxford Life an A-rated life insurance company?</strong></p>
 
-<p>Keep reading to find out what people like and don’t like about Oxford life insurance.</p>
+<p>Yes, Oxford Life is an A-rated life insurance company.</p>
 
-<p><br><strong>What does Oxford life insurance cost?</strong></p>
+<p><br><strong>Is Oxford Life insurance expensive?</strong></p>
 
-<p>Oxford life insurance costs depend on age, gender, coverage amount, and location.</p>
+<p>Not necessarily. Oxford Life’s cost depends on your coverage and other factors.</p>
 
-<p><br><strong>Where can I get Oxford insurance pricing?</strong></p>
+<p><br><strong>Can I pay Oxford Life premiums with a credit card?</strong></p>
 
-<p>To compare final expense pricing, select Male or Female in the Get Pricing box on this page.</p>
+<p>Yes, Oxford Life accepts credit card payments for life insurance premiums.</p>
 
-<p><br><strong>Is Oxford an A-rated life insurance company?</strong></p>
+<p><br><strong>Does Oxford Life sell whole life insurance?</strong></p>
 
-<p>Yes, Oxford is an A-rated life insurance company.</p>
+<p>Yes, Oxford Life sells whole life insurance.</p>
 
-<p><br><strong>Is Oxford insurance expensive?</strong></p>
+<p><br><strong>Does Oxford Life sell term life insurance?</strong></p>
 
-<p>Oxford insurance is not necessarily expensive, but it depends on your coverage and other factors.</p>
+<p>Yes, Oxford Life sells term life insurance.</p>
 
-<p><br><strong>Can I pay Oxford life insurance premiums with a credit card?</strong></p>
+<p><br><strong>Does Oxford Life require a medical exam?</strong></p>
 
-<p>Yes, you can pay Oxford life insurance premiums with a credit card.</p>
+<p>No. You don’t need a medical exam to qualify for Oxford Life insurance.</p>
 
-<p><br><strong>Can I get whole life insurance from Oxford?</strong></p>
+<p><br><strong>Does Oxford Life ask health questions?</strong></p>
 
-<p>Yes, you can get whole life insurance from Oxford.</p>
+<p>Yes, Oxford Life asks health questions for its first-day coverage plan.</p>
 
-<p><br><strong>Can I get term life insurance from Oxford?</strong></p>
+<p><br><strong>Does Oxford Life have a waiting period?</strong></p>
 
-<p>Yes, you can get term life insurance from Oxford.</p>
+<p>No. Oxford Life offers a first-day coverage plan with no waiting period.</p>
 
-<p><br><strong>Do you need a medical exam to qualify for Oxford life insurance?</strong></p>
+<p><br><strong>Does Oxford Life insurance build cash value?</strong></p>
 
-<p>No, you do not need a medical exam to qualify for Oxford life insurance.</p>
+<p>Yes, Oxford Life whole life insurance accumulates cash value.</p>
 
-<p><br><strong>Does Oxford ask health questions?</strong></p>
+<p><br><strong>What other benefits does Oxford Life offer?</strong></p>
 
-<p>Oxford asks health questions for their first-day coverage plan.</p>
+<p>Oxford Life offers insurance riders as added benefits for policyholders.</p>
 
-<p><br><strong>Does Oxford have a waiting period for?</strong></p>
+<p><br><strong>Does Oxford Life insurance expire?</strong></p>
 
-<p>Oxford does not have a waiting period, they offer a first-day coverage plan.</p>
+<p>No, Oxford Life whole life insurance does not expire.</p>
 
-<p><br><strong>Does Oxford life insurance accumulate Oxford life insurance accumulates cash value?</strong></p>
+<p><br><strong>How do I replace my Oxford Life policy?</strong></p>
 
-<p>Oxford’s whole life insurance does accumulate cash value.</p>
+<p>An independent insurance agent can help you find a better policy to replace your Oxford Life coverage.</p>
 
-<p><br><strong>What other benefits does Oxford offers?</strong></p>
+<p><br><strong>How do I cancel my Oxford Life policy?</strong></p>
 
-<p>Oxford offers insurance riders as additional benefits to policyholders.</p>
+<p>Contact Oxford Life Insurance Company directly to cancel your policy.</p>
 
-<p><br><strong>Does Oxford life insurance expire?</strong></p>
+<p><br><strong>Can I renew my Oxford Life policy?</strong></p>
 
-<p>Oxford’s whole life insurance does not expire.</p>
-
-<p><br><strong>How can I find a replacement for my Oxford insurance policy?</strong></p>
-
-<p>Work with an independent insurance agent to help you find a better policy than your Oxford insurance.</p>
-
-<p><br><strong>How do I cancel my Oxford insurance policy??</strong></p>
-
-<p>You can cancel your Oxford insurance policy by contacting the company directly.</p>
-
-<p><br><strong>Can I renew my Oxford life insurance policy?</strong></p>
-
-<p>Yes, you can renew your Oxford life insurance policy.</p>
+<p>Yes, you can renew your Oxford Life insurance policy.</p>
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate founded Funeral Funds to give people clear, simple help with life insurance. He’s licensed in most states and helps clients with whole life, burial, cremation, funeral coverage, term life, disability insurance, and IUL. Randy uses every modern tool available to help clients qualify for the lowest rates, and he works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos written in plain language, with accurate details and practical steps for making smart financial decisions. Learn more about me, my NPN (National Producer Number) and my state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>, and read my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
