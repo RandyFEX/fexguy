@@ -1,15 +1,15 @@
 ---
-title: "Life Insurance for HIV positive - [Use Caution]"
-description: "Burial insurance, final expense, or life insurance for HIV positive is available with no medical questions. Compare prices here and get quote"
+title: "Life Insurance for HIV Positive: Guaranteed Issue Options"
+description: "HIV positive? The final expense plans we recommend offer guaranteed issue whole life with a two-year waiting period and no medical exam. Compare quotes."
 robots: "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/life-insurance-for-hiv-positive/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Life Insurance for HIV positive - [Use Caution]"},{"property":"og:description","content":"Burial insurance, final expense, or life insurance for HIV positive is available with no medical questions. Compare prices here and get quote"},{"property":"og:url","content":"https://funeralfunds.com/life-insurance-for-hiv-positive/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Uncategorized"},{"property":"og:updated_time","content":"2026-04-17T18:51:09-05:00"},{"property":"article:published_time","content":"2026-04-17T18:50:32-05:00"},{"property":"article:modified_time","content":"2026-04-17T18:51:09-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Life Insurance for HIV positive - [Use Caution]"},{"name":"twitter:description","content":"Burial insurance, final expense, or life insurance for HIV positive is available with no medical questions. Compare prices here and get quote"},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"10 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/\",\"name\":\"Life Insurance for HIV Positive [Use Caution]\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/#webpage\",\"url\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/\",\"name\":\"Life Insurance for HIV positive - [Use Caution]\",\"datePublished\":\"2026-04-17T18:50:32-05:00\",\"dateModified\":\"2026-04-17T18:51:09-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Life Insurance for HIV positive - [Use Caution]\",\"keywords\":\"life insurance for HIV positive\",\"datePublished\":\"2026-04-17T18:50:32-05:00\",\"dateModified\":\"2026-04-17T18:51:09-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"Burial insurance, final expense, or life insurance for HIV positive is available with no medical questions. Compare prices here and get quote\",\"name\":\"Life Insurance for HIV positive - [Use Caution]\",\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/#webpage\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/#webpage\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Life Insurance for HIV Positive: Guaranteed Issue Options"},{"property":"og:description","content":"HIV positive? The final expense plans we recommend offer guaranteed issue whole life with a two-year waiting period and no medical exam. Compare quotes."},{"property":"og:url","content":"https://funeralfunds.com/life-insurance-for-hiv-positive/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Uncategorized"},{"property":"og:updated_time","content":"2026-04-17T18:51:09-05:00"},{"property":"article:published_time","content":"2026-04-17T18:50:32-05:00"},{"property":"article:modified_time","content":"2026-04-17T18:51:09-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Life Insurance for HIV Positive: Guaranteed Issue Options"},{"name":"twitter:description","content":"HIV positive? The final expense plans we recommend offer guaranteed issue whole life with a two-year waiting period and no medical exam. Compare quotes."},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"10 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/\",\"name\":\"Life Insurance for HIV Positive [Use Caution]\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/#webpage\",\"url\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/\",\"name\":\"Life Insurance for HIV Positive: Guaranteed Issue Options\",\"datePublished\":\"2026-04-17T18:50:32-05:00\",\"dateModified\":\"2026-04-17T18:51:09-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Life Insurance for HIV Positive: Guaranteed Issue Options\",\"keywords\":\"life insurance for HIV positive\",\"datePublished\":\"2026-04-17T18:50:32-05:00\",\"dateModified\":\"2026-04-17T18:51:09-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"HIV positive? The final expense plans we recommend offer guaranteed issue whole life with a two-year waiting period and no medical exam. Compare quotes.\",\"name\":\"Life Insurance for HIV Positive: Guaranteed Issue Options\",\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/#webpage\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/life-insurance-for-hiv-positive/#webpage\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Life Insurance for HIV Positive [Use Caution]</h1>
+<h1>HIV Positive Life Insurance: Guaranteed Issue Coverage</h1>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img fetchpriority="high" decoding="async" loading="eager" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="Final Expense Guy"></picture>
 
@@ -21,13 +21,13 @@ sidebar: true
 
 <p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• HIV doesn’t automatically disqualify you from life insurance anymore<br>• For the final expense plans we recommend, HIV means guaranteed issue coverage with a two-year waiting period<br>• Stable treatment and undetectable viral load are key to approval<br>• Many companies still charge higher rates due to added risk<br>• Some applicants get declined if health history isn’t well controlled<br>• Guaranteed issue policies cost more and limit your coverage amount<br>• Lying about HIV status can void your policy and deny claims</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• HIV no longer automatically disqualifies you from life insurance<br>• With the final expense plans we recommend, HIV means guaranteed issue coverage with a two-year waiting period<br>• Stable treatment and an undetectable viral load are key to approval<br>• Many insurance companies still charge higher rates for the added risk<br>• Some applicants are declined when their health history isn’t well controlled<br>• Guaranteed issue policies cost more and cap your coverage amount<br>• Lying about HIV status can void your policy and get claims denied</p>
 
 <p>Getting life insurance for HIV positive individuals is possible today, but it depends heavily on how well the condition is managed. Insurance companies look closely at your viral load, CD4 count, and treatment history to decide if you qualify and what you’ll pay. If your health is stable and documented over time, you may qualify for term or whole life insurance with some companies. If not, you may be pushed into guaranteed issue policies that cost more and offer less coverage. For the final expense plans we recommend, being HIV positive means guaranteed issue coverage with a two-year waiting period. The difference comes down to timing, medical consistency, and choosing the right company.</p>
 
 <p>Get a quote on this page by completing my quote request form now.</p>
 
-<p><strong>IMPORTANT: Being HIV positive puts you in the high-risk category which will result in a mandatory two-year waiting period with every final expense insurance company we recommend. None of these companies will offer you a first-day coverage plan if you are HIV positive.</strong></p>
+<p><strong>IMPORTANT: Being HIV positive puts you in the high-risk category and means a mandatory two-year waiting period with every final expense insurance company we recommend. None of these companies will offer you a first-day coverage plan if you are HIV positive.</strong></p>
 
 <table>
 <thead>
@@ -39,22 +39,22 @@ sidebar: true
 <tr>
 <td>
 <ul>
-<li><a href="#best-option-for-people-with-hiv">Best Option For People With HIV</a></li>
-<li><a href="#burial-insurance-to-avoid">Burial Insurance To Avoid</a></li>
-<li><a href="#best-burial-insurance">Best Burial Insurance</a></li>
-<li><a href="#do-i-need-a-medical-exam">Do I Need A Medical Exam?</a></li>
-<li><a href="#determining-insurance-needs">Determining Insurance Needs</a></li>
-<li><a href="#best-way-to-pay-premiums">Best Way To Pay Premiums</a></li>
+<li><a href="#best-option-for-people-with-hiv">Best Insurance Option With HIV</a></li>
+<li><a href="#burial-insurance-to-avoid">Burial Insurance Plans to Avoid</a></li>
+<li><a href="#best-burial-insurance">Best Burial Insurance for HIV Positive</a></li>
+<li><a href="#do-i-need-a-medical-exam">Do I Need a Medical Exam?</a></li>
+<li><a href="#determining-insurance-needs">How Much Coverage to Buy</a></li>
+<li><a href="#best-way-to-pay-premiums">Best Way to Pay Premiums</a></li>
 <li><a href="#burial-insurance-riders">Burial Insurance Riders</a></li>
 </ul>
 </td>
 <td>
 <ul>
-<li><a href="#should-i-tell-the-insurance-company">Should I Tell The Insurance Company?</a></li>
-<li><a href="#why-do-you-need-life-insurance">Why Do You Need Life Insurance?</a></li>
-<li><a href="#can-you-get-life-insurance-if-you-were-declined">Can You Get Life Insurance If You Were Declined?</a></li>
-<li><a href="#benefits-of-burial-insurance">Benefits Of Burial Insurance</a></li>
-<li><a href="#uses-of-final-expense-insurance">Uses Of Final Expense Insurance</a></li>
+<li><a href="#should-i-tell-the-insurance-company">Should I Tell the Insurance Company?</a></li>
+<li><a href="#why-do-you-need-life-insurance">Why Buy Life Insurance With HIV?</a></li>
+<li><a href="#can-you-get-life-insurance-if-you-were-declined">Coverage After an HIV Decline</a></li>
+<li><a href="#benefits-of-burial-insurance">Benefits of Burial Insurance</a></li>
+<li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
 <li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help</a></li>
 </ul>
 </td>
@@ -64,72 +64,72 @@ sidebar: true
 
 <h2 id="best-option-for-people-with-hiv"><strong>What is my best insurance option if I have a history of HIV?</strong></h2>
 
-<p>People with HIV can easily qualify for a guaranteed issue life insurance policy or automatic approval life insurance. This type of insurance policy does not require a medical exam or asking any health questions. Acceptance is guaranteed regardless of health condition. </p>
+<p>People with HIV can easily qualify for guaranteed issue life insurance, also called automatic approval life insurance: no medical exam, no health questions, and acceptance guaranteed regardless of health condition. </p>
 
-<p>Guaranteed acceptance life insurance is a small whole life insurance policy for covering final expenses and burial costs. Most plans are designed for people ages 50-85 years old.</p>
+<p>Guaranteed acceptance life insurance is a small whole life policy that covers final expenses and burial costs, and most plans are designed for ages 50-85.</p>
 
 <p><strong>Best Option:</strong> Guaranteed issue life insurance</p>
 
-<p><br><strong>WHAT ARE THE REQUIREMENTS TO QUALIFY FOR GUARANTEED ISSUE LIFE INSURANCE?</strong></p>
+<p><br><strong>WHO QUALIFIES FOR GUARANTEED ISSUE LIFE INSURANCE?</strong></p>
 
-<p>Only three requirements must be met before an applicant can qualify.</p>
+<p>An applicant has to meet only three requirements:</p>
 
 <ol>
-<li>The applicant must be a US citizen</li>
-<li>The product must be available in your state.</li>
-<li>The applicant must be between the ages of 50-85.</li>
+<li>The applicant is a US citizen.</li>
+<li>The product is available in your state.</li>
+<li>The applicant is between the ages of 50-85.</li>
 </ol>
 
 <p><br><strong>PROS OF GUARANTEED ISSUE LIFE INSURANCE</strong></p>
 
 <ol>
-<li>Guaranteed acceptance life insurance policies&#160;<strong>require no medical exams</strong>, so people with poor health, like dialysis patients, can receive coverage automatically. Since there is no medical underwriting, application approval will only take days, not weeks.</li>
-<li>Guaranteed life insurance, like traditional term life insurance, pays cash to a beneficiary upon the insured’s death.</li>
-<li>You cannot be turned down even if you have a pre-existing condition. You’ll qualify for this policy as long as you are a US citizen and you meet the age requirement of 40-85.</li>
-<li>Small face amount options. Most guaranteed issue policies allow you to buy as low as $5,000 in coverage. You can only buy the amount that you need. You can do so to ensure your final expenses are taken care of.</li>
+<li>Guaranteed acceptance policies&#160;<strong>require no medical exams</strong>, so people in poor health, such as dialysis patients, receive coverage automatically, and with no medical underwriting, approval takes days, not weeks.</li>
+<li>Like traditional term life insurance, guaranteed life insurance pays cash to a beneficiary when the insured dies.</li>
+<li>A pre-existing condition can't get you turned down: you qualify as long as you are a US citizen and meet the age requirement of 40-85.</li>
+<li>Small face amounts. Most guaranteed issue policies start as low as $5,000, so you buy only the coverage you need to pay your final expenses.</li>
 </ol>
 
 <p><br><strong>CONS OF GUARANTEED ISSUE LIFE INSURANCE</strong></p>
 
 <ol>
-<li>Guaranteed acceptance life insurance policies are&#160;<strong>usually limited to $25,000 in coverage</strong>. While it’s possible to buy multiple policies to make the total coverage exceed the $25,000 in coverage, it’s not a great option to consider financially.</li>
-<li>Most guaranteed acceptance life insurance policies cost more than traditional term or whole life insurance policies that require a medical exam. The cost of the premium is higher because insurance companies take on higher risk with this type of policy; they must charge more to cover their increased risk.</li>
-<li>Waiting period: All guaranteed issue life insurance policies have a graded benefit clause which states guaranteed life insurance policy will not provide coverage for natural causes of death for a specified period, typically two years once you purchase your life insurance policy.</li>
+<li>Guaranteed acceptance policies are&#160;<strong>usually limited to $25,000 in coverage</strong>. Buying multiple policies can push total coverage past $25,000, but it's not a good financial choice.</li>
+<li>Most guaranteed acceptance policies cost more than traditional term or whole life insurance that requires a medical exam, because insurance companies take on higher risk and charge more to cover it.</li>
+<li>Waiting period: All guaranteed issue life insurance policies have a graded benefit clause stating the policy won't cover a natural cause of death for a specified period, typically two years after you buy it.</li>
 </ol>
 
-<p>A two-year waiting period before your guaranteed acceptance life insurance policy will provide coverage for natural causes of death.</p>
+<p>That means a two-year waiting period before a guaranteed acceptance policy covers a natural death.</p>
 
 <p><br><strong>DEATH BY NATURAL CAUSES</strong></p>
 
-<p>It is essential to understand what death by natural cause is. A&#160;<strong>natural cause of death</strong>&#160;is any type of death that is caused by an illness.&#160; An illness such as heart disease, cancer, stroke, diabetes, etc.</p>
+<p>A&#160;<strong>natural cause of death</strong>&#160;is any death caused by an illness, such as heart disease, cancer, stroke or diabetes.</p>
 
-<p>If an insured dies due to natural causes during the waiting period, insurance companies will refund all the premiums paid to the beneficiary plus 7-10% interest.</p>
+<p>If the insured dies of natural causes during the waiting period, insurance companies refund all premiums paid to the beneficiary plus 7-10% interest.</p>
 
-<p>Guaranteed acceptance life insurance policies can cover&#160;<strong>accidental deaths</strong>&#160;immediately, such as motor vehicle accidents, slips and falls, or natural disasters, as long as the death meets the policy’s definition of an accident.</p>
+<p>Guaranteed acceptance policies can cover&#160;<strong>accidental deaths</strong>&#160;immediately, such as motor vehicle accidents, slips and falls or natural disasters, as long as the death meets the policy's definition of an accident.</p>
 
 <h2 id="burial-insurance-to-avoid"><br><strong>What types of burial insurance should I avoid?</strong></h2>
 
 <table class="table-wrap" id="tablepress-23">
 <thead>
 <tr>
-<th>PLANS TO AVOID</th><th>WHY?</th>
+<th>BURIAL INSURANCE PLANS TO AVOID</th><th>WHY TO AVOID THEM</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Term life</td><td>Premiums increase after 5 years. Coverage ends after 80.</td>
+<td>Term life</td><td>Premiums increase after 5 years; coverage ends after 80.</td>
 </tr>
 <tr>
 <td>Pre-paid funeral plans</td><td>Expensive</td>
 </tr>
 <tr>
-<td>Universal life</td><td>Tied with stocks</td>
+<td>Universal life</td><td>Tied to the stock market</td>
 </tr>
 <tr>
 <td>Plans offering "teaser rates"</td><td>$9.95 per unit plans or $1 buys $100,000 coverage</td>
 </tr>
 <tr>
-<td>Over priced plans</td><td>Insurance from TV and junk mail </td>
+<td>Overpriced plans</td><td>Insurance sold through TV ads and junk mail </td>
 </tr>
 <tr>
 <td>Plans that accept mail-in payments</td><td>Risky</td>
@@ -145,7 +145,7 @@ sidebar: true
 
 <h2 id="best-burial-insurance"><br><strong>What type of burial insurance is best?</strong></h2>
 
-<p>For HIV-positive applicants, the best final expense option is a guaranteed issue whole life plan with a two-year waiting period. Here’s what it includes:</p>
+<p>For HIV-positive applicants, the best final expense option is a guaranteed issue whole life plan with a two-year waiting period, which includes:</p>
 
 <table>
 <thead>
@@ -168,7 +168,7 @@ sidebar: true
 <td>YES</td>
 </tr>
 <tr>
-<td>Easy to get approved</td>
+<td>Easy Approval</td>
 <td>YES</td>
 </tr>
 <tr>
@@ -180,11 +180,11 @@ sidebar: true
 <td>YES</td>
 </tr>
 <tr>
-<td>Death Claims Pay Fast</td>
+<td>Fast Death Claim Payment</td>
 <td>YES</td>
 </tr>
 <tr>
-<td>Builds cash value</td>
+<td>Builds Cash Value</td>
 <td>YES</td>
 </tr>
 <tr>
@@ -194,21 +194,21 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="do-i-need-a-medical-exam"><br><strong>If I’m HIV positive, do I need a medical exam to qualify? </strong></h2>
+<h2 id="do-i-need-a-medical-exam"><br><strong>If I'm HIV positive, do I need a medical exam to qualify? </strong></h2>
 
-<p>You are NOT required to take a medical exam to qualify for burial insurance for HIV-positive.</p>
+<p>No. Burial insurance for HIV-positive applicants does NOT require a medical exam.</p>
 
-<p>When you apply for burial insurance, you only have to answer basic questions about your health. The application process is simple; you don’t need to provide medical records or blood and urine samples.</p>
+<p>The burial insurance application asks only basic health questions, with no medical records and no blood or urine samples.</p>
 
-<p>You’ll get the official approval from the insurance company often within minutes!</p>
+<p>The insurance company's official approval often comes within minutes!</p>
 
-<h2 id="determining-insurance-needs"><br><strong>How much insurance do I need if I’m HIV positive?</strong></h2>
+<h2 id="determining-insurance-needs"><br><strong>How much insurance do I need if I'm HIV positive?</strong></h2>
 
-<p>The amount of burial insurance you should buy varies depending on your personal and financial circumstances. However, burial insurance should cover the cost of your funeral, burial, and final expenses.</p>
+<p>The right amount of burial insurance depends on your personal and financial circumstances, but it should cover your funeral, burial and final expenses.</p>
 
-<p>The first step to figuring out how much burial insurance you need is to know your end-of-life expenses. Your funeral cost is often the biggest single expense you need to pay. Other end-of-life expenses to consider are your outstanding medical bills, living expenses, credit card bills, and other debts.</p>
+<p>Start by adding up your end-of-life expenses. The funeral is often the biggest single cost, followed by outstanding medical bills, living expenses, credit card bills and other debts.</p>
 
-<p>Here’s an example of a funeral cost breakdown from the National Funeral Directors Association.</p>
+<p>Here's a funeral cost breakdown from the National Funeral Directors Association.</p>
 
 <p><br>
 </p>
@@ -224,7 +224,7 @@ sidebar: true
 <td>Non-declinable basic services fee</td><td>$2,300</td>
 </tr>
 <tr>
-<td>Removal/ transfer of remains to funeral home</td><td>$350</td>
+<td>Removal/transfer of remains to funeral home</td><td>$350</td>
 </tr>
 <tr>
 <td>Embalming &amp; preparation of the body</td><td>$1,050</td>
@@ -264,76 +264,76 @@ sidebar: true
 
 <h2 id="best-way-to-pay-premiums"><br><strong>How should I pay my premiums?</strong></h2>
 
-<p>The best way to pay your premium is through a savings or checking account. We recommend you set a bank draft from your savings or checking account. That way, the bank will automatically pay your premium each month, and you don’t need to worry about your policy lapsing due to non-payment.</p>
+<p>Pay your premium by automatic bank draft from your savings or checking account: the bank pays it every month, so your policy won't lapse for non-payment.</p>
 
 <h2 id="burial-insurance-riders"><br><strong>HIV and burial insurance riders</strong></h2>
 
-<p>Insurance policy riders add benefits to your policy. Adding insurance riders will enhance your policy to fit your needs. Some riders are built into your policy, while others can be added at an additional cost. Most riders are affordable, and it involves little to no underwriting.</p>
+<p>Riders add benefits that tailor a burial insurance policy to your needs. Some come built into the policy and others cost extra, but most riders are affordable and involve little to no underwriting.</p>
 
-<p>Here’s a list of common burial insurance riders:</p>
+<p>Common burial insurance riders:</p>
 
 <p><br>
 </p>
 
 <h2 id="should-i-tell-the-insurance-company"><br><strong>Should you tell the life insurance company that you are HIV positive?</strong></h2>
 
-<p>You are required to disclose your current health status to an insurance company only when you are asked to divulge that information for coverage. You are not required to share your information if they do not ask about your HIV infection or any health-related issues.</p>
+<p>You're required to disclose your current health status only when an insurance company asks for it as part of the application. If the application doesn't ask about HIV infection or any health-related issues, you don't have to share that information.</p>
 
-<p><strong>You must be honest about health-related questions you are asked during a medical exam for HIV life insurance. </strong></p>
+<p><strong>Answer every health question honestly, including questions asked during a medical exam for HIV life insurance. </strong></p>
 
-<p>You must be aware that most life insurance policies have a contestability clause. It extends to two years after you bought the policy. During this period, your life insurance company can challenge a claim or cancel your policy if you are found to be lying about your health condition.</p>
+<p>Most life insurance policies have a contestability clause lasting two years from purchase, and during that period the insurance company can challenge a claim or cancel your policy if it finds you lied about your health.</p>
 
 <h2 id="why-do-you-need-life-insurance"><br><strong>Why do you need to buy life insurance if you have HIV?</strong></h2>
 
-<p>HIV can cause AIDS, which results in failure of the immune system to combat life-threatening infections, leading to premature death.</p>
+<p>HIV can cause AIDS, a failure of the immune system to fight life-threatening infections that leads to premature death.</p>
 
-<p><strong>Buying life insurance is imperative for an individual with HIV who is confronted with the harsh reality of death.</strong></p>
+<p><strong>For someone with HIV facing the harsh reality of death, buying life insurance is imperative.</strong></p>
 
-<p id="Can-You-Get-HIV-Life-Insurance-If-You-Were-Declined-Due-to-HIV?">Buying life insurance can serve a different purpose. The first purpose of having life insurance for HIV-positive is to cover the final expenses. HIV life insurance can be used to pay funeral and burial costs and medical bills not covered by health insurance. It will ease the financial burden on the surviving family members.</p>
+<p id="Can-You-Get-HIV-Life-Insurance-If-You-Were-Declined-Due-to-HIV?">Life insurance for HIV-positive applicants serves several purposes. The first is covering final expenses: the death benefit pays funeral and burial costs and medical bills health insurance doesn't cover, easing the financial burden on surviving family members.</p>
 
-<p>Life insurance death benefits can also help replace your income if you pass away. Your beneficiaries can use the death benefit payout to pay off their mortgage or secure college educations for their children.</p>
+<p>The death benefit can also replace your income, so beneficiaries can pay off a mortgage or fund their children's college educations.</p>
 
-<p>More often, people with HIV leave their families with massive medical debts to pay. Life insurance can provide a financial legacy for the survivors, which can be used to pay medical bills incurred before death. HIV burial insurance provides people with HIV with peace of mind knowing that their family will be taken care of after their death.</p>
+<p>People with HIV more often leave their families with massive medical debts, and a life insurance payout gives survivors a financial legacy to pay medical bills incurred before death. HIV burial insurance brings peace of mind that your family will be taken care of.</p>
 
 <h2 id="can-you-get-life-insurance-if-you-were-declined"><br><strong>Can you get HIV life insurance if you were declined due to HIV?</strong></h2>
 
-<p>The good news is YES! You can still qualify for life insurance even if you were declined in the past. Tell us upfront if you were rejected by insurance companies specializing in HIV life insurance underwriting.</p>
+<p>YES! You can still qualify for life insurance after a past decline. Tell us upfront if insurance companies specializing in HIV life insurance underwriting rejected you.</p>
 
-<p>We need to know if the actual HIV life insurance program declined you or if you were declined before the company had an HIV program in place.</p>
+<p>We need to know whether the company's actual HIV life insurance program declined you, or whether you were declined before the company had an HIV program in place.</p>
 
 <h2 id="benefits-of-burial-insurance"><br><strong>Benefits of burial &amp; funeral insurance</strong></h2>
 
-<p><strong>Here are some of the benefits of purchasing a burial or funeral policy:</strong></p>
+<p><strong>What a burial or funeral insurance policy gives you:</strong></p>
 
 <ul>
-<li><strong>No medical exam or doctor’s visit is </strong>required: easy to get approved.</li>
-<li>Ease of issue: easy to qualify and get insurance coverage.</li>
-<li>No Money Down to get approved: have your policy start whenever you want.</li>
-<li>Level premium: your premium will never increase.</li>
-<li>Fixed death benefit: your death benefit will never decrease for any reason.</li>
-<li>Permanent protection: your policy can not be canceled by the life insurance company if you continue to pay your premiums.</li>
-<li>Tax-free: the death benefit is directly paid to your beneficiary tax-free upon your death.</li>
+<li><strong>No medical exam or doctor's visit </strong>required.</li>
+<li>Ease of issue: simple to qualify for and get coverage.</li>
+<li>No Money Down to get approved: start your policy whenever you want.</li>
+<li>Level premium: your premium never increases.</li>
+<li>Fixed death benefit: your death benefit never decreases for any reason.</li>
+<li>Permanent protection: the life insurance company can't cancel your policy as long as you pay your premiums.</li>
+<li>Tax-free: the death benefit is paid directly to your beneficiary tax-free.</li>
 <li><strong>Cash value builds up</strong>: burial insurance is a whole life policy that builds cash value over time.</li>
 </ul>
 
 <h2 id="uses-of-final-expense-insurance"><br><strong>Other common uses for final expense life insurance </strong></h2>
 
-<p><strong>All of these examples are appropriate uses for Final Expense Life Insurance:</strong></p>
+<p><strong>Each of these is an appropriate use for final expense life insurance:</strong></p>
 
 <ul>
 <li>Burial insurance plan for HIV positive</li>
 <li>Cremation insurance plan for HIV positive</li>
 <li>Funeral home insurance plan for HIV positive</li>
-<li>Final Expense insurance plan for HIV positive</li>
+<li>Final expense insurance plan for HIV positive</li>
 <li>Prepaid funeral plan insurance for HIV positive</li>
 <li>Mortgage payment protection plan for HIV positive</li>
 <li>Mortgage payoff life insurance plan for HIV positive</li>
-<li>Deceased spouse’s income replacement plan for HIV positive</li>
+<li>Deceased spouse's income replacement plan for HIV positive</li>
 <li>Legacy insurance gift plan to family or loved ones with HIV</li>
 <li>Medical or doctor bill life insurance plan for HIV positive</li>
 </ul>
 
-<p>We can help you with any of the plans above. Your pricing will depend on your age, health, and coverage amount for each program option.</p>
+<p>We can help with any of these plans. Your price depends on your age, health and the coverage amount you choose.</p>
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
