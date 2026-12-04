@@ -1,25 +1,25 @@
 ---
-title: "Burial Insurance If You Need Help with Transferring [ADL]"
-description: "Get burial insurance if you need help with transferring or needing assistance with transferring and activities of daily living (ADL)..."
+title: "Burial Insurance If You Need Help Transferring (ADL)"
+description: "Need help transferring from a bed, chair or wheelchair? Guaranteed issue burial insurance asks no health questions and has a 2-year waiting period."
 robots: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/burial-insurance/transferring-activities-of-daily-living-adl/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance If You Need Help with Transferring [ADL]"},{"property":"og:description","content":"Get burial insurance if you need help with transferring or needing assistance with transferring and activities of daily living (ADL)..."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-29T09:52:21-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance If You Need Help with Transferring [ADL]"},{"name":"twitter:description","content":"Get burial insurance if you need help with transferring or needing assistance with transferring and activities of daily living (ADL)..."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"13 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/\",\"name\":\"Burial Insurance If You Need Help with Transferring [Activities of Daily Living]\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/\",\"name\":\"Burial Insurance If You Need Help with Transferring [ADL]\",\"datePublished\":\"2026-05-29T09:51:11-05:00\",\"dateModified\":\"2026-05-29T09:52:21-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance If You Need Help with Transferring [ADL]\",\"description\":\"Get burial insurance if you need help with transferring or needing assistance with transferring and activities of daily living (ADL)...\",\"keywords\":\"burial insurance if you need help with transferring,burial insurance help with transferring activities of daily living adl,final expense life insurance mobility assistance underwriting,fexguy burial insurance transferring adl,activities of daily living limitations burial insurance,first day coverage final expense adl help,no medical exam burial insurance physical transferring,guaranteed issue life insurance adl limitations,two year waiting period burial insurance adl assistance,nursing home care add on benefit rider,assisted living eligibility final expense guy,home health care adl life insurance lookup,graded death benefit plans mobility issues,average funeral cost viewing and burial,cremation cost breakdown final expense guy,best way to pay burial insurance premiums bank draft,terminal illness rider final expense policy,whole life insurance cash value build up,independent life insurance agency high risk,fexguy phone number quotes contact,burial insurance plans to avoid teaser rates,prepaid funeral contracts vs final expense guy,term life insurance for seniors age limitations,level premium whole life insurance benefits,tax free death benefit beneficiary rules,mortgage payment protection plan adl limitations,deceased spouse income replacement final expense,legacy insurance gift plan seniors health issues,medical bill life insurance coverage seniors,postponing life insurance application health risks,fexguy randy vandervaate licenses npn,same day approval life insurance no exam,direct express bank draft lapse rate insurance,electronic prescription history check underwriting,hoyer lift use life insurance underwriting questions,wheelchair dependency and transferring insurance lookup,bedbound seniors burial insurance eligibility,cognitive impairment and adl assistance final expense,fexguy editorial guidelines verified articles,funeral home insurance plan high risk clients,overpaying for final expense coverage advice\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Burial Insurance If You Need Help with Transferring [ADL]\",\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/#schema-755978\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance If You Need Help Transferring (ADL)"},{"property":"og:description","content":"Need help transferring from a bed, chair or wheelchair? Guaranteed issue burial insurance asks no health questions and has a 2-year waiting period."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-29T09:52:21-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance If You Need Help Transferring (ADL)"},{"name":"twitter:description","content":"Need help transferring from a bed, chair or wheelchair? Guaranteed issue burial insurance asks no health questions and has a 2-year waiting period."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"13 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/\",\"name\":\"Burial Insurance If You Need Help Transferring (ADL)\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/\",\"name\":\"Burial Insurance If You Need Help Transferring (ADL)\",\"datePublished\":\"2026-05-29T09:51:11-05:00\",\"dateModified\":\"2026-05-29T09:52:21-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance If You Need Help Transferring (ADL)\",\"description\":\"Need help transferring from a bed, chair or wheelchair? Guaranteed issue burial insurance asks no health questions and has a 2-year waiting period.\",\"keywords\":\"burial insurance if you need help with transferring,burial insurance help with transferring activities of daily living adl,final expense life insurance mobility assistance underwriting,fexguy burial insurance transferring adl,activities of daily living limitations burial insurance,first day coverage final expense adl help,no medical exam burial insurance physical transferring,guaranteed issue life insurance adl limitations,two year waiting period burial insurance adl assistance,nursing home care add on benefit rider,assisted living eligibility final expense guy,home health care adl life insurance lookup,graded death benefit plans mobility issues,average funeral cost viewing and burial,cremation cost breakdown final expense guy,best way to pay burial insurance premiums bank draft,terminal illness rider final expense policy,whole life insurance cash value build up,independent life insurance agency high risk,fexguy phone number quotes contact,burial insurance plans to avoid teaser rates,prepaid funeral contracts vs final expense guy,term life insurance for seniors age limitations,level premium whole life insurance benefits,tax free death benefit beneficiary rules,mortgage payment protection plan adl limitations,deceased spouse income replacement final expense,legacy insurance gift plan seniors health issues,medical bill life insurance coverage seniors,postponing life insurance application health risks,fexguy randy vandervaate licenses npn,same day approval life insurance no exam,direct express bank draft lapse rate insurance,electronic prescription history check underwriting,hoyer lift use life insurance underwriting questions,wheelchair dependency and transferring insurance lookup,bedbound seniors burial insurance eligibility,cognitive impairment and adl assistance final expense,fexguy editorial guidelines verified articles,funeral home insurance plan high risk clients,overpaying for final expense coverage advice\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Burial Insurance If You Need Help Transferring (ADL)\",\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/#schema-755978\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/transferring-activities-of-daily-living-adl/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Burial Insurance If You Need Help with Transferring [Activities of Daily Living]</h1>
+<h1>Burial Insurance If You Need Help Transferring (ADL)</h1>
 
 <p>Burial insurance if you need help with transferring or any activities of daily living (eating, bathing, dressing, toileting, and continence) is possible. However, your options are very limited.</p>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Needing help with transferring signals a serious health risk to insurers<br>• Companies with health questions ask if you need help with activities of daily living<br>• If you need help with transferring, guaranteed issue is your only option<br>• Guaranteed issue plans have a 2-year waiting period for natural death<br>• Coverage amounts are smaller and cost more monthly</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Insurers treat needing help with transferring as a serious health risk<br>• Every burial insurance application with health questions asks about activities of daily living (ADLs)<br>• Guaranteed issue burial insurance is your only option while you need help transferring<br>• Guaranteed issue plans carry a 2-year waiting period for natural death<br>• Expect smaller face amounts and higher monthly premiums</p>
 
 <p>Transferring means moving yourself between your bed, a chair, the toilet, or a wheelchair. Burial insurance is a type of whole life insurance, and every company with health questions asks whether you currently need help with activities of daily living like transferring. If you need another person’s help, you won’t qualify for first-day coverage, but you can still get guaranteed issue burial insurance with no health questions and a 2-year waiting period for natural death.</p>
 
 <p>Complete my quote request form on this page to quickly avoid costly mistakes.</p>
 
-<p><strong><strong>!!! READ THIS FIRST !!! </strong></strong><br><br><strong>If you need help with transferring or any ADLs, the only plan you will qualify for is a guaranteed issue burial insurance with a 2-year waiting. </strong><br><br><strong>You WILL NOT qualify for 1st-day coverage if you need help with ADLs.</strong></p>
+<p><strong><strong>!!! READ THIS FIRST !!! </strong></strong><br><br><strong>If you need help with transferring or any ADLs, guaranteed issue burial insurance with a 2-year waiting period is the only plan you will qualify for. </strong><br><br><strong>You WILL NOT qualify for 1st-day coverage while you need help with ADLs.</strong></p>
 
 <table>
 <thead>
@@ -32,22 +32,22 @@ sidebar: true
 <td>
 <ul>
 <li><a href="#best-insurance-option-if-you-need-help-with-transferring">Best Insurance Option If You Need Help With Transferring</a></li>
-<li><a href="#why-you-need-guaranteed-issue-burial-insurance">Why You Need Guaranteed Issue Burial Insurance</a></li>
-<li><a href="#what-types-of-burial-insurance-should-i-avoid">What Types of Burial Insurance Should I Avoid?</a></li>
-<li><a href="#what-type-of-burial-insurance-is-best">What Type of Burial Insurance Is Best?</a></li>
-<li><a href="#do-i-need-medical-exam-to-qualify">Do I Need Medical Exam To Qualify?</a></li>
-<li><a href="#insurance-underwriting-if-you-need-help-with-transferring">Insurance Underwriting If You Need Help With Transferring</a></li>
-<li><a href="#determining-your-insurance-coverage-needs">Determining Your Insurance Coverage Needs</a></li>
+<li><a href="#why-you-need-guaranteed-issue-burial-insurance">Why Guaranteed Issue Burial Insurance Fits</a></li>
+<li><a href="#what-types-of-burial-insurance-should-i-avoid">Burial Insurance Plans to Avoid</a></li>
+<li><a href="#what-type-of-burial-insurance-is-best">Best Type of Burial Insurance</a></li>
+<li><a href="#do-i-need-medical-exam-to-qualify">Do You Need a Medical Exam?</a></li>
+<li><a href="#insurance-underwriting-if-you-need-help-with-transferring">Underwriting If You Need Help With Transferring</a></li>
+<li><a href="#determining-your-insurance-coverage-needs">How Much Coverage You Need</a></li>
 </ul>
 </td>
 <td>
 <ul>
-<li><a href="#best-way-to-pay-your-premiums">Best Way To Pay Your Premiums</a></li>
+<li><a href="#best-way-to-pay-your-premiums">Best Way to Pay Your Premiums</a></li>
 <li><a href="#burial-insurance-riders">Burial Insurance Riders</a></li>
-<li><a href="#information-we-need-if-you-need-help-with-transferring">Information We Need If You Need Help With Transferring</a></li>
-<li><a href="#benefits-of-guaranteed-issue-burial-insurance">Benefits of Guaranteed Issue Burial Insurance</a></li>
+<li><a href="#information-we-need-if-you-need-help-with-transferring">Information We Need for Your Quote</a></li>
+<li><a href="#benefits-of-guaranteed-issue-burial-insurance">Guaranteed Issue Burial Insurance Benefits</a></li>
 <li><a href="#the-best-guaranteed-issue-life-insurance-policy">The Best Guaranteed Issue Life Insurance Policy</a></li>
-<li><a href="#uses-of-final-expense-insurance">Uses Of Final Expense Insurance</a></li>
+<li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
 <li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help?</a></li>
 </ul>
 </td>
@@ -57,49 +57,49 @@ sidebar: true
 
 <h2 id="best-insurance-option-if-you-need-help-with-transferring"><br><strong>What is my best insurance option if I need help with transferring?</strong></h2>
 
-<p>Activities of Daily Living <a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">(ADL)</a> such as eating, bathing, dressing, toileting, continence, and transferring are the basic tasks required for <a href="https://en.wikipedia.org/wiki/Activities_of_daily_living" target="_blank" rel="noreferrer noopener">self-care</a> and independent living. When people cannot do these activities independently, they need help from other people or mechanical devices to cope.</p>
+<p>Activities of daily living <a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">(ADL)</a>, eating, bathing, dressing, toileting, continence, and transferring, are the basic tasks of <a href="https://en.wikipedia.org/wiki/Activities_of_daily_living" target="_blank" rel="noreferrer noopener">self-care</a> and independent living. A person who can’t do them alone relies on another person or a mechanical device to get through the day.</p>
 
-<p>Life insurance companies define transferring as the ability to transfer oneself from different surfaces (bed, chair or wheelchair, toilet) without assistance, such as:</p>
+<p>Life insurance companies define transferring as moving yourself between surfaces (bed, chair or wheelchair, toilet) without assistance, including:</p>
 
 <ul>
-<li>Sitting, rising, and moving from couch, chair, or bed</li>
+<li>Sitting down, rising, and moving from a couch, chair, or bed</li>
 <li>Getting in and out of a vehicle</li>
-<li>Changing position from sitting to standing and repositioning yourself to promote blood circulation and prevent skin soreness.</li>
+<li>Changing from sitting to standing and repositioning yourself to keep blood circulating and prevent skin soreness</li>
 </ul>
 
-<p>If you need help transferring, your best option is to buy a guaranteed issue burial insurance policy. You will qualify for this plan regardless of your transferring problem or needing help with activities of daily living.</p>
+<p>If you need help transferring, buy a guaranteed issue burial insurance policy. You qualify for it regardless of your transferring limitation or any other help you need with activities of daily living.</p>
 
 <p><strong>Best Option:</strong> Guaranteed issue burial insurance</p>
 
 <p id="REQUIREMENTS-TO-QUALIFY-FOR-GUARANTEED-ISSUE-BURIAL-INSURANCE"><br><strong>WHAT IS GUARANTEED ISSUE LIFE INSURANCE</strong></p>
 
-<p>This coverage has a death limitation for a natural cause of death during the first two years of the policy. During the two-year waiting period, only a covered accidental death can receive the full death benefit.</p>
+<p>Guaranteed issue life insurance limits the death benefit for natural causes of death during the policy’s first two years. Inside that two-year waiting period, only a covered accidental death pays the full death benefit.</p>
 
-<p>If you die from illness, the insurance company will return all your premiums to your beneficiaries plus 10% interest. After the two-year waiting period, you are fully protected for life. At this point, the insurance company will pay the full death benefit to your beneficiaries if you die for any reason.</p>
+<p>If illness causes your death during those two years, the insurance company returns all your premiums to your beneficiaries plus 10% interest. Once the waiting period ends, you’re covered for life, and the company pays your beneficiaries the full death benefit for death from any cause.</p>
 
-<p>While it cost a bit more than insurance policies with underwriting, you will not have to worry about the possibility of being denied coverage because of your inability to dress on your own or perform any of the activities of daily living.</p>
+<p>Guaranteed issue costs more than an underwritten policy, but you can’t be declined because you can’t dress yourself or perform any other activity of daily living.</p>
 
 <h2 id="why-you-need-guaranteed-issue-burial-insurance"><br><strong>Why do you need guaranteed issue burial insurance if you need help with transferring?</strong></h2>
 
-<p>We recommend buying guaranteed issue burial insurance if you need help with transferring and other ADLs because it’s the only life insurance plan you will qualify for because of your condition. If you are relatively healthy and only need help with transferring, almost all people easily outlive the two-year waiting period.</p>
+<p>We recommend guaranteed issue burial insurance if you need help with transferring or other ADLs because it’s the only life insurance plan your condition qualifies you for. If you’re relatively healthy apart from needing help with transferring, you’ll almost certainly outlive the two-year waiting period.</p>
 
-<p>Buying a policy now and avoiding postponing your application for coverage is not wise as your health may get worse at any moment.</p>
+<p>Don’t postpone your application: your health can get worse at any moment.</p>
 
-<p>Buying a guaranteed issue burial insurance if you need help with transferring is a great investment you can make. You won’t lose money with this plan because your premiums will be returned plus interest if you die during the waiting period.</p>
+<p>Guaranteed issue burial insurance is a sound purchase when you need help with transferring. You won’t lose money, because a death from illness during the waiting period returns your premiums plus interest.</p>
 
 <p id="Requirements-To-Qualify-For-Guaranteed-Issue-Burial-Insurance"><br><strong>REQUIREMENTS TO QUALIFY FOR GUARANTEED ISSUE BURIAL INSURANCE</strong></p>
 
 <p><strong>AGE REQUIREMENT</strong></p>
 
-<p>Every final expense company has its own age availability, but most guaranteed acceptance burial insurance companies accept 50 to 85 years old applicants.</p>
+<p>Each final expense company sets its own issue ages, but most guaranteed acceptance burial insurance companies accept applicants 50 to 85 years old.</p>
 
 <p><br><strong>STATE AVAILABILITY</strong></p>
 
-<p>Not every insurance company has its products licensed and available in every state. Make sure the company has a guaranteed acceptance life insurance policy available in your state before applying.</p>
+<p>Not every insurance company licenses its products in every state. Confirm the company offers a guaranteed acceptance life insurance policy in your state before you apply.</p>
 
 <p><br><strong>ABILITY TO ENTER A LEGAL CONTRACT</strong></p>
 
-<p>You must possess a mental capacity to enter into a legal contract. For example, the company may reject your application if you have severe cognitive impairment and cannot legally consent to an agreement.</p>
+<p>You must have the mental capacity to enter a legal contract. For example, the company may reject your application if severe cognitive impairment leaves you unable to legally consent to the agreement.</p>
 
 <h2 id="what-types-of-burial-insurance-should-i-avoid"><br><strong>What types of burial insurance should I avoid?</strong></h2>
 
@@ -117,16 +117,16 @@ sidebar: true
 <td>Pre-paid funeral plans</td><td>Expensive</td>
 </tr>
 <tr>
-<td>Universal life</td><td>Tied with stocks</td>
+<td>Universal life</td><td>Tied to the stock market</td>
 </tr>
 <tr>
-<td>No health questions policies</td><td>With 2-year waiting period</td>
+<td>No health questions policies</td><td>2-year waiting period</td>
 </tr>
 <tr>
 <td>Plans offering "teaser rates"</td><td>$9.95 per unit plans or $1 buys $100,000 coverage</td>
 </tr>
 <tr>
-<td>Over priced plans</td><td>Insurance from TV and junk mail </td>
+<td>Overpriced plans</td><td>Insurance sold through TV ads and junk mail</td>
 </tr>
 <tr>
 <td>Plans that accept mail-in payments</td><td>Risky</td>
@@ -135,7 +135,7 @@ sidebar: true
 <td>Plans that accept Direct Express</td><td>High lapse rate</td>
 </tr>
 <tr>
-<td>Plans that accept Credit Cards</td><td>High lapse rate</td>
+<td>Plans that accept credit cards</td><td>High lapse rate</td>
 </tr>
 </tbody>
 </table>
@@ -151,7 +151,7 @@ sidebar: true
 </thead>
 <tbody>
 <tr>
-<td>1st Day Coverage</td>
+<td>1st-Day Coverage</td>
 <td>YES</td>
 </tr>
 <tr>
@@ -163,7 +163,7 @@ sidebar: true
 <td>YES</td>
 </tr>
 <tr>
-<td>Easy to get approved</td>
+<td>Easy Approval</td>
 <td>YES</td>
 </tr>
 <tr>
@@ -171,15 +171,15 @@ sidebar: true
 <td>YES</td>
 </tr>
 <tr>
-<td>Same Day Approval</td>
+<td>Same-Day Approval</td>
 <td>YES</td>
 </tr>
 <tr>
-<td>Death Claims Pay Fast</td>
+<td>Fast Death Claim Payouts</td>
 <td>YES</td>
 </tr>
 <tr>
-<td>Builds cash value</td>
+<td>Builds Cash Value</td>
 <td>YES</td>
 </tr>
 <tr>
@@ -193,23 +193,21 @@ sidebar: true
 
 <p>You are NOT required to take a medical exam to qualify for burial insurance if you need help transferring.</p>
 
-<p>When you apply for burial insurance, you only have to answer some basic questions about your health. The application process is simple; you don’t need to provide medical records or blood and urine samples.</p>
+<p>A burial insurance application asks only basic health questions: no medical records, blood samples, or urine samples.</p>
 
-<p>You’ll get the official approval from the insurance company often within minutes!</p>
+<p>The insurance company often issues its official approval within minutes!</p>
 
 <h2 id="insurance-underwriting-if-you-need-help-with-transferring"><br><strong><strong>Burial insurance underwriting if you need help with transferring</strong></strong></h2>
 
-<p><strong>Burial insurance companies have two ways of underwriting:</strong></p>
+<p><strong>Burial insurance companies underwrite in two ways:</strong></p>
 
-<p><strong>FIRST</strong>: They may ask you a series of health questions. Your answers to their questions will determine your eligibility.</p>
+<p><strong>FIRST</strong>: They may ask a series of health questions, and your answers determine your eligibility.</p>
 
-<p><strong>SECOND</strong>: They will electronically review your prescription history to verify your health.</p>
+<p><strong>SECOND</strong>: They electronically review your prescription history to verify your health.</p>
 
 <p><br><strong>HEALTH QUESTIONS:</strong></p>
 
-<p>Every burial insurance company with medical underwriting (health questions) will ask about transferring and your ability to complete activities of daily living in their life insurance application.</p>
-
-<p>You will always find burial insurance companies ask about transferring and ADLs in the following way (or something very close to this):</p>
+<p>Every burial insurance company with medical underwriting (health questions) asks about transferring and your ability to complete activities of daily living on its life insurance application, in wording identical or very close to these questions:</p>
 
 <ul>
 <li>Do you currently need assistance with transferring, bathing, eating, toileting, dressing, or are you bedridden?</li>
@@ -219,27 +217,27 @@ sidebar: true
 <li>Are you scheduled for admission or currently confined to a nursing facility or assisted living facility?</li>
 </ul>
 
-<p>Other applications won’t directly ask you if you have a problem with transferring, but the other questions will answer it for you. For example, if you need assistance with transferring, you will likely receive home health care services and live in an assisted living or nursing home facility.</p>
+<p>Some applications never ask about transferring directly, but their other questions reveal it. For example, if you need assistance with transferring, you likely receive home health care services or live in an assisted living facility or nursing home.</p>
 
-<p>If you answer “yes” to these questions, your application will automatically decline for first-day coverage insurance. However, you have another option for coverage called guaranteed issue burial insurance for seniors with no health questions.</p>
+<p>Answering “yes” to any of these questions automatically declines your application for first-day coverage. Your remaining option is guaranteed issue burial insurance for seniors, which asks no health questions.</p>
 
 <p id="How-Does-Needing-Help-With-Transferring-Affect-Life-Insurance?"><br><strong>HOW DOES NEEDING HELP WITH TRANSFERRING AFFECT LIFE INSURANCE?</strong></p>
 
-<p>Transferring is an important self-care activity that you must do on your own. Measurement of ADLs is essential to life insurance because they are significant predictors of long-term care.</p>
+<p>Transferring is a core self-care activity you’re expected to do on your own. Life insurers measure ADLs because they are significant predictors of long-term care.</p>
 
-<p>Although people of all ages may have trouble performing ADLs, it is more prevalent in the elderly and those with an illness that affects mobility.</p>
+<p>People of any age can have trouble performing ADLs, but the problem is more common among the elderly and people with an illness that limits mobility.</p>
 
-<p id="Information-We-Need-If-You-Have-Trouble-With-Transferring">Needing help from another person for transferring will significantly affect your ability to qualify for the best-priced insurance coverage because the inability to transfer to different surfaces independently is a sign of other health problems such as:</p>
+<p id="Information-We-Need-If-You-Have-Trouble-With-Transferring">Needing another person’s help with transferring significantly limits your ability to qualify for the best-priced coverage, because being unable to move between surfaces independently signals other health problems such as:</p>
 
 <ul>
 <li><a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">Alzheimer’s disease</a></li>
 <li><a href="/burial-insurance/lou-gehrigs-disease-als/" target="_blank" rel="noreferrer noopener">Amyotrophic lateral sclerosis</a> (ALS)</li>
 <li>Arthritis</li>
 <li><a href="/burial-insurance/cerebral-palsy/" target="_blank" rel="noreferrer noopener">Cerebral palsy</a></li>
-<li>Cystic Fibrosis</li>
+<li>Cystic fibrosis</li>
 <li><a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">Dementia</a></li>
 <li><a href="/burial-insurance/heart-attack/" target="_blank" rel="noreferrer noopener">Heart attack</a></li>
-<li><a href="/burial-insurance/multiple-sclerosis/" target="_blank" rel="noreferrer noopener">Multiple Sclerosis</a></li>
+<li><a href="/burial-insurance/multiple-sclerosis/" target="_blank" rel="noreferrer noopener">Multiple sclerosis</a></li>
 <li><a href="/burial-insurance/muscular-dystrophy/" target="_blank" rel="noreferrer noopener">Muscular dystrophy</a></li>
 <li><a href="/burial-insurance/paralysis-paralyzed/" target="_blank" rel="noreferrer noopener">Paralysis</a></li>
 <li><a href="/burial-insurance/parkinsons-disease/" target="_blank" rel="noreferrer noopener">Parkinson’s disease</a></li>
@@ -247,17 +245,17 @@ sidebar: true
 <li><a href="/burial-insurance/stroke-tia/" target="_blank" rel="noreferrer noopener">Stroke</a></li>
 </ul>
 
-<p>Any of these medical conditions can cause you to be unable to transfer independently. The inability to perform transferring indicates the severity of these illnesses that may cause accidents and premature death.</p>
+<p>Any of these conditions can leave you unable to transfer independently, and that inability shows how severe the illness is: it raises the risk of accidents and premature death.</p>
 
-<p>Applicants needing help with transferring and other activities of daily living are considered high-risk applicants. Therefore, they will need to pay more premiums and have a short waiting period.</p>
+<p>Insurers classify applicants who need help with transferring and other activities of daily living as high risk, so they pay higher premiums and face a short waiting period.</p>
 
 <h2 id="determining-your-insurance-coverage-needs"><br><strong>How much insurance do I need if I need help with transferring?</strong></h2>
 
-<p>The amount of burial insurance you should buy varies depending on your personal and financial circumstances. However, burial insurance should cover the cost of your funeral, burial, and final expenses.</p>
+<p>The right amount of burial insurance depends on your personal and financial circumstances, but it should cover your funeral, burial, and other final expenses.</p>
 
-<p>The first step to figuring out how much burial insurance you need is to know your end-of-life expenses. Your funeral cost is often the biggest single expense you need to pay. Other end-of-life expenses to consider are your outstanding medical bills, living expenses, credit card bills, and other debts.</p>
+<p>Start by adding up your end-of-life expenses. The funeral is often the largest single cost; also count outstanding medical bills, living expenses, credit card balances, and other debts.</p>
 
-<p>Here’s an example of a funeral cost breakdown from the National Funeral Directors Association.</p>
+<p>Here’s a funeral cost breakdown from the National Funeral Directors Association.</p>
 
 <table>
 <thead>
@@ -268,7 +266,7 @@ sidebar: true
 </thead>
 <tbody>
 <tr>
-<td>Non declinable basic services</td>
+<td>Non-declinable basic services</td>
 <td>$2,300</td>
 </tr>
 <tr>
@@ -347,7 +345,7 @@ sidebar: true
 <td>$368</td>
 </tr>
 <tr>
-<td>Cremation Casket</td>
+<td>Cremation casket</td>
 <td>$1,310</td>
 </tr>
 <tr>
@@ -359,11 +357,11 @@ sidebar: true
 <td>$6,970</td>
 </tr>
 <tr>
-<td>Rental Casket</td>
+<td>Rental casket</td>
 <td>$??</td>
 </tr>
 <tr>
-<td>Alternate Cremation Container</td>
+<td>Alternative cremation container</td>
 <td>$??</td>
 </tr>
 </tbody>
@@ -371,13 +369,13 @@ sidebar: true
 
 <h2 id="best-way-to-pay-your-premiums"><br><strong>How should I pay my premiums?</strong></h2>
 
-<p>The best way to pay your premium is through a savings or checking account. We recommend you set a bank draft from your savings or checking account. That way, the bank will automatically pay your premium each month, and you don’t need to worry about your policy lapsing due to non-payment.</p>
+<p>Pay your premium by bank draft from a savings or checking account. The bank pays each monthly premium automatically, so your policy can’t lapse for non-payment.</p>
 
 <h2 id="burial-insurance-riders"><br><strong>Needing help with transferring and burial insurance riders</strong></h2>
 
-<p>Insurance policy riders add benefits to your policy. Adding insurance riders will enhance your policy to fit your needs. Some riders are built into your policy, while others can be added at an additional cost. Most riders are affordable, and it involves little to no underwriting.</p>
+<p>Riders add benefits that tailor your burial insurance policy to your needs. Some riders come built into the policy, while others cost extra; most are affordable and involve little or no underwriting.</p>
 
-<p><strong>Here’s a list of common burial insurance riders:</strong></p>
+<p><strong>Common burial insurance riders:</strong></p>
 
 <table>
 <thead>
@@ -400,57 +398,57 @@ sidebar: true
 
 <h2 id="information-we-need-if-you-need-help-with-transferring"><br><strong>Information we need if you need help with transferring</strong></h2>
 
-<p>When applying for burial insurance with a problem with transferring, it’s important to provide us as much information as possible. This will help us understand your health better and provide you with an accurate quote.</p>
+<p>When you apply for burial insurance while needing help with transferring, give us as much detail as possible so we understand your health and can give you an accurate quote.</p>
 
-<p><strong>Here are some of the questions we may ask you to help determine the best plan suited for your needs.</strong></p>
+<p><strong>We may ask these questions to match you with the right plan:</strong></p>
 
 <ol>
 <li>Do you need help with transferring, eating, bathing, dressing, toileting, or continence?</li>
-<li>Are you currently confined, or ever been confined to a wheelchair?</li>
+<li>Are you currently confined, or have you ever been confined, to a wheelchair?</li>
 <li>Are you currently bedridden?</li>
 <li>Have you ever required home health care services?</li>
-<li>Are you in a nursing or assisted living facility?</li>
+<li>Do you live in a nursing home or assisted living facility?</li>
 <li>What other medical conditions do you have?</li>
 <li>What medications do you take?</li>
 </ol>
 
-<p>We will ask these questions to assess your current health and burial insurance eligibility. It is important to be honest when answering these questions.</p>
+<p>Your answers tell us your current health and burial insurance eligibility, so answer them honestly.</p>
 
 <h2 id="benefits-of-guaranteed-issue-burial-insurance"><br><strong>Benefits of guaranteed issue burial insurance</strong></h2>
 
 <ol>
-<li><strong>Easy to qualify</strong>. You are not required to take physicals or a medical exam and answer health questions. You are guaranteed to be approved regardless of your health issues.</li>
-<li><strong>Level premium</strong>. Your monthly premium is fixed for life. It will never increase because of your advancing age or worsening health condition.</li>
-<li><strong>Your death benefit will never decrease</strong>. Your beneficiaries will receive the 100% face amount on your policy when you pass away after the waiting period.</li>
-<li><strong>Your policy will never expire when you reach 80 years old</strong>. Guaranteed acceptance life insurance is whole life insurance that will last your lifetime (all the way up to 121 years old). Your policy will never expire as long as you keep paying the premiums.</li>
-<li><strong>Tax-free.</strong> Your death benefit will be paid to your beneficiary when you pass away free of tax. They will not owe any income tax on the death benefit.</li>
-<li><strong>Not cancellable</strong>. Your policy can never be canceled by the life insurance company as long as premium payments are made on time.</li>
-<li><strong>Cash value accumulation</strong>. Guaranteed acceptance life insurance is whole life insurance that accumulates cash value over the years. You can withdraw or borrow against it.</li>
+<li><strong>Easy to qualify</strong>. No physical, medical exam, or health questions: you’re guaranteed approval regardless of your health issues.</li>
+<li><strong>Level premium</strong>. Your monthly premium is fixed for life and never increases with age or worsening health.</li>
+<li><strong>Your death benefit will never decrease</strong>. After the waiting period, your beneficiaries receive 100% of your policy’s face amount when you pass away.</li>
+<li><strong>Your policy will never expire when you reach 80 years old</strong>. Guaranteed acceptance life insurance is whole life insurance that lasts your lifetime (all the way up to 121 years old), as long as you keep paying the premiums.</li>
+<li><strong>Tax-free.</strong> Your beneficiary receives the death benefit free of income tax.</li>
+<li><strong>Not cancellable</strong>. The life insurance company can never cancel your policy as long as you pay premiums on time.</li>
+<li><strong>Cash value accumulation</strong>. As whole life insurance, guaranteed acceptance life insurance builds cash value over the years that you can withdraw or borrow against.</li>
 </ol>
 
 <h2 id="the-best-guaranteed-issue-life-insurance-policy"><br><strong>The best guaranteed issue life insurance policy</strong></h2>
 
-<p>The best-guaranteed-issue life insurance policy will not have you wait more than two years to take effect. Some plans have three or even four-year waiting periods. 3-4 year waiting period plans are terrible, and you should avoid these plans.</p>
+<p>The best guaranteed issue life insurance policy makes you wait no more than two years for full coverage. Some plans impose three- or even four-year waiting periods; those 3-4 year plans are terrible, and you should avoid them.</p>
 
-<p>Two years is the shortest period possible before you are fully covered. You don’t have to wait for more than that.</p>
+<p>Two years is the shortest waiting period available before full coverage, so there’s no reason to accept a longer one.</p>
 
-<p>If you need help with toileting, then GI policy is your best choice. Your application will be quick and easy because there are no medical exams or health questions. You may even be approved for coverage in 15 minutes!</p>
+<p>If you need help with toileting, a GI policy is your best choice. With no medical exam or health questions, the application is quick and easy, and you may be approved for coverage in 15 minutes!</p>
 
 <h2 id="uses-of-final-expense-insurance"><br><strong>Other common uses for final expense life insurance if you need help with transferring</strong></h2>
 
-<p><strong>All of these examples are appropriate uses for Final Expense Life Insurance:</strong></p>
+<p><strong>Final expense life insurance is appropriate for every one of these uses:</strong></p>
 
 <ul>
 <li>Burial insurance plan if you need help with transferring</li>
 <li>Cremation insurance plan if you need help with transferring</li>
 <li>Funeral home insurance plan if you need help with transferring</li>
-<li>Final Expense insurance plan if you need help with transferring</li>
+<li>Final expense insurance plan if you need help with transferring</li>
 <li>Prepaid funeral plan insurance if you need help with transferring</li>
 <li>Mortgage payment protection plan if you need help with transferring</li>
 <li>Mortgage payoff life insurance plan if you need help with transferring</li>
 <li>Deceased spouse’s income replacement plan if you need help with transferring</li>
-<li>Legacy insurance gift plan to family or loved ones if you need help with transferring</li>
+<li>Legacy insurance gift plan for family or loved ones if you need help with transferring</li>
 <li>Medical or doctor bill life insurance plan if you need help with transferring</li>
 </ul>
 
-<p>We can help you with any of the plans above. Your pricing will depend on your age, health, and coverage amount for each program option.</p>
+<p>We can help you with any of these plans. Your price for each one depends on your age, health, and coverage amount.</p>
