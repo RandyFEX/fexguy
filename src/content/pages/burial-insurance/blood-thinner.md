@@ -1,17 +1,17 @@
 ---
-title: "Burial Insurance For Blood Thinner Users - [New & Updated]"
-description: "Life insurance, final expense, or burial insurance for blood thinner users is available with immediate coverage. Compare prices here!"
+title: "Burial Insurance on Blood Thinners: Eliquis, Warfarin & Rates"
+description: "Taking Eliquis, warfarin or another blood thinner rarely blocks burial insurance. See how your diagnosis sets first-day or guaranteed issue coverage and rates."
 robots: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/burial-insurance/blood-thinner/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance For Blood Thinner Users - [New & Updated]"},{"property":"og:description","content":"Life insurance, final expense, or burial insurance for blood thinner users is available with immediate coverage. Compare prices here!"},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/blood-thinner/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-26T16:39:21-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance For Blood Thinner Users - [New & Updated]"},{"name":"twitter:description","content":"Life insurance, final expense, or burial insurance for blood thinner users is available with immediate coverage. Compare prices here!"},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"6 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/\",\"name\":\"Burial Insurance For Blood Thinner Users\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/blood-thinner/\",\"name\":\"Burial Insurance For Blood Thinner Users - [New &amp; Updated]\",\"datePublished\":\"2026-05-26T16:37:44-05:00\",\"dateModified\":\"2026-05-26T16:39:21-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance For Blood Thinner Users - [New &amp; Updated]\",\"description\":\"Life insurance, final expense, or burial insurance for blood thinner users is available with immediate coverage. Compare prices here!\",\"keywords\":\"burial insurance for blood thinner,burial insurance for blood thinner users,final expense life insurance blood thinners,fexguy burial insurance blood thinners,anticoagulant medications life insurance underwriting,first day coverage final expense blood thinners,no medical exam burial insurance blood thinners,guaranteed issue life insurance anticoagulants,eliquis xarelto coumadin plavix life insurance,underlying cardiovascular conditions final expense,two year waiting period burial insurance blood thinners,atrial fibrillation and blood thinners insurance,stroke history and blood thinner underwriting,graded death benefit plans blood thinners,average funeral cost viewing and burial,cremation cost breakdown final expense guy,best way to pay burial insurance premiums bank draft,terminal illness rider final expense policy,nursing home care add on benefit rider,whole life insurance cash value build up,independent life insurance agency blood thinners,fexguy phone number quotes contact,burial insurance plans to avoid teaser rates,prepaid funeral contracts vs final expense guy,term life insurance for seniors age limitations,level premium whole life insurance benefits,tax free death benefit beneficiary rules,mortgage payment protection plan blood thinners,deceased spouse income replacement final expense,legacy insurance gift plan seniors circulatory issues,medical bill life insurance coverage seniors,postponing life insurance application health risks,fexguy randy vandervaate licenses npn,same day approval life insurance no exam,direct express bank draft lapse rate insurance,electronic prescription history check blood thinners,deep vein thrombosis and blood thinners insurance,maintenance medication vs emergency use underwriting,fexguy editorial guidelines verified articles,funeral home insurance plan blood thinner users,overpaying for final expense coverage advice\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Burial Insurance For Blood Thinner Users - [New &amp; Updated]\",\"subjectOf\":[{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I get final expense or burial insurance if I am taking blood thinners?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can absolutely qualify for final expense or burial insurance while taking blood-thinning medications. Most top-rated insurance providers routinely approve applicants who use blood thinners to manage cardiovascular or circulatory health.\"}},{\"@type\":\"Question\",\"name\":\"Is there a mandatory waiting period for life insurance if I use blood thinners?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, a blood thinner prescription does not automatically trigger a waiting period. By matching your medical profile with the right life insurance company, you can qualify for an immediate first-day coverage plan with no waiting period.\"}},{\"@type\":\"Question\",\"name\":\"What is the age limit for securing burial insurance while on blood thinners?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The standard issue age range for most final expense and burial insurance companies extends from 18 to 89 years old, making permanent coverage accessible to both younger disabled adults and seniors.\"}}]}],\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/#schema-755605\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance on Blood Thinners: Eliquis, Warfarin & Rates"},{"property":"og:description","content":"Taking Eliquis, warfarin or another blood thinner rarely blocks burial insurance. See how your diagnosis sets first-day or guaranteed issue coverage and rates."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/blood-thinner/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-05-26T16:39:21-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance on Blood Thinners: Eliquis, Warfarin & Rates"},{"name":"twitter:description","content":"Taking Eliquis, warfarin or another blood thinner rarely blocks burial insurance. See how your diagnosis sets first-day or guaranteed issue coverage and rates."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"6 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/\",\"name\":\"Burial Insurance For Blood Thinner Users\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/blood-thinner/\",\"name\":\"Burial Insurance on Blood Thinners: Eliquis, Warfarin &amp; Rates\",\"datePublished\":\"2026-05-26T16:37:44-05:00\",\"dateModified\":\"2026-05-26T16:39:21-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance on Blood Thinners: Eliquis, Warfarin &amp; Rates\",\"description\":\"Taking Eliquis, warfarin or another blood thinner rarely blocks burial insurance. See how your diagnosis sets first-day or guaranteed issue coverage and rates.\",\"keywords\":\"burial insurance for blood thinner,burial insurance for blood thinner users,final expense life insurance blood thinners,fexguy burial insurance blood thinners,anticoagulant medications life insurance underwriting,first day coverage final expense blood thinners,no medical exam burial insurance blood thinners,guaranteed issue life insurance anticoagulants,eliquis xarelto coumadin plavix life insurance,underlying cardiovascular conditions final expense,two year waiting period burial insurance blood thinners,atrial fibrillation and blood thinners insurance,stroke history and blood thinner underwriting,graded death benefit plans blood thinners,average funeral cost viewing and burial,cremation cost breakdown final expense guy,best way to pay burial insurance premiums bank draft,terminal illness rider final expense policy,nursing home care add on benefit rider,whole life insurance cash value build up,independent life insurance agency blood thinners,fexguy phone number quotes contact,burial insurance plans to avoid teaser rates,prepaid funeral contracts vs final expense guy,term life insurance for seniors age limitations,level premium whole life insurance benefits,tax free death benefit beneficiary rules,mortgage payment protection plan blood thinners,deceased spouse income replacement final expense,legacy insurance gift plan seniors circulatory issues,medical bill life insurance coverage seniors,postponing life insurance application health risks,fexguy randy vandervaate licenses npn,same day approval life insurance no exam,direct express bank draft lapse rate insurance,electronic prescription history check blood thinners,deep vein thrombosis and blood thinners insurance,maintenance medication vs emergency use underwriting,fexguy editorial guidelines verified articles,funeral home insurance plan blood thinner users,overpaying for final expense coverage advice\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Burial Insurance on Blood Thinners: Eliquis, Warfarin &amp; Rates\",\"subjectOf\":[{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I get final expense or burial insurance if I am taking blood thinners?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can absolutely qualify for final expense or burial insurance while taking blood-thinning medications. Most top-rated insurance providers routinely approve applicants who use blood thinners to manage cardiovascular or circulatory health.\"}},{\"@type\":\"Question\",\"name\":\"Is there a mandatory waiting period for life insurance if I use blood thinners?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, a blood thinner prescription does not automatically trigger a waiting period. By matching your medical profile with the right life insurance company, you can qualify for an immediate first-day coverage plan with no waiting period.\"}},{\"@type\":\"Question\",\"name\":\"What is the age limit for securing burial insurance while on blood thinners?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The standard issue age range for most final expense and burial insurance companies extends from 18 to 89 years old, making permanent coverage accessible to both younger disabled adults and seniors.\"}}]}],\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/#schema-755605\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/blood-thinner/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Burial Insurance For Blood Thinner Users</h1>
+<h1>Burial Insurance on Blood Thinners</h1>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Blood thinners don’t automatically disqualify you from burial insurance<br>• Your underlying condition matters more than the medication itself<br>• Some companies charge higher rates or add waiting periods<br>• Recent clots or serious conditions can limit better policy options<br>• Guaranteed issue plans cost more and delay full payouts<br>• Not comparing companies can leave you stuck with overpriced coverage</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Taking a blood thinner doesn’t automatically disqualify you from burial insurance<br>• The condition behind the prescription matters more than the medication itself<br>• Some insurance companies charge higher rates or add a waiting period<br>• A recent blood clot or serious condition can rule out better policies<br>• Guaranteed issue plans cost more and delay the full payout<br>• Skipping a carrier comparison can leave you stuck with overpriced coverage</p>
 
 <p>Burial insurance for blood thinner users is more flexible than most people think. Burial insurance, which is a type of whole life insurance, is often available even if you’re on medications like warfarin or other anticoagulants. The real factor is why you’re taking it. Insurance companies look at your condition, stability, and history, not just the drug itself. If things are well controlled, you may still qualify for better coverage with no waiting period. If not, you’ll likely be pushed into more expensive plans with delays.</p>
 
@@ -27,20 +27,20 @@ sidebar: true
 <tr>
 <td>
 <ul>
-<li><a href="#can-i-get-burial-insurance-if-i-use-blood-thinners">Can I Get Burial Insurance If I Use Blood Thinners?</a></li>
-<li><a href="#types-of-burial-insurance-available-for-blood-thinner-users">Types of Burial Insurance Available For Blood Thinner Users</a></li>
-<li><a href="#what-is-my-best-insurance-option-if-i-use-blood-thinners">What Is My Best Insurance Option If I Use Blood Thinners?</a></li>
-<li><a href="#do-i-need-a-medical-exam-to-qualify-for-burial-insurance">Do I Need a Medical Exam to Qualify for Burial Insurance?</a></li>
-<li><a href="#what-is-the-cost-of-burial-insurance">What is the Cost Of Burial Insurance?</a></li>
-<li><a href="#burial-insurance-underwriting-if-you-use-blood-thinners">Burial Insurance Underwriting If You Use Blood Thinners</a></li>
+<li><a href="#can-i-get-burial-insurance-if-i-use-blood-thinners">Can Blood Thinner Users Get Burial Insurance?</a></li>
+<li><a href="#types-of-burial-insurance-available-for-blood-thinner-users">Burial Insurance Types for Blood Thinner Users</a></li>
+<li><a href="#what-is-my-best-insurance-option-if-i-use-blood-thinners">Best Burial Insurance Option on Blood Thinners</a></li>
+<li><a href="#do-i-need-a-medical-exam-to-qualify-for-burial-insurance">Medical Exam Requirements</a></li>
+<li><a href="#what-is-the-cost-of-burial-insurance">Burial Insurance Cost on Blood Thinners</a></li>
+<li><a href="#burial-insurance-underwriting-if-you-use-blood-thinners">Blood Thinner Underwriting</a></li>
 </ul>
 </td>
 <td>
 <ul>
-<li><a href="#information-we-need-if-you-use-blood-thinners">Information We Need if You Use Blood Thinners</a></li>
-<li><a href="#why-do-insurance-companies-care-if-you-use-blood-thinners">Why Do Insurance Companies Care If You Use Blood Thinners?</a></li>
-<li><a href="#how-to-get-the-best-rates-on-burial-insurance">How To Get The Best Rates On Burial Insurance</a></li>
-<li><a href="#how-to-apply-for-burial-insurance">How To Apply For Burial Insurance</a></li>
+<li><a href="#information-we-need-if-you-use-blood-thinners">Information We Need About Your Blood Thinner</a></li>
+<li><a href="#why-do-insurance-companies-care-if-you-use-blood-thinners">Why Insurers Ask About Blood Thinners</a></li>
+<li><a href="#how-to-get-the-best-rates-on-burial-insurance">How to Get the Best Burial Insurance Rates</a></li>
+<li><a href="#how-to-apply-for-burial-insurance">How to Apply for Burial Insurance</a></li>
 <li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
@@ -49,35 +49,35 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="can-i-get-burial-insurance-if-i-use-blood-thinners"><strong>Can I get burial insurance if I use blood thinners?</strong></h2>
+<h2 id="can-i-get-burial-insurance-if-i-use-blood-thinners"><strong>Can you get burial insurance while taking blood thinners?</strong></h2>
 
-<p><strong>YES:</strong> If you have a history of AFIB or a stroke, for example, the insurance companies will want to know when these events occurred before issuing 1st-day coverage. If the right companies are available in your state, you may qualify for 1st-day coverage even if your circulatory issue occurred recently.</p>
+<p><strong>YES:</strong> With a history of AFib or a stroke, for example, insurance companies want to know when those events happened before they issue first-day coverage. If the right insurance companies operate in your state, you may qualify for first-day coverage even after a recent circulatory event.</p>
 
-<p><strong>NO: </strong>If your stroke was recent and you’ve been prescribed medications to maintain your health, many companies will not approve you until two years have passed from the date of your stroke. Heart attacks, stents, aneurysms, or other significant medical events would also be reviewed carefully before the insurance company issued you a policy if your health issues occurred within the last two years.</p>
+<p><strong>NO: </strong>If your stroke was recent and you take prescribed medications to maintain your health, many insurance companies won’t approve you until two years after the stroke date. A heart attack, stent, aneurysm or other significant medical event within the last two years also gets a careful review before the insurer issues a policy.</p>
 
-<h2 id="types-of-burial-insurance-available-for-blood-thinner-users"><strong>Types of burial insurance available for blood thinner users</strong></h2>
+<h2 id="types-of-burial-insurance-available-for-blood-thinner-users"><strong>Burial insurance types for blood thinner users</strong></h2>
 
-<p><strong>FIRST-DAY COVERAGE: </strong>This burial insurance covers you from the first day. Your beneficiaries will receive the full death benefit when you pass away. Burial insurance with no waiting period is always cheaper than guaranteed issue life insurance (as long as you go with the correct insurance company).&#160;</p>
+<p><strong>FIRST-DAY COVERAGE: </strong>This burial insurance covers you from the first day, and your beneficiaries receive the full death benefit when you pass away. With the correct insurance company, burial insurance with no waiting period is always cheaper than guaranteed issue life insurance.&#160;</p>
 
-<p><strong>GUARANTEED ISSUE WHOLE LIFE (GIWL): </strong>This policy has no medical exam or health question questions. You will be approved regardless of any health issues. Guaranteed issue whole life insurance is designed for people with significant health issues who may not qualify for a traditional term life or whole life insurance.</p>
+<p><strong>GUARANTEED ISSUE WHOLE LIFE (GIWL): </strong>This policy has no medical exam and no health questions, so you’re approved regardless of your health. Guaranteed issue whole life insurance is built for people with significant health issues who may not qualify for traditional term life or whole life insurance.</p>
 
-<p>The downside of a GIWL policy is the mandatory two-year waiting period. If you pass away during the waiting period, the policy would only pay out the premiums you have paid plus 7-10% interest (depending on the company).</p>
+<p>The drawback of a GIWL policy is its mandatory two-year waiting period: if you die during it, the policy pays only the premiums you paid plus 7-10% interest, depending on the insurance company.</p>
 
-<h2 id="what-is-my-best-insurance-option-if-i-use-blood-thinners"><strong>What is my best insurance option if I use blood thinners?</strong></h2>
+<h2 id="what-is-my-best-insurance-option-if-i-use-blood-thinners"><strong>Which burial insurance is best if you take blood thinners?</strong></h2>
 
-<p>If you’re taking blood thinners because of a recent heart attack, stroke, or cardiovascular surgery (within the last two years), you may qualify for 1st-day coverage if certain companies and policies are available in your state.&#160;</p>
+<p>If you take blood thinners after a heart attack, stroke or cardiovascular surgery within the last two years, you may qualify for first-day coverage if certain insurance companies and policies are available in your state.&#160;</p>
 
-<p>The best plans with first-day coverage ask some health questions, but if you go with the correct insurance company, these will not limit your ability to get great coverage at the best rates. &#160;With these companies, you’ll often get official approval from the insurance company within minutes!</p>
+<p>The best first-day coverage plans ask some health questions, but with the correct insurance company those questions won’t stop you from getting strong coverage at the best rates, and you’ll often get official approval within minutes.</p>
 
-<p>Guaranteed issue burial insurance would be your least desirable choice.</p>
+<p>Guaranteed issue burial insurance is your least desirable choice.</p>
 
-<h2 id="do-i-need-a-medical-exam-to-qualify-for-burial-insurance"><strong>Do I need a medical exam to qualify for burial insurance?</strong></h2>
+<h2 id="do-i-need-a-medical-exam-to-qualify-for-burial-insurance"><strong>Do blood thinner users need a medical exam for burial insurance?</strong></h2>
 
-<p>Medical exams, blood tests, and urine samples are not required for burial insurance approval.</p>
+<p>No. Burial insurance approval requires no medical exam, blood test or urine sample.</p>
 
-<h2 id="what-is-the-cost-of-burial-insurance"><strong>What is the cost of burial insurance if I use blood thinners?</strong></h2>
+<h2 id="what-is-the-cost-of-burial-insurance"><strong>How much does burial insurance cost on blood thinners?</strong></h2>
 
-<p><strong>The cost of burial insurance will depend on your:</strong></p>
+<p><strong>Your burial insurance premium depends on your:</strong></p>
 
 <ul>
 <li>Age</li>
@@ -86,12 +86,12 @@ sidebar: true
 <li>General health</li>
 <li>State of residence</li>
 <li>Smoking status</li>
-<li>Type of policy</li>
+<li>Policy type</li>
 </ul>
 
-<h2 id="burial-insurance-underwriting-if-you-use-blood-thinners"><strong>Burial insurance underwriting if you use blood thinners</strong></h2>
+<h2 id="burial-insurance-underwriting-if-you-use-blood-thinners"><strong>How burial insurance underwriting treats blood thinners</strong></h2>
 
-<p><strong>Commonly prescribed blood-thinner medications:</strong></p>
+<p><strong>Commonly prescribed blood thinners:</strong></p>
 
 <ul>
 <li>Apixaban (Eliquis)</li>
@@ -101,32 +101,32 @@ sidebar: true
 <li>Edoxaban (Savaysa)</li>
 <li>Enoxaparin (Lovenox)</li>
 <li>Fondaparinux (Arixtra)</li>
-<li>Heparin (Fragmin, Innohep, and Lovenox))</li>
+<li>Heparin (Fragmin, Innohep, and Lovenox)</li>
 <li>Rivaroxaban (Xarelto)</li>
 <li>Ticlopidine (Ticlid)</li>
 <li>Warfarin (Coumadin, Jantoven)</li>
 </ul>
 
-<p>Most insurance companies accept these medications, but they will want to know why they were prescribed. This is because maintenance medication use is looked at more favorably than emergency use of these drugs.</p>
+<p>Most insurance companies accept these medications but want to know why they were prescribed, because they view maintenance use more favorably than emergency use.</p>
 
-<h2 id="information-we-need-if-you-use-blood-thinners"><strong>Information we need if you use blood thinners</strong></h2>
+<h2 id="information-we-need-if-you-use-blood-thinners"><strong>What we need to know about your blood thinner</strong></h2>
 
-<p><strong>We may ask you some of the following questions to help you qualify for the best policy:</strong></p>
+<p><strong>To qualify you for the best policy, we may ask:</strong></p>
 
 <ul>
-<li>Have you suffered a blood clot, stroke, or heart attack?</li>
-<li>What blood thinners are you taking?</li>
-<li>What other health issues do you currently have?</li>
-<li>What other medications are you currently taking?</li>
-<li>When did you begin taking blood thinners?</li>
-<li>Why were you prescribed blood-thinning medications?</li>
+<li>Have you had a blood clot, stroke or heart attack?</li>
+<li>Which blood thinners do you take?</li>
+<li>What other health issues do you have now?</li>
+<li>What other medications do you take now?</li>
+<li>When did you start taking blood thinners?</li>
+<li>Why were you prescribed a blood thinner?</li>
 </ul>
 
-<h2 id="why-do-insurance-companies-care-if-you-use-blood-thinners"><strong>Why do insurance companies care if you use blood thinners?</strong></h2>
+<h2 id="why-do-insurance-companies-care-if-you-use-blood-thinners"><strong>Why insurance companies ask about blood thinners</strong></h2>
 
-<p>Some blood-thinning medications are a red flag to most insurance companies because they may be dual-purpose medications used to treat many different types of cardiovascular problems.</p>
+<p>Most insurance companies treat some blood thinners as a red flag, because these dual-purpose medications can treat many different cardiovascular problems.</p>
 
-<p><strong>Some common cardiovascular health problems are:</strong></p>
+<p><strong>Common cardiovascular conditions treated with blood thinners:</strong></p>
 
 <ul>
 <li>Angina</li>
@@ -139,34 +139,34 @@ sidebar: true
 <li>Obesity</li>
 <li>Other cardiovascular diseases</li>
 <li>Pacemaker implant</li>
-<li>Recently had surgery</li>
+<li>Recent surgery</li>
 <li>Stent implant</li>
 <li>Stroke</li>
 <li>Transient ischemic attacks&#160;</li>
 </ul>
 
-<h2 id="how-to-get-the-best-rates-on-burial-insurance"><strong>How to get the best rates on burial insurance</strong></h2>
+<h2 id="how-to-get-the-best-rates-on-burial-insurance"><strong>How to get the best burial insurance rates on blood thinners</strong></h2>
 
-<p>The best way to get the best rates on burial insurance if you use blood thinners is to work with an independent agency like Funeral Funds. Our independent life insurance agents can compare companies offering first-day coverage insurance and recommend the best plan with the best pricing.</p>
+<p>Work with an independent agency like Funeral Funds. Our independent life insurance agents compare the insurance companies that offer first-day coverage and recommend the plan with the best pricing.</p>
 
-<h2 id="how-to-apply-for-burial-insurance"><strong>How to apply for burial insurance for blood thinner users</strong></h2>
+<h2 id="how-to-apply-for-burial-insurance"><strong>How blood thinner users apply for burial insurance</strong></h2>
 
 <ol>
-<li><strong>Consult with an Independent Insurance Agent:&#160;</strong>Ask for guidance from independent insurance agents specializing in underwriting for people who use blood thinners. They can help you understand your options, compare quotes, and choose the most suitable burial insurance plan.</li>
-<li><strong>Complete the Application Honestly</strong>: When filling out the life insurance application with your agent, be truthful about your blood thinner use. Provide accurate details about your health, treatments, and any lifestyle changes you’ve made.&#160;</li>
-<li><strong>Review and Confirm Policy Details</strong>: Carefully review the life insurance policy terms before confirming your acceptance. Make sure the insurance coverage meets your needs and your budget.</li>
+<li><strong>Talk with an independent insurance agent:&#160;</strong>Choose an independent agent who specializes in underwriting for blood thinner users. They explain your options, compare quotes and help you pick the most suitable burial insurance plan.</li>
+<li><strong>Answer the application honestly</strong>: When you complete the life insurance application with your agent, disclose your blood thinner use and give accurate details about your health, treatments and any lifestyle changes you’ve made.&#160;</li>
+<li><strong>Review and confirm the policy details</strong>: Read the policy terms carefully before you accept, and make sure the coverage fits your needs and your budget.</li>
 </ol>
 
 <h2 id="frequently-asked-questions"><strong>   Frequently asked questions </strong></h2>
 
-<p><strong>Can I get final expense life insurance on blood thinners?</strong></p>
+<p><strong>Can I get final expense life insurance while taking blood thinners?</strong></p>
 
-<p>Most insurance companies accept blood thinner use for their first-day coverage plans. It will depend on your specific medical history and the length of time since any cardiac or circulatory events.</p>
+<p>Most insurance companies accept blood thinner use on their first-day coverage plans; approval depends on your specific medical history and how long it’s been since any cardiac or circulatory event.</p>
 
-<p><strong>Do I have a waiting period if I use blood thinners?</strong></p>
+<p><strong>Is there a waiting period if I take blood thinners?</strong></p>
 
-<p>You can get a first-day coverage plan if you apply to the correct insurance company (depending on your health and other eligibility criteria).</p>
+<p>Not necessarily. You can get a first-day coverage plan from the correct insurance company, depending on your health and other eligibility criteria.</p>
 
-<p><strong>Is there an age limit for burial insurance if I use blood thinners?</strong></p>
+<p><strong>Is there an age limit for burial insurance on blood thinners?</strong></p>
 
-<p>Most burial insurance companies offer coverage to blood thinners users who are 18-89 years old.</p>
+<p>Most burial insurance companies cover blood thinner users ages 18 to 89.</p>
