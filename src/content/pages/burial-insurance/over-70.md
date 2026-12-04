@@ -1,42 +1,42 @@
 ---
-title: "Burial Insurance Over 70 [Best Pricing Guide & Approval Secrets]"
-description: "At 70 years of age, you don't have many years left in you. You definitely should be looking for burial insurance over 70 sooner rather..."
+title: "Burial Insurance Over 70: Rates, Approval and Best Plans"
+description: "Burial insurance over 70: whole life plans with fixed premiums, first-day coverage despite health problems, typical costs and which TV policies to avoid."
 robots: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/burial-insurance/over-70/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance Over 70 [Best Pricing Guide & Approval Secrets]"},{"property":"og:description","content":"At 70 years of age, you don't have many years left in you. You definitely should be looking for burial insurance over 70 sooner rather..."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/over-70/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-06-01T12:26:06-05:00"},{"property":"og:image","content":"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png"},{"property":"og:image:secure_url","content":"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png"},{"property":"og:image:width","content":"749"},{"property":"og:image:height","content":"350"},{"property":"og:image:alt","content":"Burial insurance over 70"},{"property":"og:image:type","content":"image/png"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance Over 70 [Best Pricing Guide & Approval Secrets]"},{"name":"twitter:description","content":"At 70 years of age, you don't have many years left in you. You definitely should be looking for burial insurance over 70 sooner rather..."},{"name":"twitter:image","content":"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png"},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"17 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png\",\"url\":\"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png\",\"width\":\"200\",\"height\":\"200\",\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/\",\"name\":\"Burial Insurance Over 70 &#8211; What You Need To Know\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/over-70/\",\"name\":\"Burial Insurance Over 70 [Best Pricing Guide &amp; Approval Secrets]\",\"datePublished\":\"2026-05-12T13:41:34-05:00\",\"dateModified\":\"2026-06-01T12:26:06-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance Over 70 [Best Pricing Guide &amp; Approval Secrets]\",\"description\":\"At 70 years of age, you don&#039;t have many years left in you. You definitely should be looking for burial insurance over 70 sooner rather...\",\"keywords\":\"Burial insurance over 70,Life insurance for 70 year olds,Senior burial insurance over 70,Final expense insurance for seniors over 70,Life insurance for elderly parents,Funeral insurance over 70,Burial insurance for 70 year old male,Burial insurance for 70 year old female,Affordable life insurance over 70,Best life insurance for age 70 and older,Whole life insurance for seniors,Life insurance for 72 year old,Life insurance for 75 year old,Burial insurance no medical exam,Immediate burial insurance over 70,No waiting period life insurance for seniors,Average cost of burial insurance for 70 year old,Burial insurance for parents over 70,Funeral cost coverage for seniors,Senior life insurance no exam,Burial policies for 70 year olds,Life insurance for 70 year old man,Life insurance for 70 year old woman,Cremation insurance over 70,Permanent life insurance for seniors,Senior final expense insurance over 70,Cheap burial insurance for seniors,Burial insurance quotes over 70,Life insurance for 74 year old man,Life insurance for seniors with health issues\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Burial Insurance Over 70 [Best Pricing Guide &amp; Approval Secrets]\",\"subjectOf\":[{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What is the best burial insurance for seniors?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The best burial insurance policy varies from one senior to another. Factors to consider include the cost of the policy, first-day coverage, offered benefits, and the age at which benefits are received.\"}},{\"@type\":\"Question\",\"name\":\"Is there an age limit for burial insurance plans?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most life insurance companies accept applicants who are 85 years old and younger. Once accepted, your plan will typically last until age 121.\"}},{\"@type\":\"Question\",\"name\":\"What is the difference between funeral insurance and burial insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Funeral insurance, burial insurance, cremation insurance, and final expense insurance all refer to whole life insurance designed to pay a sum of money to cover funeral and burial costs.\"}},{\"@type\":\"Question\",\"name\":\"Is final expense insurance a good deal?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Final expense insurance is a good deal for those seeking coverage for end-of-life costs. Premiums are typically low, and the benefit amount is specifically designed to cover funeral and burial expenses.\"}},{\"@type\":\"Question\",\"name\":\"Can I buy life insurance at 70?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can buy life insurance at 70. Most companies accept applicants up to 85, and some even up to age 89. Once approved, these plans last until age 121.\"}},{\"@type\":\"Question\",\"name\":\"What is the best time to buy burial insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The best time to buy burial insurance is now, while you are healthy and have fewer pre-existing medical conditions. This ensures you qualify for the best rates and immediate coverage.\"}},{\"@type\":\"Question\",\"name\":\"What happens to life insurance when you turn 70?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"With whole life insurance, the policy lasts until age 121 as long as you continue to make your premium payments.\"}},{\"@type\":\"Question\",\"name\":\"What is the best type of burial insurance for someone over 70?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The best type of burial insurance for someone over 70 is a first-day coverage plan that provides lifelong protection until age 121.\"}},{\"@type\":\"Question\",\"name\":\"How much does final expense insurance cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Final expense insurance typically costs between $30 and $100 per month, depending on the specific policy, age, gender, and health of the applicant.\"}},{\"@type\":\"Question\",\"name\":\"What does a burial policy cover?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Burial insurance policies typically cover funeral services, caskets, cemetery plots, and other associated final costs.\"}},{\"@type\":\"Question\",\"name\":\"Can I purchase burial insurance for my parents or grandparents?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can purchase burial insurance for your parents or grandparents as long as they provide their consent for the application.\"}},{\"@type\":\"Question\",\"name\":\"Is there a waiting period before I can receive benefits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most burial insurance policies do not have a waiting period for benefits, especially first-day coverage plans. You should confirm the specific terms of your policy upon application.\"}},{\"@type\":\"Question\",\"name\":\"Which life insurance is best for seniors: whole or term?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Whole life insurance is generally best for seniors because it provides lifelong coverage and premiums that never increase, unlike term insurance which eventually expires.\"}}]}],\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/#schema-754555\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"image\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance Over 70: Rates, Approval and Best Plans"},{"property":"og:description","content":"Burial insurance over 70: whole life plans with fixed premiums, first-day coverage despite health problems, typical costs and which TV policies to avoid."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/over-70/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-06-01T12:26:06-05:00"},{"property":"og:image","content":"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png"},{"property":"og:image:secure_url","content":"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png"},{"property":"og:image:width","content":"749"},{"property":"og:image:height","content":"350"},{"property":"og:image:alt","content":"Burial insurance over 70"},{"property":"og:image:type","content":"image/png"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance Over 70: Rates, Approval and Best Plans"},{"name":"twitter:description","content":"Burial insurance over 70: whole life plans with fixed premiums, first-day coverage despite health problems, typical costs and which TV policies to avoid."},{"name":"twitter:image","content":"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png"},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"17 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png\",\"url\":\"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png\",\"width\":\"200\",\"height\":\"200\",\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/\",\"name\":\"Burial Insurance Over 70 &#8211; What You Need To Know\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/over-70/\",\"name\":\"Burial Insurance Over 70: Rates, Approval and Best Plans\",\"datePublished\":\"2026-05-12T13:41:34-05:00\",\"dateModified\":\"2026-06-01T12:26:06-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance Over 70: Rates, Approval and Best Plans\",\"description\":\"Burial insurance over 70: whole life plans with fixed premiums, first-day coverage despite health problems, typical costs and which TV policies to avoid.\",\"keywords\":\"Burial insurance over 70,Life insurance for 70 year olds,Senior burial insurance over 70,Final expense insurance for seniors over 70,Life insurance for elderly parents,Funeral insurance over 70,Burial insurance for 70 year old male,Burial insurance for 70 year old female,Affordable life insurance over 70,Best life insurance for age 70 and older,Whole life insurance for seniors,Life insurance for 72 year old,Life insurance for 75 year old,Burial insurance no medical exam,Immediate burial insurance over 70,No waiting period life insurance for seniors,Average cost of burial insurance for 70 year old,Burial insurance for parents over 70,Funeral cost coverage for seniors,Senior life insurance no exam,Burial policies for 70 year olds,Life insurance for 70 year old man,Life insurance for 70 year old woman,Cremation insurance over 70,Permanent life insurance for seniors,Senior final expense insurance over 70,Cheap burial insurance for seniors,Burial insurance quotes over 70,Life insurance for 74 year old man,Life insurance for seniors with health issues\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Burial Insurance Over 70: Rates, Approval and Best Plans\",\"subjectOf\":[{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What is the best burial insurance for seniors?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The best burial insurance policy varies from one senior to another. Factors to consider include the cost of the policy, first-day coverage, offered benefits, and the age at which benefits are received.\"}},{\"@type\":\"Question\",\"name\":\"Is there an age limit for burial insurance plans?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most life insurance companies accept applicants who are 85 years old and younger. Once accepted, your plan will typically last until age 121.\"}},{\"@type\":\"Question\",\"name\":\"What is the difference between funeral insurance and burial insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Funeral insurance, burial insurance, cremation insurance, and final expense insurance all refer to whole life insurance designed to pay a sum of money to cover funeral and burial costs.\"}},{\"@type\":\"Question\",\"name\":\"Is final expense insurance a good deal?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Final expense insurance is a good deal for those seeking coverage for end-of-life costs. Premiums are typically low, and the benefit amount is specifically designed to cover funeral and burial expenses.\"}},{\"@type\":\"Question\",\"name\":\"Can I buy life insurance at 70?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can buy life insurance at 70. Most companies accept applicants up to 85, and some even up to age 89. Once approved, these plans last until age 121.\"}},{\"@type\":\"Question\",\"name\":\"What is the best time to buy burial insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The best time to buy burial insurance is now, while you are healthy and have fewer pre-existing medical conditions. This ensures you qualify for the best rates and immediate coverage.\"}},{\"@type\":\"Question\",\"name\":\"What happens to life insurance when you turn 70?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"With whole life insurance, the policy lasts until age 121 as long as you continue to make your premium payments.\"}},{\"@type\":\"Question\",\"name\":\"What is the best type of burial insurance for someone over 70?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The best type of burial insurance for someone over 70 is a first-day coverage plan that provides lifelong protection until age 121.\"}},{\"@type\":\"Question\",\"name\":\"How much does final expense insurance cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Final expense insurance typically costs between $30 and $100 per month, depending on the specific policy, age, gender, and health of the applicant.\"}},{\"@type\":\"Question\",\"name\":\"What does a burial policy cover?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Burial insurance policies typically cover funeral services, caskets, cemetery plots, and other associated final costs.\"}},{\"@type\":\"Question\",\"name\":\"Can I purchase burial insurance for my parents or grandparents?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can purchase burial insurance for your parents or grandparents as long as they provide their consent for the application.\"}},{\"@type\":\"Question\",\"name\":\"Is there a waiting period before I can receive benefits?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most burial insurance policies do not have a waiting period for benefits, especially first-day coverage plans. You should confirm the specific terms of your policy upon application.\"}},{\"@type\":\"Question\",\"name\":\"Which life insurance is best for seniors: whole or term?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Whole life insurance is generally best for seniors because it provides lifelong coverage and premiums that never increase, unlike term insurance which eventually expires.\"}}]}],\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/#schema-754555\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"image\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/over-70/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Burial Insurance Over 70: What You Need To Know</h1>
+<h1>Burial Insurance Over 70: Rates and Approval Guide</h1>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Burial insurance gets more expensive every year after age 70<br>• Many seniors get stuck in 2-year waiting period policies<br>• Coverage amounts are usually small and won’t cover everything<br>• Applying with the wrong company can double your monthly cost<br>• Health issues can limit you to worse and more expensive plans</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Burial insurance premiums climb every year after age 70<br>• Many seniors end up in policies with a 2-year waiting period<br>• Coverage amounts are usually small and won’t pay for everything<br>• Applying with the wrong insurance company can double your monthly premium<br>• Health issues can limit you to weaker, more expensive plans</p>
 
 <p>Complete my quote request form on this page to quickly avoid overpaying.<audio></audio></p>
 
 <table>
 <thead>
 <tr>
-<th colspan="2">TABLE OF CONTENTS</th>
+<th colspan="2">Table of Contents</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>
 <ul>
-<li><a href="#funeral-policy-over-70">Funeral policy over 70</a></li>
-<li><a href="#life-insurance-for-my-elderly-parents">Life insurance for my elderly parents</a></li>
-<li><a href="#what-is-the-average-cost-of-burial-insurance">What is the average cost of burial insurance?</a></li>
-<li><a href="#what-is-the-best-life-insurance-option-for-70-and-older">What is the best life insurance option for 70 and older?</a></li>
-<li><a href="#what's-the-best-thing-about-burial-insurance">What’s the best thing about burial insurance?</a></li>
+<li><a href="#funeral-policy-over-70">Funeral Policies Over 70</a></li>
+<li><a href="#life-insurance-for-my-elderly-parents">Burial Insurance for Elderly Parents</a></li>
+<li><a href="#what-is-the-average-cost-of-burial-insurance">Average Cost of Burial Insurance Over 70</a></li>
+<li><a href="#what-is-the-best-life-insurance-option-for-70-and-older">Best Life Insurance Option for Seniors 70 and Older</a></li>
+<li><a href="#what's-the-best-thing-about-burial-insurance">Best Thing About Burial Insurance Over 70</a></li>
 </ul>
 </td>
 <td>
 <ul>
-<li><a href="#what-kind-of-burial-policies-should-i-avoid">What kind of burial policies should I avoid?</a></li>
-<li><a href="#why-choose-funeral-funds-for-my-burial-policy">Why choose Funeral Funds for my burial policy?</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How can Funeral Funds help me?</a></li>
+<li><a href="#what-kind-of-burial-policies-should-i-avoid">Burial Policies to Avoid</a></li>
+<li><a href="#why-choose-funeral-funds-for-my-burial-policy">Why Choose Funeral Funds for Your Burial Policy</a></li>
+<li><a href="#how-can-final-expense-guy-help-me">How Funeral Funds Can Help You</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -44,292 +44,276 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="funeral-policy-over-70"><strong>Funeral policy over 70</strong></h2>
+<h2 id="funeral-policy-over-70"><strong>Funeral policies over 70</strong></h2>
 
-<p>You have to apply for burial insurance for a company to accept you for <a href="/the-importance-of-burial-insurance/" target="_blank" rel="noreferrer noopener">burial insurance</a>, cremation insurance, or final expense insurance coverage. Just because you are over 70 doesn’t mean you cannot purchase low-cost burial insurance.</p>
+<p>An insurance company has to accept your application before you have <a href="/the-importance-of-burial-insurance/" target="_blank" rel="noreferrer noopener">burial insurance</a>, cremation insurance or final expense insurance coverage. Being over 70 doesn’t stop you from buying low-cost burial insurance.</p>
 
-<p><strong>Here’s the lowdown on burial insurance for 70-year-olds:</strong></p>
+<p><strong>What seniors in their 70s should know about burial insurance:</strong></p>
 
 <ul>
-<li>We are experts at helping folks in their 70s get approved for burial insurance policies.</li>
-<li>Even with health problems, you can get approved for this coverage.</li>
-<li>Once approved, your policy will not expire as long as you keep making the premium payments.</li>
-<li>Once approved, your monthly premium will never increase as you age.</li>
-<li>You can get approved for a <a href="/burial-insurance/life-insurance-with-no-waiting-period/" target="_blank" rel="noreferrer noopener">policy with no waiting period</a> (never purchase a policy from the television advertisement, magazine advertisement, or letter that shows up in your mailbox).</li>
+<li>We specialize in getting people in their 70s approved for burial insurance policies.</li>
+<li>You can get approved even with health problems.</li>
+<li>Once approved, your policy never expires as long as you keep paying the premiums.</li>
+<li>Once approved, your monthly premium never increases as you age.</li>
+<li>You can get approved for a <a href="/burial-insurance/life-insurance-with-no-waiting-period/" target="_blank" rel="noreferrer noopener">policy with no waiting period</a> (never buy a policy from a television ad, a magazine ad or a letter in your mailbox).</li>
 </ul>
 
-<h3><strong>Here is some info for the older guys!</strong></h3>
+<h3><strong>Burial insurance for men over 70</strong></h3>
 
-<p>If you are a male looking for life insurance over 70, you have final expense needs that are approaching quickly; we can help you find the following:</p>
+<p>If you’re a man shopping for life insurance over 70, your final expense needs are approaching quickly, and we can help you find:</p>
 
 <ul>
-<li>Funeral insurance for a&#160;70-year-old male or burial insurance&#160;for a&#160;70-year-old male</li>
-<li>Funeral&#160;insurance for a 71-year-old male or burial insurance&#160;for a&#160;71-year-old male</li>
-<li>Funeral&#160;insurance for a 72-year-old male or burial insurance&#160;for a&#160;72-year-old male</li>
-<li>Funeral&#160;insurance for a 73-year-old male or burial insurance&#160;for a&#160;73-year-old male</li>
-<li>Funeral&#160;insurance for a 74-year-old male or burial insurance&#160;for a&#160;74-year-old male</li>
-<li>Funeral&#160;insurance for a 75-year-old male or burial insurance&#160;for a&#160;75-year-old male</li>
-<li>Funeral&#160;insurance for a 76-year-old male or burial insurance&#160;for a&#160;76-year-old male</li>
-<li>Funeral&#160;insurance for a 77-year-old male or burial insurance&#160;for a&#160;77-year-old male</li>
-<li>Funeral&#160;insurance for a 78-year-old male or burial insurance&#160;for a&#160;78-year-old male</li>
-<li>Funeral insurance for a 79-year-old male or burial insurance for a 79-year-old male</li>
+<li>Burial or funeral insurance for a&#160;70-year-old man</li>
+<li>Burial or funeral insurance for a&#160;71-year-old man</li>
+<li>Burial or funeral insurance for a&#160;72-year-old man</li>
+<li>Burial or funeral insurance for a&#160;73-year-old man</li>
+<li>Burial or funeral insurance for a&#160;74-year-old man</li>
+<li>Burial or funeral insurance for a&#160;75-year-old man</li>
+<li>Burial or funeral insurance for a&#160;76-year-old man</li>
+<li>Burial or funeral insurance for a&#160;77-year-old man</li>
+<li>Burial or funeral insurance for a&#160;78-year-old man</li>
+<li>Burial or funeral insurance for a 79-year-old man</li>
 </ul>
 
-<h3><strong>But what about the ladies?</strong></h3>
+<h3><strong>Burial insurance for women over 70</strong></h3>
 
-<p>If you are a female looking for life insurance over 70, you have <a href="/final-expense-life-insurance-complete-guide/" target="_blank" rel="noreferrer noopener">final expense</a> needs that are approaching quickly; we can help you find the following:</p>
+<p>If you’re a woman shopping for life insurance over 70, your <a href="/final-expense-life-insurance-complete-guide/" target="_blank" rel="noreferrer noopener">final expense</a> needs are approaching quickly, and we can help you find:</p>
 
 <ul>
-<li>Funeral insurance for a&#160;70-year-old female or burial insurance&#160;for a 70-year-old female</li>
-<li>Funeral&#160;insurance for a 71-year-old female or burial insurance&#160;for a 71-year-old female</li>
-<li>Funeral&#160;insurance for a 72-year-old female or burial insurance&#160;for a 72-year-old female</li>
-<li>Funeral&#160;insurance for a 73-year-old female or burial insurance&#160;for a 73-year-old female</li>
-<li>Funeral&#160;insurance for a 74-year-old female or burial insurance&#160;for a 74-year-old female</li>
-<li>Funeral&#160;insurance for a 75-year-old female or burial insurance&#160;for a 75-year-old female</li>
-<li>Funeral&#160;insurance for a 76-year-old female or burial insurance&#160;for a 76-year-old female</li>
-<li>Funeral&#160;insurance for a 77-year-old female or burial insurance&#160;for a 77-year-old female</li>
-<li>Funeral&#160;insurance for a 78-year-old female or burial insurance&#160;for a 78-year-old female</li>
-<li>Funeral&#160;insurance for a 79-year-old female or burial insurance&#160;for a 79-year-old female</li>
+<li>Burial or funeral insurance for a&#160;70-year-old woman</li>
+<li>Burial or funeral insurance for a&#160;71-year-old woman</li>
+<li>Burial or funeral insurance for a&#160;72-year-old woman</li>
+<li>Burial or funeral insurance for a&#160;73-year-old woman</li>
+<li>Burial or funeral insurance for a&#160;74-year-old woman</li>
+<li>Burial or funeral insurance for a&#160;75-year-old woman</li>
+<li>Burial or funeral insurance for a&#160;76-year-old woman</li>
+<li>Burial or funeral insurance for a&#160;77-year-old woman</li>
+<li>Burial or funeral insurance for a&#160;78-year-old woman</li>
+<li>Burial or funeral insurance for a&#160;79-year-old woman</li>
 </ul>
 
-<h2 id="life-insurance-for-my-elderly-parents"><strong>Life insurance for my elderly parents</strong></h2>
+<h2 id="life-insurance-for-my-elderly-parents"><strong>Burial insurance for elderly parents</strong></h2>
 
-<p>If you’re looking for life insurance for <a href="/burial-insurance/parents/" target="_blank" rel="noreferrer noopener">elderly parents</a> over 70 years old, we can also help you. Many adult children shop for funeral policies for parents or loved ones. A large part of what we do at Funeral Funds is to help adult children find burial policies for senior parents.</p>
+<p>We also help you find life insurance for <a href="/burial-insurance/parents/" target="_blank" rel="noreferrer noopener">elderly parents</a> over 70. Many adult children shop for funeral policies for parents or other loved ones, and helping them find burial policies for senior parents is a large part of what we do at Funeral Funds.</p>
 
-<p>We understand shopping around for final expenses life insurance no exams is probably not your tea. We are happy to provide funeral insurance quotes, so you can ensure your parents get the cheap burial insurance or cheap funeral insurance they require.</p>
+<p>Comparing no-exam final expense life insurance probably isn’t your cup of tea, so we’re happy to provide funeral insurance quotes that get your parents the low-cost burial or funeral insurance they need.</p>
 
-<p>We understand our <a href="https://legal-dictionary.thefreedictionary.com/Senior+Citizens" target="_blank" rel="noreferrer noopener">senior</a> parents are often on a fixed income and need affordable burial insurance options and affordable funeral insurance availability.</p>
+<p>We understand that <a href="https://legal-dictionary.thefreedictionary.com/Senior+Citizens" target="_blank" rel="noreferrer noopener">senior</a> parents often live on a fixed income and need affordable burial and funeral insurance options.</p>
 
-<p>So, the ball is in your court. Do you want to figure out all this insurance stuff on your own, or have a final expense insurance expert or burial policy expert like Funeral Funds do the shopping for you?</p>
+<p>The choice is yours: sort out the insurance details on your own, or let a final expense and burial policy specialist like Funeral Funds do the shopping for you.</p>
 
-<h2 id="what-is-the-average-cost-of-burial-insurance"><br><strong>What is the average cost of burial insurance?</strong></h2>
+<h2 id="what-is-the-average-cost-of-burial-insurance"><br><strong>Average cost of burial insurance over 70</strong></h2>
 
-<p>You may ask, “how much is life insurance for 70? Your funeral insurance rates and <a href="/how-much-does-final-expense-insurance-cost/" target="_blank" rel="noreferrer noopener">burial insurance costs</a> will depend on your age, height and weight, medical records, and prescription history. The best funeral and burial insurance policies require no waiting period for immediate burial insurance coverage.</p>
+<p>You may be asking how much life insurance costs at 70. Your funeral insurance rates and <a href="/how-much-does-final-expense-insurance-cost/" target="_blank" rel="noreferrer noopener">burial insurance costs</a> depend on your age, height and weight, medical records and prescription history. The best funeral and burial insurance policies have no waiting period, so coverage starts immediately.</p>
 
-<p>The cost of a burial is in the $8,000-$10,000 range and will go up yearly with inflation. Purchasing your policy now is your best bet to save loads of money in the future.</p>
+<p>A burial costs in the $8,000-$10,000 range and rises every year with inflation, so buying your policy now is your best way to save a lot of money later.</p>
 
-<p>Burial insurance is a type of whole life insurance designed to cover funeral costs and small expenses, typically with coverage of $50,000 or less. As you age, premiums rise quickly, often ranging from about $28 to over $100 per month, depending on health and coverage.</p>
+<p>Burial insurance is a type of whole life insurance built to cover funeral costs and small expenses, typically with $50,000 of coverage or less. Premiums rise quickly as you age and often run from about $28 to over $100 per month, depending on your health and coverage amount.</p>
 
-<h2 id="what-is-the-best-life-insurance-option-for-70-and-older"><strong>What is the best life insurance option for 70 and older?</strong></h2>
+<h2 id="what-is-the-best-life-insurance-option-for-70-and-older"><strong>Best life insurance option for seniors 70 and older</strong></h2>
 
-<p>If you’re a senior 70 and older, you probably have had life insurance coverage in the past. It may have been one of the following:</p>
+<p>At 70 or older, you’ve probably had life insurance before, such as:</p>
 
 <ul>
-<li>An employer-provided life insurance policy (part of a group benefits plan)</li>
+<li>Employer-provided group life insurance (part of a benefits plan)</li>
 <li>Term life insurance</li>
 <li>Universal life insurance</li>
 <li>Variable life insurance</li>
-<li>And many more</li>
+<li>Many other policy types</li>
 </ul>
 
-<p>If you are over 70, most of your insurance options have expired or terminated. When shopping for burial insurance over 70, your best bet is a whole life insurance policy.</p>
+<p>Over 70, most of those insurance options have expired or ended, so whole life insurance is your best choice for burial insurance.</p>
 
-<p>While some types of insurance policies, like indexed universal life, variable life insurance, and survivorship life insurance, are complicated, <strong>whole life policies are straightforward.</strong></p>
+<p>Indexed universal life, variable life and survivorship life insurance are complicated, but <strong>whole life policies are straightforward.</strong></p>
 
-<p><strong>You die, and the insurance company pays.</strong></p>
+<p><strong>When you die, the insurance company pays.</strong></p>
 
-<p>Additionally, these policies are hands-down favorites for senior life insurance needs, as the underwriting is simple. The policies are simple and have no fine print to be nervous about!&#160;They also won’t expire as you get older.</p>
+<p>Whole life policies are also the clear favorite for senior life insurance because the underwriting is simple, there’s no fine print to worry about, and they never expire as you get older.</p>
 
-<p><strong>Some advantages of whole life funeral policies and whole life final expense policies are:</strong></p>
+<p><strong>Advantages of whole life funeral and final expense policies:</strong></p>
 
 <ul>
 <li>Easy underwriting eligibility</li>
-<li>No medical or doctor visits necessary to apply for coverage</li>
-<li>Monthly premiums that don’t increase as you age</li>
-<li>No maximum age of death or expiration date at any age</li>
-<li>Guaranteed benefit payment upon death that does not decrease as you age</li>
+<li>No medical exam or doctor visit to apply</li>
+<li>Monthly premiums that stay the same as you age</li>
+<li>No maximum age or expiration date</li>
+<li>A guaranteed death benefit that never decreases as you age</li>
 </ul>
 
-<p><strong>These final expense policies make it easy for seniors to get the best rates and coverage they need at their current age and health.</strong></p>
+<p><strong>These final expense policies make it easy for seniors to get the best rates and the coverage they need at their current age and health.</strong></p>
 
-<h2 id="what's-the-best-thing-about-burial-insurance"><br><strong>What’s the best thing about burial insurance for over 70 policy?</strong></h2>
+<h2 id="what's-the-best-thing-about-burial-insurance"><br><strong>Best thing about burial insurance over 70</strong></h2>
 
-<p>Insurance companies are fully aware that, as we age, we develop health problems. The reality is you may not be fit as a fiddle. The insurance companies have designed these final expense policies for seniors with that in mind.</p>
+<p>Insurance companies know that health problems come with age and that you may not be fit as a fiddle, so they designed final expense policies for seniors with that in mind.</p>
 
-<p>It can be hard to swallow for some if they have been denied life insurance. The flexible underwriting criteria of these policies mean you can have many health issues and still qualify for the best rates; these burial policies are not like any other life insurance you may have purchased in the past.</p>
+<p>A past life insurance denial can be hard to swallow. These burial policies use flexible underwriting criteria, so you can have many health issues and still qualify for the best rates; they’re unlike any life insurance you’ve bought before.</p>
 
-<p>You can have serious medical problems and still get approved for the best no-waiting life insurance coverage. How do they do that? Insurance companies simply state that, after a certain amount of time, it’s as if you’re health problem never occurred (from an underwriting perspective). Even if you have a chronic illness, you will still qualify for no health questions guaranteed issue burial insurance. </p>
+<p>You can have serious medical problems and still get approved for the best no-waiting-period life insurance. Here’s how: insurance companies state that after a certain amount of time, your health problem is treated as if it never happened, from an underwriting perspective. Even with a chronic illness, you still qualify for guaranteed issue burial insurance with no health questions.</p>
 
-<p><strong>If you have recovered from a heart attack and it’s been more than two years, you can qualify for the best burial policy rates!</strong></p>
+<p><strong>If you recovered from a heart attack more than two years ago, you can qualify for the best burial policy rates!</strong></p>
 
-<h3><strong>Past medical problems? No problem! </strong></h3>
+<h3><strong>Past medical problems? No problem!</strong></h3>
 
-<p>There are many other medical problems the insurance companies simply don’t care about if more than 12 to 36 months have passed.</p>
+<p>Insurance companies disregard many other medical problems once more than 12 to 36 months have passed.</p>
 
-<p>We help people find affordable premiums daily, with full coverage and no waiting period, even if they have had health problems in the past.&#160;So, just because you’re over 70 years old doesn’t mean you can’t qualify for the best burial insurance for seniors over 70!</p>
+<p>Every day, we help people with past health problems find affordable premiums with full coverage and no waiting period. Being over 70 doesn’t keep you from qualifying for the best burial insurance for seniors over 70!</p>
 
-<h2 id="what-kind-of-burial-policies-should-i-avoid"><br><strong>What kind of burial policies should I avoid?</strong></h2>
+<h2 id="what-kind-of-burial-policies-should-i-avoid"><br><strong>Burial policies to avoid</strong></h2>
 
-<p><strong>TV AND MAGAZINE ADVERTISEMENTS</strong>: Most burial policies or final expense policies you see advertised on television or in magazines are sold as “the no-brainer way” to shop for this protection.</p>
+<p><strong>TV and magazine ads</strong>: Most burial or final expense policies advertised on television or in magazines are sold as “the no-brainer way” to buy this protection.</p>
 
-<p>Just about everyone is eligible for immediate coverage and better pricing allowed by these heavily advertised policies that cost an arm and leg.</p>
+<p>Just about everyone qualifies for immediate coverage and better pricing than these heavily advertised policies, which cost an arm and a leg.</p>
 
-<p>To make a long story short, it is better to shop with a specialist in burial insurance, like Funeral Funds, than to sign up with a company that spends ba-zillions of dollars each month advertising on television and in magazines.</p>
+<p>Long story short, you’re better off shopping with a burial insurance specialist like Funeral Funds than signing up with a company that spends ba-zillions of dollars a month on television and magazine advertising.</p>
 
-<p><strong>INCREASING PRICE POLICIES</strong>: Those TV and magazine final expense policies may increase in price every five years or have a two-year waiting period before your benefits kick in! </p>
+<p><strong>Increasing-price policies</strong>: Those TV and magazine final expense policies may increase in price every five years or make you wait two years before your benefits begin!</p>
 
-<p>These tricky television magazine ads will lure you in with an attractive rate, only to have the cost of your insurance increase every five years until you cannot afford the premiums, then you must cancel your policy.</p>
+<p>These tricky television and magazine ads lure you in with an attractive rate, then raise your premium every five years until you can’t afford it and have to cancel your policy.</p>
 
-<p>What happens after you cancel the policy? You’ll die and have wasted all that money because you bought a policy that increases the price as you get older. </p>
+<p>And after you cancel? When you die, all that money is wasted because you bought a policy whose price rose as you aged.</p>
 
-<p><strong>Avoid policies that increase in price every year or end at a certain age. You don’t want your family to get hung out to dry when they need this coverage the most.</strong></p>
+<p><strong>Avoid policies that increase in price every year or end at a certain age. You don’t want your family left hung out to dry when they need this coverage most.</strong></p>
 
-<h3><strong>Seen any misleading Internet advertisements?</strong></h3>
+<h3><strong>Misleading internet ads for burial insurance</strong></h3>
 
-<p>Yeah, the old “bait and switch” is still alive and well in America….buyer beware!</p>
+<p>The old “bait and switch” is still alive and well in America, so buyer beware!</p>
 
 <figure><img fetchpriority="high" decoding="async" loading="eager" width="749" height="350" src="/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png" alt=""></figure>
 
-<h2 id="why-choose-funeral-funds-for-my-burial-policy"><strong>Why choose Funeral Funds for my burial policy?</strong></h2>
+<h2 id="why-choose-funeral-funds-for-my-burial-policy"><strong>Why choose Funeral Funds for your burial policy</strong></h2>
 
-<p>Most life insurance agents are fine, respectable people. However, some life insurance agents will sell you the easiest and most expensive policy possible. The guaranteed issue folks claim you don’t even need to talk to an agent (but you will need to wait two years for your coverage to begin…even if you’re healthy). </p>
+<p>Most life insurance agents are fine, respectable people, but some will sell you the easiest and most expensive policy available. Guaranteed issue sellers claim you don’t even need to talk to an agent, yet you’ll wait two years for your coverage to begin, even if you’re healthy.</p>
 
-<p>Answering a few health questions will often get you immediate coverage and MUCH better rates.</p>
+<p>Answering a few health questions often gets you immediate coverage and MUCH better rates.</p>
 
-<h3><strong>Avoid these people at all costs!</strong></h3>
+<h3><strong>Agents to avoid at all costs</strong></h3>
 
-<p>The rest of the life insurance agents, who are fine respectable people, are most often generalists. They deal with all kinds of life insurance policies. They are nice people but are not the logical choice if you want the best pricing and policy.</p>
+<p>The rest of the life insurance agents, fine and respectable as they are, are usually generalists who handle every kind of life insurance policy. They’re nice people, but they’re not the logical choice for the best pricing and policy.</p>
 
-<p><strong>We work with 20+ final expense companies to get you qualified for the best price plan to get folks like you immediate coverage when possible.</strong></p>
+<p><strong>We work with 20+ final expense companies to qualify you for the best-priced plan and get you immediate coverage whenever possible.</strong></p>
 
-<p>All the companies and options will often confuse you more than the average burial insurance final expense insurance shopper.</p>
+<p>Sorting through all those companies and options would confuse most burial and final expense insurance shoppers.</p>
 
 <h2 id="frequently-asked-questions"><strong>  Frequently asked questions</strong></h2>
 
 <p><strong>What is the best burial insurance for seniors?</strong></p>
 
-<p id="Additional-Questions-&-Answers-On-Burial-Insurance-Over-70">The best burial insurance policy varies from one senior to another. Some factors that you will want to consider when shopping for burial insurance include the cost of the policy, first-day coverage, the benefits that are offered, and the age at which you will be able to receive benefits.</p>
+<p id="Additional-Questions-&-Answers-On-Burial-Insurance-Over-70">The best burial insurance policy differs from senior to senior. Compare the policy’s cost, first-day coverage, the benefits offered and the age at which benefits are payable.</p>
 
-<p><br><strong>Is there an age limit for burial insurance plans?</strong></p>
+<p><br><strong>Is there an age limit for burial insurance or final expense insurance?</strong></p>
 
-<p>Most life insurance companies accept applicants who are 85 years old and younger (but once accepted your plan will last until age 121).</p>
+<p>Most life insurance companies accept applicants 85 and younger, and once you’re accepted, your whole life plan lasts until age 121.</p>
 
 <p><br><strong>What is the difference between funeral insurance and burial insurance?</strong></p>
 
-<p>Funeral insurance, burial insurance, cremation insurance, and final expense insurance refer to whole life insurance that pays a sum of money to cover the costs of funeral and burial expenses.</p>
+<p>Funeral insurance, burial insurance, cremation insurance and final expense insurance all describe whole life insurance that pays a sum of money to cover funeral and burial costs.</p>
 
 <p><br><strong>Is final expense insurance a good deal?</strong></p>
 
-<p>Final expense insurance is a good deal for those seeking coverage in case of death. The premiums are typically low, and the policy offers a benefit amount that can cover funeral and burial costs.</p>
+<p>Yes, for anyone who wants coverage at death. Premiums are typically low, and the benefit amount can cover funeral and burial costs.</p>
 
 <p><br><strong>Can I buy life insurance at 70?</strong></p>
 
-<p>Yes, you can buy life insurance at 70. Most life insurance companies will accept applicants who are 85 years old or younger. Some companies go up to age 89. Once approved, all plans will last until age 121 years old.</p>
+<p>Yes. Most life insurance companies accept applicants 85 or younger, and some go up to age 89. Once approved, every plan lasts until age 121.</p>
 
 <p><br><strong>What is the best time to buy burial insurance?</strong></p>
 
-<p>The best time to buy burial insurance is NOW when you are healthy and have no pre-existing medical conditions. This will ensure that you qualify for a policy and receive the best rates.</p>
-
-<p><br><strong>When should I buy burial insurance?</strong></p>
-
-<p>You should buy burial insurance when you are healthy and have no pre-existing medical conditions. This will ensure that you qualify for a policy and receive the best rates.</p>
+<p>NOW, while you’re healthy and have no pre-existing medical conditions, so you qualify for a policy and lock in the best rates.</p>
 
 <p><br><strong>What happens to life insurance when you turn 70?</strong></p>
 
-<p>With whole life insurance, it will last until age 121 years old as long as you make your premium payments.</p>
+<p>Whole life insurance lasts until age 121 as long as you keep paying your premiums.</p>
 
 <p><br><strong>What is the best type of burial insurance for someone over 70?</strong></p>
 
-<p>The best type of burial insurance for someone over 70 is a first-day coverage plan that lasts until age 121.</p>
+<p>A first-day coverage plan that lasts until age 121.</p>
 
 <p><br><strong>Is funeral insurance for seniors right for me?</strong></p>
 
-<p>It depends on your needs and budget. Funeral insurance for seniors typically offers a low premium and a high benefit amount. This makes it a good deal for those seeking coverage in case of death.</p>
+<p>That depends on your needs and budget. Funeral insurance for seniors typically pairs a low premium with a high benefit amount, which makes it a good deal for anyone who wants coverage at death.</p>
 
 <p><br><strong>Can a 72 year old get life insurance?</strong></p>
 
-<p>Yes, a 72-year-old can get life insurance where the price and coverage will never change, and it will last until age 121.</p>
+<p>Yes. A 72-year-old can get life insurance with a price and coverage amount that never change, lasting until age 121.</p>
 
 <p><br><strong>Can you get life insurance at age 75?</strong></p>
 
-<p>Yes, you can get whole life insurance at age 75.</p>
+<p>Yes, you can buy whole life insurance at age 75.</p>
 
 <p><br><strong>Is it worth having life insurance after 70?</strong></p>
 
-<p>Yes, life insurance is worth having after 70. This is a terrific way to protect your loved ones if you die financially.</p>
+<p>Yes. Life insurance after 70 is a terrific way to protect your loved ones financially when you die.</p>
 
 <p><br><strong>Can a 74 year old man get life insurance?</strong></p>
 
-<p>Yes, a 74-year-old man can get life insurance. </p>
+<p>Yes, a 74-year-old man can get life insurance.</p>
 
 <p><br><strong>What’s the average cost of final expense insurance?</strong></p>
 
-<p>The average cost of final expense insurance depends on the purchased policy, age, gender, and location. Some policies have a lower premium, while others offer higher benefits.</p>
+<p>The average cost depends on the policy you buy, your age, gender and location. Some policies have lower premiums, while others pay higher benefits.</p>
 
 <p><br><strong>How much does final expense insurance cost?</strong></p>
 
-<p>Final expense insurance typically costs between $30 and $100 per month, depending on the policy.</p>
-
-<p><br><strong>Is there an age limit for final expense insurance?</strong></p>
-
-<p>Most life insurance companies accept applicants who are 85 years old and younger (and once accepted, whole life insurance lasts until age 121.</p>
+<p>Final expense insurance typically costs $30 to $100 per month, depending on the policy.</p>
 
 <p><br><strong>What are the benefits of burial insurance?</strong></p>
 
-<p>Burial insurance policies typically offer a benefit amount that can be used to cover funeral and burial costs.</p>
+<p>Burial insurance policies typically pay a benefit amount you can use for funeral and burial costs.</p>
 
 <p><br><strong>What should I look for in a burial insurance policy?</strong></p>
 
-<p>When shopping for a burial insurance policy, you will want to consider the cost of the policy, the first-day coverage, and the benefits offered. You will also want to ensure that the policy is age-appropriate, so you can receive benefits when needed.</p>
+<p>Compare the policy’s cost, first-day coverage and benefits, and make sure the policy suits your age so benefits are payable when they’re needed.</p>
 
 <p><br><strong>Can I get life insurance on my 70 year old father?</strong></p>
 
-<p>Yes, you can get life insurance on your 70-year-old father if he provides his consent to do so.</p>
+<p>Yes, you can insure your 70-year-old father if he gives his consent.</p>
 
 <p><br><strong>What is the average cost of funeral and burial expenses?</strong></p>
 
-<p>The average cost of funeral and burial expenses varies depending on the location and the services provided. However, some estimates cost around $7,000 to $10,000.</p>
+<p>Funeral and burial costs vary by location and the services provided, but some estimates put them around $7,000 to $10,000.</p>
 
 <p><br><strong>What are some of the benefits offered by burial insurance policies?</strong></p>
 
-<p>Some benefits often offered by burial insurance policies include coverage for funeral and burial expenses, a death benefit that can be used to cover final expenses, and a waiver of premium so that premiums will not have to be paid after the policyholder dies.</p>
+<p>Burial insurance policies often include coverage for funeral and burial expenses, a death benefit for final expenses, and a waiver of premium so that premiums will not have to be paid after the policyholder dies.</p>
 
 <p><br><strong>Is there a waiting period before I can receive benefits from my burial insurance policy?</strong></p>
 
-<p>Most burial insurance policies do not have a waiting period before benefits can be paid. However, you will want to confirm this if you bought your policy from anyone other than Funeral Funds.<br><br><strong>Can I purchase burial insurance for my parents?</strong></p>
+<p>Most burial insurance policies have no waiting period before benefits are payable, but confirm it if you bought your policy from anyone other than Funeral Funds.<br><br><strong>Can I purchase burial insurance for my parents?</strong></p>
 
-<p>You can purchase burial insurance for your parents.</p>
+<p>Yes, you can buy burial insurance for your parents.</p>
 
 <p><br><strong>What happens if you don’t have burial insurance?</strong></p>
 
-<p>If you don’t have burial insurance, the funeral and burial expenses will likely have to be paid out-of-pocket. This can be a costly burden for those grieving the loss of a loved one.</p>
+<p>Without burial insurance, your family will likely pay the funeral and burial expenses out of pocket, a costly burden while they grieve.</p>
 
 <p><br><strong>Is it too late to purchase burial insurance if I am 70 years old?</strong></p>
 
-<p>No, it is not too late to purchase burial insurance if you are 70. You can apply for a policy with most life insurance companies that will last up to 121 years old.</p>
+<p>No. At 70, you can apply with most life insurance companies for a policy that lasts up to age 121.</p>
 
 <p><br><strong>What does a burial policy cover?</strong></p>
 
-<p>Burial insurance policies typically cover the costs of funeral and burial expenses. This can include the cost of the funeral service, the casket, the cemetery plot, and other associated costs.</p>
-
-<p><br><strong>What do I need to know about burial insurance?</strong></p>
-
-<p>When shopping for burial insurance, you will want to consider the cost of the policy, the first-day coverage, and the benefits offered. You will also want to ensure that the policy is age-appropriate, so you can receive benefits when needed.</p>
+<p>Burial insurance typically covers funeral and burial expenses, including the funeral service, the casket, the cemetery plot and other related costs.</p>
 
 <p><br><strong>How much would it cost for life insurance for a 70 year old man?</strong></p>
 
-<p>The cost of life insurance for a 70-year-old man will vary depending on the age and health of the applicant. However, premiums typically start at around $40 to $50 per month.</p>
+<p>Premiums for a 70-year-old typically start around $40 to $50 per month and vary with the applicant’s age and health.</p>
 
 <p><br><strong>Can you get life insurance on a grandparent?</strong></p>
 
-<p>Yes, you can get life insurance on a grandparent that will last up until they are 121 years old.</p>
-
-<p><br><strong>How much does life insurance for a 70 year old cost?</strong></p>
-
-<p>The cost for life insurance for a 70-year-old typically starts at around $40 to $50 per month. However, the cost will vary depending on the age and health of the applicant.</p>
+<p>Yes, you can get life insurance on a grandparent that lasts until age 121.</p>
 
 <p><br><strong>Is it too late to purchase life insurance if I am 70 years old?</strong></p>
 
-<p>No, it is not too late to purchase life insurance if you are 70. You can apply for a policy with most life insurance companies up to 85.</p>
+<p>No. Most life insurance companies accept applications up to age 85.</p>
 
 <p><br><strong>What are the benefits of life insurance for a 70 year old?</strong></p>
 
-<p>Life insurance benefits for a 70-year-old can include coverage for final expenses, a death benefit, and a waiver of premiums. These benefits can help those grieving the loss of a loved one to cover the costs associated with their death.</p>
+<p>Life insurance at 70 can provide final expense coverage, a death benefit and a waiver of premium, which help grieving loved ones pay the costs of a death.</p>
 
 <p><br><strong>Which life insurance is best for seniors whole or term?</strong></p>
 
-<p>Whole life insurance is best for those who are looking for lifelong coverage.</p>
+<p>Whole life insurance is best if you want lifelong coverage.</p>
 
 <p><br><strong>What happens to life insurance after age 85?</strong></p>
 
-<p>After age 85, you can no longer apply for life insurance. However, if you are already a policyholder, most life insurance companies will allow you to continue coverage.</p>
+<p>After age 85, you can no longer apply for life insurance, but if you already have a policy, most life insurance companies let you keep your coverage.</p>
