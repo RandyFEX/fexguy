@@ -1,15 +1,15 @@
 ---
-title: "Lumico Burial Insurance Review - [Pros, Cons, Pricing Secrets]"
-description: "A review of Lumico burial insurance: the pros and cons, pricing information and what to know now that it no longer accepts new applications."
+title: "Lumico Burial Insurance Review: Plans, Rates, Pros and Cons"
+description: "Lumico no longer accepts new applications. Review its Preferred, Standard and Modified burial plans, 3-year waiting periods, sample rates and riders."
 robots: "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/lumico-burial-insurance-review/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Lumico Burial Insurance Review - [Pros, Cons, Pricing Secrets]"},{"property":"og:description","content":"A review of Lumico burial insurance: the pros and cons, pricing information and what to know now that it no longer accepts new applications."},{"property":"og:url","content":"https://funeralfunds.com/lumico-burial-insurance-review/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Company Reviews Final Expense Whole Life Insurance"},{"property":"og:updated_time","content":"2026-04-17T17:11:54-05:00"},{"property":"article:published_time","content":"2026-04-17T17:10:48-05:00"},{"property":"article:modified_time","content":"2026-04-17T17:11:54-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Lumico Burial Insurance Review - [Pros, Cons, Pricing Secrets]"},{"name":"twitter:description","content":"A review of Lumico burial insurance: the pros and cons, pricing information and what to know now that it no longer accepts new applications."},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"16 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/\",\"name\":\"Lumico Burial Insurance Review &#8211; Pros &amp; Cons\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/#webpage\",\"url\":\"https://funeralfunds.com/lumico-burial-insurance-review/\",\"name\":\"Lumico Burial Insurance Review - [Pros, Cons, Pricing Secrets]\",\"datePublished\":\"2026-04-17T17:10:48-05:00\",\"dateModified\":\"2026-04-17T17:11:54-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Lumico Burial Insurance Review - [Pros, Cons, Pricing Secrets]\",\"keywords\":\"Lumico Burial Insurance Review\",\"datePublished\":\"2026-04-17T17:10:48-05:00\",\"dateModified\":\"2026-04-17T17:11:54-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"A review of Lumico burial insurance: the pros and cons, pricing information and what to know now that it no longer accepts new applications.\",\"name\":\"Lumico Burial Insurance Review - [Pros, Cons, Pricing Secrets]\",\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/#webpage\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/#webpage\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Lumico Burial Insurance Review: Plans, Rates, Pros and Cons"},{"property":"og:description","content":"Lumico no longer accepts new applications. Review its Preferred, Standard and Modified burial plans, 3-year waiting periods, sample rates and riders."},{"property":"og:url","content":"https://funeralfunds.com/lumico-burial-insurance-review/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Company Reviews Final Expense Whole Life Insurance"},{"property":"og:updated_time","content":"2026-04-17T17:11:54-05:00"},{"property":"article:published_time","content":"2026-04-17T17:10:48-05:00"},{"property":"article:modified_time","content":"2026-04-17T17:11:54-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Lumico Burial Insurance Review: Plans, Rates, Pros and Cons"},{"name":"twitter:description","content":"Lumico no longer accepts new applications. Review its Preferred, Standard and Modified burial plans, 3-year waiting periods, sample rates and riders."},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"16 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/\",\"name\":\"Lumico Burial Insurance Review &#8211; Pros &amp; Cons\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/#webpage\",\"url\":\"https://funeralfunds.com/lumico-burial-insurance-review/\",\"name\":\"Lumico Burial Insurance Review: Plans, Rates, Pros and Cons\",\"datePublished\":\"2026-04-17T17:10:48-05:00\",\"dateModified\":\"2026-04-17T17:11:54-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Lumico Burial Insurance Review: Plans, Rates, Pros and Cons\",\"keywords\":\"Lumico Burial Insurance Review\",\"datePublished\":\"2026-04-17T17:10:48-05:00\",\"dateModified\":\"2026-04-17T17:11:54-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"Lumico no longer accepts new applications. Review its Preferred, Standard and Modified burial plans, 3-year waiting periods, sample rates and riders.\",\"name\":\"Lumico Burial Insurance Review: Plans, Rates, Pros and Cons\",\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/#webpage\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/lumico-burial-insurance-review/#webpage\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Lumico Burial Insurance Review: Pros &amp; Cons</h1>
+<h1>Lumico Burial Insurance Review: Plans, Rates, Pros and Cons</h1>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img fetchpriority="high" decoding="async" loading="eager" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="Final Expense Guy"></picture>
 
@@ -21,11 +21,11 @@ sidebar: true
 
 <p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Lumico stopped accepting new applications (its Help Center gives January 8, 2025); existing policies are not affected<br>• Lumico offered easy approval, but strict health rules limited its best plans<br>• Most people didn’t qualify for first-day coverage and got worse options<br>• Standard and modified plans come with a long 3-year waiting period<br>• Some medications like blood thinners triggered reduced benefit policies<br>• Coverage amounts are smaller and focused only on final expenses</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Lumico Life stopped accepting new applications (its Help Center gives January 8, 2025); existing policies are not affected<br>• Lumico’s no-exam underwriting made approval easy, but strict health rules kept most applicants out of its best plan<br>• Most applicants didn’t qualify for the first-day coverage Preferred plan and landed in a weaker option<br>• The Standard and Modified plans carry a long 3-year waiting period<br>• Medications such as blood thinners triggered a reduced-benefit policy<br>• Face amounts are small and built only for final expenses</p>
 
 <p>Lumico burial insurance is a type of whole life insurance designed to cover funeral costs, but your results depended heavily on your health. Lumico burial insurance used simplified underwriting with no medical exam, which made approval easier, but also created strict cutoffs for better plans. If you didn’t qualify for their top tier, you were likely placed into a policy with a 3-year waiting period where full benefits don’t pay right away. That’s longer than most competitors, which is a major drawback if your health isn’t perfect.</p>
 
-<p><strong>IMPORTANT: Lumico stopped accepting new applications in late 2024 to early 2025. Its Help Center says that as of January 8, 2025, Lumico is no longer accepting new applications, and that existing customers are not affected; an earlier notice to agents gave October 1, 2024 as the end of new life insurance business. The plan details below describe Lumico’s final expense plans as they were sold. They can help you understand a Lumico policy you already own, but you can’t buy a new one.</strong></p>
+<p><strong>IMPORTANT: Lumico stopped accepting new applications in late 2024 to early 2025. The Lumico Help Center says that as of January 8, 2025, Lumico is no longer accepting new applications and that existing customers are not affected; an earlier notice to agents gave October 1, 2024 as the end of new life insurance business. The plan details below describe Lumico’s final expense plans as they were sold. Use them to understand a Lumico policy you already own; you can’t buy a new one.</strong></p>
 
 <p>Complete my quote request form on this page to quickly avoid costly mistakes.</p>
 
@@ -39,10 +39,10 @@ sidebar: true
 <tr>
 <td>
 <ul>
-<li><a href="#does-lumico-offer-first-day-coverage">Does Lumico Offer First-day Coverage?</a></li>
+<li><a href="#does-lumico-offer-first-day-coverage">Does Lumico Offer First-Day Coverage?</a></li>
 <li><a href="#pros-of-lumico-burial-insurance">Pros of Lumico Burial Insurance</a></li>
 <li><a href="#cons-of-lumico-burial-insurance">Cons of Lumico Burial Insurance</a></li>
-<li><a href="#lumico-burial-insurance-products">Lumico Burial Insurance Products</a></li>
+<li><a href="#lumico-burial-insurance-products">Lumico Preferred, Standard and Modified Plans</a></li>
 <li><a href="#lumico-burial-insurance-riders">Lumico Burial Insurance Riders</a></li>
 <li><a href="#when-does-lumico-make-the-most-sense">When Does Lumico Make the Most Sense?</a></li>
 <li><a href="#lumico-underwriting-guidelines">Lumico Underwriting Guidelines</a></li>
@@ -50,10 +50,10 @@ sidebar: true
 </td>
 <td>
 <ul>
-<li><a href="#lumico-pricing-examples">Lumico Pricing Examples</a></li>
+<li><a href="#lumico-pricing-examples">Lumico Preferred Plan Sample Rates</a></li>
 <li><a href="#getting-approved-for-burial-insurance">Getting Approved for Burial Insurance</a></li>
 <li><a href="#the-best-payment-option">The Best Payment Option</a></li>
-<li><a href="#lumico-company-overview">Lumico Company Overview</a></li>
+<li><a href="#lumico-company-overview">Lumico Life Insurance Company Overview</a></li>
 <li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
@@ -64,44 +64,42 @@ sidebar: true
 
 <h2 id="does-lumico-offer-first-day-coverage"><br><strong><strong>Does Lumico offer first-day coverage?</strong></strong></h2>
 
-<p><strong>YES</strong>, while Lumico was accepting applications, its Preferred plan offered first-day coverage. Lumico no longer accepts new applications.  </p>
-
-<p>If you qualified, their Preferred whole life plan covered you from day one, with the full death benefit payable from the start. </p>
+<p><strong>YES</strong>, while Lumico was accepting applications, its Preferred whole life plan offered first-day coverage: if you qualified, the full death benefit was payable from day one. Lumico no longer accepts new applications.  </p>
 
 <h2 id="pros-of-lumico-burial-insurance"><strong>Pros of Lumico burial insurance</strong></h2>
 
-<p><strong>Diabetes-friendly</strong>: accepted insulin use if you used less than 40 units daily.</p>
+<p><strong>Diabetes-friendly</strong>: accepted insulin use under 40 units daily.</p>
 
-<p><strong>Seizure friendly</strong>: seizures qualified for the preferred plan</p>
+<p><strong>Seizure-friendly</strong>: seizures qualified for the Preferred plan</p>
 
-<p><strong>Accepted mild mental health disorders</strong>: depression and anxiety qualified for the preferred plan</p>
+<p><strong>Accepted mild mental health disorders</strong>: depression and anxiety qualified for the Preferred plan</p>
 
 <h2 id="cons-of-lumico-burial-insurance"><strong>Cons of Lumico burial insurance</strong></h2>
 
-<p><strong>Strict underwriting</strong>: most health issues were not eligible for the preferred plan</p>
+<p><strong>Strict underwriting</strong>: most health issues weren’t eligible for the Preferred plan</p>
 
-<p><strong>3-year waiting period</strong>: standard and modified plans have a 3-year waiting period</p>
+<p><strong>3-year waiting period</strong>: the Standard and Modified plans have a 3-year waiting period</p>
 
-<p><strong>Blood thinners were a red flag</strong>: If they found blood thinners on your prescription history, you were offered a standard plan with a 3-year waiting period</p>
+<p><strong>Blood thinners were a red flag</strong>: blood thinners on your prescription history meant an offer of the Standard plan with its 3-year waiting period</p>
 
-<h2 id="lumico-burial-insurance-products"><br><strong>Lumico burial insurance products</strong></h2>
+<h2 id="lumico-burial-insurance-products"><br><strong>Lumico Preferred, Standard and Modified burial insurance plans</strong></h2>
 
-<p>Lumico Life had three burial insurance policies you could be eligible for depending on your health and age (ages 50-85; 50-80 for the Modified plan). </p>
+<p>Lumico Life sold three burial insurance policies, and your health and age decided which one you could buy (ages 50-85; 50-80 for the Modified plan). </p>
 
-<p>Their final expense life insurance is a “simplified issue” and does not require applicants to undergo a medical exam. You only need to answer some simple health questions. </p>
+<p>Lumico’s final expense life insurance is “simplified issue”: no medical exam, just a set of simple health questions. </p>
 
-<p>Your answers to the health questions determined what type of policy you could buy. Every plan had its own age availability, pricing, face amount, and payout schedule.</p>
+<p>Your health answers determined your plan, and each plan had its own age availability, pricing, face amount and payout schedule.</p>
 
 <p id="LUMICO-BURIAL-INSURANCE-REVIEW-POLICY-FEATURES"><strong>LUMICO BURIAL INSURANCE FEATURES</strong></p>
 
 <ul>
-<li>Phone application process with an agent</li>
-<li>Lasts until the end of life</li>
-<li>Premium payment is fixed, and monthly payments won’t increase</li>
-<li>The policy won’t expire because of age or health condition</li>
-<li>Death benefits won’t decrease</li>
-<li>Tax-free cash benefit payout</li>
-<li>Coverage amount up to $30,000 </li>
+<li>Phone application with an agent</li>
+<li>Lifetime coverage</li>
+<li>Fixed premium: monthly payments won’t increase</li>
+<li>The policy won’t expire because of age or a health condition</li>
+<li>The death benefit won’t decrease</li>
+<li>Tax-free cash benefit</li>
+<li>Coverage up to $30,000 </li>
 </ul>
 
 <p><br><strong>LUMICO LIFE</strong> <strong>PREFERRED PLAN:</strong></p>
@@ -109,12 +107,10 @@ sidebar: true
 <ul>
 <li>Age availability: 50-85</li>
 <li>Face amounts sold:&#160; $5,000-$30,000</li>
-<li>Death benefit schedule: Instant, no waiting period effective on day one.</li>
+<li>Death benefit schedule: Immediate, no waiting period, effective on day one.</li>
 </ul>
 
-<p>Applicants who qualified for preferred burial insurance got
-a level death benefit with no waiting period. The minimum coverage
-amount was $5,000 and went as high as $30,000.</p>
+<p>Applicants who qualified for the Preferred plan got a level death benefit with no waiting period, from a $5,000 minimum up to $30,000.</p>
 
 <p><br><strong>LUMICO LIFE STANDARD PLAN:</strong></p>
 
@@ -132,13 +128,13 @@ amount was $5,000 and went as high as $30,000.</p>
 <li>Fourth-year: 100%</li>
 </ul>
 
-<p><strong>Can we be honest here….waiting three years for full coverage is a terrible idea! </strong></p>
+<p><strong>Let’s be honest: waiting three years for full coverage is a terrible idea! </strong></p>
 
-<p>Especially since almost every insurance company offers the same plan with only a 2-year wait if you have significant health problems.</p>
+<p>Almost every insurance company offers the same kind of plan with only a 2-year wait if you have significant health problems.</p>
 
-<p>Applicants who qualified for standard burial insurance got a three-year modified death benefit or a three-year waiting period…ouch!</p>
+<p>Applicants who qualified for the Standard plan got a three-year modified death benefit, in other words a three-year waiting period…ouch!</p>
 
-<p>For example, if the insured dies in the first year of the policy, beneficiaries will receive 25% of the death benefit. If death occurs in the second year, 50% will be given, and the beneficiaries will receive 75% in the third year of the policy. After the third year and any time after, they will receive 100% of the death benefit.</p>
+<p>If the insured dies in the first policy year, the beneficiaries receive 25% of the death benefit; in the second year, 50%; in the third year, 75%. From the fourth year on, they receive 100% of the death benefit.</p>
 
 <p><br><strong>LUMICO LIFE MODIFIED PLAN:</strong></p>
 
@@ -156,56 +152,53 @@ amount was $5,000 and went as high as $30,000.</p>
 <li>Fourth-year: 100%</li>
 </ul>
 
-<p><strong>Holy cow…there is that three-year waiting period again!</strong></p>
+<p><strong>Holy cow…there’s that three-year waiting period again!</strong></p>
 
-<p>If you qualified for a modified benefit plan, the maximum coverage amount was reduced to $15,000. This plan was also available only up to age 80. The modified death benefit plan also has a graded death benefit with a three-year waiting period. </p>
+<p>The Modified plan cut the maximum coverage to $15,000, was available only up to age 80, and paid a graded death benefit with a three-year waiting period. </p>
 
-<p><strong>The death benefit will be paid as follows:</strong></p>
+<p><strong>The Modified plan pays the death benefit as follows:</strong></p>
 
 <ul>
-<li>If death occurs in the first year of the policy, the payout will be 10% of the actual death benefit.</li>
-<li>In the second year, 25% will be paid to the beneficiaries, and in the third year, 50%. </li>
-<li>After the third year and any time after, a full death benefit will be given to the beneficiaries.</li>
+<li>Death in the first policy year pays 10% of the death benefit.</li>
+<li>Death in the second year pays 25% to the beneficiaries, and in the third year, 50%. </li>
+<li>From the fourth year on, the beneficiaries receive the full death benefit.</li>
 </ul>
 
-<p>Lumico’s modified plan was not suitable for everybody because it has a waiting period. It was only meant for people with certain health conditions that the modified policy accepted. </p>
+<p>Lumico’s Modified plan wasn’t suitable for everybody because of its waiting period; it was meant only for people with the specific health conditions it accepted. </p>
 
-<p>If you were healthy, this plan would cost you an arm and a leg. If your health only qualifies you for a reduced-benefit plan today, other companies may offer plans with a shorter, two-year waiting period.</p>
+<p>For a healthy applicant, this plan would cost an arm and a leg. If your health qualifies you only for a reduced-benefit plan today, other companies may offer plans with a shorter, two-year waiting period.</p>
 
 <h2 id="lumico-burial-insurance-riders"><br><strong>Lumico burial insurance riders</strong></h2>
 
-<p><strong>Accidental Death Rider</strong>: pays out an additional lump sum if you die from an accident.</p>
+<p><strong>Accidental Death Rider</strong>: pays an additional lump sum if you die in an accident.</p>
 
-<p><strong>Accelerated Death Benefit Rider</strong>: accelerates a portion of the death benefit if you’re diagnosed with a terminal condition with a life expectancy of 12 months or less.</p>
+<p><strong>Accelerated Death Benefit Rider</strong>: pays part of the death benefit early if you’re diagnosed with a terminal condition with a life expectancy of 12 months or less.</p>
 
 <h2 id="when-does-lumico-make-the-most-sense"><br><strong>When does Lumico burial insurance make the most sense?</strong></h2>
 
 <p>Lumico no longer accepts new applications, so it isn’t an option for new coverage. If you already own a Lumico Preferred plan, it gives you first-day coverage, so keep it in force.</p>
 
-<p>If you own a Standard or Modified plan, remember its three-year reduced-benefit period, which is longer than the two-year waiting period many other companies use. Compare your options before making a change, and never cancel your Lumico policy until a replacement is approved and active. </p>
-
-<p>Again, there are lots of insurance companies that are accepting of most health issues and only have a two-year waiting period. </p>
+<p>If you own a Standard or Modified plan, remember its three-year reduced-benefit period, which is longer than the two-year waiting period many other companies use, and many of those companies accept most health issues. Compare your options before making a change, and never cancel your Lumico policy until a replacement is approved and active. </p>
 
 <h2 id="lumico-underwriting-guidelines"><br><strong><strong>Lumico underwriting guidelines</strong></strong></h2>
 
-<p>These are the underwriting rules Lumico used while it accepted applications. A medical exam was not required to qualify for Lumico Life burial insurance coverage. </p>
+<p>These are the underwriting rules Lumico used while it accepted applications. Lumico Life burial insurance required no medical exam. </p>
 
-<p><strong>They only checked:</strong></p>
+<p><strong>Lumico checked only:</strong></p>
 
 <ul>
-<li>Your answers in the application</li>
-<li>Your Medical Information Bureau file</li>
-<li>Your prescription history, but your answers to the health questionnaire were the most important factor in deciding your approval.</li>
+<li>Your application answers</li>
+<li>Your Medical Information Bureau (MIB) file</li>
+<li>Your prescription history, though your health questionnaire answers were the most important factor in your approval.</li>
 </ul>
 
 <p><strong>HEALTH QUESTIONS</strong></p>
 
-<p>Lumico asked about different medical conditions as part
-of their underwriting process.</p>
+<p>Lumico’s underwriting asked about specific medical conditions.</p>
 
 <p><br><strong>PREFERRED PLAN:</strong></p>
 
-<p>The following questions are the knock-out questions. Answering “no” to these two questions on the health questionnaire and a clear prescription history check from all these medical conditions meant you were eligible for Lumico’s <strong>preferred plan</strong>.</p>
+<p>These are the knock-out questions. Answering “no” to both, plus a prescription history check that showed none of these medical conditions, made you eligible for Lumico’s <strong>Preferred plan</strong>.</p>
 
 <ul>
 <li>Are you currently hospitalized, requiring nursing home care, confined to a bed, or receiving hospice care? (Yes – No)</li>
@@ -220,7 +213,7 @@ of their underwriting process.</p>
 <li>In the past 24 months, did you have more than 4 moving violations? Did you have a DUI conviction more than once? Have you been advised to seek alcohol or drug abuse treatment? Do you have a felony conviction, incarceration, probation, or parole? (Yes – No)</li>
 </ul>
 
-<p>You were offered the standard plan if you said no to the knock-out questions and yes to any of these questions.</p>
+<p>Answering no to the knock-out questions and yes to any of these questions meant an offer of the Standard plan.</p>
 
 <p><br><strong>MODIFIED PLAN:</strong></p>
 
@@ -234,29 +227,29 @@ of their underwriting process.</p>
 <li>In the last 12 months, have you been treated for a TIA attack, stroke,  heart valve disorder, heart attack or heart blockage,    any form of cancer, melanoma, lymphoma, leukemia, systemic lupus, or lung disease (does not include mild asthma)? (Yes – No)</li>
 </ul>
 
-<p>Any yes answer to these questions qualified you for the <strong>modified plan</strong>.</p>
+<p>Any yes answer to these questions placed you in the <strong>Modified plan</strong>.</p>
 
-<p>The type of plan (preferred, standard, or modified) you qualified for depended on your answers to these health questions. If you said no to all of these, you were eligible for the best plan, which was preferred.</p>
+<p>Your answers decided whether you qualified for the Preferred, Standard or Modified plan; a no to every question made you eligible for the best plan, Preferred.</p>
 
 <p><br><strong>PRESCRIPTION HISTORY CHECK</strong></p>
 
-<p>Lumico electronically reviewed your prescription history to check what medications you were taking to treat any health issues. The prescription history check was used to validate what medical conditions you had been treating. </p>
+<p>Lumico electronically reviewed your prescription history to confirm which medical conditions you were being treated for. </p>
 
-<p>Some prescription medications were a red flag and could keep you from qualifying for the preferred plan. If you were taking prescription medications for health issues they cared about, they could respond negatively. </p>
+<p>Some prescriptions were red flags that could keep you out of the Preferred plan, and medications for conditions Lumico screened for could lead to a less favorable offer. </p>
 
-<p>For example, suppose you said no to kidney failure but were taking medication to control a severe kidney condition. In that case, Lumico would offer you a plan consistent with someone with kidney failure.</p>
+<p>For example, if you answered no to kidney failure but took medication to control a severe kidney condition, Lumico would offer you the plan it gave applicants with kidney failure.</p>
 
 <p><br><strong>MEDICAL INFORMATION BUREAU (MIB) REPORT</strong></p>
 
-<p>MIB provides information about previous life insurance application results. </p>
+<p>The MIB report shows the results of your previous life insurance applications. </p>
 
-<p>This report is shared among insurance companies for review. If you applied for life insurance in the last six months and were denied coverage, this information will be written in your MIB file, which was available to Lumico Life when you applied.</p>
+<p>Insurance companies share this report. If you applied for life insurance in the last six months and were declined, your MIB file records it, and Lumico Life could see it when you applied.</p>
 
-<p>For example, if you inform the other insurance company you applied to before that you have cancer, this information will be on your MIB report. Depending on when you last applied, that could affect the kind of plan you qualified for.</p>
+<p>For example, if you told another insurance company on an earlier application that you have cancer, that information is on your MIB report, and depending on when you last applied, it could change the plan you qualified for.</p>
 
-<h2 id="lumico-pricing-examples"><br><strong>Lumico pricing examples</strong></h2>
+<h2 id="lumico-pricing-examples"><br><strong>Lumico Preferred plan sample rates</strong></h2>
 
-<p>These are monthly Preferred plan sample rates from when Lumico was selling new policies. They are shown for reference only, because Lumico no longer accepts new applications.</p>
+<p>These are monthly Preferred plan sample rates from when Lumico sold new policies, shown for reference only because Lumico no longer accepts new applications.</p>
 
 <table class="table-wrap" id="tablepress-142">
 <thead>
@@ -370,7 +363,7 @@ of their underwriting process.</p>
 
 <h2 id="getting-approved-for-burial-insurance"><br><strong>Getting approved for burial insurance</strong></h2>
 
-<p>Lumico no longer accepts applications, but this is how the burial insurance application process works with other companies.</p>
+<p>Lumico no longer accepts applications, but this is how the burial insurance application process works with the companies still selling coverage.</p>
 
 <table class="table-wrap" id="tablepress-60">
 <thead>
@@ -380,25 +373,25 @@ of their underwriting process.</p>
 </thead>
 <tbody>
 <tr>
-<td>Rates &amp; coverage </td><td>Agent can help provide help with this</td>
+<td>Rates &amp; coverage </td><td>Your agent compares rates and coverage for you</td>
 </tr>
 <tr>
-<td>Underwriting</td><td>Agent will help you qualify for the best plan</td>
+<td>Underwriting</td><td>Your agent matches you to the best plan you qualify for</td>
 </tr>
 <tr>
-<td>Beneficiary</td><td>You determine who will get your death benefit</td>
+<td>Beneficiary</td><td>You choose who receives your death benefit</td>
 </tr>
 <tr>
-<td>Application</td><td>Agent submits application to insurance company</td>
+<td>Application</td><td>Your agent submits the application to the insurance company</td>
 </tr>
 <tr>
 <td>Approval</td><td>Congratulations on your new policy!</td>
 </tr>
 <tr>
-<td>Policy start date </td><td>Policy active after 1st payment date</td>
+<td>Policy start date </td><td>Coverage is active after the first payment date</td>
 </tr>
 <tr>
-<td>Policy delivery </td><td>7-10 business days after first draft date</td>
+<td>Policy delivery </td><td>7-10 business days after the first draft date</td>
 </tr>
 </tbody>
 </table>
@@ -471,11 +464,11 @@ of their underwriting process.</p>
 </tbody>
 </table>
 
-<h2 id="lumico-company-overview"><br><strong>Lumico company overview</strong></h2>
+<h2 id="lumico-company-overview"><br><strong>Lumico Life Insurance Company overview</strong></h2>
 
-<p>Burial insurance from Lumico is issued by Lumico Life Insurance Company (formerly known as Generation Life Insurance Company), an insurance company rather than an agency. It is owned by <a href="https://www.iptiq.com/choose-region/" target="_blank" rel="noreferrer noopener nofollow">iptiQ</a> Americas, part of the Swiss Re (Swiss Reinsurance Company) group. Lumico stopped accepting new applications in late 2024 to early 2025 (its Help Center gives January 8, 2025) and continues to serve existing customers.</p>
+<p>Lumico burial insurance is issued by Lumico Life Insurance Company (formerly Generation Life Insurance Company), an insurance company rather than an agency. It is owned by <a href="https://www.iptiq.com/choose-region/" target="_blank" rel="noreferrer noopener nofollow">iptiQ</a> Americas, part of the Swiss Re (Swiss Reinsurance Company) group. Lumico stopped accepting new applications in late 2024 to early 2025 (its Help Center gives January 8, 2025) and continues to serve existing customers.</p>
 
-<p>Swiss Reinsurance is an old reinsurance company based out of Zurich, Switzerland. They are a financially stable company. Lumico Life Insurance Company was acquired through Swiss Reinsurer’s new iptiQ Americas, Inc. unit at the end of 2016 and re-named in 2017 Lumico Life. Lumico Life Insurance Company of New York was established and licensed in December 2018.</p>
+<p>Swiss Reinsurance is an old reinsurance company based in Zurich, Switzerland, and a financially stable one. Swiss Re’s new iptiQ Americas, Inc. unit acquired the company at the end of 2016 and renamed it Lumico Life in 2017. Lumico Life Insurance Company of New York was established and licensed in December 2018.</p>
 
 <p id="LUMICO-LIFE-INSURANCE-FINANCIAL-RATINGS"><br><strong>LUMICO LIFE INSURANCE FINANCIAL RATINGS</strong></p>
 
@@ -487,35 +480,35 @@ of their underwriting process.</p>
 
 <p id="Additional-Lumico-Life-Questions-&-Answer"><strong>Is Lumico Life Insurance still in business?</strong></p>
 
-<p id="block-4025bfa3-5a69-4603-b028-bffc7c01e614">Lumico Life Insurance Company still serves its existing customers, but it stopped accepting new applications in late 2024 to early 2025 (its Help Center gives January 8, 2025).</p>
+<p id="block-4025bfa3-5a69-4603-b028-bffc7c01e614">Yes, for existing customers. Lumico Life Insurance Company still serves its policyholders, but it stopped accepting new applications in late 2024 to early 2025.</p>
 
 <p id="block-a993deee-aae1-41b4-a222-42a75589b241"><br><strong>Is Lumico Life Insurance legitimate?</strong></p>
 
-<p id="block-8efed486-4fd3-49a7-8642-141819fd01fa">Yes, Lumico Life Insurance Company is a legitimate insurance company. It was formerly known as Generation Life Insurance Company.</p>
+<p id="block-8efed486-4fd3-49a7-8642-141819fd01fa">Yes, Lumico Life Insurance Company, formerly Generation Life Insurance Company, is a legitimate insurance company.</p>
 
-<p id="block-1ca59a29-7424-4899-80f7-0b980768de48"><br><strong>Who owns Lumico life insurance?</strong></p>
+<p id="block-1ca59a29-7424-4899-80f7-0b980768de48"><br><strong>Who owns Lumico Life Insurance?</strong></p>
 
-<p id="block-f0aaa3ec-092a-4ff8-aa96-90819636275b">Lumico Life insurance company is owned by iptiQ Americas and backed by Swiss Reinsurance Company.</p>
+<p id="block-f0aaa3ec-092a-4ff8-aa96-90819636275b">iptiQ Americas owns Lumico Life Insurance Company, and Swiss Reinsurance Company backs it.</p>
 
 <p id="block-4c0c260e-29fe-4ce8-a7ef-12ef9acad0f7"><br><strong>How long has Lumico been in business?</strong></p>
 
-<p id="block-34e70261-6e15-4bf8-9dfe-f02b2ce75b04">The company was renamed Lumico Life in 2017 after Swiss Re’s iptiQ Americas unit acquired it at the end of 2016. Before that, it was Generation Life Insurance Company.</p>
+<p id="block-34e70261-6e15-4bf8-9dfe-f02b2ce75b04">The company operated as Generation Life Insurance Company until Swiss Re’s iptiQ Americas unit acquired it at the end of 2016; it became Lumico Life in 2017.</p>
 
 <p id="block-cf054d16-5182-4940-b1ea-7ebc584ad955"><br><strong>What is Lumico’s financial rating?</strong></p>
 
-<p id="block-7bd6a20f-be8a-47a3-b57c-cb453774efb7">In May 2024, A.M. Best affirmed Lumico Life Insurance Company’s A (Excellent) financial strength rating and placed its ratings under review with negative implications. Check A.M. Best for the current rating.</p>
+<p id="block-7bd6a20f-be8a-47a3-b57c-cb453774efb7">A (Excellent) for financial strength from A.M. Best, affirmed in May 2024 with its ratings placed under review with negative implications. Check A.M. Best for the current rating.</p>
 
 <p id="block-28633e14-dfb6-46be-b0cd-f8d9e9f6c872"><br><strong>What is Lumico’s website?</strong></p>
 
-<p id="block-ce861300-285e-46a3-a377-6b4500d849f4">Lumico’s website can be found at https://lumico.com</p>
+<p id="block-ce861300-285e-46a3-a377-6b4500d849f4">Lumico’s website is https://lumico.com</p>
 
-<p id="block-d2499dc4-0611-4af7-8ab7-0e4a77a2e774"><br><strong>What is Lumico life insurance phone number?</strong></p>
+<p id="block-d2499dc4-0611-4af7-8ab7-0e4a77a2e774"><br><strong>What is Lumico Life Insurance’s phone number?</strong></p>
 
-<p id="block-8936d59d-935c-4f9e-a703-999ace5cb8bf">You can call Lumico Life at their telephone number: 855-774-4491</p>
+<p id="block-8936d59d-935c-4f9e-a703-999ace5cb8bf">Call Lumico Life at 855-774-4491</p>
 
 <p id="block-fb79e2ca-75d9-4554-98e4-6f67d27c3dbd"><br><strong>What is Lumico’s fax number?</strong></p>
 
-<p id="block-6f8e783d-f825-4600-9f00-2c2d595fb77a">Lumico’s fax number: 816-701-2549</p>
+<p id="block-6f8e783d-f825-4600-9f00-2c2d595fb77a">Lumico’s fax number is 816-701-2549</p>
 
 <p id="block-3d5bc37d-4738-4a43-b5cf-b4b102e8e3e6"><br><strong>What is Lumico’s customer service number?</strong></p>
 
@@ -523,7 +516,7 @@ of their underwriting process.</p>
 
 <p id="block-72d58f47-fdaa-4243-bc2e-5c5a5e2bda41"><strong>Where is Lumico located?</strong></p>
 
-<p id="block-b50844f6-8521-42f8-a8f9-c353025fde6f">Lumico Life Insurance Company is located in Lincoln Nebraska.</p>
+<p id="block-b50844f6-8521-42f8-a8f9-c353025fde6f">Lumico Life Insurance Company is located in Lincoln, Nebraska.</p>
 
 <p id="block-0fbd32ae-43b1-4190-9f4c-3bc29ff2f5af"><br><strong>What is Lumico’s mailing address?</strong></p>
 
@@ -531,30 +524,30 @@ of their underwriting process.</p>
 
 <p id="block-1ac3ffd0-cf43-4c93-9723-52a369cfb857"><br><strong>Where can I find Lumico BBB reviews?</strong></p>
 
-<p id="block-1343edc8-678f-48ac-821a-74fdac37688c">Read Lumico life insurance BBB reviews <a href="https://www.bbb.org/us/ne/lincoln/profile/life-insurance/lumico-life-insurance-company-0714-300174777/customer-reviews" target="_blank" rel="noreferrer noopener">here</a>.</p>
+<p id="block-1343edc8-678f-48ac-821a-74fdac37688c">Read Lumico Life Insurance’s Better Business Bureau reviews <a href="https://www.bbb.org/us/ne/lincoln/profile/life-insurance/lumico-life-insurance-company-0714-300174777/customer-reviews" target="_blank" rel="noreferrer noopener">here</a>.</p>
 
 <p id="block-fe150507-df0f-409b-8f8d-3f84d7921d8b"><br><strong>How can I get a Lumico life insurance quote?</strong></p>
 
-<p id="block-fedbc2b9-a829-4cee-8012-bc3ead4f3ae4">You can’t. Lumico stopped accepting new applications in late 2024 to early 2025 (its Help Center gives January 8, 2025). An independent agent can quote comparable coverage from other companies.</p>
+<p id="block-fedbc2b9-a829-4cee-8012-bc3ead4f3ae4">You can’t, because Lumico no longer accepts new applications. An independent agent can quote comparable burial insurance from other companies.</p>
 
-<p id="block-409959ad-3683-48ab-b1d2-dd6a8f5fce65"><br><strong>How can I make Lumico insurance online payment?</strong></p>
+<p id="block-409959ad-3683-48ab-b1d2-dd6a8f5fce65"><br><strong>How can I make a Lumico insurance payment online?</strong></p>
 
-<p id="block-1caa8899-55e3-4cef-aa65-9a2eed8ede15">Access Lumico online <a href="https://lumico.com/account-access" target="_blank" rel="noreferrer noopener">payment</a> by logging into your account.</p>
+<p id="block-1caa8899-55e3-4cef-aa65-9a2eed8ede15">Log in to your Lumico account to make an online <a href="https://lumico.com/account-access" target="_blank" rel="noreferrer noopener">payment</a>.</p>
 
-<p id="block-60ea0228-7141-4a4b-a841-c91cc282fcfd"><br><strong>Where can I check Lumico’s life insurance complaints?</strong></p>
+<p id="block-60ea0228-7141-4a4b-a841-c91cc282fcfd"><br><strong>Where can I check Lumico life insurance complaints?</strong></p>
 
-<p id="block-e30e0b77-cbeb-45a0-931c-41586a36fbf4">Check out the Better Business Bureau complaints on Lumico <a href="https://www.bbb.org/us/ny/armonk/profile/insurance/lumico-life-insurance-company-0121-87142243/complaints" target="_blank" rel="noreferrer noopener">here</a>.</p>
+<p id="block-e30e0b77-cbeb-45a0-931c-41586a36fbf4">See the Better Business Bureau complaints about Lumico <a href="https://www.bbb.org/us/ny/armonk/profile/insurance/lumico-life-insurance-company-0121-87142243/complaints" target="_blank" rel="noreferrer noopener">here</a>.</p>
 
 <p id="block-b0222ab1-71a5-4552-ac07-db6e28311935"><br><strong>LUMICO’S LIFE INSURANCE PRODUCTS</strong></p>
 
-<p id="block-7a549e49-8cbc-4d11-a58a-618637966324"><strong>What are the different life insurance products offered by Lumico to seniors?</strong></p>
+<p id="block-7a549e49-8cbc-4d11-a58a-618637966324"><strong>What life insurance products did Lumico offer seniors?</strong></p>
 
-<p id="block-143c7d04-9189-44c7-a327-b55714322758">Lumico sold <strong>three final expense insurance products to seniors</strong> before it stopped accepting new applications:</p>
+<p id="block-143c7d04-9189-44c7-a327-b55714322758">Before it stopped accepting new applications, Lumico sold <strong>three final expense insurance products to seniors</strong>:</p>
 
 <ul>
 <li>Preferred Plan: first-day coverage</li>
-<li>Standard Plan: with a three-year waiting period</li>
-<li>Modified Plan: with a three-year waiting period</li>
+<li>Standard Plan: three-year waiting period</li>
+<li>Modified Plan: three-year waiting period</li>
 </ul>
 
 <p id="block-40bb5d7b-d483-46d8-b349-a801b91c94a8"><br><strong>How old do you have to be to apply for Lumico insurance coverage?</strong></p>
@@ -563,35 +556,31 @@ of their underwriting process.</p>
 
 <p id="block-503d8029-d32a-4ef0-b495-941809b3523a"><br><strong>Can you get first-day coverage with Lumico?</strong></p>
 
-<p id="block-7712273b-6b74-4e7b-b98a-3c7f0ad92b3d">Their Preferred plan came with first-day coverage: the insured was covered from day one, and the beneficiary receives the full death benefit. Lumico no longer accepts new applications.</p>
+<p id="block-7712273b-6b74-4e7b-b98a-3c7f0ad92b3d">Only through the Preferred plan, which covered the insured from day one and pays the beneficiary the full death benefit. No new applications are accepted.</p>
 
 <p id="block-200ab687-0b74-4f7b-b24d-8d78c38e5a76"><br><strong>What are the pros and cons of Lumico’s final expense life insurance?</strong></p>
 
 <p id="block-3cec7413-2b9d-493c-8125-81b7e1573980"><strong>Pros:</strong></p>
 
 <ul>
-<li><strong>Diabetes-friendly</strong>: accepted insulin use if you used less than 40 units daily</li>
-<li><strong>Seizure friendly</strong>: seizures qualified for the preferred plan</li>
-<li><strong>Accepted mild mental health disorders</strong>: depression and anxiety qualified for the preferred plan</li>
+<li><strong>Diabetes-friendly</strong>, <strong>seizure-friendly</strong> and <strong>accepted mild mental health disorders</strong> (see the pros above)</li>
 </ul>
 
 <p id="block-e3f509f5-12af-4805-b014-136e86152cd9"><strong>Cons:</strong></p>
 
 <ul>
-<li><strong>Strict underwriting</strong>: most health issues were not eligible for the preferred plan</li>
-<li><strong>3-year waiting period</strong>: standard and modified plans have a 3-year waiting period</li>
-<li><strong>Blood thinners were a red flag</strong>: If they found blood thinners on your prescription history, you were offered a standard plan with a 3-year waiting period.</li>
+<li><strong>Strict underwriting</strong>, a <strong>3-year waiting period</strong> on the Standard and Modified plans, and <strong>blood thinners as a red flag</strong> (see the cons above)</li>
 </ul>
 
-<p id="block-0c2d2476-106a-4c18-8276-243ebf0c0081"><br><strong>How much life insurance can you get with Lumico life insurance?</strong></p>
+<p id="block-0c2d2476-106a-4c18-8276-243ebf0c0081"><br><strong>How much life insurance can you get with Lumico?</strong></p>
 
-<p id="block-7ccb2bb3-8486-44a0-878c-d538fe0af074">Lumico Life sold $5,000 to $30,000 of coverage ($5,000 to $15,000 on the Modified plan). It no longer accepts new applications.</p>
+<p id="block-7ccb2bb3-8486-44a0-878c-d538fe0af074">Lumico Life sold $5,000 to $30,000 of coverage ($5,000 to $15,000 on the Modified plan) and no longer accepts new applications.</p>
 
 <p id="block-49f3032b-0a3c-4b1f-ab06-27795952baa9"><br><strong>LUMICO LIFE INSURANCE PRICING</strong></p>
 
 <p id="block-cb4186ca-68fe-419d-929b-a31359d9a07a"><strong>What does Lumico life insurance cost?</strong></p>
 
-<p id="block-6d82c2f5-4891-4194-80fb-a131cac01e82">Lumico’s life insurance premium varied according to age, gender, and tobacco use. These were the Preferred plan sample rates while it was selling new policies.</p>
+<p id="block-6d82c2f5-4891-4194-80fb-a131cac01e82">Lumico’s premiums varied by age, gender and tobacco use. These are the Preferred plan sample rates from when it sold new policies.</p>
 
 <p id="block-9e50141c-51c0-4ed2-9faf-102e5a18efc0"><strong>Female Preferred Plan</strong></p>
 
@@ -600,7 +589,7 @@ of their underwriting process.</p>
 <li>$10,000 coverage: up to $165.69 (depending on age and health)</li>
 </ul>
 
-<p id="block-e85afab9-e048-47af-b4c8-0709ded9b8bf"><strong>Male: Preferred Plan</strong></p>
+<p id="block-e85afab9-e048-47af-b4c8-0709ded9b8bf"><strong>Male Preferred Plan</strong></p>
 
 <ul>
 <li>$5,000 coverage: up to $100.37 (depending on age and health)</li>
@@ -609,29 +598,29 @@ of their underwriting process.</p>
 
 <p id="block-87468bfd-ad23-417b-8292-ee15d6ad08f6"><br><strong>Is Lumico insurance expensive?</strong></p>
 
-<p id="block-ddd57113-1838-485b-af9e-fd888bb8d36b">You can no longer buy a new Lumico policy. The sample Preferred plan rates above show what Lumico charged. Prices vary by age, health, state, and plan, so compare quotes from several companies when you shop for new coverage.</p>
+<p id="block-ddd57113-1838-485b-af9e-fd888bb8d36b">You can no longer buy a new Lumico policy; the Preferred plan sample rates above show what Lumico charged. Prices vary by age, health, state and plan, so compare burial insurance quotes from several companies when you shop for new coverage.</p>
 
 <p id="block-e67b790c-1eea-454e-b02a-919f2f060036"><br><strong>LUMICO LIFE INSURANCE ELIGIBILITY</strong></p>
 
 <p id="block-eb0a4617-4d0b-4ffc-8a5d-ee3f5b47e89c"><strong>Do you need a medical exam to qualify for Lumico life insurance?</strong></p>
 
-<p id="block-fe306b0c-0058-4fcb-a35a-1fa11afc70f2">No, Lumico’s final expense insurance didn’t require a medical exam. All three final expense plans were no medical exam insurance, with no blood or urine samples. Lumico no longer accepts new applications.</p>
+<p id="block-fe306b0c-0058-4fcb-a35a-1fa11afc70f2">No. All three Lumico final expense plans were no-medical-exam insurance, with no blood or urine samples.</p>
 
 <p id="block-4d01e3c1-a28a-4063-ad33-77fc270be73f"><br><strong>Does Lumico ask health questions?</strong></p>
 
-<p id="block-0c0173bf-399c-4faf-95db-093de3c521af">Yes, Lumico Life asked health questions as part of its underwriting process.</p>
+<p id="block-0c0173bf-399c-4faf-95db-093de3c521af">Yes, Lumico Life’s underwriting included health questions.</p>
 
 <p id="block-5006c875-ecf1-409a-8b12-64627893ab62"><br><strong>LUMICO LIFE INSURANCE WAITING PERIOD</strong></p>
 
 <p id="block-a19e7a7b-162b-4f94-ac6a-0e9ffd2ae22d"><strong>Does Lumico have a waiting period?</strong></p>
 
-<p id="block-3c0cf811-0cc4-46f6-8414-c6e6efc9bbec">Yes, two of Lumico Life insurance products have a <strong>three-year waiting period</strong>. Both the standard plan and modified plan have a three-year waiting period.</p>
+<p id="block-3c0cf811-0cc4-46f6-8414-c6e6efc9bbec">Yes, two Lumico Life products, the Standard plan and the Modified plan, have a <strong>three-year waiting period</strong>.</p>
 
 <p id="block-035f60c5-655e-4d43-95d8-902d893d5aba"><br><strong>What does the waiting period mean?</strong></p>
 
-<p id="block-020ccbd3-71ec-4805-8dc5-30af56e76257">A waiting period is when the life insurance company will not pay the full death benefit if the policyholder dies from natural causes. Instead, they pay a fraction of the death benefit amount.</p>
+<p id="block-020ccbd3-71ec-4805-8dc5-30af56e76257">During a waiting period, the life insurance company doesn’t pay the full death benefit if the policyholder dies of natural causes; it pays a fraction of the death benefit instead.</p>
 
-<p id="block-5453a07b-83d7-4ccc-9e9f-2e067f721b0a"><strong>Here is the death benefit payout schedule for the Standard Plan:</strong></p>
+<p id="block-5453a07b-83d7-4ccc-9e9f-2e067f721b0a"><strong>Standard Plan death benefit payout schedule:</strong></p>
 
 <ul>
 <li>First-year: 25%</li>
@@ -640,7 +629,7 @@ of their underwriting process.</p>
 <li>Fourth-year: 100%</li>
 </ul>
 
-<p id="block-99520b19-a614-418d-9f2b-fe178a94d603"><strong><br>Here is the death benefit payout schedule for the Modified Plan:</strong></p>
+<p id="block-99520b19-a614-418d-9f2b-fe178a94d603"><strong><br>Modified Plan death benefit payout schedule:</strong></p>
 
 <ul>
 <li>First-year: 10%</li>
@@ -653,46 +642,46 @@ of their underwriting process.</p>
 
 <p id="block-67a9c30a-f0f6-4265-a551-e3c1650ffba6"><strong>What benefits does Lumico offer?</strong></p>
 
-<p id="block-27795525-cebc-4875-8b2f-26897061a3f3"><strong>Accidental Death Rider</strong>: pays out an additional lump sum if you die from an accident.</p>
+<p id="block-27795525-cebc-4875-8b2f-26897061a3f3">The <strong>Accidental Death Rider</strong> and the <strong>Accelerated Death Benefit Rider</strong>, described under riders above.</p>
 
-<p id="block-e4fa4839-739b-40cd-9f82-58fb9b853d5c"><strong>Accelerated Death Benefit Rider</strong>: accelerates a portion of the death benefit if you’re diagnosed with a terminal condition with a life expectancy of 12 months or less.</p>
+<p id="block-e4fa4839-739b-40cd-9f82-58fb9b853d5c">The accelerated benefit applies to a terminal condition with a life expectancy of 12 months or less.</p>
 
 <p id="block-4f35233a-3c39-4587-a9cd-cc840654c5d2"><br><strong>LUMICO LIFE INSURANCE LENGTH OF COVERAGE</strong></p>
 
 <p id="block-c384542e-1df4-445b-b0f1-f557871a4aec"><strong>Does Lumico life insurance expire?</strong></p>
 
-<p id="block-4eb90d1e-269b-487c-9efd-fa6a973bd23b">No, Lumico life insurance never expires. It will be active your whole life.</p>
+<p id="block-4eb90d1e-269b-487c-9efd-fa6a973bd23b">No, Lumico whole life insurance never expires; it stays active for your whole life.</p>
 
 <p id="block-f8fc5abf-1e65-420c-b274-11bc7c60a7ab"><br><strong>LUMICO LIFE INSURANCE POLICY REPLACEMENT</strong></p>
 
 <p id="block-3cd94f9c-92e6-4256-b9a5-1a806dc403e7"><strong>How can I find a replacement for my Lumico insurance policy?</strong></p>
 
-<p id="block-5d708f4c-fb77-4fd2-96a3-b924d913edb4">You can find a replacement for your Lumico policy by working with an independent life insurance agent who can price shop for you and recommend the best insurance policy at the best price.</p>
+<p id="block-5d708f4c-fb77-4fd2-96a3-b924d913edb4">Work with an independent life insurance agent who can price shop multiple companies and recommend the best policy at the best price.</p>
 
-<p id="block-b91026b1-bcfd-4b59-9889-92fa61ac32f6">Ensure your Lumico policy is still active while looking for a replacement policy. When your replacement policy is active, you can cancel your Lumico insurance by calling the customer service hotline.</p>
+<p id="block-b91026b1-bcfd-4b59-9889-92fa61ac32f6">Keep your Lumico policy active while you shop. Once the replacement policy is active, you can cancel your Lumico insurance by calling the customer service hotline.</p>
 
 <p id="block-3eed9030-0c8e-4367-b6c5-ccad6515ac8b"><br><strong>How do I cancel my Lumico insurance policy?</strong></p>
 
-<p id="block-aff84cab-fa3d-4a88-9a7a-0c0dfa0dfd01">You can cancel your Lumico life insurance by calling the customer service hotline (855)-774-4491.</p>
+<p id="block-aff84cab-fa3d-4a88-9a7a-0c0dfa0dfd01">Call the Lumico customer service hotline at (855)-774-4491.</p>
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate, founder of Funeral Funds, gives people clear, simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation or funeral coverage, term life, disability insurance or IUL information. Randy uses every modern tool available to help clients qualify for the lowest rates, and he works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details and practical steps for making smart financial decisions. Find my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>, and read my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
 <div><a href="/aarp-life-insurance-review/">
-<h3 class="as-h5">AARP life insurance review: is it worth it?</h3>
+<h3 class="as-h5">AARP life insurance review: is it worth the price?</h3>
 </a>  <a href="/lincoln-heritage-funeral-advantage-review/">
 <h3 class="as-h5">Lincoln Heritage Funeral Advantage review: worst insurance ever?</h3>
 </a>  <a href="/trustage-life-insurance-review/">
-<h3 class="as-h5">TruStage burial insurance review: pros &amp; cons</h3>
+<h3 class="as-h5">TruStage burial insurance review: pros and cons</h3>
 </a>  <a href="/trustage-price-increase/">
-<h3 class="as-h5">TruStage price increase</h3>
+<h3 class="as-h5">TruStage price increases explained</h3>
 </a>  <a href="/colonial-penn-two-year-wait/">
-<h3 class="as-h5">Colonial Penn two year wait</h3>
+<h3 class="as-h5">Colonial Penn's two-year waiting period</h3>
 </a></div>
 
 <h2 class="as-h5">12 comments</h2>
