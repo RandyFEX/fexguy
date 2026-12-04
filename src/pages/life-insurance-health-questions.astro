@@ -10,20 +10,20 @@ import { lead } from '@/config/lead';
 ---
 
 <BaseLayout
-  title={pageTitle('Life Insurance Health Questions')}
-  description="Search the health questions life insurance companies ask on their applications."
+  title={pageTitle('Life Insurance Health Questions by Carrier')}
+  description="Search the exact health questions life insurance companies ask on their applications by condition, medication or carrier, and see what YES or NO means."
 >
   <div class="container hqs-page" data-page-type="utility" data-page-reason="Health question search tool.">
-    <h1>Life Insurance Health Questions</h1>
+    <h1>Search Life Insurance Application Health Questions</h1>
     <p class="hqs-page__lead">
-      Type a health condition, procedure, medication or insurance company name to see the exact questions on the
-      application and what a YES or NO answer means for your coverage.
+      Enter a health condition, procedure, medication or insurance company name to see each carrier's exact
+      application questions and what a YES or NO answer means for the coverage you can qualify for.
     </p>
     <p class="hqs-page__call">
-      Prefer to talk it through? Call Funeral Funds at <a href={lead.phone.href}>{lead.phone.display}</a>.
+      Want help comparing carriers for your health history? Call Funeral Funds at <a href={lead.phone.href}>{lead.phone.display}</a>.
     </p>
 
-    <HealthQuestionSearch title="Search health questions" intro="Search by condition, procedure or medication. Add a company name to see only that company, such as Aflac COPD." />
+    <HealthQuestionSearch title="Search carrier health questions" intro="Search by condition, procedure or medication. Add an insurance company name, such as Aflac COPD, to see only that company's questions." />
   </div>
 </BaseLayout>
 
