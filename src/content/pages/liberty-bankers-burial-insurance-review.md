@@ -1,15 +1,15 @@
 ---
-title: "Liberty Bankers Burial Insurance Review - [Pros & Cons]"
-description: "A review of Liberty Bankers burial insurance: the pros and cons, pricing information and what to consider before you apply."
+title: "Liberty Bankers Burial Insurance Review: SIMPL Plans & Rates"
+description: "Liberty Bankers burial insurance review: SIMPL Preferred and Standard first-day coverage, the 3-year Modified Whole Life wait, riders and rates by age."
 robots: "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/liberty-bankers-burial-insurance-review/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Liberty Bankers Burial Insurance Review - [Pros & Cons]"},{"property":"og:description","content":"A review of Liberty Bankers burial insurance: the pros and cons, pricing information and what to consider before you apply."},{"property":"og:url","content":"https://funeralfunds.com/liberty-bankers-burial-insurance-review/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Company Reviews Final Expense Whole Life Insurance"},{"property":"og:updated_time","content":"2026-04-20T12:11:34-05:00"},{"property":"article:published_time","content":"2026-04-20T12:11:29-05:00"},{"property":"article:modified_time","content":"2026-04-20T12:11:34-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Liberty Bankers Burial Insurance Review - [Pros & Cons]"},{"name":"twitter:description","content":"A review of Liberty Bankers burial insurance: the pros and cons, pricing information and what to consider before you apply."},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"15 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/\",\"name\":\"Liberty Bankers Burial Insurance Review &#8211; Pros &amp; Cons\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/#webpage\",\"url\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/\",\"name\":\"Liberty Bankers Burial Insurance Review - [Pros &amp; Cons]\",\"datePublished\":\"2026-04-20T12:11:29-05:00\",\"dateModified\":\"2026-04-20T12:11:34-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Liberty Bankers Burial Insurance Review - [Pros &amp; Cons]\",\"keywords\":\"Liberty Bankers Burial Insurance\",\"datePublished\":\"2026-04-20T12:11:29-05:00\",\"dateModified\":\"2026-04-20T12:11:34-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"A review of Liberty Bankers burial insurance: the pros and cons, pricing information and what to consider before you apply.\",\"name\":\"Liberty Bankers Burial Insurance Review - [Pros &amp; Cons]\",\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/#webpage\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/#webpage\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Liberty Bankers Burial Insurance Review: SIMPL Plans & Rates"},{"property":"og:description","content":"Liberty Bankers burial insurance review: SIMPL Preferred and Standard first-day coverage, the 3-year Modified Whole Life wait, riders and rates by age."},{"property":"og:url","content":"https://funeralfunds.com/liberty-bankers-burial-insurance-review/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Company Reviews Final Expense Whole Life Insurance"},{"property":"og:updated_time","content":"2026-04-20T12:11:34-05:00"},{"property":"article:published_time","content":"2026-04-20T12:11:29-05:00"},{"property":"article:modified_time","content":"2026-04-20T12:11:34-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Liberty Bankers Burial Insurance Review: SIMPL Plans & Rates"},{"name":"twitter:description","content":"Liberty Bankers burial insurance review: SIMPL Preferred and Standard first-day coverage, the 3-year Modified Whole Life wait, riders and rates by age."},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"15 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/\",\"name\":\"Liberty Bankers Burial Insurance Review: Rates, Pros, Cons\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/#webpage\",\"url\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/\",\"name\":\"Liberty Bankers Burial Insurance Review: SIMPL Plans &amp; Rates\",\"datePublished\":\"2026-04-20T12:11:29-05:00\",\"dateModified\":\"2026-04-20T12:11:34-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Liberty Bankers Burial Insurance Review: SIMPL Plans &amp; Rates\",\"keywords\":\"Liberty Bankers Burial Insurance\",\"datePublished\":\"2026-04-20T12:11:29-05:00\",\"dateModified\":\"2026-04-20T12:11:34-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"Liberty Bankers burial insurance review: SIMPL Preferred and Standard first-day coverage, the 3-year Modified Whole Life wait, riders and rates by age.\",\"name\":\"Liberty Bankers Burial Insurance Review: SIMPL Plans &amp; Rates\",\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/#webpage\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/liberty-bankers-burial-insurance-review/#webpage\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Liberty Bankers Burial Insurance Review: Pros &amp; Cons</h1>
+<h1>Liberty Bankers Burial Insurance Review: Rates, Pros, Cons</h1>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img fetchpriority="high" decoding="async" loading="eager" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="Final Expense Guy"></picture>
 
@@ -21,7 +21,7 @@ sidebar: true
 
 <p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Liberty Bankers offers first-day coverage but isn’t always the cheapest<br>• Their modified plan is overpriced with a 3-year waiting period<br>• You must answer health questions, so approval isn’t guaranteed<br>• Some health conditions still qualify for immediate coverage<br>• Coverage caps are lower compared to other companies<br>• Not comparing options can leave you paying more for less value</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Liberty Bankers SIMPL plans offer first-day coverage, but they aren’t always the cheapest burial insurance<br>• The Modified Whole Life plan is overpriced and has a 3-year waiting period<br>• You must answer health questions, so approval isn’t guaranteed<br>• Some health conditions still qualify for immediate SIMPL Standard coverage<br>• Liberty Bankers’ maximum face amounts are lower than other companies’<br>• Skipping a rate comparison can leave you paying more for less coverage</p>
 
 <p>Liberty Bankers’ burial insurance is a type of whole life insurance that offers lifetime coverage with fixed premiums and no medical exam, but you still have to answer health questions. Their main “SIMPL” plans can offer first-day coverage, even with some health issues, which is a strong advantage. The problem shows up if you don’t qualify. Their modified whole life plan is expensive and comes with a 3-year waiting period, which is longer than that of many competitors, who offer shorter delays. This makes Liberty Bankers a situational option, not a default choice.</p>
 
@@ -39,7 +39,7 @@ sidebar: true
 <ul>
 <li><a href="#how-it-works">How It Works</a></li>
 <li><a href="#pros-&-cons">Pros &amp; Cons</a></li>
-<li><a href="#other-benefits">Other Benefits</a></li>
+<li><a href="#other-benefits">Riders and Other Benefits</a></li>
 <li><a href="#getting-approved">Getting Approved</a></li>
 </ul>
 </td>
@@ -55,28 +55,26 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="how-it-works"><strong>What to ask before buying Liberty Bankers Life insurance</strong></h2>
+<h2 id="how-it-works"><strong>What to ask before buying Liberty Bankers Life burial insurance</strong></h2>
 
-<h3 id="h-what-burial-insurance-plans-do-liberty-bankers-offer"><strong>What burial insurance plans do Liberty Bankers offer?</strong></h3>
+<h3 id="h-what-burial-insurance-plans-do-liberty-bankers-offer"><strong>What burial insurance plans does Liberty Bankers offer?</strong></h3>
 
-<p><strong>Liberty Bankers offers three primary burial insurance products:</strong></p>
+<p><strong>Liberty Bankers Life offers three burial insurance plans:</strong></p>
 
 <ol>
-<li>SIMPL preferred</li>
-<li>SIMPL standard</li>
-<li>Modified whole life</li>
+<li>SIMPL Preferred</li>
+<li>SIMPL Standard</li>
+<li>Modified Whole Life</li>
 </ol>
 
-<p>These policies are all simplified issues with no medical exam needed.</p>
+<p>All three are simplified-issue whole life policies with no medical exam, available in every U.S. state except Washington.</p>
 
-<p>These plans are available in all U.S. states except Washington.</p>
-
-<p>You will only need to answer a phone interview with the underwriter, and an approval decision will be provided to you over the phone.</p>
+<p>You answer the health questions in a phone interview with a Liberty Bankers underwriter, and you get the approval decision on the same call.</p>
 
 <table class="table-wrap" id="tablepress-67">
 <thead>
 <tr>
-<th colspan="2">FEATURES OF SIMPL PREFERRED AND STANDARD PLANS</th>
+<th colspan="2">LIBERTY BANKERS SIMPL PREFERRED AND SIMPL STANDARD FEATURES</th>
 </tr>
 </thead>
 <tbody>
@@ -90,72 +88,70 @@ sidebar: true
 <td>Maximum Face Amount</td><td>$30,000</td>
 </tr>
 <tr>
-<td>Permanent Coverage </td><td>the plan never expires</td>
+<td>Permanent Coverage </td><td>the policy never expires</td>
 </tr>
 <tr>
-<td>Level Premiums </td><td>premium never increase</td>
+<td>Level Premiums </td><td>the premium never increases</td>
 </tr>
 <tr>
-<td>Level Benefit </td><td>benefits never go down</td>
+<td>Level Benefit </td><td>the death benefit never goes down</td>
 </tr>
 <tr>
 <td>Cash Value </td><td>builds cash value</td>
 </tr>
 <tr>
-<td>One time 20% premium discount</td><td>Pay annually to avail of this discount.</td>
+<td>One-time 20% premium discount</td><td>Pay annually to receive this discount.</td>
 </tr>
 </tbody>
 </table>
 
 <p><strong>#1: SIMPL PREFERRED: First-Day Coverage</strong></p>
 
-<p>SIMPL Preferred is the most affordable plan for people in good to average health.</p>
+<p>SIMPL Preferred is Liberty Bankers’ most affordable plan, built for people in good to average health.</p>
 
-<p>You must answer “no” to all the health questions on the application to qualify for this plan. </p>
+<p>To qualify, you must answer “no” to every health question on the application. Coverage starts on day one, with no waiting period.</p>
 
-<p>Your coverage will start on the first day, and there will be no waiting period with the SIMPL PREFERRED plan.</p>
-
-<p>A unique feature of this plan is the children’s benefit rider or the grandchild rider.</p>
+<p>SIMPL Preferred also offers a children’s benefit rider and a grandchild rider.</p>
 
 <p><br><strong>#2: SIMPL STANDARD: First-Day Coverage</strong></p>
 
-<p>SIMPL Standard is the second-tier plan for people with minor health issues. This plan also offers first-day coverage with no waiting period. </p>
+<p>SIMPL Standard is the second-tier plan for people with minor health issues, and it also gives first-day coverage with no waiting period.</p>
 
-<p>The underwriting is more relaxed. Many health conditions accepted for the SIMPLE STANDARD would have a 2-year waiting period with other companies.</p>
+<p>Its underwriting is more relaxed: many health conditions SIMPL Standard accepts would get a 2-year waiting period with other companies.</p>
 
 <p><br><strong>#3: MODIFIED WHOLE LIFE: Three-year Waiting Period Plan</strong></p>
 
-<p>The modified insurance plan is offered to people with major health issues. However, this plan comes with a three-year waiting period.</p>
+<p>Modified Whole Life (MWL) is for people with major health issues, and it comes with a three-year waiting period.</p>
 
-<p>We don’t ever recommend the modified plan.</p>
+<p>We never recommend the Modified Whole Life plan.</p>
 
-<p><strong>FEATURES OF MODIFIED WHOLE</strong></p>
+<p><strong>MODIFIED WHOLE LIFE FEATURES</strong></p>
 
 <ul>
-<li>Issue ages: 40 to 80, age of last birthday</li>
+<li>Issue ages: 40 to 80, age last birthday</li>
 <li>Minimum face amount: $1,000</li>
 <li>Maximum face amount: $20,000</li>
 <li>3-year graded death benefit</li>
 </ul>
 
-<p><strong>The modified death benefit works this way:</strong></p>
+<p><strong>How the Modified Whole Life death benefit works:</strong></p>
 
 <ul>
 <li>“During the first three years of the policy, 100% of the death benefit is paid for accidental deaths only. A 100% refund of premiums and 10% interest is paid for the natural cause of death during the first three years of the policy.”</li>
 <li>“In the 4th year, the death benefit is paid 100% for accidental and natural causes of death. In the 5th year, the death benefit is 105% for accidental and natural causes.&#160; In the 6th year and after that, the death benefit payout will be 110% for accidental and natural causes of death.”</li>
 </ul>
 
-<p>The increasing death benefit amount is the unique feature of this plan.</p>
+<p>The increasing death benefit is this plan’s unique feature.</p>
 
-<p>MWL is the most expensive plan because of the health issues it covers, and it is not available in all states.</p>
+<p>MWL is Liberty Bankers’ most expensive plan because of the health issues it covers, and it is not available in all states.</p>
 
-<p>We believe a guaranteed issue policy is better than this graded plan since it only has a two-year waiting period and no health questions on the application.</p>
+<p>We believe a guaranteed issue policy is better than this graded plan: it has only a two-year waiting period and no health questions on the application.</p>
 
 <h3 id="h-does-liberty-bankers-life-insurance-have-a-waiting-period"><strong>Does Liberty Bankers Life insurance have a waiting period?</strong></h3>
 
-<p>SIMPL Preferred and SIMPL Standard does not have a waiting period. Coverage starts on the first payment date.</p>
+<p>SIMPL Preferred and SIMPL Standard have no waiting period. Coverage starts on the first payment date.</p>
 
-<p>Modified whole life insurance, on the other hand, has a three-year waiting period. This is the worst plan they have. We do not recommend this. A guaranteed issue life insurance with a two-year waiting period with be a better option than this plan.</p>
+<p>Modified Whole Life has a three-year waiting period. It is Liberty Bankers’ worst plan, and we do not recommend it; a guaranteed issue life insurance policy with a two-year waiting period would be a better option.</p>
 
 <h3 id="h-what-is-hidden-in-liberty-bankers-fine-print"><strong>What is hidden in Liberty Bankers’ fine print?</strong></h3>
 
@@ -166,26 +162,26 @@ sidebar: true
 <li>During the 4th year, the death benefit is 100%; followed by 105% in the 5th year; and 110% in the 6th year and thereafter”</li>
 </ul>
 
-<h2 id="pros-&-cons"><strong>What are the pros &amp; cons of Liberty Bankers insurance?</strong></h2>
+<h2 id="pros-&-cons"><strong>What are the pros &amp; cons of Liberty Bankers burial insurance?</strong></h2>
 
-<h3><strong>#1: SIMPL preferred</strong></h3>
+<h3><strong>#1: SIMPL Preferred</strong></h3>
 
 <p><strong>PROS</strong></p>
 
 <ul>
-<li>Easy phone application and approval</li>
-<li>No medical exam and few health questions to answer</li>
-<li>Competitively priced compared to other insurance companies</li>
+<li>Easy phone application with a same-call approval decision</li>
+<li>No medical exam and few health questions</li>
+<li>Competitively priced against other burial insurance companies</li>
 </ul>
 
 <p><strong>CONS</strong></p>
 
 <ul>
-<li>There is no option above the age 80</li>
-<li>The underwriting is strict for some health issues.</li>
+<li>No option for applicants over age 80</li>
+<li>Strict underwriting for some health issues</li>
 </ul>
 
-<h3># 2: SIMPL standard</h3>
+<h3># 2: SIMPL Standard</h3>
 
 <p><strong>PROS</strong></p>
 
@@ -198,16 +194,16 @@ sidebar: true
 <p><strong>CONS</strong></p>
 
 <ul>
-<li>No option for people who are older than 80</li>
-<li>Higher premium than the SIMPL preferred plan</li>
+<li>No option for applicants over age 80</li>
+<li>Higher premium than SIMPL Preferred</li>
 </ul>
 
-<h3>#3: modified whole life</h3>
+<h3>#3: Modified Whole Life</h3>
 
 <p><strong>PROS</strong></p>
 
 <ul>
-<li>Accept significant health issues</li>
+<li>Accepts significant health issues</li>
 <li>Easy phone application and approval</li>
 </ul>
 
@@ -215,16 +211,16 @@ sidebar: true
 
 <ul>
 <li>Three-year waiting period</li>
-<li>You will pay a higher premium</li>
+<li>Higher premium</li>
 </ul>
 
 <h2 id="other-benefits"><strong>Are there any riders or other benefits with Liberty Bankers Life insurance?</strong></h2>
 
 <h3>Liberty Bankers riders</h3>
 
-<p><strong>POLICY RIDERS AVAILABLE FOR PREFERRED AND STANDARD PLANS</strong></p>
+<p><strong>POLICY RIDERS FOR SIMPL PREFERRED AND SIMPL STANDARD</strong></p>
 
-<p>The whole insurance policies offered by Liberty Bankers can be customized by adding optional riders for an additional premium amount. These riders can enhance or supplement your life insurance policy. However, these riders aren’t available in all states.</p>
+<p>You can customize a Liberty Bankers whole life policy with optional riders for an additional premium to enhance or supplement the coverage. Riders aren’t available in all states.</p>
 
 <ol>
 <li><strong>Accelerated Death Benefit Rider</strong>: “at no additional cost, accelerated death benefit provisions to help offset the expense of Terminal Illness (certified to have a life expectancy of less than 12 months) or Chronic Illness (certified by a physician), subject to the terms and conditions of the rider.*”</li>
@@ -235,7 +231,7 @@ sidebar: true
 
 <h3><strong>Liberty Bankers’ other benefits</strong></h3>
 
-<p>Liberty Bankers allows a funeral home to be the beneficiary of your policy. They are one of te few companies that allow this benefit. </p>
+<p>Liberty Bankers lets you name a funeral home as the beneficiary of your policy, a benefit few companies allow.</p>
 
 <ul>
 <li><strong>Funeral Home Assignment:</strong> “Your benefit can be assigned to a funeral home.”</li>
@@ -243,24 +239,24 @@ sidebar: true
 
 <h2 id="getting-approved"><strong>How do I get approved by Liberty Bankers?</strong></h2>
 
-<p>There are four ways in which Liberty Bankers will assess your health to determine your eligibility.</p>
+<p>Liberty Bankers checks your health four ways to decide your eligibility:</p>
 
 <ol>
-<li>They will ask health questions on the application</li>
-<li>They will check their build chart</li>
-<li>They will do a prescription history check</li>
-<li>They will check your MIB file</li>
+<li>Health questions on the application</li>
+<li>Its build chart (height and weight)</li>
+<li>A prescription history check</li>
+<li>Your MIB file</li>
 </ol>
 
-<p>Your response to the health questions is the most important part of the application process. The health questionnaire has three parts 1. the knockout questions 2. Standard questions 3. The questions for modified whole life insurance.</p>
+<p>Your answers to the health questions matter most. The questionnaire has three parts: 1. knockout questions, 2. standard questions, 3. questions for Modified Whole Life insurance.</p>
 
 <h3 id="h-what-are-liberty-bankers-application-questions"><strong>What are Liberty Bankers’ application questions?</strong></h3>
 
-<p><strong>Here are the actual health question on the Liberty Bankers Burial Insurance Application</strong></p>
+<p><strong>Here are the actual health questions on the Liberty Bankers burial insurance application</strong></p>
 
 <p><strong>PART 1:</strong></p>
 
-<p>Here are the knockout questions in the application</p>
+<p>Part 1 holds the knockout questions:</p>
 
 <p><strong>1.</strong>&#160;Have you ever had, or been diagnosed with:</p>
 
@@ -284,9 +280,9 @@ sidebar: true
 <li>Been confined to a hospital, been advised to have surgery or hospitalization, used oxygen due to a medical condition, been unable to care for yourself or been bedridden at home or in a nursing home, hospice, long-term care or assisted living facility? Definition of assisted living: requires help in at least one area of skills considered necessary for living and caring for oneself (feeding, dressing or bathing) (Yes – No)</li>
 </ul>
 
-<p>If you answer “yes” to any question in Part 1, DO NOT PROCEED with the application. </p>
+<p>A “yes” to any Part 1 question means you cannot proceed with the application.</p>
 
-<p>If all “No” answers are in Part 1, proceed to Part 2.</p>
+<p>If you answer “no” to every Part 1 question, go on to Part 2.</p>
 
 <p><strong>PART 2:</strong></p>
 
@@ -303,13 +299,13 @@ sidebar: true
 <li>Have you ever plead guilty to or been convicted of a felony or misdemeanor or do you have such charge currently pending against you? (Yes – No)</li>
 </ul>
 
-<p>If you answered “YES” to any of these medical conditions, you would qualify for Liberty Bankers Modified Whole Life Insurance.&#160;</p>
+<p>A “yes” to any of these Part 2 conditions qualifies you for Liberty Bankers Modified Whole Life Insurance.&#160;</p>
 
-<p>If you answer “NO” to all the health questions, proceed on.</p>
+<p>If you answer “no” to all of them, go on to Part 3.</p>
 
 <p><strong>PART 3:</strong></p>
 
-<p>This is the part in which you could qualify for the SIMPL preferred or standard rating.</p>
+<p>Part 3 decides whether you qualify for the SIMPL Preferred or SIMPL Standard rating.</p>
 
 <p><strong>5.</strong>&#160; Have you ever been diagnosed, treated, tested positive for, or been given medical advice by a member of the medical profession for:</p>
 
@@ -320,19 +316,15 @@ sidebar: true
 <li>Irregular heartbeat, atrial fibrillation, Systemic Lupus (SLE), epileptic seizures, Parkinson’s disease? (Yes – No)</li>
 </ul>
 
-<p>If you answer ‘no” to all the health questions in Part 3, select SIMPL Preferred. Otherwise, choose the SIMPL Standard.</p>
+<p>A “yes” to any Part 3 question qualifies you for SIMPL Standard Whole Life Insurance. “No” to all of them qualifies you for SIMPL Preferred Whole Life, the most affordable burial insurance Liberty Bankers offers.</p>
 
-<p>If you answered “YES” to any of the questions in part 3, you will qualify for SIMPL Standard Whole Life Insurance.</p>
-
-<p>If you could answer “no” to all the health questions, you could qualify for SIMPL “Preferred” Whole Life.&#160; It is the most affordable burial insurance option offered by Liberty Bankers.</p>
-
-<p>After completing the health questionnaire during the tele-application, the underwriter will tell you whether you qualify for coverage.</p>
+<p>When you finish the health questionnaire on the tele-application, the underwriter tells you whether you qualify.</p>
 
 <h3><strong>Who is suited for Liberty Bankers Life insurance?</strong></h3>
 
-<p>Most applicants will qualify for the SIMPL Standard. It’s their best plan with the most competitive rate. It offers spectacular rates for people with difficult health issues.</p>
+<p>Most applicants qualify for SIMPL Standard. It’s Liberty Bankers’ best plan with the most competitive rate, and its rates are spectacular for people with difficult health issues.</p>
 
-<p><strong>Their SIMPLE Standard plan has first-day coverage for some serious illnesses like:</strong></p>
+<p><strong>SIMPL Standard gives first-day coverage for serious illnesses such as:</strong></p>
 
 <ul>
 <li>COPD</li>
@@ -345,23 +337,23 @@ sidebar: true
 <li>Parkinson’s disease</li>
 </ul>
 
-<p>This is an excellent plus since these medical conditions will result in a waiting period with other companies.</p>
+<p>That is a major advantage, because these conditions bring a waiting period with other companies.</p>
 
-<p>Their Modified whole-life plan is their worst plan, and it’s not even competitive. It’s overpriced and comes with a three-year waiting period. This plan accepts many medical conditions, and you could acquire first-day coverage at a lower price than other companies.</p>
+<p>Liberty Bankers’ Modified Whole Life plan isn’t competitive. It accepts many medical conditions, and you could get first-day coverage for them at a lower price from other companies.</p>
 
-<p>If you have a severe medical condition and have no other options, there are guaranteed issue plans with no health questions. It is cheaper with only a two-year waiting period.</p>
+<p>If you have a severe medical condition and no other options, guaranteed issue plans with no health questions cost less and have only a two-year waiting period.</p>
 
-<h3 id="h-do-liberty-bankers-have-the-same-day-approval-process"><strong>Do Liberty Bankers have the same day approval process?</strong></h3>
+<h3 id="h-do-liberty-bankers-have-the-same-day-approval-process"><strong>Does Liberty Bankers have a same-day approval process?</strong></h3>
 
-<p>Applying for burial insurance with Liberty Bankers is straightforward. You can be approved by phone or computer with a licensed agent on the same day.</p>
+<p>Yes. You can be approved for Liberty Bankers burial insurance the same day, by phone or computer, with a licensed agent.</p>
 
-<p>Liberty Bankers has a tele-application as part of their application process. A Funeral Funds or Funeral Funds agent will do a three-way call with an underwriter. By the end of the call, you will get an answer on your application approval.</p>
+<p>The Liberty Bankers tele-application is a three-way call between you, a Funeral Funds agent and a Liberty Bankers underwriter. By the end of the call, you know whether your application is approved.</p>
 
 <h2 id="pricing-examples"><strong>How can I get Liberty Bankers Life insurance pricing?</strong></h2>
 
-<p>Liberty Bankers rates are based on your age, gender, health, coverage amount, and the state you live in at the time of application.</p>
+<p>Liberty Bankers rates depend on your age, gender, health, coverage amount and the state you live in when you apply.</p>
 
-<p><strong>LIBERTY BANKERS SIMPL STANDARD: FEMALE</strong></p>
+<p><strong>LIBERTY BANKERS SIMPL STANDARD MONTHLY RATES: FEMALE</strong></p>
 
 <table class="table-wrap" id="tablepress-65">
 <thead>
@@ -461,7 +453,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>LIBERTY BANKERS SIMPL STANDARD: MALE</strong></p>
+<p><strong>LIBERTY BANKERS SIMPL STANDARD MONTHLY RATES: MALE</strong></p>
 
 <table class="table-wrap" id="tablepress-66">
 <thead>
@@ -565,7 +557,7 @@ sidebar: true
 
 <h3><strong>How does Liberty Bankers Life insurance compare?</strong></h3>
 
-<p>If you are open to looking at better insurance companies with better rates, we can offer you some help!</p>
+<p>Want to compare Liberty Bankers with burial insurance companies that offer better rates? We can help.</p>
 
 <p class="quote-cta"><a class="button-link" href="#quote">GET QUOTES NOW</a></p>
 
@@ -573,39 +565,39 @@ sidebar: true
 
 <h3 id="Financial-Rating"><strong>What is Liberty Bankers’ operational history</strong></h3>
 
-<p>Liberty Bankers Life started business in 1958 as Royal Oak Life Insurance Company. They are based in Dallas, Texas. Heritage Guaranty Holdings now own them.</p>
+<p>Liberty Bankers Life, based in Dallas, Texas, started business in 1958 as Royal Oak Life Insurance Company and is now owned by Heritage Guaranty Holdings.</p>
 
-<p>Liberty Bankers started offering burial insurance in 2006. They also offer other products like whole life insurance, senior life insurance, pre-need funeral insurance, immediate and deferred annuities, and Medicare Supplements.</p>
+<p>Liberty Bankers started offering burial insurance in 2006. Its other products include whole life insurance, senior life insurance, pre-need funeral insurance, immediate and deferred annuities, and Medicare Supplements.</p>
 
-<h4>Company address</h4>
+<h4>Liberty Bankers Life company address</h4>
 
 <p>Liberty Bankers Life<br>1605 LBJ Fwy Suite 700<br>Dallas, Texas 75234, US</p>
 
-<h4>Contact info</h4>
+<h4>Liberty Bankers Life contact info</h4>
 
 <p>Website: <a href="https://www.lbig.com" target="_blank" rel="noreferrer noopener">https://www.lbig.com</a><br>Customer Service: (800) 604-8002<br>Email: customerservice@lbig.com</p>
 
 <h3 id="Financial-Rating"><strong>What is Liberty Bankers’ financial rating?</strong></h3>
 
-<p>Liberty Bankers is a well-respected company with solid financials. A.M. Best gives an A- ranking to the company. This is an indicator that they are financially “Good” or stable. You can be certain that the company has the funds to pay your beneficiaries when you’re gone.</p>
+<p>Liberty Bankers is a well-respected company with solid financials. A.M. Best rates it A-, which indicates a financially “Good,” stable insurer. You can be certain the company has the funds to pay your beneficiaries when you’re gone.</p>
 
-<h3><strong>Do Liberty Bankers have any consumer complaints?</strong></h3>
+<h3><strong>Does Liberty Bankers have any consumer complaints?</strong></h3>
 
-<p>Nine complaints are recorded in the National Association of Insurance Commissioners (NAIC) for 2021. Customers complain about claim handling delays, coverage questions, product suitability, replacement, premium refund, and surrender problems.</p>
+<p>The National Association of Insurance Commissioners (NAIC) recorded nine complaints against Liberty Bankers for 2021, covering claim handling delays, coverage questions, product suitability, replacement, premium refunds and surrender problems.</p>
 
 <h2 id="before-you-buy"><strong>What should you know before buying Liberty Bankers Life insurance?</strong></h2>
 
 <h3 id="Financial-Rating"><strong>What is Liberty Bankers’ sales process?</strong></h3>
 
-<p>Liberty Bankers Life sells its product through its agents. However, independent agencies like Funeral Funds or Funeral Funds are often preferred for purchasing Liberty Bankers’ Life Insurance products.</p>
+<p>Liberty Bankers Life sells through agents, and buyers often prefer independent agencies like Funeral Funds for Liberty Bankers life insurance.</p>
 
-<p>Whatever way your choose to buy, the price will be the same from everyone who sells their life insurance products.</p>
+<p>Whoever you buy from, the price for a Liberty Bankers policy is the same.</p>
 
-<p>Working with independent agents allows you to access&#160;<a href="/a-z-companies/" target="_blank" rel="noreferrer noopener">other life insurance companies</a>&#160;that offer better coverage and rates, and most come with no waiting period.</p>
+<p>An independent agent also gives you access to&#160;<a href="/a-z-companies/" target="_blank" rel="noreferrer noopener">other life insurance companies</a>&#160;with better coverage and rates, most with no waiting period.</p>
 
 <h3 id="h-are-any-health-conditions-not-accepted-by-liberty-bankers"><strong>Are any health conditions not accepted by Liberty Bankers?</strong></h3>
 
-<p>These health issues are not accepted for SIMPL preferred and standard first-day coverage plans:</p>
+<p>Liberty Bankers does not accept these health issues for the SIMPL Preferred and SIMPL Standard first-day coverage plans:</p>
 
 <ul>
 <li>Activities Of Daily Living (ADLs)</li>
@@ -627,7 +619,7 @@ sidebar: true
 
 <h3 id="h-how-does-liberty-bankers-compare-to-other-insurance-companies"><strong>How does Liberty Bankers compare to other insurance companies?</strong></h3>
 
-<p>Use our quoting software below to see how Liberty Bankers’ pricing compares to other companies.</p>
+<p>Use our quote tool below to compare Liberty Bankers’ pricing with other burial insurance companies. As a starting point for the coverage amount:</p>
 
 <ul>
 <li>$10,000 to 15,000 is often appropriate for burial needs</li>
@@ -640,7 +632,7 @@ sidebar: true
 
 <details>
 <summary><b>Is Liberty Bankers Insurance legitimate?</b></summary>
-Liberty Bankers is a legitimate company. It is licensed to do business in all 50 states and has an A- rating from A.M. Best. Liberty Bankers is also a member of the National Association of Insurance Commissioners and the American Insurance Association.
+Yes. Liberty Bankers is a legitimate insurer, licensed to do business in all 50 states, with an A- rating from A.M. Best. It is also a member of the National Association of Insurance Commissioners and the American Insurance Association.
 </details>
 
 <details>
@@ -649,44 +641,44 @@ Liberty Bankers is a subsidiary of Liberty Bankers Insurance Group.
 </details>
 
 <details>
-<summary><b>Is Liberty bankers a good company?</b></summary>
-A.M. Best has given Liberty Bankers an A- rating, indicating that it is a financially sound company. Liberty Bankers is a member of NAIC and American Insurance Association which indicate that the company exceeds the standard set by these organization.
+<summary><b>Is Liberty Bankers a good company?</b></summary>
+A.M. Best’s A- rating indicates Liberty Bankers is a financially sound company. Its membership in the NAIC and the American Insurance Association indicates it exceeds the standards those organizations set.
 </details>
 
 <details>
-<summary><b>How can I make Liberty Bankers insurance online payment?</b></summary>
-You can pay Liberty Bankers insurance online by visiting the company’s website. You can also make a payment by contacting customer service.
+<summary><b>How can I make a Liberty Bankers insurance payment online?</b></summary>
+You can pay your Liberty Bankers premium online through the company’s website or by calling Liberty Bankers customer service.
 </details>
 
 <details>
-<summary><b>How can I access Liberty Bankers life insurance claim form?</b></summary>
-You can access Liberty Bankers’ life insurance claim form by visiting the company’s website. You can also find this information on the National Association of Insurance Commissioners website.
+<summary><b>How can I get a Liberty Bankers life insurance claim form?</b></summary>
+The Liberty Bankers life insurance claim form is on the company’s website. You can also find this information on the National Association of Insurance Commissioners website.
 </details>
 
 <details>
 <summary><b>How old do you have to be to apply for Liberty Bankers burial insurance coverage?</b></summary>
-The minimum age to apply for coverage is 18.
+The minimum age to apply for Liberty Bankers burial insurance is 18.
 </details>
 
 <details>
 <summary><b>What does Liberty Bankers life insurance cost?</b></summary>
-The cost of Liberty Bankers’ life insurance depends on the product you choose and your age.
+Liberty Bankers life insurance rates depend on the plan you choose and your age.
 </details>
 
 <details>
 <summary><b>Is Liberty Bankers insurance expensive?</b></summary>
-Liberty Bankers insurance can be expensive, depending on the product you choose.
+Liberty Bankers insurance can be expensive, depending on the plan you choose.
 </details>
 
 <details>
 <summary><b>Can I get life insurance for my children with Liberty Bankers?</b></summary>
-Yes, you can get life insurance for your children with Liberty Bankers.
+Yes, Liberty Bankers offers life insurance for your children.
 </details>
 
 <details>
 <summary><b>What are the common terms used when searching for Liberty Bankers Insurance</b></summary>
 <ul>
-Here are some common terms people use when searching for, or describing Liberty Bankers life insurance Products:
+People searching for or describing Liberty Bankers life insurance products commonly use these terms:
 <li>Liberty Bankers Burial Insurance</li>
 <li>Liberty Bankers Cremation Insurance</li>
 <li>Liberty Bankers Final Expense Insurance</li>
@@ -706,9 +698,9 @@ Here are some common terms people use when searching for, or describing Liberty 
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate founded Funeral Funds to give people clear, simple help with life insurance. He’s licensed in most states and helps clients with whole life, burial, cremation, funeral coverage, term life, disability insurance, and IUL. Randy uses every modern tool available to help clients qualify for the lowest rates, and he works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos written in plain language, with accurate details and practical steps for making smart financial decisions. Learn more about me, my NPN (National Producer Number) and my state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>, and read my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
