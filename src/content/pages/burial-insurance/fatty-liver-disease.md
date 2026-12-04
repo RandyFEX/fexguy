@@ -1,19 +1,19 @@
 ---
-title: "Burial Insurance with Fatty Liver Disease - [New & Updated]"
-description: "Life insurance, final expense, or burial insurance with fatty liver disease is available with immediate approval. Compare prices here!"
+title: "Fatty Liver Disease Burial Insurance: Coverage and Rates"
+description: "Burial insurance with fatty liver disease: how NAFLD, cirrhosis and alcohol history affect first-day and guaranteed issue coverage. Compare rates."
 robots: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/burial-insurance/fatty-liver-disease/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance with Fatty Liver Disease - [New & Updated]"},{"property":"og:description","content":"Life insurance, final expense, or burial insurance with fatty liver disease is available with immediate approval. Compare prices here!"},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/fatty-liver-disease/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-06-03T20:46:13-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance with Fatty Liver Disease - [New & Updated]"},{"name":"twitter:description","content":"Life insurance, final expense, or burial insurance with fatty liver disease is available with immediate approval. Compare prices here!"},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"15 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/\",\"name\":\"Burial Insurance with Fatty Liver Disease\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/\",\"name\":\"Burial Insurance with Fatty Liver Disease - [New &amp; Updated]\",\"datePublished\":\"2026-06-03T20:43:45-05:00\",\"dateModified\":\"2026-06-03T20:46:13-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Burial Insurance with Fatty Liver Disease - [New &amp; Updated]\",\"description\":\"Life insurance, final expense, or burial insurance with fatty liver disease is available with immediate approval. Compare prices here!\",\"keywords\":\"burial insurance with fatty liver disease,funeral insurance for fatty liver patients,final expense insurance for liver disease,life insurance for fatty liver disease,burial insurance eligibility with fatty liver,guaranteed issue burial insurance for liver conditions,burial insurance no medical exam for fatty liver,burial insurance underwriting for fatty liver,buying burial insurance with liver issues,life insurance for NASH patients,affordable burial insurance for fatty liver,burial insurance waiting period for liver disease,how to get funeral insurance with fatty liver,burial insurance quotes for fatty liver disease,burial insurance for seniors with liver conditions,simplified issue burial insurance for fatty liver,burial insurance for those with elevated liver enzymes,immediate benefit burial insurance for liver disease,burial insurance rates for fatty liver,burial insurance for advanced liver disease,funeral insurance for liver health issues,life insurance for chronic liver disease,burial insurance after fatty liver diagnosis,burial insurance for those on liver medication,burial insurance for liver disease and alcohol history,burial insurance death benefit for liver patients,burial insurance policy for fatty liver,final expense coverage for fatty liver,burial insurance application with fatty liver,burial insurance vs life insurance for liver disease,burial insurance for elderly with liver issues,burial insurance for fatty liver and diabetes,burial insurance for fatty liver and high blood pressure,burial insurance for fatty liver patients over 60,burial insurance for fatty liver patients over 70,funeral planning for liver disease patients,burial insurance coverage for liver health,burial insurance with health questions for fatty liver,burial insurance for liver disease family,burial insurance for fatty liver disease guide\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Burial Insurance with Fatty Liver Disease - [New &amp; Updated]\",\"subjectOf\":[{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I get life insurance with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can get life insurance with fatty liver disease. Your life insurance eligibility will depend on your fatty liver type and any past alcohol abuse.\"}},{\"@type\":\"Question\",\"name\":\"Is fatty liver disease a pre-existing condition for life insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, fatty liver disease is a pre-existing condition for life insurance.\"}},{\"@type\":\"Question\",\"name\":\"Do I need to tell insurance about fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"You will need to tell your insurance company about your fatty liver disease when applying for life insurance. Your insurance company may ask for medical records and/or require a doctor\\u2019s note.\"}},{\"@type\":\"Question\",\"name\":\"Can I get life insurance with no medical exam if I have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can get life insurance with no medical exam.\"}},{\"@type\":\"Question\",\"name\":\"Will my life insurance rates go up if I have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Your life insurance rates may go up if you have fatty liver disease. Your rates will depend on the type of fatty liver you have, your current or past alcohol consumption, and your overall health.\"}},{\"@type\":\"Question\",\"name\":\"Is there a life insurance policy for people with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, there are life insurance policies for people with fatty liver disease.\"}},{\"@type\":\"Question\",\"name\":\"Can a person with fatty liver disease get burial insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, a person with fatty liver disease can get burial insurance. Burial insurance is a type of whole life insurance that does not require a medical exam.\"}},{\"@type\":\"Question\",\"name\":\"Do I need to take a medical exam if I have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, you do not need to take a medical exam if you have fatty liver disease.\"}},{\"@type\":\"Question\",\"name\":\"Is there an age limit for burial insurance with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most life insurance companies accept applicants who are 18-85 years old.\"}},{\"@type\":\"Question\",\"name\":\"Can fatty liver disease be considered a critical illness in life insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, fatty liver disease can be considered a critical illness in life insurance.\"}},{\"@type\":\"Question\",\"name\":\"Is fatty liver disease considered a terminal illness?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, fatty liver disease is not considered a terminal illness.\"}},{\"@type\":\"Question\",\"name\":\"Can I get life insurance if I have had a liver transplant?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can get life insurance if you have had a liver transplant. Your life insurance eligibility will depend on your overall health and the reason for your transplant.\"}},{\"@type\":\"Question\",\"name\":\"Can you get first-day coverage insurance if you have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can get first-day coverage insurance if you have fatty liver disease. First-day insurance is a type of life insurance that does not require a medical exam.\"}},{\"@type\":\"Question\",\"name\":\"What are the things that may affect my eligibility if I have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The things that may affect your eligibility if you have fatty liver disease are your type of fatty liver, alcohol abuse, and your overall health.\"}},{\"@type\":\"Question\",\"name\":\"What is the life expectancy after fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The life expectancy after a fatty liver disease diagnosis is variable and depends on the type of fatty liver you have, your alcohol consumption, and your overall health.\"}},{\"@type\":\"Question\",\"name\":\"Is fatty liver considered a disability?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, fatty liver is not considered a disability.\"}},{\"@type\":\"Question\",\"name\":\"Which insurance is best for patients with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"There is no one \\u201cbest\\u201d insurance for patients with fatty liver disease. Your life insurance eligibility will depend on your type of fatty liver, alcohol abuse, and overall health.\"}},{\"@type\":\"Question\",\"name\":\"Can I qualify for cremation insurance with a history of fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can qualify for cremation insurance with a history of fatty liver disease.\"}},{\"@type\":\"Question\",\"name\":\"What are the chances of getting life insurance if you have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Your chance of getting life insurance is good. There are different insurance options available for people who have fatty liver disease.\"}},{\"@type\":\"Question\",\"name\":\"How do you get life insurance after a fatty liver disease diagnosis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"You can get life insurance after a fatty liver disease diagnosis by applying for a policy that does not require a medical exam.\"}},{\"@type\":\"Question\",\"name\":\"What is my best insurance option if I have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"There is no one \\u201cbest\\u201d insurance option for people with fatty liver disease. Speak with a qualified agent to know your option.\"}},{\"@type\":\"Question\",\"name\":\"Is fatty liver disease fatal in life insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, fatty liver disease is not fatal in life insurance.\"}},{\"@type\":\"Question\",\"name\":\"Can you be denied insurance for fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can be denied insurance for fatty liver disease. If your fatty liver disease is caused by alcohol abuse and you are currently abusing alcohol.\"}},{\"@type\":\"Question\",\"name\":\"Is there a waiting period for life insurance with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"There is no waiting period for life insurance with fatty liver disease.\"}},{\"@type\":\"Question\",\"name\":\"How long does it take to get life insurance with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The process of getting life insurance with fatty liver disease depends on the type of policy you apply for. If you apply for a policy that does not require a medical exam, you can get coverage in as little as 24 hours.\"}},{\"@type\":\"Question\",\"name\":\"Can nonalcoholic fatty liver disease affect your life insurance rates?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, nonalcoholic fatty liver disease can affect your life insurance rates.\"}},{\"@type\":\"Question\",\"name\":\"Can fatty liver disease medication affect my premium?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, fatty liver disease medication can affect your premium.\"}},{\"@type\":\"Question\",\"name\":\"Can you get life insurance if you have cirrhosis caused by a fatty liver?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can get life insurance if you have cirrhosis caused by a fatty liver.\"}},{\"@type\":\"Question\",\"name\":\"What are the premiums for burial insurance with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The premiums for burial insurance with fatty liver disease will depend on your age, gender, health, and the type of policy you choose.\"}},{\"@type\":\"Question\",\"name\":\"Can fatty liver disease patients get final expense insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, fatty liver disease patients can get final expense insurance.\"}},{\"@type\":\"Question\",\"name\":\"Is fatty liver disease covered by a critical illness rider?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, fatty liver disease may be covered by a critical illness rider with some plans.\"}},{\"@type\":\"Question\",\"name\":\"What riders can I get with my life insurance policy if I have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The riders available to you will depend on your life insurance company and the type of policy you apply for. Some riders that may be available to you are the waiver of premium rider, accelerated death benefit rider, and critical illness rider.\"}},{\"@type\":\"Question\",\"name\":\"Is fatty liver a big deal in insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, fatty liver is not a big deal with some insurance companies.\"}},{\"@type\":\"Question\",\"name\":\"Can fatty liver disease affect life insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, fatty liver disease can affect life insurance.\"}},{\"@type\":\"Question\",\"name\":\"Can you be rejected for life insurance because of fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can be rejected for life insurance because of fatty liver disease.\"}},{\"@type\":\"Question\",\"name\":\"How can you get the best life insurance rates with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The best way to get the best life insurance rates with fatty liver disease is to work with a qualified insurance agent who can compare rates for you.\"}},{\"@type\":\"Question\",\"name\":\"What is the best insurance option for people with fatty liver disease due to alcohol?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The best insurance option for people with fatty liver disease due to alcohol is to work with a qualified insurance agent who can help you find a policy that fit your needs.\"}},{\"@type\":\"Question\",\"name\":\"What is the average cost of life insurance for someone with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The average cost of life insurance for someone with fatty liver disease will depend on your age, gender, location, coverage, and health.\"}},{\"@type\":\"Question\",\"name\":\"What are the best life insurance companies for fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The best life insurance companies for fatty liver disease are the ones that offer the first-day benefits at the most affordable rates.\"}},{\"@type\":\"Question\",\"name\":\"What are the different types of insurance available for someone with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The different types of insurance available for someone with fatty liver disease are term life insurance, whole life insurance, and burial insurance.\"}},{\"@type\":\"Question\",\"name\":\"What are some tips for getting life insurance with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Some tips for getting life insurance with fatty liver disease are to work with a qualified insurance agent to compare rates and choose a policy that fits your needs, and to be honest about your health.\"}}]}],\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/#schema-756347\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Fatty Liver Disease Burial Insurance: Coverage and Rates"},{"property":"og:description","content":"Burial insurance with fatty liver disease: how NAFLD, cirrhosis and alcohol history affect first-day and guaranteed issue coverage. Compare rates."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance/fatty-liver-disease/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2026-06-03T20:46:13-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Fatty Liver Disease Burial Insurance: Coverage and Rates"},{"name":"twitter:description","content":"Burial insurance with fatty liver disease: how NAFLD, cirrhosis and alcohol history affect first-day and guaranteed issue coverage. Compare rates."},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"15 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/\",\"name\":\"Burial Insurance &#8211; A Complete Final Expense Life Insurance Guide\"}},{\"@type\":\"ListItem\",\"position\":\"3\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/\",\"name\":\"Burial Insurance with Fatty Liver Disease\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/\",\"name\":\"Fatty Liver Disease Burial Insurance: Coverage and Rates\",\"datePublished\":\"2026-06-03T20:43:45-05:00\",\"dateModified\":\"2026-06-03T20:46:13-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Fatty Liver Disease Burial Insurance: Coverage and Rates\",\"description\":\"Burial insurance with fatty liver disease: how NAFLD, cirrhosis and alcohol history affect first-day and guaranteed issue coverage. Compare rates.\",\"keywords\":\"burial insurance with fatty liver disease,funeral insurance for fatty liver patients,final expense insurance for liver disease,life insurance for fatty liver disease,burial insurance eligibility with fatty liver,guaranteed issue burial insurance for liver conditions,burial insurance no medical exam for fatty liver,burial insurance underwriting for fatty liver,buying burial insurance with liver issues,life insurance for NASH patients,affordable burial insurance for fatty liver,burial insurance waiting period for liver disease,how to get funeral insurance with fatty liver,burial insurance quotes for fatty liver disease,burial insurance for seniors with liver conditions,simplified issue burial insurance for fatty liver,burial insurance for those with elevated liver enzymes,immediate benefit burial insurance for liver disease,burial insurance rates for fatty liver,burial insurance for advanced liver disease,funeral insurance for liver health issues,life insurance for chronic liver disease,burial insurance after fatty liver diagnosis,burial insurance for those on liver medication,burial insurance for liver disease and alcohol history,burial insurance death benefit for liver patients,burial insurance policy for fatty liver,final expense coverage for fatty liver,burial insurance application with fatty liver,burial insurance vs life insurance for liver disease,burial insurance for elderly with liver issues,burial insurance for fatty liver and diabetes,burial insurance for fatty liver and high blood pressure,burial insurance for fatty liver patients over 60,burial insurance for fatty liver patients over 70,funeral planning for liver disease patients,burial insurance coverage for liver health,burial insurance with health questions for fatty liver,burial insurance for liver disease family,burial insurance for fatty liver disease guide\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"name\":\"Fatty Liver Disease Burial Insurance: Coverage and Rates\",\"subjectOf\":[{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I get life insurance with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can get life insurance with fatty liver disease. Your life insurance eligibility will depend on your fatty liver type and any past alcohol abuse.\"}},{\"@type\":\"Question\",\"name\":\"Is fatty liver disease a pre-existing condition for life insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, fatty liver disease is a pre-existing condition for life insurance.\"}},{\"@type\":\"Question\",\"name\":\"Do I need to tell insurance about fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"You will need to tell your insurance company about your fatty liver disease when applying for life insurance. Your insurance company may ask for medical records and/or require a doctor\\u2019s note.\"}},{\"@type\":\"Question\",\"name\":\"Can I get life insurance with no medical exam if I have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can get life insurance with no medical exam.\"}},{\"@type\":\"Question\",\"name\":\"Will my life insurance rates go up if I have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Your life insurance rates may go up if you have fatty liver disease. Your rates will depend on the type of fatty liver you have, your current or past alcohol consumption, and your overall health.\"}},{\"@type\":\"Question\",\"name\":\"Is there a life insurance policy for people with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, there are life insurance policies for people with fatty liver disease.\"}},{\"@type\":\"Question\",\"name\":\"Can a person with fatty liver disease get burial insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, a person with fatty liver disease can get burial insurance. Burial insurance is a type of whole life insurance that does not require a medical exam.\"}},{\"@type\":\"Question\",\"name\":\"Do I need to take a medical exam if I have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, you do not need to take a medical exam if you have fatty liver disease.\"}},{\"@type\":\"Question\",\"name\":\"Is there an age limit for burial insurance with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most life insurance companies accept applicants who are 18-85 years old.\"}},{\"@type\":\"Question\",\"name\":\"Can fatty liver disease be considered a critical illness in life insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, fatty liver disease can be considered a critical illness in life insurance.\"}},{\"@type\":\"Question\",\"name\":\"Is fatty liver disease considered a terminal illness?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, fatty liver disease is not considered a terminal illness.\"}},{\"@type\":\"Question\",\"name\":\"Can I get life insurance if I have had a liver transplant?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can get life insurance if you have had a liver transplant. Your life insurance eligibility will depend on your overall health and the reason for your transplant.\"}},{\"@type\":\"Question\",\"name\":\"Can you get first-day coverage insurance if you have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can get first-day coverage insurance if you have fatty liver disease. First-day insurance is a type of life insurance that does not require a medical exam.\"}},{\"@type\":\"Question\",\"name\":\"What are the things that may affect my eligibility if I have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The things that may affect your eligibility if you have fatty liver disease are your type of fatty liver, alcohol abuse, and your overall health.\"}},{\"@type\":\"Question\",\"name\":\"What is the life expectancy after fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The life expectancy after a fatty liver disease diagnosis is variable and depends on the type of fatty liver you have, your alcohol consumption, and your overall health.\"}},{\"@type\":\"Question\",\"name\":\"Is fatty liver considered a disability?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, fatty liver is not considered a disability.\"}},{\"@type\":\"Question\",\"name\":\"Which insurance is best for patients with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"There is no one \\u201cbest\\u201d insurance for patients with fatty liver disease. Your life insurance eligibility will depend on your type of fatty liver, alcohol abuse, and overall health.\"}},{\"@type\":\"Question\",\"name\":\"Can I qualify for cremation insurance with a history of fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can qualify for cremation insurance with a history of fatty liver disease.\"}},{\"@type\":\"Question\",\"name\":\"What are the chances of getting life insurance if you have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Your chance of getting life insurance is good. There are different insurance options available for people who have fatty liver disease.\"}},{\"@type\":\"Question\",\"name\":\"How do you get life insurance after a fatty liver disease diagnosis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"You can get life insurance after a fatty liver disease diagnosis by applying for a policy that does not require a medical exam.\"}},{\"@type\":\"Question\",\"name\":\"What is my best insurance option if I have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"There is no one \\u201cbest\\u201d insurance option for people with fatty liver disease. Speak with a qualified agent to know your option.\"}},{\"@type\":\"Question\",\"name\":\"Is fatty liver disease fatal in life insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, fatty liver disease is not fatal in life insurance.\"}},{\"@type\":\"Question\",\"name\":\"Can you be denied insurance for fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can be denied insurance for fatty liver disease. If your fatty liver disease is caused by alcohol abuse and you are currently abusing alcohol.\"}},{\"@type\":\"Question\",\"name\":\"Is there a waiting period for life insurance with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"There is no waiting period for life insurance with fatty liver disease.\"}},{\"@type\":\"Question\",\"name\":\"How long does it take to get life insurance with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The process of getting life insurance with fatty liver disease depends on the type of policy you apply for. If you apply for a policy that does not require a medical exam, you can get coverage in as little as 24 hours.\"}},{\"@type\":\"Question\",\"name\":\"Can nonalcoholic fatty liver disease affect your life insurance rates?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, nonalcoholic fatty liver disease can affect your life insurance rates.\"}},{\"@type\":\"Question\",\"name\":\"Can fatty liver disease medication affect my premium?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, fatty liver disease medication can affect your premium.\"}},{\"@type\":\"Question\",\"name\":\"Can you get life insurance if you have cirrhosis caused by a fatty liver?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can get life insurance if you have cirrhosis caused by a fatty liver.\"}},{\"@type\":\"Question\",\"name\":\"What are the premiums for burial insurance with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The premiums for burial insurance with fatty liver disease will depend on your age, gender, health, and the type of policy you choose.\"}},{\"@type\":\"Question\",\"name\":\"Can fatty liver disease patients get final expense insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, fatty liver disease patients can get final expense insurance.\"}},{\"@type\":\"Question\",\"name\":\"Is fatty liver disease covered by a critical illness rider?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, fatty liver disease may be covered by a critical illness rider with some plans.\"}},{\"@type\":\"Question\",\"name\":\"What riders can I get with my life insurance policy if I have fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The riders available to you will depend on your life insurance company and the type of policy you apply for. Some riders that may be available to you are the waiver of premium rider, accelerated death benefit rider, and critical illness rider.\"}},{\"@type\":\"Question\",\"name\":\"Is fatty liver a big deal in insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No, fatty liver is not a big deal with some insurance companies.\"}},{\"@type\":\"Question\",\"name\":\"Can fatty liver disease affect life insurance?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, fatty liver disease can affect life insurance.\"}},{\"@type\":\"Question\",\"name\":\"Can you be rejected for life insurance because of fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, you can be rejected for life insurance because of fatty liver disease.\"}},{\"@type\":\"Question\",\"name\":\"How can you get the best life insurance rates with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The best way to get the best life insurance rates with fatty liver disease is to work with a qualified insurance agent who can compare rates for you.\"}},{\"@type\":\"Question\",\"name\":\"What is the best insurance option for people with fatty liver disease due to alcohol?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The best insurance option for people with fatty liver disease due to alcohol is to work with a qualified insurance agent who can help you find a policy that fit your needs.\"}},{\"@type\":\"Question\",\"name\":\"What is the average cost of life insurance for someone with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The average cost of life insurance for someone with fatty liver disease will depend on your age, gender, location, coverage, and health.\"}},{\"@type\":\"Question\",\"name\":\"What are the best life insurance companies for fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The best life insurance companies for fatty liver disease are the ones that offer the first-day benefits at the most affordable rates.\"}},{\"@type\":\"Question\",\"name\":\"What are the different types of insurance available for someone with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The different types of insurance available for someone with fatty liver disease are term life insurance, whole life insurance, and burial insurance.\"}},{\"@type\":\"Question\",\"name\":\"What are some tips for getting life insurance with fatty liver disease?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Some tips for getting life insurance with fatty liver disease are to work with a qualified insurance agent to compare rates and choose a policy that fits your needs, and to be honest about your health.\"}}]}],\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/#schema-756347\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance/fatty-liver-disease/#webpage\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#person\",\"name\":\"Randy VanderVaate\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"image\":\"https://funeralfunds.com/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png\\\"\",\"jobTitle\":\"Licensed Life Insurance Broker\",\"alternateName\":\"Final Expense Guy\",\"worksFor\":{\"@type\":\"Organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"alternateName\":\"Final Expense Guy\",\"logo\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\"},\"sameAs\":[\"https://www.linkedin.com/in/randyvandervaate/\",\"https://x.com/rvandervaate\",\"https://www.facebook.com/randyvandervaate.lifeinsurance/\",\"https://www.instagram.com/randyvandervaate\",\"https://www.youtube.com/@FUNERAL FUNDS\",\"https://medium.com/@randyvandervaate/\",\"https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4\",\"https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e\",\"https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/\",\"https://bestcompany.com/blog/life-insurance/living-benefits-questions\",\"https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors\",\"https://perelson.com/why-should-business-owners-hire-accountants/\",\"https://www.themeetingmagazines.com/ifmm/home-work/\",\"https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/\",\"https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance\",\"https://sellingsignals.com/best-sales-techniques/\",\"https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf\",\"https://newlinlawoffices.com/blog/oregon-wrongful-death-claims\",\"https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors\",\"https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html\"],\"knowsAbout\":{\"1\":\"Burial and Cremation Insurance\",\"2\":\"Burial Insurance\",\"3\":\"Cremation Insurance\",\"4\":\"Funeral Insurance\",\"5\":\"Term Life Insurance\",\"6\":\"Whole Life Insurance\",\"7\":\"Index Universal Life Insurance IUL\",\"8\":\"Serior Life Insurance\",\"@type\":\"knowsAbout\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Burial Insurance with Fatty Liver Disease</h1>
+<h1>Burial Insurance With Fatty Liver Disease: Rates and Approval</h1>
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• Fatty liver disease can still qualify for coverage if the condition is stable<br>• Advanced liver damage often leads to higher costs or waiting periods<br>• Many people overpay because they apply with the wrong insurance company<br>• Guaranteed issue plans cost more and delay full payout for 2 years<br>• Recent diagnoses or abnormal labs can limit better coverage options</p>
+<p>• Stable fatty liver disease can still qualify for burial insurance<br>• Advanced liver damage usually means higher premiums or a waiting period<br>• Applying with the wrong insurance company is how many fatty liver applicants overpay<br>• Guaranteed issue plans cost more and hold back the full death benefit for 2 years<br>• A recent diagnosis or abnormal liver labs can rule out the better plans</p>
 
 <p>Getting burial insurance with fatty liver disease depends on how serious your condition is right now. Insurance companies don’t just look at the diagnosis. They look at liver function, test results, and whether the condition is stable or getting worse. Many people can still qualify for whole life or burial insurance with immediate coverage if their condition is mild and controlled. If it’s more advanced, you may get pushed into a higher-cost policy with a waiting period. The biggest mistake is applying blindly and missing better options that could save you money and give faster protection.</p>
 
@@ -29,59 +29,59 @@ sidebar: true
 <tr>
 <td>
 <ul>
-<li><a href="#best-option-for-people-with-fatty-liver-disease">Best Option For People With Fatty Liver Disease</a></li>
-<li><a href="#burial-insurance-to-avoid">Burial Insurance To Avoid</a></li>
-<li><a href="#best-burial-insurance">Best Burial Insurance</a></li>
-<li><a href="#do-i-need-medical-exam">Do I Need Medical Exam?</a></li>
-<li><a href="#insurance-underwriting-for-fatty-liver-disease">Insurance Underwriting For Fatty Liver Disease</a></li>
-<li><a href="#determining-insurance-needs">Determining Insurance Needs</a></li>
-<li><a href="#paying-your-premiums">Paying Your Premiums</a></li>
+<li><a href="#best-option-for-people-with-fatty-liver-disease">Best Coverage for Fatty Liver Disease</a></li>
+<li><a href="#burial-insurance-to-avoid">Burial Insurance Plans to Avoid</a></li>
+<li><a href="#best-burial-insurance">Best Burial Insurance Plan Features</a></li>
+<li><a href="#do-i-need-medical-exam">Is a Medical Exam Required?</a></li>
+<li><a href="#insurance-underwriting-for-fatty-liver-disease">Fatty Liver Disease Underwriting</a></li>
+<li><a href="#determining-insurance-needs">How Much Coverage You Need</a></li>
+<li><a href="#paying-your-premiums">How to Pay Your Premiums</a></li>
 </ul>
 </td>
 <td>
 <ul>
 <li><a href="#burial-insurance-riders">Burial Insurance Riders</a></li>
-<li><a href="#finding-affordable-burial-insurance">Finding Affordable Burial Insurance</a></li>
-<li><a href="#benefits-of-burial-insurance">Benefits Of Burial Insurance</a></li>
-<li><a href="#uses-of-final-expense-insurance">Uses Of Final Expense Insurance</a></li>
-<li><a href="#how-can-final-expense-funds-help">How Can Funeral Funds Help?</a></li>
-<li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+<li><a href="#finding-affordable-burial-insurance">Finding Affordable Rates</a></li>
+<li><a href="#benefits-of-burial-insurance">Burial Insurance Benefits</a></li>
+<li><a href="#uses-of-final-expense-insurance">Final Expense Insurance Uses</a></li>
+<li><a href="#how-can-final-expense-funds-help">How Funeral Funds Helps</a></li>
+<li><a href="#frequently-asked-questions">Fatty Liver Disease FAQs</a></li>
 </ul>
 </td>
 </tr>
 </tbody>
 </table>
 
-<h2 id="best-option-for-people-with-fatty-liver-disease"><br><strong>What is my best insurance option if I have a history of fatty liver disease?</strong></h2>
+<h2 id="best-option-for-people-with-fatty-liver-disease"><br><strong>Best burial insurance option with a history of fatty liver disease</strong></h2>
 
-<p><strong>NONALCOHOLIC FATTY LIVER DISEASE</strong></p>
+<p><strong>NONALCOHOLIC FATTY LIVER DISEASE (NAFLD)</strong></p>
 
-<p>If you have nonalcoholic fatty liver disease, you may qualify for full first-day coverage through certain carriers. Otherwise, your best option for insurance coverage is a first-day benefit plan. You will be covered from the first day, but your death benefit payout will be phased in over time.</p>
+<p>With nonalcoholic fatty liver disease, you may qualify for full first-day coverage through certain carriers. If you don’t, your best option is a first-day benefit plan: coverage starts on day one, and the death benefit is phased in over time.</p>
 
-<p><br><strong>CIRRHOSIS DUE TO FATTY LIVER DISEASE</strong></p>
+<p><br><strong>LIVER CIRRHOSIS FROM FATTY LIVER DISEASE</strong></p>
 
-<p>If you have alcohol-related fatty liver disease or your fatty liver disease turned into liver cirrhosis, your best option for insurance coverage may be a first-day benefit plan or, in more advanced cases, a guaranteed issue plan. </p>
+<p>If you have alcohol-related fatty liver disease, or your fatty liver has progressed to cirrhosis, your best option may be a first-day benefit plan or, in more advanced cases, a guaranteed issue plan. </p>
 
-<p><br><strong>FATTY LIVER DISEASE DUE TO ALCOHOL ABUSE</strong> </p>
+<p><br><strong>ALCOHOL-RELATED FATTY LIVER DISEASE</strong> </p>
 
-<p>If your fatty liver disease is caused by alcohol abuse, the insurance company will treat you differently than those with simple fatty liver disease. Alcoholics are considered high-risk applicants because of risky behavior like drinking and driving.</p>
+<p>Insurance companies underwrite fatty liver caused by alcohol abuse differently from simple fatty liver disease. They rate alcoholics as high-risk applicants because of behavior such as drinking and driving.</p>
 
-<p><strong>If your alcohol abuse occurred within the last 24 months</strong></p>
+<p><strong>Alcohol abuse within the last 24 months</strong></p>
 
-<p>Alcohol abuse is a knockout condition for most insurance companies. If your alcohol-related fatty liver is very recent or within the previous 24 months, and you continue to use alcohol, a guaranteed issue whole life insurance policy is your best option for coverage. No life insurance company will offer you a first-day coverage plan.</p>
+<p>Most insurance companies treat alcohol abuse as a knockout condition. If your alcohol-related fatty liver is very recent or within the last 24 months and you still drink, guaranteed issue whole life insurance is your best option. No life insurance company will offer you a first-day coverage plan.</p>
 
-<p>A guaranteed issue whole life insurance with no health questions means you will not have to submit your medical records. The application process is simple, and instantly approvals or between 24 to 48 hours.</p>
+<p>Guaranteed issue whole life insurance asks no health questions and requires no medical records. The application is simple, and approval comes instantly or within 24 to 48 hours.</p>
 
-<p><strong><strong>If your alcohol abuse recommendation for treatment or treatment is beyond 24 months</strong></strong></p>
+<p><strong><strong>Alcohol treatment, or a treatment recommendation, more than 24 months ago</strong></strong></p>
 
-<p>Many life insurance carriers will allow you to qualify for a first-day benefit plan if it has been longer than 24 months since you have undergone treatment. The first-day benefit plan offers first-day coverage, with the death benefit phased in over time.</p>
+<p>Once more than 24 months have passed since your alcohol treatment, many life insurance carriers will let you qualify for a first-day benefit plan, with day-one coverage and a death benefit phased in over time.</p>
 
-<h2 id="burial-insurance-to-avoid"><br><strong>What types of burial insurance should I avoid?</strong></h2>
+<h2 id="burial-insurance-to-avoid"><br><strong>Burial insurance plans to avoid with fatty liver disease</strong></h2>
 
 <table class="table-wrap" id="tablepress-23">
 <thead>
 <tr>
-<th>PLANS TO AVOID</th><th>WHY?</th>
+<th>PLAN TYPE TO AVOID</th><th>REASON</th>
 </tr>
 </thead>
 <tbody>
@@ -115,12 +115,12 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="best-burial-insurance"><br><strong>What type of burial insurance is best?</strong></h2>
+<h2 id="best-burial-insurance"><br><strong>Which burial insurance plan features matter most?</strong></h2>
 
 <table>
 <thead>
 <tr>
-<th>FUNERAL FUNDS PLAN BENEFITS</th>
+<th>FUNERAL FUNDS PLAN FEATURE</th>
 <th>Included</th>
 </tr>
 </thead>
@@ -164,24 +164,22 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="do-i-need-medical-exam"><br><strong>Do I need a medical exam to qualify for burial insurance?</strong></h2>
+<h2 id="do-i-need-medical-exam"><br><strong>Does burial insurance require a medical exam with fatty liver disease?</strong></h2>
 
-<p>When you apply for burial, funeral, or final expense insurance, you don’t have to take a medical exam. You only have to answer a few questions about your health. </p>
+<p>Burial, funeral and final expense insurance applications require no medical exam: no medical records, no blood or urine samples, just a few health questions. </p>
 
-<p>The application process is pretty straightforward, and you don’t need to provide your medical records or urine and blood samples.</p>
+<p>The insurance company’s official approval often arrives within minutes.</p>
 
-<p>You’ll get the official approval from the insurance company often within minutes!</p>
+<h2 id="insurance-underwriting-for-fatty-liver-disease"><br><strong>Burial insurance underwriting for fatty liver disease </strong></h2>
 
-<h2 id="insurance-underwriting-for-fatty-liver-disease"><br><strong>Burial insurance underwriting if you have fatty liver disease </strong></h2>
+<p>Life insurance companies assess your overall health through two checks: the health questions on the application and your prescription history. </p>
 
-<p>Life insurance companies will attempt to know about your general health by asking health questions on the application and by checking your prescription history. </p>
+<p><strong>LIVER DISEASE HEALTH QUESTIONS</strong></p>
 
-<p><strong>HEALTH QUESTIONS</strong></p>
+<p>Underwritten burial insurance companies word the liver disease question differently. Some ask whether you have ever had liver disease at any point in your life; others ask whether you have had or been treated for fatty liver disease within a set number of years.</p>
 
-<p>Burial insurance companies with underwriting ask about fatty liver disease in different ways. Some will ask if you have ever had a liver disease at any point in your life, while others will ask if you have or have been treated for fatty liver disease within several years.</p>
-
-<p><strong>Here are some ways you will see liver disease asked in
-the health questions:</strong></p>
+<p><strong>Typical liver disease questions on a burial insurance
+application:</strong></p>
 
 <ul>
 <li>Have you ever had or been treated for any liver
@@ -190,32 +188,32 @@ disease?</li>
 disease in the last 24 months?</li>
 </ul>
 
-<p>The life insurance company is only interested to know if you
-have any form of liver disease.</p>
+<p>The insurer only wants to know whether you have any form of liver
+disease.</p>
 
-<p>You will need to answer YES to this liver disease question,
-whatever type of fatty liver disease you may have.</p>
+<p>Whatever type of fatty liver disease you have, you must answer YES
+to the liver disease question.</p>
 
 <p><br><strong>PRESCRIPTION HISTORY CHECK</strong></p>
 
-<p>The life insurance company will attempt to find out about your medical issues by asking health questions and checking your prescription history. Taking medications for fatty liver disease won’t make a difference because there are no specific drugs flagged for fatty liver disease.</p>
+<p>Fatty liver medications won’t change your underwriting result, because insurers flag no specific drugs for fatty liver disease.</p>
 
-<p>There are no FDA-approved medications for fatty liver today. The two best drug options affirmed by the American Association for the Study of Liver Disease are vitamin E, an antioxidant, and pioglitazone, which is used to treat diabetes.</p>
+<p>No medication is FDA-approved for fatty liver today. The American Association for the Study of Liver Disease endorses two drug options as the best: vitamin E, an antioxidant, and pioglitazone, a diabetes drug.</p>
 
-<p>Prescription medications for fatty liver disease are also used to treat other health conditions like diabetes. This is why life insurance companies can’t determine if you have a fatty liver disease just by checking your prescription history. They generally know about your condition based on your answers to the health questions.</p>
+<p>Because fatty liver drugs also treat conditions such as diabetes, a prescription check alone can’t tell an insurer you have fatty liver disease. Insurers generally learn about it from your answers to the health questions.</p>
 
-<h2 id="determining-insurance-needs"><br><strong>How much insurance do I need if I have fatty liver disease?</strong></h2>
+<h2 id="determining-insurance-needs"><br><strong>How much burial insurance do I need with fatty liver disease?</strong></h2>
 
-<p>The amount of burial insurance you should buy varies depending on your personal and financial circumstances. However, burial insurance should cover the cost of your funeral, burial, and final expenses.</p>
+<p>The right burial insurance amount depends on your personal and financial situation, but it should cover your funeral, burial and final expenses.</p>
 
-<p>The first step to figuring out how much burial insurance you need is to know your end-of-life expenses. Your funeral cost is often the biggest single expense you need to pay. Other end-of-life expenses to consider are your outstanding medical bills, living expenses, credit card bills, and other debts.</p>
+<p>Start by adding up your end-of-life costs. The funeral is often the largest single expense; also count outstanding medical bills, living expenses, credit card balances and other debts.</p>
 
-<p>Here’s an example of a funeral cost breakdown from the National Funeral Directors Association.</p>
+<p>Below is a National Funeral Directors Association funeral cost breakdown.</p>
 
 <table>
 <thead>
 <tr>
-<th>Average Funeral Cost With Viewing and Burial</th>
+<th>Average Funeral Cost: Viewing and Burial</th>
 <th>Cost</th>
 </tr>
 </thead>
@@ -266,7 +264,7 @@ whatever type of fatty liver disease you may have.</p>
 <table class="table-wrap" id="tablepress-14">
 <thead>
 <tr>
-<th colspan="2">AVERAGE FUNERAL COST WITH VIEWING AND CREMATION</th>
+<th colspan="2">AVERAGE FUNERAL COST: VIEWING AND CREMATION</th>
 </tr>
 </thead>
 <tbody>
@@ -312,20 +310,20 @@ whatever type of fatty liver disease you may have.</p>
 </tbody>
 </table>
 
-<h2 id="paying-your-premiums"><br><strong>How should I pay my premiums?</strong></h2>
+<h2 id="paying-your-premiums"><br><strong>Best way to pay burial insurance premiums</strong></h2>
 
-<p>The best way to pay your premium is through a savings or checking account. We recommend you set a bank draft from your savings or checking account. That way, the bank will automatically pay your premium each month, and you don’t need to worry about your policy lapsing due to non-payment.</p>
+<p>Pay your premium by automatic bank draft from your checking or savings account. The bank pays the premium each month, so your policy won’t lapse for non-payment.</p>
 
-<h2 id="burial-insurance-riders"><br><strong>Fatty liver disease and burial insurance riders</strong></h2>
+<h2 id="burial-insurance-riders"><br><strong>Burial insurance riders with fatty liver disease</strong></h2>
 
-<p>Insurance policy riders add benefits to your policy. Adding insurance riders will enhance your policy to fit your needs. Some riders are built into your policy, while other riders can be added at an additional cost. Most riders are affordable, and it involves little to no underwriting.</p>
+<p>Riders add benefits that tailor your burial insurance policy to your needs. Some come built into the policy; others cost extra. Most riders are affordable and involve little or no underwriting.</p>
 
-<p><strong>Here’s a list of common burial insurance riders:</strong></p>
+<p><strong>Common burial insurance riders:</strong></p>
 
 <table>
 <thead>
 <tr>
-<th>Funeral Funds Add-Ons</th>
+<th>Funeral Funds Rider</th>
 <th>Availability</th>
 </tr>
 </thead>
@@ -341,139 +339,127 @@ whatever type of fatty liver disease you may have.</p>
 </tbody>
 </table>
 
-<h2 id="finding-affordable-burial-insurance"><br><strong>Finding affordable burial insurance with fatty liver disease </strong></h2>
+<h2 id="finding-affordable-burial-insurance"><br><strong>Finding affordable burial insurance rates with fatty liver disease </strong></h2>
 
-<p>If you need burial insurance with fatty liver disease, one of the most important steps you can take toward getting the lowest premium is to work with a qualified independent life insurance agency like Funeral Funds, which specializes in getting life insurance for high-risk clients.</p>
+<p>The most important step toward the lowest burial insurance premium with fatty liver disease is working with a qualified independent life insurance agency such as Funeral Funds, which specializes in coverage for high-risk applicants.</p>
 
-<p>We know the different life insurance underwriting requirements for fatty liver disease. We also know the best life insurance companies and the most affordable options for your medical condition. We will assist you in obtaining the insurance coverage you need with a premium within your budget.</p>
+<p>We know each insurer’s underwriting requirements for fatty liver disease, and which life insurance companies offer the most affordable coverage for your condition. We’ll help you get the coverage you need at a premium that fits your budget.</p>
 
-<h2 id="benefits-of-burial-insurance"><br><strong>Benefits of burial &amp; funeral insurance</strong></h2>
+<h2 id="benefits-of-burial-insurance"><br><strong>Burial and funeral insurance benefits</strong></h2>
 
-<p><strong>Here are some of the benefits of purchasing a burial or funeral policy:</strong></p>
-
-<ul>
-<li><strong>No medical exam or doctor’s visit is required</strong>: easy to get approved.</li>
-<li><strong>Ease of issue</strong>: easy to qualify and get insurance coverage.</li>
-<li><strong>No Money Down to get approved&#160;</strong>: have your policy start whenever you want.</li>
-<li><strong>Level premium</strong>: your premium will never increase.</li>
-<li><strong>Fixed death benefit</strong>: your death benefit will never decrease for any reason.</li>
-<li><strong>Permanent protection</strong>: your policy can not be canceled by the life insurance company as long as you continue to pay your premiums.</li>
-<li><strong>Tax-free</strong>: the death benefit is directly paid to your beneficiary tax-free upon your death</li>
-<li><strong>Cash value builds up</strong>: burial insurance is a whole life policy that builds cash value over time.</li>
-</ul>
-
-<h2 id="uses-of-final-expense-insurance"><br><strong>Other common uses for final expense life insurance with fatty liver disease</strong></h2>
-
-<p><strong>All of these examples are appropriate uses for Final Expense Life Insurance:</strong></p>
+<p><strong>What a burial or funeral insurance policy gives you:</strong></p>
 
 <ul>
-<li>Burial insurance plan with fatty liver disease</li>
-<li>Cremation insurance plan with fatty liver disease</li>
-<li>Funeral home insurance plan with fatty liver disease</li>
-<li>Final Expense insurance plan with fatty liver disease</li>
-<li>Prepaid funeral plan insurance with fatty liver disease</li>
-<li>Mortgage payment protection plan with fatty liver disease</li>
-<li>Mortgage payoff life insurance plan with fatty liver disease</li>
-<li>Deceased spouse’s income replacement plan with fatty liver disease</li>
-<li>Legacy insurance gift plan to family or loved ones with fatty liver disease</li>
-<li>Medical or doctor bill life insurance plan with fatty liver disease</li>
+<li><strong>No medical exam or doctor’s visit</strong>: approval is easy.</li>
+<li><strong>Easy issue</strong>: qualifying for coverage is simple.</li>
+<li><strong>No money down to get approved&#160;</strong>: start your policy on the date you choose.</li>
+<li><strong>Level premium</strong>: your premium never increases.</li>
+<li><strong>Fixed death benefit</strong>: your death benefit never decreases for any reason.</li>
+<li><strong>Permanent protection</strong>: the life insurance company can’t cancel your policy as long as you pay your premiums.</li>
+<li><strong>Tax-free</strong>: your beneficiary receives the death benefit directly and tax-free</li>
+<li><strong>Cash value</strong>: as whole life insurance, burial insurance builds cash value over time.</li>
 </ul>
 
-<p>We can help you with any of the plans above. Your pricing will depend on your age, health, and coverage amount for each program option.</p>
+<h2 id="uses-of-final-expense-insurance"><br><strong>Other uses for final expense life insurance with fatty liver disease</strong></h2>
 
-<h2 id="frequently-asked-questions"><strong>Frequently asked questions </strong></h2>
+<p><strong>Final expense life insurance with fatty liver disease can fund any of these plans:</strong></p>
+
+<ul>
+<li>Burial insurance</li>
+<li>Cremation insurance</li>
+<li>Funeral home insurance</li>
+<li>Final expense insurance</li>
+<li>Prepaid funeral plan insurance</li>
+<li>Mortgage payment protection</li>
+<li>Mortgage payoff life insurance</li>
+<li>Income replacement for a surviving spouse</li>
+<li>A legacy gift to family or loved ones</li>
+<li>Medical and doctor bill coverage</li>
+</ul>
+
+<p>We can help with any of these plans. Pricing for each depends on your age, health and coverage amount.</p>
+
+<h2 id="frequently-asked-questions"><strong>Fatty liver disease burial insurance FAQs </strong></h2>
 
 <p><strong>Can I get life insurance with fatty liver disease?</strong></p>
 
-<p>Yes, you can get life insurance with fatty liver disease. Your life insurance eligibility will depend on your fatty liver type and any past alcohol abuse.</p>
+<p>Yes. Life insurance policies are available for people with fatty liver disease, and your eligibility depends on your type of fatty liver and any past alcohol abuse.</p>
 
 <p><br><strong>Is fatty liver disease a pre-existing condition for life insurance?</strong></p>
 
-<p>Yes, fatty liver disease is a pre-existing condition for life insurance.</p>
+<p>Yes. Life insurers treat fatty liver disease as a pre-existing condition.</p>
 
-<p><br><strong>Do I need to tell insurance about fatty liver disease?</strong></p>
+<p><br><strong>Do I have to tell the insurance company about fatty liver disease?</strong></p>
 
-<p>You will need to tell your insurance company about your fatty liver disease when applying for life insurance. Your insurance company may ask for medical records and/or require a doctor’s note.</p>
+<p>Yes. You must disclose fatty liver disease on your life insurance application, and the insurer may request medical records or a doctor’s note.</p>
 
-<p><br><strong>Can I get life insurance with no medical exam if I have fatty liver disease?</strong></p>
+<p><br><strong>Do I need a medical exam if I have fatty liver disease?</strong></p>
 
-<p>Yes, you can get life insurance with no medical exam.</p>
+<p>No. You can get life insurance with fatty liver disease without a medical exam.</p>
 
-<p><br><strong>Will my life insurance rates go up if I have fatty liver disease?</strong></p>
+<p><br><strong>Will fatty liver disease raise my life insurance rates?</strong></p>
 
-<p>Your life insurance rates may go up if you have fatty liver disease. Your rates will depend on the type of fatty liver you have, your current or past alcohol consumption, and your overall health.</p>
+<p>It may. Even nonalcoholic fatty liver disease can affect your life insurance rates. Your premium depends on your type of fatty liver, your current or past alcohol use and your overall health.</p>
 
-<p><br><strong>Is there a life insurance policy for people with fatty liver disease?</strong></p>
+<p><br><strong>Can a person with fatty liver disease get burial or final expense insurance?</strong></p>
 
-<p>Yes, there are life insurance policies for people with fatty liver disease.</p>
-
-<p><br><strong>Can a person with fatty liver disease get burial insurance?</strong></p>
-
-<p>Yes, a person with fatty liver disease can get burial insurance. Burial insurance is a type of whole life insurance that does not require a medical exam.</p>
-
-<p><br><strong>Do I need to take a medical exam if I have fatty liver disease?</strong></p>
-
-<p>No, you do not need to take a medical exam if you have fatty liver disease.</p>
+<p>Yes. Burial insurance, also called final expense insurance, is whole life insurance with no medical exam, and fatty liver disease patients can qualify for it.</p>
 
 <p><br><strong>Is there an age limit for burial insurance with fatty liver disease?</strong></p>
 
-<p>Most life insurance companies accept applicants who are 18-85 years old.</p>
+<p>Most life insurance companies accept applicants ages 18-85.</p>
 
-<p><br><strong>Can fatty liver disease be considered a critical illness in life insurance?</strong></p>
+<p><br><strong>Is fatty liver disease a critical illness for life insurance?</strong></p>
 
-<p>Yes, fatty liver disease can be considered a critical illness in life insurance.</p>
+<p>Yes, life insurance can treat fatty liver disease as a critical illness.</p>
 
-<p><br><strong>Is fatty liver disease considered a terminal illness?</strong></p>
+<p><br><strong>Is fatty liver disease a terminal illness?</strong></p>
 
-<p>No, fatty liver disease is not considered a terminal illness.</p>
+<p>No. Fatty liver disease is not considered a terminal illness.</p>
 
-<p><br><strong>Can I get life insurance if I have had a liver transplant?</strong></p>
+<p><br><strong>Can I get life insurance after a liver transplant?</strong></p>
 
-<p>Yes, you can get life insurance if you have had a liver transplant. Your life insurance eligibility will depend on your overall health and the reason for your transplant.</p>
+<p>Yes. Eligibility after a liver transplant depends on your overall health and the reason for the transplant.</p>
 
-<p><br><strong>Can you get first-day coverage insurance if you have fatty liver disease?</strong></p>
+<p><br><strong>Can I get first-day coverage with fatty liver disease?</strong></p>
 
-<p>Yes, you can get first-day coverage insurance if you have fatty liver disease. First-day insurance is a type of life insurance that does not require a medical exam.</p>
+<p>Yes. First-day coverage is life insurance with no medical exam, and fatty liver disease applicants can get it.</p>
 
-<p><br><strong>What are the things that may affect my eligibility if I have fatty liver disease?</strong></p>
+<p><br><strong>What affects my burial insurance eligibility with fatty liver disease?</strong></p>
 
-<p>The things that may affect your eligibility if you have fatty liver disease are your type of fatty liver, alcohol abuse, and your overall health.</p>
+<p>Three factors: your type of fatty liver, any alcohol abuse and your overall health.</p>
 
-<p><br><strong>What is the life expectancy after fatty liver disease?</strong></p>
+<p><br><strong>What is the life expectancy with fatty liver disease?</strong></p>
 
-<p>The life expectancy after a fatty liver disease diagnosis is variable and depends on the type of fatty liver you have, your alcohol consumption, and your overall health.</p>
+<p>Life expectancy after a fatty liver diagnosis varies with your type of fatty liver, your alcohol use and your overall health.</p>
 
 <p><br><strong>Is fatty liver considered a disability?</strong></p>
 
-<p>No, fatty liver is not considered a disability.</p>
+<p>No. Fatty liver is not considered a disability.</p>
 
-<p><br><strong>Which insurance is best for patients with fatty liver disease?</strong></p>
+<p><br><strong>What is the best insurance for fatty liver disease patients?</strong></p>
 
-<p>There is no one “best” insurance for patients with fatty liver disease. Your life insurance eligibility will depend on your type of fatty liver, alcohol abuse, and overall health.</p>
+<p>No single policy is “best” for everyone with fatty liver disease. Your options depend on your type of fatty liver, alcohol abuse and overall health, so speak with a qualified agent about yours.</p>
 
 <p><br><strong>Can I qualify for cremation insurance with a history of fatty liver disease?</strong></p>
 
-<p>Yes, you can qualify for cremation insurance with a history of fatty liver disease.</p>
+<p>Yes. A history of fatty liver disease doesn’t stop you from qualifying for cremation insurance.</p>
 
-<p><br><strong>What are the chances of getting life insurance if you have fatty liver disease?</strong></p>
+<p><br><strong>What are my chances of getting life insurance with fatty liver disease?</strong></p>
 
-<p>Your chance of getting life insurance is good. There are different insurance options available for people who have fatty liver disease.</p>
+<p>Good. Several types of insurance are available to people with fatty liver disease.</p>
 
-<p><br><strong>How do you get life insurance after a fatty liver disease diagnosis?</strong></p>
+<p><br><strong>How do I get life insurance after a fatty liver disease diagnosis?</strong></p>
 
-<p>You can get life insurance after a fatty liver disease diagnosis by applying for a policy that does not require a medical exam.</p>
-
-<p><br><strong>What is my best insurance option if I have fatty liver disease?</strong></p>
-
-<p>There is no one “best” insurance option for people with fatty liver disease. Speak with a qualified agent to know your option.</p>
+<p>Apply for a policy that requires no medical exam.</p>
 
 <p><br><strong>Is fatty liver disease fatal in life insurance?</strong></p>
 
-<p>No, fatty liver disease is not fatal in life insurance.</p>
+<p>No. Life insurance doesn’t treat fatty liver disease as fatal.</p>
 
-<p><br><strong>Can you be denied insurance for fatty liver disease?</strong></p>
+<p><br><strong>Can I be denied life insurance for fatty liver disease?</strong></p>
 
-<p>Yes, you can be denied insurance for fatty liver disease. If your fatty liver disease is caused by alcohol abuse and you are currently abusing alcohol.</p>
+<p>Yes, you can be denied or rejected if your fatty liver disease is caused by alcohol abuse and you are currently abusing alcohol.</p>
 
 <p><br><strong>Is there a waiting period for life insurance with fatty liver disease?</strong></p>
 
@@ -481,70 +467,50 @@ whatever type of fatty liver disease you may have.</p>
 
 <p><br><strong>How long does it take to get life insurance with fatty liver disease?</strong></p>
 
-<p>The process of getting life insurance with fatty liver disease depends on the type of policy you apply for. If you apply for a policy that does not require a medical exam, you can get coverage in as little as 24 hours.</p>
-
-<p><br><strong>Can nonalcoholic fatty liver disease affect your life insurance rates?</strong></p>
-
-<p>Yes, nonalcoholic fatty liver disease can affect your life insurance rates.</p>
+<p>It depends on the policy type. With a no-medical-exam policy, coverage can start in as little as 24 hours.</p>
 
 <p><br><strong>Can fatty liver disease medication affect my premium?</strong></p>
 
 <p>Yes, fatty liver disease medication can affect your premium.</p>
 
-<p><br><strong>Can you get life insurance if you have cirrhosis caused by a fatty liver?</strong></p>
+<p><br><strong>Can I get life insurance with cirrhosis caused by fatty liver?</strong></p>
 
-<p>Yes, you can get life insurance if you have cirrhosis caused by a fatty liver.</p>
+<p>Yes, life insurance is available with cirrhosis caused by fatty liver.</p>
 
-<p><br><strong>What are the premiums for burial insurance with fatty liver disease?</strong></p>
+<p><br><strong>How much does burial insurance cost with fatty liver disease?</strong></p>
 
-<p>The premiums for burial insurance with fatty liver disease will depend on your age, gender, health, and the type of policy you choose.</p>
+<p>Your premium depends on your age, gender, location, health, coverage amount and the type of policy you choose.</p>
 
-<p><br><strong>Can fatty liver disease patients get final expense insurance?</strong></p>
+<p><br><strong>Does a critical illness rider cover fatty liver disease?</strong></p>
 
-<p>Yes, fatty liver disease patients can get final expense insurance.</p>
+<p>Some plans’ critical illness riders may cover fatty liver disease.</p>
 
-<p><br><strong>Is fatty liver disease covered by a critical illness rider?</strong></p>
+<p><br><strong>What riders can I add to life insurance with fatty liver disease?</strong></p>
 
-<p>Yes, fatty liver disease may be covered by a critical illness rider with some plans.</p>
+<p>Rider availability depends on the life insurance company and policy type. Riders that may be available include the waiver of premium rider, the accelerated death benefit rider and the critical illness rider.</p>
 
-<p><br><strong>What riders can I get with my life insurance policy if I have fatty liver disease?</strong></p>
+<p><br><strong>Is fatty liver a big deal to insurance companies?</strong></p>
 
-<p>The riders available to you will depend on your life insurance company and the type of policy you apply for. Some riders that may be available to you are the waiver of premium rider, accelerated death benefit rider, and critical illness rider.</p>
+<p>No, not with some insurance companies.</p>
 
-<p><br><strong>Is fatty liver a big deal in insurance?</strong></p>
+<p><br><strong>How do I get the best life insurance rates with fatty liver disease?</strong></p>
 
-<p>No, fatty liver is not a big deal with some insurance companies.</p>
+<p>Work with a qualified insurance agent who compares rates across insurance companies for you.</p>
 
-<p><br><strong>Can fatty liver disease affect life insurance?</strong></p>
+<p><br><strong>What is the best insurance option for alcohol-related fatty liver disease?</strong></p>
 
-<p>Yes, fatty liver disease can affect life insurance.</p>
-
-<p><br><strong>Can you be rejected for life insurance because of fatty liver disease?</strong></p>
-
-<p>Yes, you can be rejected for life insurance because of fatty liver disease.</p>
-
-<p><br><strong>How can you get the best life insurance rates with fatty liver disease?</strong></p>
-
-<p>The best way to get the best life insurance rates with fatty liver disease is to work with a qualified insurance agent who can compare rates for you.</p>
-
-<p><br><strong>What is the best insurance option for people with fatty liver disease due to alcohol?</strong></p>
-
-<p>The best insurance option for people with fatty liver disease due to alcohol is to work with a qualified insurance agent who can help you find a policy that fit your needs.</p>
-
-<p><br><strong>What is the average cost of life insurance for someone with fatty liver disease?</strong></p>
-
-<p>The average cost of life insurance for someone with fatty liver disease will depend on your age, gender, location, coverage, and health.</p>
+<p>Work with a qualified insurance agent who can find a policy that fits your needs.</p>
 
 <p><br><strong>What are the best life insurance companies for fatty liver disease?</strong></p>
 
-<p>The best life insurance companies for fatty liver disease are the ones that offer the first-day benefits at the most affordable rates.</p>
+<p>The companies that offer first-day benefits at the most affordable rates.</p>
 
-<p><br><strong>What are the different types of insurance available for someone with fatty liver disease?</strong></p>
+<p><br><strong>What types of insurance are available with fatty liver disease?</strong></p>
 
-<p>The different types of insurance available for someone with fatty liver disease are term life insurance, whole life insurance, and burial insurance.</p>
+<p>Term life insurance, whole life insurance and burial insurance.</p>
 
-<p><br><strong>What are some tips for getting life insurance with fatty liver disease?</strong></p>
+<p><br><strong>Tips for getting life insurance with fatty liver disease</strong></p>
 
-<p>Some tips for getting life insurance with fatty liver disease are to work with a qualified insurance agent to compare rates and choose a policy that fits your compare rates, to choose a policy that best fits your needs, and to be honest about your health.</p>
+<p>Work with a qualified insurance agent to compare rates, choose the policy that best fits your needs, and answer every health question honestly.</p>
 
 <p><br></p>
