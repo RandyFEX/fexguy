@@ -1,35 +1,35 @@
 ---
-title: "Randy VanderVaate - Funeral Funds"
-description: "Randy VanderVaate is the President and Owner of Funeral Funds which is located in the Dallas, TX area and licensed in most states."
+title: "Randy VanderVaate, Licensed Insurance Agent | Funeral Funds"
+description: "Randy VanderVaate, President and Owner of Funeral Funds in the Dallas, TX area, has been a licensed insurance agent since 2015 and is licensed in most states."
 robots: "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/randy-vandervaate/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Randy VanderVaate - Funeral Funds"},{"property":"og:description","content":"Randy VanderVaate is the President and Owner of Funeral Funds which is located in the Dallas, TX area and licensed in most states."},{"property":"og:url","content":"https://funeralfunds.com/randy-vandervaate/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2025-03-19T09:48:05-05:00"},{"property":"og:image","content":"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png"},{"property":"og:image:secure_url","content":"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png"},{"property":"og:image:alt","content":"Randy VanderVaate"},{"property":"article:published_time","content":"2021-04-15T08:32:32-05:00"},{"property":"article:modified_time","content":"2025-03-19T09:48:05-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Randy VanderVaate - Funeral Funds"},{"name":"twitter:description","content":"Randy VanderVaate is the President and Owner of Funeral Funds which is located in the Dallas, TX area and licensed in most states."},{"name":"twitter:image","content":"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png"},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"4 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png\",\"url\":\"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png\",\"width\":\"200\",\"height\":\"200\",\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/randy-vandervaate/\",\"name\":\"Randy VanderVaate\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#webpage\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"name\":\"Randy VanderVaate - Funeral Funds\",\"datePublished\":\"2021-04-15T08:32:32-05:00\",\"dateModified\":\"2025-03-19T09:48:05-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/randy-vandervaate/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Randy VanderVaate - Funeral Funds\",\"datePublished\":\"2021-04-15T08:32:32-05:00\",\"dateModified\":\"2025-03-19T09:48:05-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"Randy VanderVaate is the President and Owner of Funeral Funds which is located in the Dallas, TX area and licensed in most states.\",\"name\":\"Randy VanderVaate - Funeral Funds\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/randy-vandervaate/#webpage\"},\"image\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/randy-vandervaate/#webpage\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Randy VanderVaate, Licensed Insurance Agent | Funeral Funds"},{"property":"og:description","content":"Randy VanderVaate, President and Owner of Funeral Funds in the Dallas, TX area, has been a licensed insurance agent since 2015 and is licensed in most states."},{"property":"og:url","content":"https://funeralfunds.com/randy-vandervaate/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"og:updated_time","content":"2025-03-19T09:48:05-05:00"},{"property":"og:image","content":"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png"},{"property":"og:image:secure_url","content":"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png"},{"property":"og:image:alt","content":"Randy VanderVaate"},{"property":"article:published_time","content":"2021-04-15T08:32:32-05:00"},{"property":"article:modified_time","content":"2025-03-19T09:48:05-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Randy VanderVaate, Licensed Insurance Agent | Funeral Funds"},{"name":"twitter:description","content":"Randy VanderVaate, President and Owner of Funeral Funds in the Dallas, TX area, has been a licensed insurance agent since 2015 and is licensed in most states."},{"name":"twitter:image","content":"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png"},{"name":"twitter:label1","content":"Time to read"},{"name":"twitter:data1","content":"4 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png\",\"url\":\"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png\",\"width\":\"200\",\"height\":\"200\",\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/randy-vandervaate/\",\"name\":\"Randy VanderVaate\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#webpage\",\"url\":\"https://funeralfunds.com/randy-vandervaate/\",\"name\":\"Randy VanderVaate, Licensed Insurance Agent | Funeral Funds\",\"datePublished\":\"2021-04-15T08:32:32-05:00\",\"dateModified\":\"2025-03-19T09:48:05-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/randy-vandervaate/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"@type\":\"Article\",\"headline\":\"Randy VanderVaate, Licensed Insurance Agent | Funeral Funds\",\"datePublished\":\"2021-04-15T08:32:32-05:00\",\"dateModified\":\"2025-03-19T09:48:05-05:00\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"description\":\"Randy VanderVaate, President and Owner of Funeral Funds in the Dallas, TX area, has been a licensed insurance agent since 2015 and is licensed in most states.\",\"name\":\"Randy VanderVaate, Licensed Insurance Agent | Funeral Funds\",\"@id\":\"https://funeralfunds.com/randy-vandervaate/#richSnippet\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/randy-vandervaate/#webpage\"},\"image\":{\"@id\":\"https://funeralfunds.com/wp-content/uploads/2019/08/Randy-V-200x200.png\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/randy-vandervaate/#webpage\"}}]}"]
 source: "live"
 ---
 
 
-<h1>Randy VanderVaate</h1>
+<h1>Randy VanderVaate, Owner of Funeral Funds</h1>
 
-<p>Randy is President and Owner of Funeral Funds and has been a licensed insurance agent since 2015.</p>
+<p>Randy VanderVaate is the President and Owner of Funeral Funds and has worked as a licensed insurance agent since 2015.</p>
 
-<p>He is <a href="/licenses/" target="_blank" rel="noreferrer noopener">licensed in most states</a> and has access to the best <a href="/about/" target="_blank" rel="noreferrer noopener">A-rated insurance companies</a> that offer burial, cremation, funeral, and final expense life insurance.</p>
+<p>Randy is <a href="/licenses/" target="_blank" rel="noreferrer noopener">licensed in most states</a> and has access to the best <a href="/about/" target="_blank" rel="noreferrer noopener">A-rated insurance companies</a> for burial, cremation, funeral and final expense life insurance.</p>
 
-<p>Under Randy’s leadership, <a href="/" target="_blank">Funeral Funds</a> has become a top-rated and nationally respected final expense life insurance agency.</p>
+<p>Randy has led <a href="/" target="_blank">Funeral Funds</a> to become a top-rated, nationally respected final expense life insurance agency.</p>
 
-<p>Randy is a respected authority in the insurance, business, and marketing world and has been featured in many premier publications such as Investopedia, Medium, Authority Magazine, Best Company, Marketing Sherpa, The Simple Dollar, LegalZoom, Databox, Insurance Support World, and many more.</p>
+<p>As a respected authority on insurance, business and marketing, Randy has been featured in Investopedia, Medium, Authority Magazine, Best Company, Marketing Sherpa, The Simple Dollar, LegalZoom, Databox, Insurance Support World and many other premier publications.</p>
 
-<p><br><strong><a href="#Randy-Is-Featured-In-These-Media-Publications-&-More">View Media Publications</a></strong></p>
+<p><br><strong><a href="#Randy-Is-Featured-In-These-Media-Publications-&-More">See Randy's Media Features</a></strong></p>
 
-<p><a href="#Insurance-Articles"><strong>View Insurance Articles</strong></a></p>
+<p><a href="#Insurance-Articles"><strong>See Randy's Insurance Articles</strong></a></p>
 
-<p><a href="#Business-Articles"><strong>View Business Articles</strong></a></p>
+<p><a href="#Business-Articles"><strong>See Randy's Business Articles</strong></a></p>
 
-<p><a href="#Marketing-Articles"><strong>View Marketing Articles</strong></a></p>
+<p><a href="#Marketing-Articles"><strong>See Randy's Marketing Articles</strong></a></p>
 
 <figure class="randy-portrait"><img decoding="async" loading="lazy" width="500" height="500" src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png" alt=""></figure>
 
-<h2 id="Randy-Is-Featured-In-These-Media-Publications-&-More"><strong>Publications Randy Has Been Featured In</strong></h2>
+<h2 id="Randy-Is-Featured-In-These-Media-Publications-&-More"><strong>Publications that have featured Randy VanderVaate</strong></h2>
 
 <ul class="media-logos">
 <li><img decoding="async" loading="lazy" width="469" height="72" src="/wp-content/uploads/2021/04/BL-Investopedia-Logo.png" alt="Investopedia"></li>
@@ -58,9 +58,9 @@ source: "live"
 <li><img decoding="async" loading="lazy" width="458" height="177" src="/wp-content/uploads/2021/04/BL-Mitch-Russo-Logo.jpg" alt="Mitch Russo"></li>
 </ul>
 
-<h2><strong>Articles Randy Has Been Featured In</strong></h2>
+<h2><strong>Articles that feature Randy VanderVaate</strong></h2>
 
-<h3 id="Insurance-Articles">INSURANCE ARTICLES</h3>
+<h3 id="Insurance-Articles">Insurance and life insurance articles</h3>
 
 <ul class="media-articles">
 <li><strong>How To Purchase Life Insurance</strong> (<a href="https://www.kkinsuranceguide.com/insurance/how-to-purchase-life-insurance" target="_blank" rel="noreferrer noopener nofollow">KKINSURANCEGUIDE</a>)</li>
@@ -83,7 +83,7 @@ source: "live"
 <li><strong>5 Questions to Ask Before Purchasing Life Insurance</strong> (<a href="https://www.theepochtimes.com/5-questions-to-ask-before-purchasing-life-insurance_4017794.html" target="_blank" rel="noreferrer noopener nofollow">THEEPOCHTIMES.COM</a>)</li>
 </ul>
 
-<h3 id="Business-Articles">BUSINESS ARTICLES</h3>
+<h3 id="Business-Articles">Business and entrepreneurship articles</h3>
 
 <ul class="media-articles">
 <li><strong>Randy VanderVaate – Funeral Funds of America – Dedicated to Protecting Individuals and Families Throughout the United States With the Best Life Insurance </strong>(<a href="https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/" target="_blank" rel="noreferrer noopener nofollow">VALIANTCEO</a>)</li>
@@ -104,7 +104,7 @@ source: "live"
 <li><strong>Recession-Proof Jobs That Need Workers Now</strong> (<a href="https://www.gobankingrates.com/money/jobs/recession-proof-jobs-need-workers-now/" target="_blank" rel="noreferrer noopener nofollow">GO BANKING RATES</a>)</li>
 </ul>
 
-<h3 id="Marketing-Articles">MARKETING ARTICLES</h3>
+<h3 id="Marketing-Articles">Marketing and lead generation articles</h3>
 
 <ul class="media-articles">
 <li><strong>20 Experts On Must-Have Social Media Tool Features </strong>(<a href="https://www.socialchamp.io/blog/experts-on-social-media-tool-features/" target="_blank" rel="noreferrer noopener nofollow">SOCIAL CHAMP</a>)</li>
