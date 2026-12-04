@@ -1,17 +1,17 @@
 ---
-title: "Burial Insurance with Lung Cancer [BEST OPTION AVAILABLE]"
-description: "Burial insurance with lung cancer is available. Find the best affordable burial insurance, funeral insurance, or final expense insurance..."
+title: "Lung Cancer Burial Insurance: Guaranteed Issue vs First-Day"
+description: "Burial insurance with lung cancer: guaranteed issue with a 2-year wait during or within 24 months of treatment; first-day coverage after 2 years cancer-free."
 robots: "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
 canonical: "/burial-insurance-with-lung-cancer/"
-headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Burial Insurance with Lung Cancer [BEST OPTION AVAILABLE]"},{"property":"og:description","content":"Burial insurance with lung cancer is available. Find the best affordable burial insurance, funeral insurance, or final expense insurance..."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance-with-lung-cancer/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Cancer Final Expense Whole Life Insurance"},{"property":"og:updated_time","content":"2026-04-17T17:27:23-05:00"},{"property":"article:published_time","content":"2026-04-17T17:26:50-05:00"},{"property":"article:modified_time","content":"2026-04-17T17:27:23-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Burial Insurance with Lung Cancer [BEST OPTION AVAILABLE]"},{"name":"twitter:description","content":"Burial insurance with lung cancer is available. Find the best affordable burial insurance, funeral insurance, or final expense insurance..."},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"15 minutes"}]
-jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/\",\"name\":\"Burial Insurance with Lung Cancer\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/\",\"name\":\"Burial Insurance with Lung Cancer [BEST OPTION AVAILABLE]\",\"datePublished\":\"2026-04-17T17:26:50-05:00\",\"dateModified\":\"2026-04-17T17:27:23-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"headline\":\"Burial Insurance with Lung Cancer [BEST OPTION AVAILABLE]\",\"description\":\"Burial insurance with lung cancer is available. Find the best affordable burial insurance, funeral insurance, or final expense insurance...\",\"datePublished\":\"2026-04-17T17:26:50-05:00\",\"dateModified\":\"2026-04-17T17:27:23-05:00\",\"keywords\":\"Burial insurance with Lung Cancer\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"@type\":\"Article\",\"name\":\"Burial Insurance with Lung Cancer [BEST OPTION AVAILABLE]\",\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/#schema-742087\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/#webpage\"}}]}"]
+headMeta: [{"property":"og:locale","content":"en_US"},{"property":"og:type","content":"article"},{"property":"og:title","content":"Lung Cancer Burial Insurance: Guaranteed Issue vs First-Day"},{"property":"og:description","content":"Burial insurance with lung cancer: guaranteed issue with a 2-year wait during or within 24 months of treatment; first-day coverage after 2 years cancer-free."},{"property":"og:url","content":"https://funeralfunds.com/burial-insurance-with-lung-cancer/"},{"property":"og:site_name","content":"Funeral Funds"},{"property":"article:section","content":"Cancer Final Expense Whole Life Insurance"},{"property":"og:updated_time","content":"2026-04-17T17:27:23-05:00"},{"property":"article:published_time","content":"2026-04-17T17:26:50-05:00"},{"property":"article:modified_time","content":"2026-04-17T17:27:23-05:00"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:title","content":"Lung Cancer Burial Insurance: Guaranteed Issue vs First-Day"},{"name":"twitter:description","content":"Burial insurance with lung cancer: guaranteed issue with a 2-year wait during or within 24 months of treatment; first-day coverage after 2 years cancer-free."},{"name":"twitter:label1","content":"Written by"},{"name":"twitter:data1","content":"Funeral Funds"},{"name":"twitter:label2","content":"Time to read"},{"name":"twitter:data2","content":"15 minutes"}]
+jsonLd: ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://funeralfunds.com/#organization\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://funeralfunds.com/#logo\",\"url\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"contentUrl\":\"https://funeralfunds.com/images/logo/funeral-funds-logo.png\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\",\"width\":\"1986\",\"height\":\"433\"}},{\"@type\":\"WebSite\",\"@id\":\"https://funeralfunds.com/#website\",\"url\":\"https://funeralfunds.com\",\"name\":\"Funeral Funds\",\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":\"1\",\"item\":{\"@id\":\"https://funeralfunds.com\",\"name\":\"Home\"}},{\"@type\":\"ListItem\",\"position\":\"2\",\"item\":{\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/\",\"name\":\"Burial Insurance with Lung Cancer\"}}]},{\"@type\":\"WebPage\",\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/#webpage\",\"url\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/\",\"name\":\"Lung Cancer Burial Insurance: Guaranteed Issue vs First-Day\",\"datePublished\":\"2026-04-17T17:26:50-05:00\",\"dateModified\":\"2026-04-17T17:27:23-05:00\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/#website\"},\"inLanguage\":\"en-US\",\"breadcrumb\":{\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/#breadcrumb\"}},{\"@type\":\"Person\",\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\",\"url\":\"https://funeralfunds.com/author/rvanderv8/\",\"image\":{\"@type\":\"ImageObject\",\"@id\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"url\":\"https://secure.gravatar.com/avatar/6c2b5808968ca3dac4835c35ea01d5bf7da74269c97eef788fabb1d048328e42?s=96&amp;d=mm&amp;r=g\",\"caption\":\"Funeral Funds\",\"inLanguage\":\"en-US\"},\"worksFor\":{\"@id\":\"https://funeralfunds.com/#organization\"}},{\"headline\":\"Lung Cancer Burial Insurance: Guaranteed Issue vs First-Day\",\"description\":\"Burial insurance with lung cancer: guaranteed issue with a 2-year wait during or within 24 months of treatment; first-day coverage after 2 years cancer-free.\",\"datePublished\":\"2026-04-17T17:26:50-05:00\",\"dateModified\":\"2026-04-17T17:27:23-05:00\",\"keywords\":\"Burial insurance with Lung Cancer\",\"author\":{\"@id\":\"https://funeralfunds.com/author/rvanderv8/\",\"name\":\"Funeral Funds\"},\"@type\":\"Article\",\"name\":\"Lung Cancer Burial Insurance: Guaranteed Issue vs First-Day\",\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/#schema-742087\",\"isPartOf\":{\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/#webpage\"},\"publisher\":{\"@id\":\"https://funeralfunds.com/#organization\"},\"inLanguage\":\"en-US\",\"mainEntityOfPage\":{\"@id\":\"https://funeralfunds.com/burial-insurance-with-lung-cancer/#webpage\"}}]}"]
 source: "live"
 sidebar: true
 ---
 
-<h1>Burial Insurance with Lung Cancer</h1>
+<h1>Burial Insurance With Lung Cancer</h1>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img fetchpriority="high" decoding="async" loading="eager" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img fetchpriority="high" decoding="async" loading="eager" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="Funeral Funds"></picture>
 
 <p>last updated on April 17, 2026</p>
 
@@ -21,7 +21,7 @@ sidebar: true
 
 <p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Lung cancer severely limits your life insurance options right now<br>• Active or recent cancer usually leads to denial or waiting period plans<br>• Most people get pushed into expensive guaranteed issue policies<br>• Coverage is smaller and costs much more monthly<br>• Applying too early can block better options later</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Lung cancer severely limits your current life insurance options<br>• Active or recent lung cancer usually means a decline or a waiting period plan<br>• Most applicants end up in expensive guaranteed issue policies<br>• Those policies carry smaller face amounts at much higher monthly premiums<br>• Applying too early can block better first-day coverage options later</p>
 
 <p>Getting burial insurance with lung cancer depends almost entirely on timing and treatment status. Burial insurance is a type of whole life insurance designed for high-risk situations, but if you currently have lung cancer or are undergoing treatment, most companies will decline traditional applications outright. In those cases, your main option is guaranteed issue coverage, which comes with higher costs and a 2-year waiting period before full benefits pay out. If you’ve been cancer-free for 24+ months, your options improve significantly and you may qualify for first-day coverage.</p>
 
@@ -41,22 +41,22 @@ sidebar: true
 <tr>
 <td>
 <ul>
-<li><a href="#best-insurance-option-if-you-have-lung-cancer">Best Insurance Option If You Have Lung Cancer</a></li>
-<li><a href="#what-types-of-burial-insurance-should-i-avoid">What Types of Burial Insurance Should I Avoid?</a></li>
-<li><a href="#what-type-of-burial-insurance-is-best">What Type of Burial Insurance Is Best?</a></li>
-<li><a href="#do-i-need-medical-exam-to-qualify">Do I Need Medical Exam To Qualify?</a></li>
-<li><a href="#insurance-underwriting-for-lung-cancer">Insurance Underwriting For Lung Cancer</a></li>
-<li><a href="#determining-your-insurance-coverage-needs">Determining Your Insurance Coverage Needs</a></li>
-<li><a href="#best-way-to-pay-your-premiums">Best Way To Pay Your Premiums</a></li>
+<li><a href="#best-insurance-option-if-you-have-lung-cancer">Best Coverage Option With Lung Cancer</a></li>
+<li><a href="#what-types-of-burial-insurance-should-i-avoid">Burial Insurance Plans to Avoid</a></li>
+<li><a href="#what-type-of-burial-insurance-is-best">Best Type of Burial Insurance</a></li>
+<li><a href="#do-i-need-medical-exam-to-qualify">Is a Medical Exam Required?</a></li>
+<li><a href="#insurance-underwriting-for-lung-cancer">Underwriting for Lung Cancer</a></li>
+<li><a href="#determining-your-insurance-coverage-needs">How Much Coverage You Need</a></li>
+<li><a href="#best-way-to-pay-your-premiums">Best Way to Pay Premiums</a></li>
 </ul>
 </td>
 <td>
 <ul>
-<li><a href="#lung-cancer-and-burial-insurance-riders">Lung Cancer and Burial Insurance Riders</a></li>
-<li><a href="#information-we-need-if-you-have-lung-cancer">Information We Need If You Have Lung Cancer</a></li>
-<li><a href="#benefits-of-burial-&-funeral-insurance">Benefits Of Burial &amp; Funeral Insurance</a></li>
-<li><a href="#uses-of-final-expense-insurance">Uses Of Final Expense Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help?</a></li>
+<li><a href="#lung-cancer-and-burial-insurance-riders">Burial Insurance Riders</a></li>
+<li><a href="#information-we-need-if-you-have-lung-cancer">Information Needed for Your Quote</a></li>
+<li><a href="#benefits-of-burial-&-funeral-insurance">Burial and Funeral Insurance Benefits</a></li>
+<li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
+<li><a href="#how-can-final-expense-guy-help">How Funeral Funds Can Help</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -64,80 +64,79 @@ sidebar: true
 </tbody>
 </table>
 
-<h2 id="best-insurance-option-if-you-have-lung-cancer"><br><strong>What is my best insurance option if I have a history of lung cancer? </strong></h2>
+<h2 id="best-insurance-option-if-you-have-lung-cancer"><br><strong>Best burial insurance option with a lung cancer history</strong></h2>
 
-<p><br><strong>YOU’RE CANCER-FREE FOR MORE THAN 24 MONTHS</strong></p>
+<p><br><strong>CANCER-FREE FOR MORE THAN 24 MONTHS</strong></p>
 
-<p>If it’s been more than two years since your last lung cancer treatment, and you are now lung cancer-free.  You can now access the best option since most insurance companies only ask about lung cancer in the last two years.</p>
+<p>If your last lung cancer treatment was more than two years ago and you’re now cancer-free, you can access the best option, because most insurance companies only ask about lung cancer in the last two years.</p>
 
-<p>You are now eligible for a level death benefit plan with first-day coverage and no waiting period from those life insurance companies with a two-year lookback period on lung cancer.</p>
+<p>Life insurance companies with a two-year lookback on lung cancer will now offer you a level death benefit plan with first-day coverage and no waiting period.</p>
 
 <p><strong>Best Option:</strong> Level death benefit plan with first-day coverage</p>
 
-<p><br><strong>DIAGNOSED WITH LUNG CANCER AND UNDERGOING TREATMENT IN THE LAST 24 MONTHS</strong></p>
+<p><br><strong>DIAGNOSED WITH OR TREATED FOR LUNG CANCER IN THE LAST 24 MONTHS</strong></p>
 
-<p>With a current lung cancer diagnosis or recent treatment, most life insurance companies will only offer you a guaranteed issue burial insurance with a waiting period. A waiting period is unavoidable under this condition.</p>
+<p>With a current lung cancer diagnosis or recent treatment, most life insurance companies will only offer guaranteed issue burial insurance, and a waiting period is unavoidable.</p>
 
-<p>If you currently have lung cancer or still undergoing treatment, your lowest-cost option is to take a guaranteed issue whole life insurance. You can even get a low premium with only a two-year waiting period.</p>
+<p>If you currently have lung cancer or are still in treatment, guaranteed issue whole life insurance is your lowest-cost option, with a low premium and only a two-year waiting period.</p>
 
-<p>These are the instances where guaranteed issue whole life
-insurance is your best option:</p>
+<p>Guaranteed issue whole life insurance is your best option if you have:</p>
 
 <ul>
-<li>Currently diagnosed with lung cancer</li>
-<li>Currently undergoing treatment</li>
+<li>A current lung cancer diagnosis</li>
+<li>Current lung cancer treatment</li>
 <li>Current surgery to remove lung cancer</li>
 </ul>
 
-<p><br><strong>A few of these medical treatments include:</strong></p>
+<p><br><strong>Common lung cancer treatments include:</strong></p>
 
 <ol>
-<li><strong>Surgery</strong>: operations performed by doctors to cut out cancer tissues from the lungs.</li>
-<li><strong>Chemotherapy</strong>: This treatment uses special medicines to kill cancer. The drugs can be taken orally, through the veins, or sometimes both.</li>
-<li><strong>Radiation therapy</strong>: uses high-energy rays or radiation to kill the cancer</li>
-<li><strong>Targeted therapy</strong>: use drugs to hinder the growth and spread of cancer cells. The drugs can be taken orally or given through the veins.</li>
-<li><strong>Immunotherapy</strong>: uses the immune system to fight cancer.</li>
-<li><strong>Radiosurgery</strong>: also known as stereotactic body radiotherapy, uses intense radiation to kill lung cancer cells.</li>
+<li><strong>Surgery</strong>: an operation to remove cancerous tissue from the lungs.</li>
+<li><strong>Chemotherapy</strong>: medicines that kill cancer, taken orally, through the veins, or both.</li>
+<li><strong>Radiation therapy</strong>: high-energy rays that kill the cancer.</li>
+<li><strong>Targeted therapy</strong>: drugs, taken orally or through the veins, that slow the growth and spread of cancer cells.</li>
+<li><strong>Immunotherapy</strong>: treatment that uses the immune system to fight cancer.</li>
+<li><strong>Radiosurgery</strong>: also called stereotactic body radiotherapy, it uses intense radiation to kill lung cancer cells.</li>
 </ol>
 
-<p>If you are undertaking any of these treatments for the last 24 months, you cannot avoid a waiting period on your plan. You must be done with the treatments for over two years before qualifying for a first-day coverage plan.</p>
+<p>If you’ve had any of these treatments in the last 24 months, your plan will have a waiting period. You must be finished with treatment for over two years before you qualify for a first-day coverage plan.</p>
 
-<p>With a guaranteed issue plan, you don’t need to take a medical exam or answer any health questions to qualify. If you have lung cancer, you can quickly get coverage if you are 50-85 years old and a U.S. citizen. </p>
+<p>A guaranteed issue plan requires no medical exam and no health questions. If you have lung cancer and are a U.S. citizen age 50-85, you can get coverage quickly.</p>
 
-<p>Guaranteed issue final expense insurance has a graded death benefit clause that creates a 2-year waiting period before the death benefit payout will be given in full for the natural cause or non-accidental death. </p>
+<p>Guaranteed issue final expense insurance has a graded death benefit clause: a 2-year waiting period before the full death benefit pays for a natural-cause or non-accidental death.</p>
 
-<p>If you pass away within the first two years or waiting period due to your lung cancer or other illness, the company will refund all your premiums plus 10% interest. If you live beyond the waiting period, 100% of the death benefit will be paid out to your beneficiaries regardless of the cause of your death.</p>
+<p>If you die of lung cancer or another illness during the first two years, the insurance company refunds all your premiums plus 10% interest. After the waiting period, your beneficiaries receive 100% of the death benefit regardless of the cause of death.</p>
 
-<p>However, a covered accidental death can pay 100% of the death benefit, even during the waiting period.</p>
+<p>A covered accidental death can pay 100% of the death benefit even during the waiting period.</p>
 
 <p><strong>Best Option:</strong> Guaranteed issue burial insurance</p>
 
-<h2 id="what-types-of-burial-insurance-should-i-avoid"><br><strong>What types of burial insurance should I avoid?</strong></h2>
+<h2 id="what-types-of-burial-insurance-should-i-avoid"><br><strong>Burial insurance plans to avoid</strong></h2>
 
 <table class="table-wrap" id="tablepress-23">
 <thead>
 <tr>
-<th>PLANS TO AVOID</th><th>WHY?</th>
+<th>PLAN TYPE TO AVOID</th><th>REASON</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Term life</td><td>Premiums increase after 5 years. Coverage ends after 80.</td>
+<td>Term life</td><td>Premiums increase after 5 years; coverage ends after 80.</td>
 </tr>
 <tr>
 <td>Pre-paid funeral plans</td><td>Expensive</td>
 </tr>
 <tr>
-<td>Universal life</td><td>Tied with stocks</td>
+<td>Universal life</td><td>Tied to the stock market</td>
 </tr>
 <tr>
-<td>No health questions policies</td><td>With 2-year waiting period</td>
+<td>No-health-questions policies</td><td>2-year waiting period</td>
 </tr>
 <tr>
 <td>Plans offering "teaser rates"</td><td>$9.95 per unit plans or $1 buys $100,000 coverage</td>
 </tr>
 <tr>
-<td>Over priced plans</td><td>Insurance from TV and junk mail </td>
+<td>Overpriced plans</td><td>TV and junk mail insurance</td>
 </tr>
 <tr>
 <td>Plans that accept mail-in payments</td><td>Risky</td>
@@ -146,47 +145,47 @@ insurance is your best option:</p>
 <td>Plans that accept Direct Express</td><td>High lapse rate</td>
 </tr>
 <tr>
-<td>Plans that accept Credit Cards</td><td>High lapse rate</td>
+<td>Plans that accept credit cards</td><td>High lapse rate</td>
 </tr>
 </tbody>
 </table>
 
-<h2 id="what-type-of-burial-insurance-is-best"><br><strong>What type of burial insurance is best?</strong></h2>
+<h2 id="what-type-of-burial-insurance-is-best"><br><strong>Best type of burial insurance with lung cancer</strong></h2>
 
 <table>
 <thead>
 <tr>
-<th>FUNERAL FUNDS PLAN BENEFITS</th>
+<th>FUNERAL FUNDS PLAN BENEFIT</th>
 <th>Included</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1st Day Coverage</td>
+<td>First-day coverage</td>
 <td>YES</td>
 </tr>
 <tr>
-<td>Rates NEVER Increase</td>
+<td>Rates NEVER increase</td>
 <td>YES</td>
 </tr>
 <tr>
-<td>Coverage NEVER Decreases</td>
+<td>Coverage NEVER decreases</td>
 <td>YES</td>
 </tr>
 <tr>
-<td>Easy to get approved</td>
+<td>Easy approval</td>
 <td>YES</td>
 </tr>
 <tr>
-<td>No Medical Exam</td>
+<td>No medical exam</td>
 <td>YES</td>
 </tr>
 <tr>
-<td>Same Day Approval</td>
+<td>Same-day approval</td>
 <td>YES</td>
 </tr>
 <tr>
-<td>Death Claims Pay Fast</td>
+<td>Fast death claim payment</td>
 <td>YES</td>
 </tr>
 <tr>
@@ -194,76 +193,67 @@ insurance is your best option:</p>
 <td>YES</td>
 </tr>
 <tr>
-<td>Coverage Up To Age 121</td>
+<td>Coverage up to age 121</td>
 <td>YES</td>
 </tr>
 </tbody>
 </table>
 
-<h2 id="do-i-need-medical-exam-to-qualify"><br><strong>If I have lung cancer, do I need a medical exam to qualify for burial insurance?</strong></h2>
+<h2 id="do-i-need-medical-exam-to-qualify"><br><strong>Do you need a medical exam for burial insurance with lung cancer?</strong></h2>
 
-<p>You are NOT required to take a medical exam to qualify for burial insurance with lung cancer.</p>
+<p>No. Burial insurance with lung cancer does NOT require a medical exam.</p>
 
-<p>There are two types of lung cancer. These are small cell lung cancer (SCLC), and non-small cell lung cancer (NSCLC). </p>
+<p>Lung cancer comes in two types: small cell lung cancer (SCLC) and non-small cell lung cancer (NSCLC).</p>
 
-<p><strong>Factors that may
-affect Lung cancer burial insurance eligibility:</strong></p>
+<p><strong>Factors that may affect lung cancer burial insurance eligibility:</strong></p>
 
 <ul>
 <li>Date of diagnosis</li>
-<li>The type of treatment you are undergoing</li>
-<li>The time when treatment was completed</li>
+<li>Type of treatment</li>
+<li>Date treatment was completed</li>
 </ul>
 
-<p>Your initial diagnosis date is the most crucial factor; the more time passes between your diagnosis and application date, the higher the chance of approval.</p>
+<p>Your initial diagnosis date matters most: the more time between diagnosis and application, the better your chance of approval.</p>
 
-<p>Additionally, the company must know how long you’ve been cancer-free. The type of treatment will also affect the type of plan you will qualify for and how much you will pay.</p>
+<p>The insurance company also needs to know how long you’ve been cancer-free, and your treatment type affects which plan you qualify for and what you pay.</p>
 
-<p>When you apply for burial insurance, you only have to answer some basic questions about your health. The application process is simple; you don’t need to provide medical records or blood and urine samples.</p>
+<p>The application asks only basic health questions, with no medical records and no blood or urine samples, and the insurance company often issues its official approval within minutes.</p>
 
-<p>You’ll get the official approval from the insurance company often within minutes!</p>
+<h2 id="insurance-underwriting-for-lung-cancer"><br><strong><strong>Burial insurance underwriting for lung cancer</strong></strong></h2>
 
-<h2 id="insurance-underwriting-for-lung-cancer"><br><strong><strong>Burial insurance underwriting if you have lung cancer</strong></strong></h2>
+<p>To get the lowest premium and first-day coverage, you must apply for an underwritten burial insurance plan, one that asks health questions.</p>
 
-<p>If you want to access the lowest premium and get first-day coverage, you must apply for a burial insurance plan with underwriting (health questions).</p>
+<p><strong>Burial insurance companies underwrite in two ways:</strong></p>
 
-<p><strong>Burial insurance companies have two ways of underwriting:</strong></p>
+<p><strong>FIRST</strong>: They may ask a series of health questions, and your answers determine your eligibility.</p>
 
-<p><strong>FIRST</strong>: They may ask you a series of health questions. Your answers to their questions will determine your eligibility.</p>
-
-<p><strong>SECOND</strong>: They will electronically review your prescription history to verify your health.</p>
+<p><strong>SECOND</strong>: They electronically review your prescription history to verify your health.</p>
 
 <p><br><strong>HEALTH QUESTIONS</strong></p>
 
-<p>The most important part of the final expense underwriting is
-answering the health questions on the application. Each life insurance company
-has its own set of health questions. You will typically see cancer asked in the
-knockout section of the application.</p>
+<p>The health questions are the most important part of final expense underwriting. Each life insurance company has its own set, and cancer usually appears in the application’s knockout section.</p>
 
 <ul>
 <li>Have you ever had or been diagnosed with more than one occurrence of the same or different type of cancer?</li>
 <li>During the last 24 months, have you been diagnosed by a physician as having or been treated for internal cancer?</li>
 </ul>
 
-<p>Answering “YES” to any of the cancer questions
-will limit your life insurance options.</p>
+<p>A “YES” to any cancer question limits your life insurance options.</p>
 
 <p><br><strong>PRESCRIPTION HISTORY CHECK</strong></p>
 
-<p>Aside from the health questions, the insurance companies
-will also electronically check your prescription history to know your health
-status and verify your response to the health questionnaire.</p>
+<p>Insurance companies also run an electronic prescription history check to confirm your health status and verify your answers to the health questions.</p>
 
-<p>The information they will get from your prescription history includes:</p>
+<p>Your prescription history shows the insurance company:</p>
 
 <ul>
-<li>Name of your medications</li>
-<li>Prescription date</li>
+<li>Medication names</li>
+<li>Prescription dates</li>
 <li>Dosage or quantity prescribed</li>
-<li>Frequency taken each day</li>
+<li>How often each medication is taken per day</li>
 </ul>
 
-<p>Insurance providers are also on the lookout for specific drugs that will indicate you have lung cancer. Here’s a list of common <a href="https://www.cancer.gov/about-cancer/treatment/drugs/lung" target="_blank" rel="noreferrer noopener">medications</a> for lung cancer that are red flags by most insurance companies:</p>
+<p>Underwriters watch for specific drugs that indicate lung cancer. Most insurance companies treat these common lung cancer <a href="https://www.cancer.gov/about-cancer/treatment/drugs/lung" target="_blank" rel="noreferrer noopener">medications</a> as red flags:</p>
 
 <ul>
 <li>Abraxane</li>
@@ -284,15 +274,15 @@ status and verify your response to the health questionnaire.</p>
 <li>Trexall</li>
 </ul>
 
-<p>Taking any of these prescription medications will indicate to the insurance company that you are a lung cancer patient. Being a lung cancer patient puts you in a higher risk category.</p>
+<p>Any of these prescriptions tells the insurance company you’re a lung cancer patient, which places you in a higher risk category.</p>
 
-<h2 id="determining-your-insurance-coverage-needs"><br><strong>How much insurance do I need if I have lung cancer?</strong></h2>
+<h2 id="determining-your-insurance-coverage-needs"><br><strong>How much burial insurance do you need with lung cancer?</strong></h2>
 
-<p>The amount of burial insurance you should buy varies depending on your personal and financial circumstances. However, burial insurance should cover the cost of your funeral, burial, and final expenses.</p>
+<p>The right burial insurance amount depends on your personal and financial situation, but it should cover your funeral, burial, and other final expenses.</p>
 
-<p>The first step to figuring out how much burial insurance you need is to know your end-of-life expenses. Your funeral cost is often the biggest single expense you need to pay. Other end-of-life expenses to consider are your outstanding medical bills, living expenses, credit card bills, and other debts.</p>
+<p>Start by adding up your end-of-life expenses. The funeral is often the largest single cost; also count outstanding medical bills, living expenses, credit card balances, and other debts.</p>
 
-<p>Here’s an example of a funeral cost breakdown from the National Funeral Directors Association.</p>
+<p>Here’s a funeral cost breakdown from the National Funeral Directors Association.</p>
 
 <p><br>
 </p>
@@ -308,7 +298,7 @@ status and verify your response to the health questionnaire.</p>
 <td>Non-declinable basic services fee</td><td>$2,300</td>
 </tr>
 <tr>
-<td>Removal/ transfer of remains to funeral home</td><td>$350</td>
+<td>Removal/transfer of remains to funeral home</td><td>$350</td>
 </tr>
 <tr>
 <td>Embalming &amp; preparation of the body</td><td>$1,050</td>
@@ -326,7 +316,7 @@ status and verify your response to the health questionnaire.</p>
 <td>Cremation fee (if firm uses a third-party crematory)</td><td>$368</td>
 </tr>
 <tr>
-<td>Cremation Casket</td><td>$1,310</td>
+<td>Cremation casket</td><td>$1,310</td>
 </tr>
 <tr>
 <td>Urn</td><td>$295</td>
@@ -338,166 +328,163 @@ status and verify your response to the health questionnaire.</p>
 <td></td><td></td>
 </tr>
 <tr>
-<td>Rental Casket</td><td>$995</td>
+<td>Rental casket</td><td>$995</td>
 </tr>
 <tr>
-<td>Alternate Cremation Container</td><td>$150</td>
+<td>Alternative cremation container</td><td>$150</td>
 </tr>
 </tbody>
 </table>
 
-<h2 id="best-way-to-pay-your-premiums"><br><strong>How should I pay my premiums?</strong></h2>
+<h2 id="best-way-to-pay-your-premiums"><br><strong>How to pay your burial insurance premiums</strong></h2>
 
-<p>The best way to pay your premium is through a savings or checking account. We recommend you set a bank draft from your savings or checking account. That way, the bank will automatically pay your premium each month and you don’t need to worry about your policy lapsing due to non-payment.</p>
+<p>Pay your premium by automatic bank draft from your savings or checking account. The bank pays the premium each month, so your policy won’t lapse for non-payment.</p>
 
-<h2 id="lung-cancer-and-burial-insurance-riders"><br><strong>Lung cancer and burial insurance riders</strong></h2>
+<h2 id="lung-cancer-and-burial-insurance-riders"><br><strong>Burial insurance riders with lung cancer</strong></h2>
 
-<p>Insurance policy riders add benefits to your policy. Adding insurance riders will enhance your policy to fit your needs. Some riders are built into your policy, while other riders can be added at an additional cost. Most riders are affordable, and it involves little to no underwriting.</p>
+<p>Riders add benefits to your burial insurance policy and tailor it to your needs. Some are built in, others cost extra, and most are affordable with little to no underwriting.</p>
 
-<p>Here’s a list of common burial insurance riders:</p>
+<p>Common burial insurance riders:</p>
 
 <p><br>
 </p>
 
-<h2 id="information-we-need-if-you-have-lung-cancer"><br><strong>Information we need if you have lung cancer </strong></h2>
+<h2 id="information-we-need-if-you-have-lung-cancer"><br><strong>Information we need for a lung cancer quote</strong></h2>
 
-<p>When you request a burial insurance quote, we will ask you some health questions to better understand your past and current medical condition.</p>
+<p>When you request a burial insurance quote, we ask health questions to understand your past and current lung cancer history.</p>
 
 <p>These questions may include:</p>
 
 <ul>
 <li>When were you diagnosed with lung cancer?</li>
 <li>What is the stage and grade of your lung cancer?</li>
-<li>What lung cancer treatments did you have?</li>
+<li>Which lung cancer treatments did you have?</li>
 <li>How long did your lung cancer treatment last?</li>
-<li>What medications are you taking?</li>
+<li>What medications do you take?</li>
 <li>Are you currently in remission?</li>
-<li>How long have you been in remission from lung
-cancer?</li>
-<li>Have you experienced any relapses?</li>
+<li>How long have you been in remission from lung cancer?</li>
+<li>Have you had any relapses?</li>
 </ul>
 
-<p>Your answers to these cancer questions will help us
-determine the type of burial insurance plan you will qualify for and how much
-premium you will pay.</p>
+<p>Your answers determine which burial insurance plan you qualify for and what premium you’ll pay.</p>
 
 <h2 id="benefits-of-burial-&-funeral-insurance"><br><strong>Benefits of burial &amp; funeral insurance</strong></h2>
 
-<p><strong>Here are some of the benefits of purchasing a burial or funeral policy:</strong></p>
+<p><strong>What a burial or funeral policy gives you:</strong></p>
 
 <ul>
-<li><strong>No medical exam or doctor’s visit is </strong>required: easy to get approved.</li>
-<li>Ease of issue: easy to qualify and get insurance coverage.</li>
-<li>No Money Down to get approved: have your policy start whenever you want.</li>
-<li>Level premium: your premium will never increase.</li>
-<li>Fixed death benefit: your death benefit will never decrease for any reason.</li>
-<li>Permanent protection: your policy can not be canceled by the life insurance company if you continue to pay your premiums.</li>
-<li>Tax-free: the death benefit is directly paid to your beneficiary tax-free upon your death.</li>
-<li><strong>Cash value builds up</strong>: burial insurance is a whole life policy that builds cash value over time.</li>
+<li><strong>No medical exam or doctor’s visit</strong>: simple approval.</li>
+<li>Ease of issue: easy to qualify for coverage.</li>
+<li>No money down to get approved: your policy starts when you choose.</li>
+<li>Level premium: your premium never increases.</li>
+<li>Fixed death benefit: your death benefit never decreases for any reason.</li>
+<li>Permanent protection: the insurance company can’t cancel your policy as long as you pay your premiums.</li>
+<li>Tax-free: the death benefit goes directly to your beneficiary tax-free.</li>
+<li><strong>Cash value</strong>: burial insurance is whole life coverage that builds cash value over time.</li>
 </ul>
 
-<h2 id="uses-of-final-expense-insurance"><br><strong>Other common uses for final expense life insurance with lung cancer</strong></h2>
+<h2 id="uses-of-final-expense-insurance"><br><strong>Other uses for final expense life insurance with lung cancer</strong></h2>
 
-<p><strong>All of these examples are appropriate uses for Final Expense Life Insurance:</strong></p>
+<p><strong>Final expense life insurance with a lung cancer history can fund any of these plans:</strong></p>
 
 <ul>
-<li>Burial insurance plan with lung cancer</li>
-<li>Cremation insurance plan with lung cancer</li>
-<li>Funeral home insurance plan with lung cancer</li>
-<li>Final Expense insurance plan with lung cancer</li>
-<li>Prepaid funeral plan insurance with lung cancer</li>
-<li>Mortgage payment protection plan with lung cancer</li>
-<li>Mortgage payoff life insurance plan with lung cancer</li>
-<li>Deceased spouse’s income replacement plan with lung cancer</li>
-<li>Legacy insurance gift plan to family or loved ones with lung cancer</li>
-<li>Medical or doctor bill life insurance plan with lung cancer</li>
+<li>Burial insurance plan</li>
+<li>Cremation insurance plan</li>
+<li>Funeral home insurance plan</li>
+<li>Final expense insurance plan</li>
+<li>Prepaid funeral plan insurance</li>
+<li>Mortgage payment protection plan</li>
+<li>Mortgage payoff life insurance plan</li>
+<li>Deceased spouse’s income replacement plan</li>
+<li>Legacy insurance gift plan to family or loved ones</li>
+<li>Medical or doctor bill life insurance plan</li>
 </ul>
 
-<p>We can help you with any of the plans above. Your pricing will depend on your age, health, and coverage amount for each program option.</p>
+<p>We can help with any of these plans. Your price depends on your age, health, and coverage amount.</p>
 
-<h2 id="frequently-asked-questions"><strong>  Frequently asked questions </strong></h2>
+<h2 id="frequently-asked-questions"><strong>Frequently asked questions</strong></h2>
 
 <p><strong>Can I get life insurance with lung cancer?</strong></p>
 
-<p>Yes, you can get life insurance if you have had lung cancer. Many of the insurance companies we work with at Funeral Funds offer insurance coverage to people with a past cancer history. If you’ve been cancer-free for more than 24 months, you may even qualify for a first-day coverage plan with some insurance companies.</p>
+<p>Yes. Many of the insurance companies Funeral Funds works with cover people with a past cancer history, and after more than 24 months cancer-free, you may qualify for a first-day coverage plan with some of them.</p>
 
-<p><br><strong>Can you get life insurance with cancer diagnosis?</strong></p>
+<p><br><strong>Can you get life insurance with a cancer diagnosis?</strong></p>
 
-<p>Yes, you can get life insurance if you have a recent cancer diagnosis or treatment. However, your options are limited. Most life insurance companies have asked about cancer in the last two years. If you have had a cancer diagnosis in the last 24 months, you will only qualify for guaranteed issue life insurance.</p>
+<p>Yes, but a recent cancer diagnosis or treatment limits your options. Most life insurance companies ask about cancer in the last two years, so a cancer diagnosis in the last 24 months will only qualify you for guaranteed issue life insurance.</p>
 
-<p><br><strong>Can lung cancer patients take burial insurance?</strong></p>
+<p><br><strong>Can lung cancer patients buy burial insurance?</strong></p>
 
-<p>Yes, lung cancer patients can take burial insurance. You can qualify for burial insurance if you are 50-85 years old. If you’ve been cancer-free for two years and longer, you can even qualify for a first-day coverage plan without a waiting period.</p>
+<p>Yes, lung cancer patients age 50-85 can qualify for burial insurance, and after two or more years cancer-free, for a first-day coverage plan with no waiting period.</p>
 
-<p><br><strong>What is my best insurance option if I have lung cancer?</strong></p>
+<p><br><strong>What is my best coverage option with lung cancer?</strong></p>
 
-<p>If you’ve been lung cancer-free for two years or longer, your best insurance option is a first-day coverage plan with no waiting period. If you’ve been recently diagnosed with lung cancer and undergoing treatment in the last 24 months, your best insurance option is to get guaranteed issue life insurance.</p>
+<p>After two or more years lung cancer-free, a first-day coverage plan with no waiting period. With a recent diagnosis or treatment in the last 24 months, guaranteed issue life insurance.</p>
 
-<p><br><strong>Do I need to take medical exam to qualify for burial insurance with lung cancer?</strong></p>
+<p><br><strong>Is a medical exam required for burial insurance with lung cancer?</strong></p>
 
-<p>No, you don’t need to take a medical exam to qualify for burial insurance with lung cancer. Many insurance companies offer no medical exam insurance to people with lung cancer.</p>
+<p>No. Many insurance companies offer no-medical-exam coverage to people with lung cancer.</p>
 
 <p><br><strong>How does lung cancer affect life insurance?</strong></p>
 
-<p>Recent lung cancer diagnosis and treatment may affect your life insurance eligibility. Most insurance companies offering first-day coverage plans will refuse to accept people with recent lung cancer diagnoses and treatment.</p>
+<p>A recent lung cancer diagnosis and treatment may affect your eligibility: most insurance companies with first-day coverage plans decline applicants recently diagnosed or treated.</p>
 
-<p><br><strong>Do I need to tell life insurance about lung cancer?</strong></p>
+<p><br><strong>Do I have to disclose lung cancer to a life insurance company?</strong></p>
 
-<p>Yes, you have to tell the life insurance companies about your lung cancer. Life insurance companies want to know more about your medical conditions that’s why they ask health questions in the application.</p>
+<p>Yes. Life insurance companies ask health questions on the application because they need to know your medical conditions, including lung cancer.</p>
 
 <p><br><strong>Can you be denied insurance for lung cancer?</strong></p>
 
-<p>Yes, recent cancer diagnosis and treatment may cause you to be denied first-day coverage life insurance. However, you will still qualify for guaranteed issue life insurance with a two-year waiting period.</p>
+<p>Yes, a recent cancer diagnosis and treatment may lead to a denial for first-day coverage life insurance, but you still qualify for guaranteed issue life insurance with a two-year waiting period.</p>
 
-<p><br><strong>Is lung cancer considered a pre-existing condition?</strong></p>
+<p><br><strong>Is lung cancer a pre-existing condition?</strong></p>
 
-<p>Yes, lung cancer is considered a pre-existing condition. Any medical condition that is diagnosed before insurance application is considered a pre-existing condition by life insurance companies.</p>
+<p>Yes. Life insurance companies treat any medical condition diagnosed before your application as a pre-existing condition.</p>
 
 <p><br><strong>Can I get funeral insurance with lung cancer?</strong></p>
 
-<p>Yes, you can get funeral insurance even if you have lung cancer. You may even qualify for the best plan if you have been cancer-free for two years or longer.</p>
+<p>Yes, and you may qualify for the best plan after two or more years cancer-free.</p>
 
-<p><br><strong>How do insurance companies know if you have lung cancer?</strong></p>
+<p><br><strong>How do insurance companies know you have lung cancer?</strong></p>
 
-<p>Insurance companies offering first-day coverage plans ask health questions in the application. They can also see your medical history through the Medical Information Bureau (MIB).</p>
+<p>Insurance companies with first-day coverage plans ask health questions on the application, and they can see your medical history through the Medical Information Bureau (MIB).</p>
 
-<p><br><strong>How do you get life insurance after lung cancer diagnosis?</strong></p>
+<p><br><strong>How do you get life insurance after a lung cancer diagnosis?</strong></p>
 
-<p>A recent cancer diagnosis will limit your insurance eligibility because most insurance companies ask about cancer in the last two years. If this is your case, your only option for insurance coverage is to get a guaranteed issue life insurance.</p>
+<p>Most insurance companies ask about cancer in the last two years, so after a recent diagnosis, guaranteed issue life insurance is your only option.</p>
 
 <p><br><strong>Can a person be denied life insurance because of lung cancer?</strong></p>
 
-<p>Yes, a person with lung cancer may be denied first-day insurance coverage if their diagnosis and treatment are very recent (less than 24 months).</p>
+<p>Yes, a person may be denied first-day coverage if the lung cancer diagnosis and treatment are very recent (less than 24 months).</p>
 
-<p><br><strong>Do I have to tell my life insurance if I get lung cancer?</strong></p>
+<p><br><strong>Do I have to tell my insurer if I get lung cancer?</strong></p>
 
-<p>Yes, you must tell your insurer about your lung cancer when applying for insurance coverage.</p>
+<p>Yes, you must disclose lung cancer when you apply for coverage.</p>
 
 <p><br><strong>Can I get cremation insurance with lung cancer?</strong></p>
 
-<p>Yes, you can get cremation insurance even with lung cancer. You can even qualify for a first-day coverage plan if you have been cancer-free for two years or longer with most of the companies we work with at Funeral Funds.</p>
+<p>Yes, and with most of the companies Funeral Funds works with, you can qualify for a first-day coverage plan after two or more years cancer-free.</p>
 
-<p><br><strong>How long do you have to have life insurance before lung cancer diagnosis?</strong></p>
+<p><br><strong>How long do you have to have life insurance before a lung cancer diagnosis?</strong></p>
 
-<p>The best time to get life insurance is before you are diagnosed with lung cancer. Most life insurance companies ask about lung cancer in the last two years. You need to be cancer-free for 24 months and longer before you can qualify for a first-day coverage plan.</p>
+<p>The best time to buy life insurance is before a lung cancer diagnosis. Most life insurance companies ask about lung cancer in the last two years, so you need 24 months or more cancer-free to qualify for a first-day coverage plan.</p>
 
-<p><br><strong>Is lung cancer considered accidental death?</strong></p>
+<p><br><strong>Is lung cancer considered an accidental death?</strong></p>
 
-<p>No, cancer is not considered accidental death because this condition progressed over the years.</p>
+<p>No. Cancer isn’t an accidental death because the condition progresses over years.</p>
 
 <p><br><strong>Is lung cancer a critical illness?</strong></p>
 
-<p>Yes, lung cancer is a critical illness because of a poor prognosis. Most lung cancer patients are admitted to the intensive care unit from malignancy or comorbidity.</p>
+<p>Yes, lung cancer is a critical illness because of its poor prognosis. Most lung cancer patients are admitted to the intensive care unit from malignancy or comorbidity.</p>
 
 <p><br><strong>Can I get final expense insurance with lung cancer?</strong></p>
 
-<p>Yes, you can get final expense insurance even if you have lung cancer. People who are 50-85 years old can even qualify for a first-day coverage plan if they have been cancer-free for two years or longer.</p>
+<p>Yes. Applicants age 50-85 can even qualify for a first-day coverage plan after two or more years cancer-free.</p>
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate founded Funeral Funds to give people clear, simple help with life insurance. He’s licensed in most states and helps clients with whole life, burial, cremation, funeral, term life, disability insurance, and IUL questions. Randy uses every modern tool available to help clients qualify for the lowest rates and works with carriers that offer competitive pricing and flexible underwriting. His articles and videos use plain language, accurate details, and practical steps for smart financial decisions. Find out more about me, my NPN (National Producer Number), and my state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>, and read my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
