@@ -34,7 +34,7 @@ const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
 // ownerTest: a password (OWNER_TEST_PASSWORD) is configured and /test/ is served, as on
 // production with FUNNEL_TEST_PASSWORD (tests/quote/owner-test.browser.mjs).
 export const OWNER_TEST_PASSWORD = 'local test password only';
-export async function startFunnelServer({ production = false, videoIntro = false, datasets = null, ownerTest = false } = {}) {
+export async function startFunnelServer({ production = false, videoIntro = false, datasets = null, ownerTest = false, comparison = null } = {}) {
   // V3.3: a fake Agent CRM for production runs (srv.crm.down = true makes it fail).
   // V1.4: it also keeps the contact's Comments field (fieldKey contact.comments).
   const crm = { down: false, calls: [], comments: '' };
@@ -111,6 +111,7 @@ export async function startFunnelServer({ production = false, videoIntro = false
       const q = owner === 'valid' ? testStore : store;
       return send(await handlePriceExplorer(r, env, {
         store: redis.store, getEngine, unlimited: () => owner === 'valid',
+        ...(comparison ? { getComparison: async () => comparison } : {}),
         isVerified: async (x) => (await verifiedLead(x, env, q))?.leadId ?? false,
         onPriced: async (id, input) => { const rec = await q.getLead(id); await q.putLead(id, { ...rec, lastQuote: input }); },
         // V1.5: as api/price-explorer.js: the lead's funnel picks its cards.

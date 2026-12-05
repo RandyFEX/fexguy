@@ -283,30 +283,28 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                   <span class="qf-meter__bar" aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
                   <p class="qf-meter__level">High</p>
                 </div>
-                <a class="btn qf-card__call qf-card__mail" href={phone.href}><span class="qf-card__mail-lines"><span>Take the Next Step</span><span>Click Here Within 10 Minutes</span></span></a>
+                <a class="btn qf-card__call qf-card__mail" href={phone.href}><span class="qf-card__mail-lines"><span>CALL US NOW</span><span>Click Here</span></span></a>
                 <button type="button" data-qf-apply-q disabled hidden>Mail Me a Policy</button>
                 <button class="btn qf-card__call qf-card__save" type="button" data-qf-save disabled hidden>SAVE THIS QUOTE TO YOUR PHONE</button>
                 <p class="qf-card__save-status" role="status" aria-live="polite" data-qf-save-status></p>
               </article>
             ))}
+            {/* Three-column pricing comparison V1.0 (Randy, December 2026; preview): the third column lists every
+                other product we can price exactly (server/rates/comparison.js), lowest premium first, synced with
+                the visitor's answers and coverage; it replaced Randy's contact card. Before the rates load the rows
+                are blurred stand-ins (never real carriers or prices). */}
             {fb && (
-              <article class="qf-card qf-randy" aria-labelledby="qf-randy-title">
-                <h3 class="qf-randy__title" id="qf-randy-title">Not Ready to Make a Decision Yet?</h3>
-                <p class="qf-randy__copy">Whether you're looking for coverage today or six months from now, save my contact information in your phone. I'll help you find a policy you can afford when you're ready.</p>
-                <div class="qf-randy__who">
-                  <img class="qf-randy__photo" src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png" alt="Randy VanderVaate" width="500" height="500" loading="lazy" decoding="async" />
-                  <div class="qf-randy__id">
-                    <p class="qf-randy__speak">Randy VanderVaate</p>
-                    <p>Owner of Funeral Funds</p>
-                    <p>Licensed Insurance Agent</p>
-                  </div>
+              <article class="qf-card qf-cmp" aria-labelledby="qf-cmp-title">
+                <h3 class="qf-cmp__title" id="qf-cmp-title">Other Companies That May or May Not Approve You</h3>
+                <div class="qf-cmp__box">
+                  <p class="qf-cmp__head" aria-hidden="true"><span>Company</span><span>Monthly Premium</span></p>
+                  <ol class="qf-cmp__list" data-qf-cmp aria-label="More insurance company monthly premiums, lowest first">
+                    {['$41.20', '$44.85', '$47.10', '$52.65', '$55.30', '$58.95', '$61.40', '$66.10', '$72.80', '$89.55'].map((p) => (
+                      <li class="qf-cmp__row"><span class="qf-cmp__co qf-blur" aria-hidden="true">Insurance Co.</span><span class="qf-cmp__price qf-blur" aria-hidden="true">{p}</span></li>
+                    ))}
+                  </ol>
                 </div>
-                {/* V1.15: two dark green buttons with yellow two-line text; V1.25: call first, then save Randy's contact. */}
-                <div class="qf-randy__actions">
-                  {/* Quote expiration V1.0 (Randy): two columns in each button; the yellow parts are visual only (the whole button is the link). */}
-                  <a class="btn qf-randy__save qf-randy__duo" href={phone.href}><span class="qf-randy__lines"><span>Call Before</span><span>Quote Expires</span></span><span class="qf-cd qf-cd--btn" role="timer" data-qf-quote-cd>72:00:00</span></a>
-                  <a class="btn qf-randy__save qf-randy__duo" href={CARD_URL}><span class="qf-randy__lines"><span>Busy Right Now?</span><span>Save My Contact Info</span></span><span class="qf-randy__inset">SAVE NOW</span></a>
-                </div>
+                <a class="btn qf-card__call qf-card__mail qf-cmp__cta" href={phone.href}><span class="qf-card__mail-lines"><span>CALL US NOW</span><span>Click Here</span></span></a>
               </article>
             )}
           </div>
@@ -810,6 +808,20 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   /* V1.27 (Randy): the orange of the Mail Me a Policy to Review button. */
   .qf-card--fb .qf-card__verified { margin: 0 0 -0.25rem; font-size: 1rem; font-weight: 800; line-height: 1.2; color: var(--color-cta); }
   .qf-card--fb .qf-card__mail { margin-top: auto; }
+  /* Three-column pricing comparison V1.1 (Randy, December 2026; preview): one compact row per company. */
+  .qf-cmp { display: flex; flex-direction: column; gap: var(--space-2); background: #f0f7f2; }
+  .qf-cmp p { margin: 0; }
+  .qf-cmp__title { margin: 0; font-size: 1.25rem; line-height: 1.15; font-weight: 800; color: #173f35; text-align: center; text-wrap: balance; }
+  .qf-cmp__box { background: #fff; border: 1px solid #e3ece0; border-radius: 0.625rem; padding: 0.25rem 0.5rem; }
+  .qf-cmp__head { display: flex; justify-content: space-between; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: #4a5551; padding: 0.125rem 0 0.25rem; border-bottom: 1px solid #e3ece0; }
+  .qf-cmp__list { list-style: none; margin: 0; padding: 0; }
+  .qf-cmp__list :global(.qf-cmp__row) { display: flex; align-items: baseline; gap: 0.375rem; padding: 0.1875rem 0; line-height: 1.2; font-size: 0.875rem; text-align: left; }
+  .qf-cmp__list :global(.qf-cmp__row + .qf-cmp__row) { border-top: 1px solid #eef3ec; }
+  .qf-cmp__list :global(.qf-cmp__co) { font-weight: 700; color: #173f35; white-space: nowrap; }
+  .qf-cmp__list :global(.qf-cmp__tag) { font-size: 0.625rem; font-weight: 600; color: #4a5551; white-space: nowrap; }
+  .qf-cmp__list :global(.qf-cmp__price) { margin-left: auto; flex: none; font-weight: 800; color: #173f35; font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
+  .qf-cmp__list :global(.qf-cmp__empty) { padding: 0.375rem 0; font-size: 0.8125rem; color: #4a5551; }
+  .qf-card .qf-cmp__cta { margin-top: auto; }
   /* V1.15: the carrier cards' dark green border (unchanged from .qf-card) on a pale green fill. */
   .qf-randy { background: #f0f7f2; display: flex; flex-direction: column; gap: var(--space-2); }
   @media (min-width: 52rem) { .qf-randy { display: flex; grid-row: span 9; } }

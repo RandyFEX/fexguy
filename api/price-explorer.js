@@ -15,6 +15,7 @@
 
 import { handlePriceExplorer } from '../server/rates/public-pricing.js';
 import { loadRateEngine } from '../server/rates/rate-store.js';
+import { loadComparison } from '../server/rates/comparison.js';
 import { redisConfig, upstashStore } from '../server/health-search/stores.js';
 import { quoteStore } from '../server/quote/store.js';
 import { verifiedLead } from '../server/quote/session.js';
@@ -25,6 +26,7 @@ const store = cfg ? upstashStore(cfg) : null;
 const quotes = store ? quoteStore(store, process.env) : null;
 const testQuotes = store ? quoteStore(store, process.env, { ns: TEST_NAMESPACE, leadTtlMs: TEST_LEAD_TTL_MS }) : null;
 const getEngine = store ? () => loadRateEngine(store, process.env) : undefined;
+const getComparison = store ? () => loadComparison(store, process.env) : undefined;
 
 export async function POST(request) {
   const owner = ownerTestState(request, process.env, Date.now());
@@ -43,7 +45,7 @@ export async function POST(request) {
   };
   // V1.5: the lead's funnel ("get-rates" shows the Facebook cards).
   const funnelOf = async (leadId) => (await q.getLead(leadId))?.funnel ?? null;
-  return handlePriceExplorer(request, process.env, { store, getEngine, isVerified, onPriced, funnelOf, unlimited: () => owner === 'valid' });
+  return handlePriceExplorer(request, process.env, { store, getEngine, getComparison, isVerified, onPriced, funnelOf, unlimited: () => owner === 'valid' });
 }
 
 export async function GET(request) {

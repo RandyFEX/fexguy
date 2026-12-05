@@ -49,6 +49,7 @@ type Gender = 'male' | 'female';
 type Quote = { age: number; gender: Gender; tobacco: boolean; coverage: number };
 // V4.29: the results page can price by a Desired Premium ("50.00") instead of a coverage amount.
 type PriceQuote = { age: number; gender: Gender; tobacco: boolean } & ({ coverage: number; premium?: never } | { premium: string; coverage?: never });
+type CmpRow = { name: string; wait: boolean; waitLabel?: string; carrier: string; classification: string; monthlyPremium: string; coverage: number; coverageDiffers: boolean };
 type Category = { id: string; label: string; status: 'ok' | 'pending' | 'unavailable'; monthlyPremium?: string; coverage?: number; premium?: string; message?: string; attribution: string[]; carriers?: (Carrier | null)[] };
 type Carrier = { carrier: string; plan: string; subtitle?: string; timing?: string; logo?: string | null };
 
@@ -362,7 +363,21 @@ if (root) {
   const applyStatus = $('[data-qf-apply-status]');
   const pricing = steps.get(7)!;
   const cards = new Map(Array.from(root.querySelectorAll<HTMLElement>('[data-qf-card]')).map((el) => [el.dataset.qfCard!, el]));
-  const cache = new Map<string, Category[]>();
+  const cache = new Map<string, { categories: Category[]; comparison?: CmpRow[] }>();
+  // Three-column pricing comparison V1.0 (Randy, December 2026; preview).
+  const cmpList = root.querySelector<HTMLElement>('[data-qf-cmp]');
+  const cmpStandIns = cmpList?.innerHTML ?? '';
+  const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  function renderComparison(rows: CmpRow[] | undefined) {
+    if (!cmpList) return;
+    if (!rows) {
+      cmpList.innerHTML = cmpStandIns;
+      return;
+    }
+    cmpList.innerHTML = rows.length
+      ? rows.map((r) => `<li class="qf-cmp__row"><span class="qf-cmp__co">${esc(r.name)}</span>${r.wait ? `<span class="qf-cmp__tag">${esc(r.waitLabel ?? '2-Yr Wait')}</span>` : ''}${r.coverageDiffers ? `<span class="qf-cmp__tag">${money(r.coverage)}<span class="visually-hidden"> coverage</span></span>` : ''}<span class="qf-cmp__price">$${esc(r.monthlyPremium)}<span class="visually-hidden"> per month</span></span></li>`).join('')
+      : '<li class="qf-cmp__empty">No other rates are available for these choices.</li>';
+  }
   let shown: { quote: PriceQuote; categories: Category[] } | null = null;
   let timer: number | undefined;
   let seq = 0;
@@ -469,6 +484,7 @@ if (root) {
   function lockCards() {
     unlocked = false;
     pricing.dataset.locked = 'true';
+    renderComparison(undefined);
     adjust.hidden = true;
     // The representative-rates note shows only with real prices (v4.3).
     refNote.hidden = true;
@@ -621,8 +637,9 @@ if (root) {
       if (syncNext) void flushCoverageSync();
     }
   }
-  function render(quote: PriceQuote, categories: Category[]) {
+  function render(quote: PriceQuote, categories: Category[], comparison?: CmpRow[]) {
     shown = { quote, categories };
+    renderComparison(comparison);
     // The first quote shown is already on the contact; the server skips an unchanged one without an Agent CRM call.
     scheduleCoverageSync(quote);
     for (const cat of categories) {
@@ -686,7 +703,7 @@ if (root) {
     const hit = cache.get(k);
     if (hit) {
       priceStatus('ok');
-      return render(quote, hit);
+      return render(quote, hit.categories, hit.comparison);
     }
     const mine = ++seq;
     let resumed = false;
@@ -712,9 +729,9 @@ if (root) {
           return sessionLost();
         }
         if (r.http === 200 && r.body.status === 'ok') {
-          cache.set(k, r.body.categories);
+          cache.set(k, { categories: r.body.categories, comparison: r.body.comparison });
           priceStatus('ok');
-          return render(quote, r.body.categories);
+          return render(quote, r.body.categories, r.body.comparison);
         }
         const transient = r.http === 0 || r.http >= 500;
         // Timeout, network error or server error: try again a few times.
@@ -788,6 +805,7 @@ if (root) {
       el.querySelector<HTMLButtonElement>('[data-qf-save]')!.disabled = true;
       el.querySelector<HTMLButtonElement>('[data-qf-apply-q]')!.disabled = true;
     }
+    renderComparison(undefined);
     restart.hidden = false;
   }
   // Quote expiration V1.0 (Randy, November 2026): every [data-qf-quote-cd] shows the same

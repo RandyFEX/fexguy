@@ -94,7 +94,7 @@ for (const funnel of ['get-rates', 'free-quote']) {
       assert(/^Call Now: 888-656-4648 This Page Closes In \d{1,2}:\d\d$/.test(s.top) && s.topTel === 'tel:+18886564648', s.top);
       if (width === 1280) assert(s.oneLine === 1, `top line on ${s.oneLine} lines`);
       assert(s.lead === true, 'the old results lead line is visible');
-      assert(s.mail.every((m) => m === 'Take the Next StepClick Here Within 10 Minutes|tel:+18886564648') && s.mail.length === 2, `orange ${s.mail}`);
+      assert(s.mail.every((m) => m === 'CALL US NOWClick Here|tel:+18886564648') && s.mail.length === 3, `orange ${s.mail}`);
       assert(s.randy[0] === 'Call Before Quote Expires HH:MM:SS|tel:+18886564648|0' && s.randy[1] === 'Busy Right Now? Save My Contact Info SAVE NOW|https://funeralfunds.com/randy/|0', `randy ${s.randy}`);
       assert(s.labels.length === 2 && s.labels.every((l) => l === 'Your quote expires in 24 hours'), `labels ${s.labels}`);
       assert(!s.overflow, 'text overflows a button or box');
