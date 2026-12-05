@@ -77,7 +77,9 @@ export const CATEGORIES = [
  *  the two lowest monthly premiums (same ranked rule and category ids as the
  *  first two cards; the highest-priced carrier is left out; no carrier is
  *  favored). No Gerber card; the third card is Randy's call card (no price). */
-export const FACEBOOK_COMPETITIVE_PRODUCTS = ['transamerica-fe-express-select', 'moo-living-promise-level', 'aetna-accendo-preferred'];
+// Three-column pricing comparison V1.1 (Randy, December 2026; preview): the two primary cards are always
+// Mutual of Omaha and Transamerica; Aetna Preferred is listed in the comparison column.
+export const FACEBOOK_COMPETITIVE_PRODUCTS = ['transamerica-fe-express-select', 'moo-living-promise-level'];
 /** @type {Category[]} */
 export const FACEBOOK_CATEGORIES = [
   { id: 'lowest-preferred', label: 'Lowest Competitive Preferred Rate', rule: 'ranked', rank: 0, products: FACEBOOK_COMPETITIVE_PRODUCTS },

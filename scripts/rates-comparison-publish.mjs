@@ -23,9 +23,9 @@ const dry = args.includes('--dry-run');
 
 /** Knowledge-base records used, with the display names and the class picked from wide tables. */
 const SOURCES = [
-  { file: 'carriers/aetna/pricing/aetna-accendo-final-expense-level-june-2020.json', id: 'aetna-accendo-standard', carrier: 'Aetna', classification: 'Accendo Standard', cls: 'standard' },
-  { file: 'carriers/american-amicable/pricing/american-amicable-senior-choice-immediate-3079-2-20.json', id: 'american-amicable-senior-choice-immediate', carrier: 'American Amicable', classification: 'Senior Choice Immediate' },
-  { file: 'carriers/trinity-life-and-family-benefit-life/pricing/trinity-life-and-family-benefit-life-golden-eagle-simplified-issue-fe-ag-06-2023.json', id: 'golden-eagle-simplified-issue', carrier: 'Trinity Life / Family Benefit Life', classification: 'Golden Eagle Simplified Issue' },
+  { file: 'carriers/aetna/pricing/aetna-accendo-final-expense-level-june-2020.json', id: 'aetna-accendo-standard', name: 'Aetna-STD', carrier: 'Aetna', classification: 'Accendo Standard', cls: 'standard' },
+  { file: 'carriers/american-amicable/pricing/american-amicable-senior-choice-immediate-3079-2-20.json', id: 'american-amicable-senior-choice-immediate', name: 'American Amicable', carrier: 'American Amicable', classification: 'Senior Choice Immediate' },
+  { file: 'carriers/trinity-life-and-family-benefit-life/pricing/trinity-life-and-family-benefit-life-golden-eagle-simplified-issue-fe-ag-06-2023.json', id: 'golden-eagle-simplified-issue', name: 'Trinity Life', carrier: 'Trinity Life / Family Benefit Life', classification: 'Golden Eagle Simplified Issue' },
 ];
 
 function csv(path) {
@@ -64,7 +64,7 @@ for (const s of SOURCES) {
   }
   const e = rec.eligibility;
   const p = {
-    id: s.id, carrier: s.carrier, classification: s.classification, fee, factor,
+    id: s.id, name: s.name, carrier: s.carrier, classification: s.classification, fee, factor,
     ages: { min: e.min_issue_age, max: e.max_issue_age },
     face: { min: e.min_face_amount, max: e.max_face_amount },
     faceByAge: (e.face_limits_by_age ?? []).map((b) => ({ minAge: b.min_age, maxAge: b.max_age, min: b.min_face_amount, max: b.max_face_amount })),
@@ -100,6 +100,36 @@ for (const s of SOURCES) {
   const ex = toFixed(monthlyPremium({ coverage: 15000, annualRatePer1000: r50, policyFee: '40', modalFactor: '0.0875' }), 2);
   if (ex !== '49.83') throw new Error(`Aetna rate guide example ${ex}`);
   console.log('aetna: Randy benchmark 126.00 and rate guide p.1 example 49.83 reproduced');
+}
+
+// Lincoln Heritage Final Expense (rate book FERATE24, p.20 method #2, bank draft/PAC):
+// monthly = PAC rate x thousands of face + monthly riders (none here) + $3.00 policy fee.
+// Stored as (rate x face/1000 + 3.00) x 1. Minimum premium $15 per month before riders.
+{
+  const file = 'carriers/lincoln-heritage/pricing/lincoln-heritage-final-expense-ferate24.json';
+  const rec = JSON.parse(readFileSync(join(kb, file), 'utf8'));
+  const pac = rec.calculation.steps.find((x) => x.op === 'lookup' && x.into === 'pac_rate');
+  const fee = rec.calculation.steps.find((x) => x.into === 'policy_fee').options.monthly;
+  if (fee !== '3.00') throw new Error(`Lincoln Heritage fee ${fee}`);
+  const rows = csv(join(kb, 'carriers/lincoln-heritage/pricing', rec.rate_tables[0].data_file));
+  const rates = {};
+  for (const row of rows) for (const gender of ['male', 'female']) for (const tobacco of ['non_tobacco', 'tobacco']) {
+    const v = row[pac.value_column_map.columns[`${tobacco}|${gender}`]];
+    if (v && /^\d+\.\d{2}$/.test(v)) rates[`${row.Age}|${gender}|${tobacco}`] = v;
+  }
+  // Printed example #2 (58 female non-tobacco $10,000 PAC with $3.00 of AD&D rider = $46.50).
+  const ex = rec.validation_examples.find((e) => e.inputs.mode === 'monthly');
+  const i = ex.inputs;
+  const got = toFixed(monthlyPremium({ coverage: i.face_amount, annualRatePer1000: rates[`${i.age}|${i.gender}|${i.tobacco}`], policyFee: (Number(fee) + Number(i.rider_monthly_premium)).toFixed(2), modalFactor: '1' }), 2);
+  if (got !== ex.expected_premium) throw new Error(`Lincoln Heritage example ${got} vs ${ex.expected_premium}`);
+  console.log(`lincoln-heritage-final-expense: ${Object.keys(rates).length} rates, printed PAC example ${got} reproduced`);
+  const e = rec.eligibility;
+  products.push({
+    id: 'lincoln-heritage-final-expense', name: 'Lincoln Heritage', carrier: 'Lincoln Heritage', classification: 'Final Expense', fee, factor: '1', minBase: '15',
+    ages: { min: e.min_issue_age, max: e.max_issue_age }, face: { min: null, max: e.max_face_amount },
+    faceByAge: e.face_limits_by_age.map((b) => ({ minAge: b.min_age, maxAge: b.max_age, min: b.min_face_amount, max: b.max_face_amount })),
+    states: null, source: rec.pricing_id, rates,
+  });
 }
 
 const cpData = JSON.parse(readFileSync(new URL('../src/data/colonial-penn-units.json', import.meta.url), 'utf8'));

@@ -27,11 +27,13 @@ export const CMP_CACHE_MS = 5 * 60 * 1000;
 export const comparisonKey = (env) => `rates:cmp:v1:${env.VERCEL_ENV === 'production' ? 'production' : 'preview'}`;
 
 /** Engine products listed in the comparison when they are not already shown in a card. */
+// V1.1 (Randy, December 2026): `name` is the compact label shown in the column; `wait` marks a
+// two-year waiting period (shown as "2-Yr Wait").
 export const ENGINE_ROWS = [
-  { productId: 'aetna-accendo-preferred', carrier: 'Aetna', classification: 'Accendo Preferred' },
-  { productId: 'moo-living-promise-level', carrier: 'Mutual of Omaha', classification: 'Living Promise Level' },
-  { productId: 'transamerica-fe-express-select', carrier: 'Transamerica', classification: 'FE Express Solution' },
-  { productId: 'gerber-guaranteed-life', carrier: 'Gerber Life', classification: 'Guaranteed Issue' },
+  { productId: 'aetna-accendo-preferred', name: 'Aetna-Preferred', carrier: 'Aetna', classification: 'Accendo Preferred', wait: false },
+  { productId: 'moo-living-promise-level', name: 'Mutual of Omaha', carrier: 'Mutual of Omaha', classification: 'Living Promise Level', wait: false },
+  { productId: 'transamerica-fe-express-select', name: 'Transamerica', carrier: 'Transamerica', classification: 'FE Express Solution', wait: false },
+  { productId: 'gerber-guaranteed-life', name: 'Gerber Life', carrier: 'Gerber Life', classification: 'Guaranteed Issue', wait: true },
 ];
 
 /** @type {{ key: string, at: number, value: any } | null} */
@@ -55,22 +57,30 @@ export async function loadComparison(store, env, now = Date.now()) {
 /** Face limits for an age (the record's age bands first). @param {any} p @param {number} age */
 function limitsFor(p, age) {
   const band = (p.faceByAge ?? []).find((b) => age >= b.minAge && age <= b.maxAge);
-  return { min: band?.min ?? p.face.min, max: band?.max ?? p.face.max };
+  return { min: band?.min ?? p.face.min ?? null, max: band?.max ?? p.face.max };
 }
 
 /** One knowledge-base product: (rate x face / 1000 + fee) x monthly factor, rounded half up. */
 function kbPremium(p, age, gender, tobacco, coverage) {
   if (age < p.ages.min || age > p.ages.max) return null;
   const lim = limitsFor(p, age);
-  if (coverage < lim.min || coverage > lim.max) return null;
+  if ((lim.min != null && coverage < lim.min) || coverage > lim.max) return null;
   const rate = p.rates[`${age}|${gender}|${tobacco ? 'tobacco' : 'non_tobacco'}`];
   if (rate == null || rate === '') return null;
+  // Lincoln Heritage: "minimum premium is $15 per month, before riders" (rate x thousands, before the fee).
+  if (p.minBase && (Number(rate) * coverage) / 1000 < Number(p.minBase)) return null;
   return monthlyPremium({ coverage, annualRatePer1000: rate, policyFee: p.fee, modalFactor: p.factor });
 }
 
 /** Most whole-dollar coverage (within the age's limits) whose premium is at most `target`. */
 function kbCoverageForPremium(p, age, gender, tobacco, target) {
   const lim = limitsFor(p, age);
+  if (lim.min == null) {
+    // No printed minimum face (Lincoln Heritage): the smallest amount that meets its minimum premium.
+    const rate = Number(p.rates[`${age}|${gender}|${tobacco ? 'tobacco' : 'non_tobacco'}`]);
+    if (!rate) return null;
+    lim.min = Math.ceil((Number(p.minBase ?? 0) * 1000) / rate) || 1;
+  }
   const fits = (c) => { const m = kbPremium(p, age, gender, tobacco, c); return m && cmp(m, target) <= 0; };
   if (!fits(lim.min)) return null;
   if (fits(lim.max)) return { coverage: lim.max, overMax: true };
@@ -105,7 +115,7 @@ function colonialPenn(cp, age, gender, coverage, target) {
 export function priceComparison(engine, data, input, shown, state) {
   const { age, gender, tobacco } = input;
   const byPremium = typeof input.premium === 'string';
-  /** @type {{ carrier: string, classification: string, monthlyPremium: string, cents: number, coverage: number, units?: number }[]} */
+  /** @type {{ name: string, wait: boolean, carrier: string, classification: string, monthlyPremium: string, cents: number, coverage: number, units?: number }[]} */
   const rows = [];
   for (const r of ENGINE_ROWS) {
     if (shown.includes(r.productId)) continue;
@@ -114,7 +124,7 @@ export function priceComparison(engine, data, input, shown, state) {
       : engine.quote({ productId: r.productId, age, gender, tobacco, state, coverage: input.coverage });
     if (!q?.ok) continue;
     const cls = r.productId === 'transamerica-fe-express-select' && q.rateClass ? `${r.classification}, ${q.rateClass === 'Premier' ? 'Premier' : 'Select'}` : r.classification;
-    rows.push({ carrier: r.carrier, classification: cls, monthlyPremium: q.monthlyPremium, cents: q.monthlyPremiumCents, coverage: q.inputs.coverage });
+    rows.push({ name: r.name, wait: r.wait, carrier: r.carrier, classification: cls, monthlyPremium: q.monthlyPremium, cents: q.monthlyPremiumCents, coverage: q.inputs.coverage });
   }
   for (const p of data?.products ?? []) {
     if (p.states && !p.states.includes(state)) continue;
@@ -126,11 +136,12 @@ export function priceComparison(engine, data, input, shown, state) {
     }
     const m = kbPremium(p, age, gender, tobacco, coverage);
     if (!m) continue;
-    rows.push({ carrier: p.carrier, classification: p.classification, monthlyPremium: toFixed(m, 2), cents: toCents(m), coverage });
+    rows.push({ name: p.name ?? p.carrier, wait: Boolean(p.wait), carrier: p.carrier, classification: p.classification, monthlyPremium: toFixed(m, 2), cents: toCents(m), coverage });
   }
   const cp = colonialPenn(data?.colonialPenn, age, gender, input.coverage ?? 0, byPremium ? input.premium : null);
-  if (cp) rows.push({ carrier: 'Colonial Penn', classification: `Guaranteed Acceptance, ${cp.units} unit${cp.units === 1 ? '' : 's'}`, monthlyPremium: (cp.cents / 100).toFixed(2), cents: cp.cents, coverage: cp.coverage, units: cp.units });
-  rows.sort(byPremium ? (a, b) => b.coverage - a.coverage || a.cents - b.cents : (a, b) => a.cents - b.cents || a.carrier.localeCompare(b.carrier));
+  if (cp) rows.push({ name: 'Colonial Penn', wait: true, carrier: 'Colonial Penn', classification: `Guaranteed Acceptance, ${cp.units} unit${cp.units === 1 ? '' : 's'}`, monthlyPremium: (cp.cents / 100).toFixed(2), cents: cp.cents, coverage: cp.coverage, units: cp.units });
+  // V1.1 (Randy): always lowest premium first (with a Desired Premium, every premium is at most that amount).
+  rows.sort((a, b) => a.cents - b.cents || b.coverage - a.coverage || a.name.localeCompare(b.name));
   // Coverage is shown only when it differs from the selected amount (unit plans, Desired Premium).
   return rows.map(({ cents, ...r }) => ({ ...r, coverageDiffers: byPremium || r.coverage !== input.coverage }));
 }
