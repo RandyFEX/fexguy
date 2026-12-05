@@ -14,7 +14,8 @@
 // - Texas reference pricing; ages 50-89; coverage $5,000-$25,000.
 
 import { createHmac } from 'node:crypto';
-import { AGES, COVERAGE, parsePremium, priceCategories } from './pricing-categories.js';
+import { AGES, ATTRIBUTION_CODES, COVERAGE, REFERENCE_STATE, parsePremium, priceCategories } from './pricing-categories.js';
+import { priceComparison } from './comparison.js';
 
 const MAX_BODY = 256;
 export const LIMITS = { burst: 60, burstWindowMs: 10 * 60 * 1000, daily: 400, dailyWindowMs: 24 * 60 * 60 * 1000 };
@@ -84,7 +85,7 @@ export function parsePricingInput(b) {
 
 /**
  * @typedef {{ eval(script: string, keys: string[], args: (string | number)[]): Promise<unknown> }} LimitStore
- * @typedef {{ store: LimitStore | null, funnelOf?: (verified: unknown) => Promise<unknown>, getEngine?: () => Promise<{ engine: any, publishedAt: string } | null>, isVerified?: (request: Request) => Promise<unknown>, onPriced?: (verified: unknown, input: any) => Promise<unknown>, now?: () => number }} Deps
+ * @typedef {{ store: LimitStore | null, funnelOf?: (verified: unknown) => Promise<unknown>, getEngine?: () => Promise<{ engine: any, publishedAt: string } | null>, getComparison?: () => Promise<any>, isVerified?: (request: Request) => Promise<unknown>, onPriced?: (verified: unknown, input: any) => Promise<unknown>, now?: () => number }} Deps
  * @param {Request} request @param {Record<string, string | undefined>} env @param {Deps} deps
  */
 export async function handlePriceExplorer(request, env, deps) {
@@ -128,5 +129,14 @@ export async function handlePriceExplorer(request, env, deps) {
   const categories = priceCategories(loaded.engine, input, funnel);
   // Keep the verified lead's current quote selections up to date (best effort).
   if (deps.onPriced) await deps.onPriced(verified, input).catch(() => {});
-  return json(200, { status: 'ok', state: 'TX', inputs: input, categories });
+  // Three-column pricing comparison V1.0 (Randy, December 2026; preview): every other
+  // product we can price exactly, minus the two shown in the cards, lowest premium first.
+  let comparison;
+  if (deps.getComparison) {
+    const codes = Object.fromEntries(Object.entries(ATTRIBUTION_CODES).map(([id, c]) => [c, id]));
+    const shown = categories.flatMap((c) => (c.attribution ?? []).map((a) => codes[a])).filter(Boolean);
+    const data = await deps.getComparison().catch(() => null);
+    comparison = priceComparison(loaded.engine, data, input, shown, REFERENCE_STATE);
+  }
+  return json(200, { status: 'ok', state: 'TX', inputs: input, categories, ...(comparison ? { comparison } : {}) });
 }
