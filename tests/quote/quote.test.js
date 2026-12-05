@@ -333,14 +333,18 @@ test('V3.8 consent: no checkbox; clicking SEE MY RATES under the disclosure is r
   for (const v of ['made-up', 'ff-quote-consent-v4-2026-11', 'ff-quote-consent-v3-2026-11', undefined]) assert.equal((await client(PREVIEW).call(startBody({ consentVersion: v }))).http, 400, String(v));
 });
 
-test('abuse and duplicate protection: per-IP and per-phone submission limits', async () => {
-  const c = client(PREVIEW, { ip: '10.9.9.9' });
-  for (let i = 0; i < SUBMIT_LIMITS.ipHour; i++) assert.equal((await c.call(startBody())).http, 200);
-  assert.equal((await c.call(startBody())).http, 429, 'IP hourly limit');
+test('abuse and duplicate protection: per-IP and per-phone submission limits (production only)', async () => {
+  const crm = fakeCrm();
+  const c = client(PROD, { ip: '10.9.9.9', fetchImpl: crm.fetchImpl });
+  for (let i = 0; i < SUBMIT_LIMITS.ipHour; i++) assert.equal((await c.call(startBody(), PO)).http, 200);
+  assert.equal((await c.call(startBody(), PO)).http, 429, 'IP hourly limit');
   const phone = '214-867-0001';
   let last;
-  for (let i = 0; i <= SUBMIT_LIMITS.phoneHour; i++) last = await client(PREVIEW).call(startBody({ phone }));
+  for (let i = 0; i <= SUBMIT_LIMITS.phoneHour; i++) last = await client(PROD, { fetchImpl: crm.fetchImpl }).call(startBody({ phone }), PO);
   assert.equal(last.http, 429, 'phone hourly limit across IPs');
+  // Previews (test mode: nothing sent anywhere) never limit the owner's testing (Randy, December 2026).
+  const p = client(PREVIEW, { ip: '10.9.9.8' });
+  for (let i = 0; i <= SUBMIT_LIMITS.ipHour + 2; i++) assert.equal((await p.call(startBody())).http, 200, 'no limit on previews');
 });
 
 test('requests from other origins and bad input are refused', async () => {

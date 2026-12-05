@@ -808,8 +808,8 @@ if (root) {
     renderComparison(undefined);
     restart.hidden = false;
   }
-  // Quote expiration V1.0 (Randy, November 2026): every [data-qf-quote-cd] shows the same
-  // 24-hour countdown, to the server's fixed quote expiry (accessExpiresAt: 24 hours after the
+  // Quote expiration V1.0 (Randy, November 2026; ends at midnight since December 2026, below): every [data-qf-quote-cd] shows the same
+  // countdown, to the server's fixed quote expiry (accessExpiresAt: 24 hours after the
   // unlock, never renewed by a refresh or a return visit). At 00:00:00 the quote has expired:
   // its prices are hidden and Start New Quote requests refreshed rates. Independent of the
   // 10-minute viewing timer above.
@@ -819,11 +819,22 @@ if (root) {
     const p = (n: number) => String(n).padStart(2, '0');
     return `${p(Math.floor(t / 3600))}:${p(Math.floor((t % 3600) / 60))}:${p(t % 60)}`;
   };
+  // Midnight expiration (Randy, December 2026): the countdown ends at midnight, in the visitor's
+  // local time zone, at the end of the day the quote was generated. The generation time is the
+  // server's fixed unlock (accessExpiresAt minus the 24-hour SESSION_MS), so a refresh or a
+  // return visit never extends it. Midnight always comes before the server's own 24-hour expiry.
+  const QUOTE_ACCESS_MS = 24 * 60 * 60 * 1000; // SESSION_MS in server/quote/session.js
+  const midnightAfter = (t: number) => {
+    const d = new Date(t);
+    d.setHours(24, 0, 0, 0);
+    return Math.min(d.getTime(), t + QUOTE_ACCESS_MS);
+  };
   function startQuoteCountdown() {
     window.clearInterval(quoteTick);
     if (!accessExpiresAt) return;
+    const endsAt = midnightAfter(accessExpiresAt - QUOTE_ACCESS_MS);
     const tick = () => {
-      const left = accessExpiresAt - Date.now();
+      const left = endsAt - Date.now();
       const text = hms(left);
       root!.querySelectorAll<HTMLElement>('[data-qf-quote-cd]').forEach((el) => {
         if (el.textContent !== text) el.textContent = text;
