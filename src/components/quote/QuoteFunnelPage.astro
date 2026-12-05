@@ -283,7 +283,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                   <span class="qf-meter__bar" aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
                   <p class="qf-meter__level">High</p>
                 </div>
-                <a class="btn qf-card__call qf-card__mail" href={phone.href}><span class="qf-card__mail-lines"><span>Book a Free</span><span>Consultation</span></span><span class="qf-card__mail-num">{phone.display}</span></a>
+                <a class="btn qf-card__call qf-card__mail" href={phone.href}><span class="qf-card__mail-lines"><span>Book a Free</span><span>Consultation</span></span><span class="qf-card__mail-num"><span>{phone.display}</span></span></a>
                 <button type="button" data-qf-apply-q disabled hidden>Mail Me a Policy</button>
                 <button class="btn qf-card__call qf-card__save" type="button" data-qf-save disabled hidden>SAVE THIS QUOTE TO YOUR PHONE</button>
                 <p class="qf-card__save-status" role="status" aria-live="polite" data-qf-save-status></p>
@@ -304,7 +304,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                     ))}
                   </ol>
                 </div>
-                <a class="btn qf-card__call qf-card__mail qf-cmp__cta" href={phone.href}><span class="qf-card__mail-lines"><span>Book a Free</span><span>Consultation</span></span><span class="qf-card__mail-num">{phone.display}</span></a>
+                <a class="btn qf-card__call qf-card__mail qf-cmp__cta" href={phone.href}><span class="qf-card__mail-lines"><span>Book a Free</span><span>Consultation</span></span><span class="qf-card__mail-num"><span>{phone.display}</span></span></a>
               </article>
             )}
           </div>
@@ -749,7 +749,10 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   /* Phone number V3 (Randy, December 2026): 30% larger and condensed (the site font, narrowed with scaleX; no web
      font), so the taller digits fit beside the consultation lines; the negative margins give back the width the
      transform removes. */
-  .qf-card__mail-num { display: inline-block; font-weight: 800; font-size: 2.34em; line-height: 1; color: #fff; white-space: nowrap; flex-shrink: 0; transform: scaleX(0.78); margin-inline: -0.836em; }
+    .qf-card__mail-num { display: flex; flex-shrink: 0; font-weight: 800; font-size: 2.34em; line-height: 1; color: #fff; white-space: nowrap; }
+  /* The margins give back the width scaleX removes (-0.836em fits the common fonts; src/scripts/call-buttons.ts sets
+     the exact value from the digits the device actually renders, and lines up both text groups' ink centers). */
+  .qf-card__mail-num > span { display: inline-block; transform: scaleX(0.78); margin-inline: -0.836em; }
   @media (min-width: 52rem) { .qf-card__mail-num { font-size: 2.05em; } }
   .qf-card .qf-card__mail { padding-block: 0; }
   /* Desktop keeps the hidden timing row's space so the rows line up. */
