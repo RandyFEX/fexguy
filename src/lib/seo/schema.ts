@@ -30,7 +30,6 @@ export function organizationEntity(): JsonLd {
     '@type': 'Organization',
     '@id': IDS.organization,
     name: 'Funeral Funds',
-    alternateName: 'Final Expense Guy', // former name (2025-2026); the business began as Funeral Funds of America
     url: `${BASE}/`,
     telephone: '+1-888-862-9456',
     logo: { '@type': 'ImageObject', '@id': IDS.logo, url: logo, contentUrl: logo, width: site.logo.width, height: site.logo.height, caption: 'Funeral Funds' },

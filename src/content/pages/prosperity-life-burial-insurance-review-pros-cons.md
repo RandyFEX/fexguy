@@ -550,7 +550,7 @@ sidebar: true
 
 <p>Prosperity Life Group's burial insurance policies are written by its member companies: Prosperity Life, SNLI USA, Shenandoah and S.USA Life Insurance. </p>
 
-<p>Prosperity Life is currently based in Austin, Texas. The group and its subsidiaries hold an A- (Excellent) rating from A.M. Best, which reflects a stable financial outlook and the ability to pay policyholder claims on time.</p>
+<p>The group and its subsidiaries hold an A- (Excellent) rating from A.M. Best, which reflects a stable financial outlook and the ability to pay policyholder claims on time.</p>
 
 <h2 id="frequently-asked-questions"><strong>  Frequently asked questions about Prosperity Life </strong></h2>
 
@@ -599,10 +599,6 @@ sidebar: true
 <p><br><strong>What is Prosperity Life's member login?</strong></p>
 
 <p>Log in to your Prosperity Life account at www.prosperitylife.com.</p>
-
-<p><br><strong>Where is Prosperity Life located?</strong></p>
-
-<p>Prosperity Life is headquartered at<br>100 West 33rd Street<br>Suite 1007<br>New York, NY 10001, US </p>
 
 <p><br><strong>Where can I find Prosperity Life BBB reviews?</strong></p>
 

@@ -159,7 +159,7 @@ sidebar: true
 <li>$725: Embalming</li>
 <li>$250: Other preparation of the body</li>
 <li>$500: Funeral home facilities and staff for the funeral ceremony</li>
-<li>$435: Funeral home facilities and staff for the viewing</li>
+<li>$425: Funeral home facilities and staff for the viewing</li>
 <li>$325: Hearse </li>
 <li>$150: Service car</li>
 <li>$160: Basic printed memorial package</li>
@@ -176,7 +176,7 @@ sidebar: true
 <li>$725: Embalming</li>
 <li>$250: Other preparation of the body</li>
 <li>$500: Funeral home facilities and staff for the funeral ceremony</li>
-<li>$435: Funeral home facilities and staff for the viewing</li>
+<li>$425: Funeral home facilities and staff for the viewing</li>
 <li>$150: Service car</li>
 <li>$160: Basic printed memorial package</li>
 <li>$350: Cremation fee</li>

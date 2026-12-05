@@ -84,7 +84,7 @@ sidebar: true
 </tr>
 <tr>
 <td>Hearse</td>
-<td>$325</td>
+<td>$350</td>
 </tr>
 <tr>
 <td>Service car or van</td>
