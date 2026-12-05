@@ -60,12 +60,17 @@ function limitsFor(p, age) {
   return { min: band?.min ?? p.face.min ?? null, max: band?.max ?? p.face.max };
 }
 
+/** Rate key; products priced only at printed face amounts (`faces`, Corebridge GIWL) key by face too. */
+const rateKey = (p, age, gender, tobacco, coverage) => `${age}|${gender}|${tobacco ? 'tobacco' : 'non_tobacco'}${p.faces ? `|${coverage}` : ''}`;
+
 /** One knowledge-base product: (rate x face / 1000 + fee) x monthly factor, rounded half up. */
 function kbPremium(p, age, gender, tobacco, coverage) {
   if (age < p.ages.min || age > p.ages.max) return null;
   const lim = limitsFor(p, age);
   if ((lim.min != null && coverage < lim.min) || coverage > lim.max) return null;
-  const rate = p.rates[`${age}|${gender}|${tobacco ? 'tobacco' : 'non_tobacco'}`];
+  // Only the printed face amounts are priced (never interpolated).
+  if (p.faces && !p.faces.includes(coverage)) return null;
+  const rate = p.rates[rateKey(p, age, gender, tobacco, coverage)];
   if (rate == null || rate === '') return null;
   // Lincoln Heritage: "minimum premium is $15 per month, before riders" (rate x thousands, before the fee).
   if (p.minBase && (Number(rate) * coverage) / 1000 < Number(p.minBase)) return null;
@@ -74,6 +79,11 @@ function kbPremium(p, age, gender, tobacco, coverage) {
 
 /** Most whole-dollar coverage (within the age's limits) whose premium is at most `target`. */
 function kbCoverageForPremium(p, age, gender, tobacco, target) {
+  if (p.faces) {
+    // Printed face amounts only: the largest one whose premium is at most the target.
+    const fit = [...p.faces].sort((a, b) => b - a).find((c) => { const m = kbPremium(p, age, gender, tobacco, c); return m && cmp(m, target) <= 0; });
+    return fit == null ? null : { coverage: fit, overMax: fit === Math.max(...p.faces) };
+  }
   const lim = limitsFor(p, age);
   if (lim.min == null) {
     // No printed minimum face (Lincoln Heritage): the smallest amount that meets its minimum premium.

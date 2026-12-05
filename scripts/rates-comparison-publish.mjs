@@ -34,6 +34,14 @@ function csv(path) {
   return lines.map((l) => Object.fromEntries(l.split(',').map((v, i) => [cols[i], v])));
 }
 
+/** CSV with quoted headers such as "Male $5,000". */
+function csvQuoted(path) {
+  const split = (l) => l.match(/("[^"]*"|[^,]*)(,|$)/g).filter((x, i, a) => i < a.length - 1 || x !== '').map((x) => x.replace(/,$/, '').replace(/^"|"$/g, ''));
+  const [head, ...lines] = readFileSync(path, 'utf8').trim().split(/\r?\n/);
+  const cols = split(head);
+  return lines.map((l) => Object.fromEntries(split(l).map((v, i) => [cols[i], v])));
+}
+
 const products = [];
 for (const s of SOURCES) {
   const rec = JSON.parse(readFileSync(join(kb, s.file), 'utf8'));
@@ -129,6 +137,44 @@ for (const s of SOURCES) {
     ages: { min: e.min_issue_age, max: e.max_issue_age }, face: { min: null, max: e.max_face_amount },
     faceByAge: e.face_limits_by_age.map((b) => ({ minAge: b.min_age, maxAge: b.max_age, min: b.min_face_amount, max: b.max_face_amount })),
     states: null, source: rec.pricing_id, rates,
+  });
+}
+
+// Corebridge Guaranteed Issue Whole Life (American General Life; Rate Calculator AGLC200470 REV1221,
+// "Rates good as of 02/05/2021"; not confirmed current): (rate x face/1000, rounded to the cent, + $24) x 0.0834,
+// rounded to the cent. Rates are printed only for $5,000/$10,000/$15,000/$20,000/$25,000 columns, ages 50-80,
+// by sex (no tobacco classes). Not issued in NY; Montana uses unisex rates that are not printed, so MT is left out.
+{
+  const file = 'carriers/corebridge/pricing/corebridge-giwl-rates-0221.json';
+  const rec = JSON.parse(readFileSync(join(kb, file), 'utf8'));
+  const steps = rec.calculation.steps.map((x) => x.op).join(',');
+  if (steps !== 'lookup,multiply,divide,round,add,choose,multiply,round') throw new Error(`corebridge: unexpected calculation ${steps}`);
+  const fee = rec.calculation.steps[4].args[1];
+  const factor = rec.calculation.steps[5].options.monthly;
+  if (fee !== '24' || factor !== '0.0834') throw new Error(`corebridge: fee ${fee} factor ${factor}`);
+  const lookup = rec.calculation.steps[0];
+  const rows = csvQuoted(join(kb, 'carriers/corebridge/pricing', rec.rate_tables[0].data_file));
+  const faces = [5000, 10000, 15000, 20000, 25000];
+  const rates = {};
+  for (const row of rows) for (const gender of ['male', 'female']) for (const face of faces) {
+    const v = row[lookup.value_column_map.columns[`${gender}|${face}`]];
+    if (!v || !/^\d+\.\d{2}$/.test(v)) continue;
+    for (const tobacco of ['non_tobacco', 'tobacco']) rates[`${row['Issue Age']}|${gender}|${tobacco}|${face}`] = v;
+  }
+  let bad = 0;
+  for (const ex of rec.validation_examples) {
+    const i = ex.inputs;
+    const got = toFixed(monthlyPremium({ coverage: i.face_amount, annualRatePer1000: rates[`${i.age}|${i.gender}|non_tobacco|${i.face_amount}`], policyFee: fee, modalFactor: factor }), 2);
+    if (got !== ex.expected_premium) bad++;
+  }
+  if (bad || rec.validation_examples.length !== 33) throw new Error(`corebridge: ${bad} of ${rec.validation_examples.length} examples mismatched`);
+  console.log(`corebridge-giwl: ${Object.keys(rates).length} rates, 33 carrier examples reproduced`);
+  const e = rec.eligibility;
+  products.push({
+    id: 'corebridge-giwl', name: 'Corebridge-GI', carrier: 'Corebridge', classification: 'Guaranteed Issue Whole Life', wait: true, fee, factor, faces,
+    ages: { min: e.min_issue_age, max: e.max_issue_age }, face: { min: e.min_face_amount, max: e.max_face_amount }, faceByAge: [],
+    states: rec.applicable_states.filter((x) => !rec.excluded_states.includes(x) && x !== 'MT'),
+    rateDate: '2021-02-05', rateCurrency: 'not confirmed current', source: rec.pricing_id, rates,
   });
 }
 
