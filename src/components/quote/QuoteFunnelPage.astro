@@ -744,10 +744,13 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   /* Results update (Randy, December 2026): the orange buttons' two lines inside the unchanged button. */
   .qf-card__mail-lines { display: flex; flex-direction: column; align-items: center; font-size: 0.8em; line-height: 1.15; }
   /* Call buttons V2 (Randy, December 2026): the two lines left, the funnel number right (same tel: link). */
-  .qf-card .qf-card__mail:has(.qf-card__mail-num) { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 0.4em; padding-inline: 0.375rem; margin-inline: -0.75rem; width: calc(100% + 1.5rem); min-height: 3.75rem; }
+  .qf-card .qf-card__mail:has(.qf-card__mail-num) { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 0.3em; padding: 3px 0.25rem; margin-inline: -0.75rem; width: calc(100% + 1.5rem); min-height: 2.75rem; }
   .qf-card .qf-card__mail:has(.qf-card__mail-num) .qf-card__mail-lines { font-size: 0.58em; flex-shrink: 0; }
-  .qf-card__mail-num { font-weight: 800; font-size: 1.8em; line-height: 1; color: #fff; white-space: nowrap; flex-shrink: 0; }
-  @media (min-width: 52rem) { .qf-card__mail-num { font-size: 1.58em; } }
+  /* Phone number V3 (Randy, December 2026): 30% larger and condensed (the site font, narrowed with scaleX; no web
+     font), so the taller digits fit beside the consultation lines; the negative margins give back the width the
+     transform removes. */
+  .qf-card__mail-num { display: inline-block; font-weight: 800; font-size: 2.34em; line-height: 1; color: #fff; white-space: nowrap; flex-shrink: 0; transform: scaleX(0.78); margin-inline: -0.836em; }
+  @media (min-width: 52rem) { .qf-card__mail-num { font-size: 2.05em; } }
   .qf-card .qf-card__mail { padding-block: 0; }
   /* Desktop keeps the hidden timing row's space so the rows line up. */
   @media (min-width: 52rem) { .qf-card__timing[hidden] { display: block; visibility: hidden; } }
