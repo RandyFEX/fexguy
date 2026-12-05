@@ -36,7 +36,7 @@ const SOURCES = [
   { file: 'carriers/aflac/pricing/aflac-final-expense-whole-life-preferred-rate-sheet.json', id: 'aflac-final-expense-preferred', name: 'Aflac', label: 'Preferred', carrier: 'Aflac', classification: 'Final Expense Whole Life, Preferred' },
   // GTL Heritage Plan (graded: year 1 premiums paid plus 5%, year 2 50%, full face from year 3), rate sheet 16D217 (1/1/26):
   // (rate x units + $54) x 0.08333, rounded half up (live quotes 2026-12-05: 65 male $5,000 = $50.75, $10,000 = $97.00).
-  { file: 'carriers/guarantee-trust-life/pricing/guarantee-trust-life-heritage-plan-graded-16d217-1-1-26.json', id: 'gtl-heritage-graded', name: 'GTL', carrier: 'Guarantee Trust Life', classification: 'Heritage Plan Graded', wait: true },
+  { file: 'carriers/guarantee-trust-life/pricing/guarantee-trust-life-heritage-plan-graded-16d217-1-1-26.json', id: 'gtl-heritage-graded', name: 'GTL', carrier: 'Guarantee Trust Life', classification: 'Heritage Plan Graded', wait: true, waitByAge: [{ minAge: 0, maxAge: 150, label: 'Graded' }] },
 ];
 
 function csv(path) {
