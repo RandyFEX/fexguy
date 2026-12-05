@@ -138,15 +138,21 @@ export function priceComparison(engine, data, input, shown, state) {
   }
   for (const p of data?.products ?? []) {
     if (p.states && !p.states.includes(state)) continue;
+    // State-specific issue ages and minimum face amounts (e.g. American Amicable ROP: MO 50-75, NJ 50-76, WA $5,000).
+    const so = (p.stateOverrides ?? []).find((o) => o.states.includes(state));
+    if (so?.maxAge != null && age > so.maxAge) continue;
     let coverage = input.coverage ?? 0;
     if (byPremium) {
       const found = kbCoverageForPremium(p, age, gender, tobacco, dec(/** @type {string} */ (input.premium)));
       if (!found || found.overMax) continue;
       coverage = found.coverage;
     }
+    if (so?.minFace != null && coverage < so.minFace) continue;
     const m = kbPremium(p, age, gender, tobacco, coverage);
     if (!m) continue;
-    rows.push({ name: p.name ?? p.carrier, wait: Boolean(p.wait), carrier: p.carrier, classification: p.classification, monthlyPremium: toFixed(m, 2), cents: toCents(m), coverage });
+    // Waiting-period label by issue age where the period differs by age (American Amicable ROP).
+    const waitLabel = (p.waitByAge ?? []).find((w) => age >= w.minAge && age <= w.maxAge)?.label;
+    rows.push({ name: p.name ?? p.carrier, wait: Boolean(p.wait), ...(waitLabel ? { waitLabel } : {}), carrier: p.carrier, classification: p.classification, monthlyPremium: toFixed(m, 2), cents: toCents(m), coverage });
   }
   const cp = colonialPenn(data?.colonialPenn, age, gender, input.coverage ?? 0, byPremium ? input.premium : null);
   if (cp) rows.push({ name: 'Colonial Penn', wait: true, carrier: 'Colonial Penn', classification: `Guaranteed Acceptance, ${cp.units} unit${cp.units === 1 ? '' : 's'}`, monthlyPremium: (cp.cents / 100).toFixed(2), cents: cp.cents, coverage: cp.coverage, units: cp.units });

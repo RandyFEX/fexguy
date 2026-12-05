@@ -49,7 +49,7 @@ type Gender = 'male' | 'female';
 type Quote = { age: number; gender: Gender; tobacco: boolean; coverage: number };
 // V4.29: the results page can price by a Desired Premium ("50.00") instead of a coverage amount.
 type PriceQuote = { age: number; gender: Gender; tobacco: boolean } & ({ coverage: number; premium?: never } | { premium: string; coverage?: never });
-type CmpRow = { name: string; wait: boolean; carrier: string; classification: string; monthlyPremium: string; coverage: number; coverageDiffers: boolean };
+type CmpRow = { name: string; wait: boolean; waitLabel?: string; carrier: string; classification: string; monthlyPremium: string; coverage: number; coverageDiffers: boolean };
 type Category = { id: string; label: string; status: 'ok' | 'pending' | 'unavailable'; monthlyPremium?: string; coverage?: number; premium?: string; message?: string; attribution: string[]; carriers?: (Carrier | null)[] };
 type Carrier = { carrier: string; plan: string; subtitle?: string; timing?: string; logo?: string | null };
 
@@ -375,7 +375,7 @@ if (root) {
       return;
     }
     cmpList.innerHTML = rows.length
-      ? rows.map((r) => `<li class="qf-cmp__row"><span class="qf-cmp__co">${esc(r.name)}</span>${r.wait ? '<span class="qf-cmp__tag">2-Yr Wait</span>' : ''}${r.coverageDiffers ? `<span class="qf-cmp__tag">${money(r.coverage)}<span class="visually-hidden"> coverage</span></span>` : ''}<span class="qf-cmp__price">$${esc(r.monthlyPremium)}<span class="visually-hidden"> per month</span></span></li>`).join('')
+      ? rows.map((r) => `<li class="qf-cmp__row"><span class="qf-cmp__co">${esc(r.name)}</span>${r.wait ? `<span class="qf-cmp__tag">${esc(r.waitLabel ?? '2-Yr Wait')}</span>` : ''}${r.coverageDiffers ? `<span class="qf-cmp__tag">${money(r.coverage)}<span class="visually-hidden"> coverage</span></span>` : ''}<span class="qf-cmp__price">$${esc(r.monthlyPremium)}<span class="visually-hidden"> per month</span></span></li>`).join('')
       : '<li class="qf-cmp__empty">No other rates are available for these choices.</li>';
   }
   let shown: { quote: PriceQuote; categories: Category[] } | null = null;

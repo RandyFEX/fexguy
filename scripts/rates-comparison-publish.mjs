@@ -20,14 +20,18 @@ const args = process.argv.slice(2);
 const kb = args[args.indexOf('--kb') + 1];
 if (!kb || args.indexOf('--kb') < 0) { console.error('--kb <path> is required'); process.exit(1); }
 const dry = args.includes('--dry-run');
+// Production needs --production (Randy's approval); the default target is the preview store.
+const target = args.includes('--production') ? 'production' : 'preview';
 
 /** Knowledge-base records used, with the display names and the class picked from wide tables. */
 const SOURCES = [
   { file: 'carriers/aetna/pricing/aetna-accendo-final-expense-level-june-2020.json', id: 'aetna-accendo-standard', name: 'Aetna-STD', carrier: 'Aetna', classification: 'Accendo Standard', cls: 'standard' },
   { file: 'carriers/american-amicable/pricing/american-amicable-senior-choice-immediate-3079-2-20.json', id: 'american-amicable-senior-choice-immediate', name: 'American Amicable', carrier: 'American Amicable', classification: 'Senior Choice Immediate' },
   { file: 'carriers/trinity-life-and-family-benefit-life/pricing/trinity-life-and-family-benefit-life-golden-eagle-simplified-issue-fe-ag-06-2023.json', id: 'golden-eagle-simplified-issue', name: 'Trinity Life', carrier: 'Trinity Life / Family Benefit Life', classification: 'Golden Eagle Simplified Issue' },
-  // Aetna (Continental Life) Protection Series Final Expense Level Plan, rate guide CLIFE06506 (121922), Preferred class.
-  { file: 'carriers/aetna/pricing/aetna-cli-protection-series-level-clife06506.json', id: 'aetna-protection-series-level', name: 'Aetna-Protection Series', carrier: 'Aetna', classification: 'Protection Series Level, Preferred', cls: 'preferred' },
+  // American Amicable Senior Choice Return of Premium (agent guide 3079(2/20)): return of premium plus 10% interest
+  // "for 3 years if under age 65, 2 years if age 65 or older"; issue ages 50-75 in MO, 50-76 in NJ; $5,000 minimum in WA.
+  { file: 'carriers/american-amicable/pricing/american-amicable-senior-choice-return-of-premium-3079-2-20.json', id: 'american-amicable-senior-choice-rop', name: 'American Amicable-ROP', carrier: 'American Amicable', classification: 'Senior Choice Return of Premium',
+    wait: true, waitByAge: [{ minAge: 50, maxAge: 64, label: '3-Yr Wait' }, { minAge: 65, maxAge: 85, label: '2-Yr Wait' }], stateOverrides: true },
 ];
 
 function csv(path) {
@@ -82,6 +86,8 @@ for (const s of SOURCES) {
     source: rec.pricing_id,
     rates,
   };
+  if (s.wait) { p.wait = true; p.waitByAge = s.waitByAge; }
+  if (s.stateOverrides) p.stateOverrides = (e.state_overrides ?? []).map((o) => ({ states: o.states, maxAge: o.max_issue_age ?? null, minFace: o.min_face_amount ?? null }));
   // Check against the record's own monthly validation examples.
   let checked = 0, bad = 0;
   for (const ex of rec.validation_examples ?? []) {
@@ -183,9 +189,9 @@ for (const s of SOURCES) {
 const cpData = JSON.parse(readFileSync(new URL('../src/data/colonial-penn-units.json', import.meta.url), 'utf8'));
 const colonialPenn = { unitPrice: '9.95', maxUnits: cpData.maxUnits, male: cpData.male.map(({ age, perUnit }) => ({ age, perUnit })), female: cpData.female.map(({ age, perUnit }) => ({ age, perUnit })) };
 
-const payload = { format: CMP_FORMAT, target: 'preview', publishedAt: new Date().toISOString(), products, colonialPenn };
+const payload = { format: CMP_FORMAT, target, publishedAt: new Date().toISOString(), products, colonialPenn };
 if (dry) { console.log('dry run: nothing uploaded'); process.exit(0); }
 const cfg = redisConfig(process.env);
 if (!cfg) { console.error('No Redis configuration (KV_REST_API_URL / KV_REST_API_TOKEN).'); process.exit(1); }
-await upstashStore(cfg).set('rates:cmp:v1:preview', JSON.stringify(payload));
-console.log('uploaded rates:cmp:v1:preview');
+await upstashStore(cfg).set(`rates:cmp:v1:${target}`, JSON.stringify(payload));
+console.log(`uploaded rates:cmp:v1:${target}`);
