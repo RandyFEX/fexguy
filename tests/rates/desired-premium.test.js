@@ -72,7 +72,10 @@ test('categories: competitive cards ranked by coverage (most first); each carrie
 
 test('under a product\'s minimum the amount still shows; over its maximum, a message and no amount', () => {
   const small = priceCategories(fakeEngine, { age: 65, gender: 'male', tobacco: false, premium: '15.00' });
-  assert.ok(small.every((c) => c.status === 'ok' && c.coverage > 0 && c.coverage < 5000), JSON.stringify(small.map((c) => c.coverage)));
+  // V1.1 (Randy): the two cards are always Mutual of Omaha and Transamerica, so a plan whose minimum the
+  // premium can't meet now shows its below-minimum message instead of being ranked out.
+  assert.ok(small.some((c) => c.status === 'ok'), JSON.stringify(small));
+  assert.ok(small.every((c) => (c.status === 'ok' && c.coverage > 0 && c.coverage < 5000) || (c.status === 'unavailable' && /minimum/.test(c.message))), JSON.stringify(small));
   // Under the policy fee alone nothing can be bought: no amount.
   const none = fakeEngine.coverageForPremium({ productId: 'aetna-accendo-preferred', age: 65, gender: 'male', tobacco: false, premium: '3.00', state: 'TX' });
   assert.equal(none.ok, false);
