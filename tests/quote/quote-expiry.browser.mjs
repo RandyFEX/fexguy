@@ -91,7 +91,7 @@ for (const funnel of ['get-rates', 'free-quote']) {
       assert(s.texts.length === 3 && s.visible === 3, `countdowns ${s.texts.length}/${s.visible}`);
       assert(new Set(s.texts).size === 1 && /^\d\d:\d\d:\d\d$/.test(s.texts[0]) && secs(s.texts[0]) > 23 * 3600 + 59 * 60 && secs(s.texts[0]) <= 24 * 3600, `texts ${s.texts}`);
       assert(s.styles.length === 1 && s.styles[0].startsWith('rgb(255, 235, 59)|rgb(23, 63, 53)|') && Number(s.styles[0].split('|')[2]) >= 700, `styles ${s.styles}`);
-      assert(/^Call Now: 888-656-4648 This Page Closes In \d{1,2}:\d\d$/.test(s.top) && s.topTel === 'tel:+18886564648', s.top);
+      assert(/^Book a Consultation: 888-656-4648 This Page Closes In \d{1,2}:\d\d$/.test(s.top) && s.topTel === 'tel:+18886564648', s.top);
       if (width === 1280) assert(s.oneLine === 1, `top line on ${s.oneLine} lines`);
       assert(s.lead === true, 'the old results lead line is visible');
       assert(s.mail.every((m) => m === 'CALL US NOWClick Here|tel:+18886564648') && s.mail.length === 3, `orange ${s.mail}`);
