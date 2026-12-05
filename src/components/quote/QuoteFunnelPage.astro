@@ -812,6 +812,8 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-cmp { display: flex; flex-direction: column; gap: var(--space-2); background: #f0f7f2; }
   .qf-cmp p { margin: 0; }
   .qf-cmp__title { margin: 0; font-size: 1.25rem; line-height: 1.15; font-weight: 800; color: #173f35; text-align: center; text-wrap: balance; }
+  /* Desktop three-column cards: the heading fits on two lines. */
+  @media (min-width: 52rem) { .qf-cmp__title { font-size: 1.125rem; line-height: 1.1; } }
   .qf-cmp__box { background: #fff; border: 1px solid #e3ece0; border-radius: 0.625rem; padding: 0.25rem 0.5rem; margin-inline: -0.5rem; }
   .qf-cmp__head { display: flex; justify-content: space-between; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: #4a5551; padding: 0.125rem 0 0.25rem; border-bottom: 1px solid #e3ece0; }
   .qf-cmp__list { list-style: none; margin: 0; padding: 0; }
