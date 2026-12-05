@@ -27,7 +27,7 @@ const target = args.includes('--production') ? 'production' : 'preview';
 const SOURCES = [
   { file: 'carriers/aetna/pricing/aetna-accendo-final-expense-level-june-2020.json', id: 'aetna-accendo-standard', name: 'Aetna', label: 'Standard', carrier: 'Aetna', classification: 'Accendo Standard', cls: 'standard' },
   { file: 'carriers/american-amicable/pricing/american-amicable-senior-choice-immediate-3079-2-20.json', id: 'american-amicable-senior-choice-immediate', name: 'American Amicable', carrier: 'American Amicable', classification: 'Senior Choice Immediate' },
-  { file: 'carriers/trinity-life-and-family-benefit-life/pricing/trinity-life-and-family-benefit-life-golden-eagle-simplified-issue-fe-ag-06-2023.json', id: 'golden-eagle-simplified-issue', name: 'Trinity Life', carrier: 'Trinity Life / Family Benefit Life', classification: 'Golden Eagle Simplified Issue' },
+  { file: 'carriers/trinity-life-and-family-benefit-life/pricing/trinity-life-and-family-benefit-life-golden-eagle-simplified-issue-fe-ag-06-2023.json', id: 'golden-eagle-simplified-issue', name: 'Trinity Life', label: 'First Day Coverage', carrier: 'Trinity Life / Family Benefit Life', classification: 'Golden Eagle Simplified Issue' },
   // American Amicable Senior Choice Return of Premium (agent guide 3079(2/20)): return of premium plus 10% interest
   // "for 3 years if under age 65, 2 years if age 65 or older"; issue ages 50-75 in MO, 50-76 in NJ; $5,000 minimum in WA.
   { file: 'carriers/american-amicable/pricing/american-amicable-senior-choice-return-of-premium-3079-2-20.json', id: 'american-amicable-senior-choice-rop', name: 'American Amicable', carrier: 'American Amicable', classification: 'Senior Choice Return of Premium',

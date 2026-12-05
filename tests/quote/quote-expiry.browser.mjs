@@ -96,7 +96,7 @@ for (const funnel of ['get-rates', 'free-quote']) {
       assert(s.lead === true, 'the old results lead line is visible');
       assert(s.mail.every((m) => m === 'CALL US NOWClick Here|tel:+18886564648') && s.mail.length === 3, `orange ${s.mail}`);
       assert(s.randy[0] === 'Call Before Quote Expires HH:MM:SS|tel:+18886564648|0' && s.randy[1] === 'Busy Right Now? Save My Contact Info SAVE NOW|https://funeralfunds.com/randy/|0', `randy ${s.randy}`);
-      assert(s.labels.length === 2 && s.labels.every((l) => l === 'Your quote expires at midnight'), `labels ${s.labels}`);
+      assert(s.labels.length === 2 && s.labels.every((l) => l === 'Your Quote Expires At Midnight'), `labels ${s.labels}`);
       assert(!s.overflow, 'text overflows a button or box');
       const sizes = JSON.stringify(s.sizes);
       await page.screenshot({ path: `/tmp/claude-0/exp-${funnel}-${width}.png`, fullPage: true });
@@ -129,7 +129,7 @@ for (const funnel of ['get-rates', 'free-quote']) {
       await page2.evaluate(() => { const n = Date.now; Date.now = () => n() + (23 * 3600 + 30 * 60) * 1000; });
       await page2.waitForTimeout(1500);
       s = await state(page2);
-      assert(s.labels.every((l) => l === 'Your quote expires at midnight') && secs(s.texts[0]) < 3600, `under 24h ${s.labels} ${s.texts[0]}`);
+      assert(s.labels.every((l) => l === 'Your Quote Expires At Midnight') && secs(s.texts[0]) < 3600, `under 24h ${s.labels} ${s.texts[0]}`);
       await page2.evaluate(() => { const n = Date.now; Date.now = () => n() + 24 * 3600 * 1000; });
       await page2.waitForTimeout(1500);
       s = await state(page2);
