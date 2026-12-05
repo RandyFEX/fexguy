@@ -25,12 +25,12 @@ const target = args.includes('--production') ? 'production' : 'preview';
 
 /** Knowledge-base records used, with the display names and the class picked from wide tables. */
 const SOURCES = [
-  { file: 'carriers/aetna/pricing/aetna-accendo-final-expense-level-june-2020.json', id: 'aetna-accendo-standard', name: 'Aetna-STD', carrier: 'Aetna', classification: 'Accendo Standard', cls: 'standard' },
+  { file: 'carriers/aetna/pricing/aetna-accendo-final-expense-level-june-2020.json', id: 'aetna-accendo-standard', name: 'Aetna', label: 'STD', carrier: 'Aetna', classification: 'Accendo Standard', cls: 'standard' },
   { file: 'carriers/american-amicable/pricing/american-amicable-senior-choice-immediate-3079-2-20.json', id: 'american-amicable-senior-choice-immediate', name: 'American Amicable', carrier: 'American Amicable', classification: 'Senior Choice Immediate' },
   { file: 'carriers/trinity-life-and-family-benefit-life/pricing/trinity-life-and-family-benefit-life-golden-eagle-simplified-issue-fe-ag-06-2023.json', id: 'golden-eagle-simplified-issue', name: 'Trinity Life', carrier: 'Trinity Life / Family Benefit Life', classification: 'Golden Eagle Simplified Issue' },
   // American Amicable Senior Choice Return of Premium (agent guide 3079(2/20)): return of premium plus 10% interest
   // "for 3 years if under age 65, 2 years if age 65 or older"; issue ages 50-75 in MO, 50-76 in NJ; $5,000 minimum in WA.
-  { file: 'carriers/american-amicable/pricing/american-amicable-senior-choice-return-of-premium-3079-2-20.json', id: 'american-amicable-senior-choice-rop', name: 'American Amicable-ROP', carrier: 'American Amicable', classification: 'Senior Choice Return of Premium',
+  { file: 'carriers/american-amicable/pricing/american-amicable-senior-choice-return-of-premium-3079-2-20.json', id: 'american-amicable-senior-choice-rop', name: 'American Amicable', carrier: 'American Amicable', classification: 'Senior Choice Return of Premium',
     wait: true, waitByAge: [{ minAge: 50, maxAge: 64, label: '3-Yr Wait' }, { minAge: 65, maxAge: 85, label: '2-Yr Wait' }], stateOverrides: true },
 ];
 
@@ -78,7 +78,7 @@ for (const s of SOURCES) {
   }
   const e = rec.eligibility;
   const p = {
-    id: s.id, name: s.name, carrier: s.carrier, classification: s.classification, fee, factor,
+    id: s.id, name: s.name, ...(s.label ? { label: s.label } : {}), carrier: s.carrier, classification: s.classification, fee, factor,
     ages: { min: e.min_issue_age, max: e.max_issue_age },
     face: { min: e.min_face_amount, max: e.max_face_amount },
     faceByAge: (e.face_limits_by_age ?? []).map((b) => ({ minAge: b.min_age, maxAge: b.max_age, min: b.min_face_amount, max: b.max_face_amount })),
@@ -179,7 +179,7 @@ for (const s of SOURCES) {
   console.log(`corebridge-giwl: ${Object.keys(rates).length} rates, 33 carrier examples reproduced`);
   const e = rec.eligibility;
   products.push({
-    id: 'corebridge-giwl', name: 'Corebridge-GI', carrier: 'Corebridge', classification: 'Guaranteed Issue Whole Life', wait: true, fee, factor, faces,
+    id: 'corebridge-giwl', name: 'Corebridge', carrier: 'Corebridge', classification: 'Guaranteed Issue Whole Life', wait: true, fee, factor, faces,
     ages: { min: e.min_issue_age, max: e.max_issue_age }, face: { min: e.min_face_amount, max: e.max_face_amount }, faceByAge: [],
     states: rec.applicable_states.filter((x) => !rec.excluded_states.includes(x) && x !== 'MT'),
     rateDate: '2021-02-05', rateCurrency: 'not confirmed current', source: rec.pricing_id, rates,

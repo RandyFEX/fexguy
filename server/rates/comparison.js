@@ -30,7 +30,7 @@ export const comparisonKey = (env) => `rates:cmp:v1:${env.VERCEL_ENV === 'produc
 // V1.1 (Randy, December 2026): `name` is the compact label shown in the column; `wait` marks a
 // two-year waiting period (shown as "2-Yr Wait").
 export const ENGINE_ROWS = [
-  { productId: 'aetna-accendo-preferred', name: 'Aetna-Preferred', carrier: 'Aetna', classification: 'Accendo Preferred', wait: false },
+  { productId: 'aetna-accendo-preferred', name: 'Aetna', label: 'Preferred', carrier: 'Aetna', classification: 'Accendo Preferred', wait: false },
   { productId: 'moo-living-promise-level', name: 'Mutual of Omaha', carrier: 'Mutual of Omaha', classification: 'Living Promise Level', wait: false },
   { productId: 'transamerica-fe-express-select', name: 'Transamerica', carrier: 'Transamerica', classification: 'FE Express Solution', wait: false },
   { productId: 'gerber-guaranteed-life', name: 'Gerber Life', carrier: 'Gerber Life', classification: 'Guaranteed Issue', wait: true },
@@ -134,7 +134,7 @@ export function priceComparison(engine, data, input, shown, state) {
       : engine.quote({ productId: r.productId, age, gender, tobacco, state, coverage: input.coverage });
     if (!q?.ok) continue;
     const cls = r.productId === 'transamerica-fe-express-select' && q.rateClass ? `${r.classification}, ${q.rateClass === 'Premier' ? 'Premier' : 'Select'}` : r.classification;
-    rows.push({ name: r.name, wait: r.wait, carrier: r.carrier, classification: cls, monthlyPremium: q.monthlyPremium, cents: q.monthlyPremiumCents, coverage: q.inputs.coverage });
+    rows.push({ name: r.name, ...(r.label ? { label: r.label } : {}), wait: r.wait, carrier: r.carrier, classification: cls, monthlyPremium: q.monthlyPremium, cents: q.monthlyPremiumCents, coverage: q.inputs.coverage });
   }
   for (const p of data?.products ?? []) {
     if (p.states && !p.states.includes(state)) continue;
@@ -152,7 +152,7 @@ export function priceComparison(engine, data, input, shown, state) {
     if (!m) continue;
     // Waiting-period label by issue age where the period differs by age (American Amicable ROP).
     const waitLabel = (p.waitByAge ?? []).find((w) => age >= w.minAge && age <= w.maxAge)?.label;
-    rows.push({ name: p.name ?? p.carrier, wait: Boolean(p.wait), ...(waitLabel ? { waitLabel } : {}), carrier: p.carrier, classification: p.classification, monthlyPremium: toFixed(m, 2), cents: toCents(m), coverage });
+    rows.push({ name: p.name ?? p.carrier, ...(p.label ? { label: p.label } : {}), wait: Boolean(p.wait), ...(waitLabel ? { waitLabel } : {}), carrier: p.carrier, classification: p.classification, monthlyPremium: toFixed(m, 2), cents: toCents(m), coverage });
   }
   const cp = colonialPenn(data?.colonialPenn, age, gender, input.coverage ?? 0, byPremium ? input.premium : null);
   if (cp) rows.push({ name: 'Colonial Penn', wait: true, carrier: 'Colonial Penn', classification: `Guaranteed Acceptance, ${cp.units} unit${cp.units === 1 ? '' : 's'}`, monthlyPremium: (cp.cents / 100).toFixed(2), cents: cp.cents, coverage: cp.coverage, units: cp.units });
