@@ -269,10 +269,10 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             {fb && priceCards.map((c, i) => (
               <article class="qf-card qf-card--fb" data-qf-card={c.id} data-state="locked">
                 <h3 class="qf-card__label visually-hidden">{`Rate option ${i + 1}`}</h3>
-                <div class="qf-card__top"><p class="qf-card__zip"><span data-qf-quote-cd-label>Your quote expires in 24 hours</span><span class="qf-cd qf-cd--card" role="timer" data-qf-quote-cd>24:00:00</span></p><p class="qf-card__timing" data-qf-timing hidden></p></div>
+                <div class="qf-card__top"><p class="qf-card__zip"><span data-qf-quote-cd-label>Your quote expires at midnight</span><span class="qf-cd qf-cd--card" role="timer" data-qf-quote-cd>24:00:00</span></p><p class="qf-card__timing" data-qf-timing hidden></p></div>
                 <div class="qf-card__logo" data-qf-logo><span class="qf-blur qf-logo-stand" aria-hidden="true">{LOGO_STAND_INS[i]}</span></div>
                 <p class="qf-card__plan visually-hidden" data-qf-plan><span class="qf-blur" aria-hidden="true">{PLAN_STAND_INS[i]}</span></p>
-                <p class="qf-card__verified">Verified Insurance Rate</p>
+                <p class="qf-card__verified">{i === 0 ? 'One Possible Option' : 'Another Possible Option'}</p>
                 <p class="qf-card__price">
                   <span class="qf-card__amount" data-qf-amount><span class="qf-blur" aria-hidden="true">{['$38.47', '$52.19', '$71.36'][i]}</span><span class="visually-hidden">Loading price</span></span>
                   <span class="qf-card__per">per month</span>
@@ -283,7 +283,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                   <span class="qf-meter__bar" aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
                   <p class="qf-meter__level">High</p>
                 </div>
-                <a class="btn qf-card__call qf-card__mail" href={phone.href}><span class="qf-card__mail-lines"><span>CALL US NOW</span><span>Click Here</span></span></a>
+                <a class="btn qf-card__call qf-card__mail" href={phone.href}><span class="qf-card__mail-lines"><span>CALL US NOW</span><span>Click Here</span></span><span class="qf-card__mail-num">{phone.display}</span></a>
                 <button type="button" data-qf-apply-q disabled hidden>Mail Me a Policy</button>
                 <button class="btn qf-card__call qf-card__save" type="button" data-qf-save disabled hidden>SAVE THIS QUOTE TO YOUR PHONE</button>
                 <p class="qf-card__save-status" role="status" aria-live="polite" data-qf-save-status></p>
@@ -295,7 +295,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                 are blurred stand-ins (never real carriers or prices). */}
             {fb && (
               <article class="qf-card qf-cmp" aria-labelledby="qf-cmp-title">
-                <h3 class="qf-cmp__title" id="qf-cmp-title">Other Companies That May or May Not Approve You</h3>
+                <h3 class="qf-cmp__title" id="qf-cmp-title">Other Insurance Company Options Based on Your Age and Health</h3>
                 <div class="qf-cmp__box">
                   <p class="qf-cmp__head" aria-hidden="true"><span>Company</span><span>Monthly Premium</span></p>
                   <ol class="qf-cmp__list" data-qf-cmp aria-label="More insurance company monthly premiums, lowest first">
@@ -304,7 +304,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                     ))}
                   </ol>
                 </div>
-                <a class="btn qf-card__call qf-card__mail qf-cmp__cta" href={phone.href}><span class="qf-card__mail-lines"><span>CALL US NOW</span><span>Click Here</span></span></a>
+                <a class="btn qf-card__call qf-card__mail qf-cmp__cta" href={phone.href}><span class="qf-card__mail-lines"><span>CALL US NOW</span><span>Click Here</span></span><span class="qf-card__mail-num">{phone.display}</span></a>
               </article>
             )}
           </div>
@@ -743,6 +743,9 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-card__call[hidden] { display: none; }
   /* Results update (Randy, December 2026): the orange buttons' two lines inside the unchanged button. */
   .qf-card__mail-lines { display: flex; flex-direction: column; align-items: center; font-size: 0.8em; line-height: 1.15; }
+  /* Call buttons V2 (Randy, December 2026): the two lines left, the funnel number right (same tel: link). */
+  .qf-card .qf-card__mail:has(.qf-card__mail-num) { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 0.75em; }
+  .qf-card__mail-num { font-weight: 800; color: #fff; white-space: nowrap; }
   .qf-card .qf-card__mail { padding-block: 0; }
   /* Desktop keeps the hidden timing row's space so the rows line up. */
   @media (min-width: 52rem) { .qf-card__timing[hidden] { display: block; visibility: hidden; } }
@@ -813,11 +816,11 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-cmp p { margin: 0; }
   .qf-cmp__title { margin: 0; font-size: 1.25rem; line-height: 1.15; font-weight: 800; color: #173f35; text-align: center; text-wrap: balance; }
   /* Desktop three-column cards: the heading fits on two lines. */
-  @media (min-width: 52rem) { .qf-cmp__title { font-size: 1.125rem; line-height: 1.1; } }
+  @media (min-width: 52rem) { .qf-cmp__title { font-size: 0.9375rem; line-height: 1.1; margin-inline: -0.5rem; } }
   .qf-cmp__box { background: #fff; border: 1px solid #e3ece0; border-radius: 0.625rem; padding: 0.25rem 0.5rem; margin-inline: -0.5rem; }
-  .qf-cmp__head { display: flex; justify-content: space-between; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: #4a5551; padding: 0.125rem 0 0.25rem; border-bottom: 1px solid #e3ece0; }
+  .qf-cmp__head { display: flex; justify-content: space-between; font-size: 0.5625rem; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: #4a5551; padding: 0 0 0.125rem; border-bottom: 1px solid #e3ece0; }
   .qf-cmp__list { list-style: none; margin: 0; padding: 0; }
-  .qf-cmp__list :global(.qf-cmp__row) { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem; padding: 0.1875rem 0; line-height: 1.2; font-size: 0.875rem; text-align: left; }
+  .qf-cmp__list :global(.qf-cmp__row) { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem; padding: 0.125rem 0; line-height: 1.2; font-size: 0.875rem; text-align: left; }
   .qf-cmp__list :global(.qf-cmp__row + .qf-cmp__row) { border-top: 1px solid #eef3ec; }
   .qf-cmp__list :global(.qf-cmp__co) { font-weight: 700; color: #173f35; white-space: nowrap; }
   .qf-cmp__list :global(.qf-cmp__tag) { font-size: 0.625rem; font-weight: 600; color: #4a5551; white-space: nowrap; }
