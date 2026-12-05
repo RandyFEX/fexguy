@@ -26,6 +26,8 @@ const SOURCES = [
   { file: 'carriers/aetna/pricing/aetna-accendo-final-expense-level-june-2020.json', id: 'aetna-accendo-standard', name: 'Aetna-STD', carrier: 'Aetna', classification: 'Accendo Standard', cls: 'standard' },
   { file: 'carriers/american-amicable/pricing/american-amicable-senior-choice-immediate-3079-2-20.json', id: 'american-amicable-senior-choice-immediate', name: 'American Amicable', carrier: 'American Amicable', classification: 'Senior Choice Immediate' },
   { file: 'carriers/trinity-life-and-family-benefit-life/pricing/trinity-life-and-family-benefit-life-golden-eagle-simplified-issue-fe-ag-06-2023.json', id: 'golden-eagle-simplified-issue', name: 'Trinity Life', carrier: 'Trinity Life / Family Benefit Life', classification: 'Golden Eagle Simplified Issue' },
+  // Aetna (Continental Life) Protection Series Final Expense Level Plan, rate guide CLIFE06506 (121922), Preferred class.
+  { file: 'carriers/aetna/pricing/aetna-cli-protection-series-level-clife06506.json', id: 'aetna-protection-series-level', name: 'Aetna-Protection Series', carrier: 'Aetna', classification: 'Protection Series Level, Preferred', cls: 'preferred' },
 ];
 
 function csv(path) {
