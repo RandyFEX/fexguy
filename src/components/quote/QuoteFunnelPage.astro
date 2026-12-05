@@ -295,7 +295,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                 are blurred stand-ins (never real carriers or prices). */}
             {fb && (
               <article class="qf-card qf-cmp" aria-labelledby="qf-cmp-title">
-                <h3 class="qf-cmp__title" id="qf-cmp-title">Other Insurance Company Options Based on Your Age and Health</h3>
+                <h3 class="qf-cmp__title" id="qf-cmp-title">Other Possible Insurance Options Based on Your Age and Health</h3>
                 <div class="qf-cmp__box">
                   <p class="qf-cmp__head" aria-hidden="true"><span>Company</span><span>Monthly Premium</span></p>
                   <ol class="qf-cmp__list" data-qf-cmp aria-label="More insurance company monthly premiums, lowest first">
@@ -745,8 +745,9 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-card__mail-lines { display: flex; flex-direction: column; align-items: center; font-size: 0.8em; line-height: 1.15; }
   /* Call buttons V2 (Randy, December 2026): the two lines left, the funnel number right (same tel: link). */
   .qf-card .qf-card__mail:has(.qf-card__mail-num) { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 0.5em; padding-inline: 0.5rem; }
-  .qf-card .qf-card__mail:has(.qf-card__mail-num) .qf-card__mail-lines { font-size: 0.7em; }
-  .qf-card__mail-num { font-weight: 800; font-size: 1.3em; color: #fff; white-space: nowrap; }
+  .qf-card .qf-card__mail:has(.qf-card__mail-num) .qf-card__mail-lines { font-size: 0.62em; }
+  .qf-card__mail-num { font-weight: 800; font-size: 1.5em; color: #fff; white-space: nowrap; }
+  @media (min-width: 52rem) { .qf-card__mail-num { font-size: 1.3em; } }
   .qf-card .qf-card__mail { padding-block: 0; }
   /* Desktop keeps the hidden timing row's space so the rows line up. */
   @media (min-width: 52rem) { .qf-card__timing[hidden] { display: block; visibility: hidden; } }
