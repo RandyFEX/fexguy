@@ -181,8 +181,10 @@ export async function handleQuote(request, env, deps) {
       // (test mode: no Agent CRM, no conversion) skip the per-IP and per-phone
       // limits so the owner can repeat the whole journey; production ignores it.
       const previewJourney = test && body.previewJourney === true;
-      // Owner test mode: no limits at all (and nothing counts toward the global cap).
-      const over = ownerTest ? 0 : await store.limit([
+      // Owner test mode and every preview deployment (test mode: no Agent CRM, no lead, no
+      // conversion; Randy, December 2026): no limits at all, so the owner can test as often as
+      // needed. Production visitors keep the limits.
+      const over = test ? 0 : await store.limit([
         ...(previewJourney ? [] : [
         { key: `ip:h:${ipHash}:${Math.floor(now / HOUR)}`, limit: SUBMIT_LIMITS.ipHour, windowMs: HOUR },
         { key: `ip:d:${ipHash}:${Math.floor(now / DAY)}`, limit: SUBMIT_LIMITS.ipDay, windowMs: DAY },
