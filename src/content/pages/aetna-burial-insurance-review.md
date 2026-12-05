@@ -400,7 +400,6 @@ sidebar: true
 <li>Wheelchair users may qualify for the graded benefit plan</li>
 <li>No build chart</li>
 <li>Underwriting based only on health questions, prescription history checks, and telephone interviews</li>
-<li>No Medical Information Bureau check</li>
 <li>Fast approval, typically right after the telephone interview</li>
 <li>Reduced paid-up option available</li>
 </ul>

@@ -152,7 +152,7 @@ sidebar: true
 
 <p><strong>To illustrate:</strong></p>
 
-<p>You’re a 50-year-old man converting a 25-year term policy at your original age. You bought the term policy at 40, so the carrier prices your new whole life policy at age 30. Your premiums will be cheaper than a whole life policy bought at age 50.</p>
+<p>You’re a 50-year-old man converting a 25-year term policy at your original age. You bought the term policy at 40, so the carrier prices your new whole life policy at age 40. Your premiums will be cheaper than a whole life policy bought at age 50.</p>
 
 <p>At conversion, you pay the insurance company the difference between your term life premiums and what you would have paid had you originally bought whole life.</p>
 
@@ -191,7 +191,7 @@ sidebar: true
 
 <p><strong>Build savings</strong></p>
 
-<p>Whole life insurance works as a tax-free savings policy for your family. Part of each whole life premium goes to cash value that accumulates over the years on a tax-deferred basis.</p>
+<p>Whole life insurance works as a tax-deferred savings policy for your family. Part of each whole life premium goes to cash value that accumulates over the years on a tax-deferred basis.</p>
 
 <p>You can withdraw cash value, borrow against it or surrender the policy for it. <strong>Term life policy has no cash value.</strong></p>
 
@@ -269,7 +269,7 @@ sidebar: true
 
 <p><br><strong>What happens when you convert term to whole life?</strong></p>
 
-<p>Converting term to whole life essentially just changes your policy type. Your coverage stays in place, and you still pay the same premium; the only difference is that you now own a whole life policy instead of term life.</p>
+<p>Converting term to whole life essentially just changes your policy type. Your coverage stays in place; the only difference is that you now own a whole life policy instead of term life.</p>
 
 <p><br><strong>What happens after 10 year term life insurance?</strong></p>
 
@@ -281,7 +281,7 @@ sidebar: true
 
 <p><br><strong>How long do I have to convert my term life insurance policy?</strong></p>
 
-<p>Most insurance companies allow conversion within a certain period, usually 10-20 years. Check with your insurer to confirm its conversion policy.</p>
+<p>Most insurance companies allow conversion within a certain period. Check with your insurer to confirm its conversion policy.</p>
 
 <p><br><strong>Is term life better than whole life?</strong></p>
 

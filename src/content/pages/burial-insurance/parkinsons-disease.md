@@ -54,7 +54,7 @@ sidebar: true
 
 <h3>Parkinson’s disease underwriting basics</h3>
 
-<p>Medical examiners evaluate your latest swallow study results and diagnostic stability to set your final premium class.</p>
+<p>Underwriters evaluate your latest swallow study results and diagnostic stability to set your final premium class.</p>
 
 <ul>
 <li><strong>Testing &amp; Test Results:</strong> Carriers check whether you’re waiting on test results or recently completed a swallow study to evaluate choking risk, and they use the Hoehn and Yahr scale to grade the severity of your motor impairment.</li>
@@ -113,7 +113,7 @@ sidebar: true
 
 <p>Burial insurance premiums are priced by age, and your age and gender set the base rate: women statistically live longer than men, so they pay lower premiums for the same coverage. I recommend locking in your rate today, because every year you wait makes the policy more expensive.</p>
 
-<p>Here are sample preferred rates; your final cost depends on which A-rated carrier matches your health history.</p>
+<p>Here are sample rates; your final cost depends on which A-rated carrier matches your health history.</p>
 
 <h3>Aflac standard life insurance rates age 50 to 80</h3>
 

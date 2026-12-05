@@ -53,7 +53,7 @@ sidebar: true
 <li><a href="#getting-approved-for-burial-insurance">How to Get Approved</a></li>
 <li><a href="#benefits-of-burial-&-funeral-insurance">Burial and Funeral Insurance Benefits</a></li>
 <li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Funeral Funds Can Help</a></li>
+<li><a href="#how-can-funeral-funds-help">How Funeral Funds Can Help</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -76,12 +76,6 @@ sidebar: true
 <p id="WHAT-IF-I'M-CURRENTLY-USING-DRUGS"><br><strong>IF YOU’RE CURRENTLY USING DRUGS</strong> </p>
 
 <p>Current use of an illegal substance or misuse of prescription drugs makes a level death benefit plan with first-day coverage difficult to secure. The type of drug you’re using is one of the most critical factors the insurance company reviews.</p>
-
-<p>If you’ve been diagnosed, treated, hospitalized, or recommended for counseling or treatment within the last 2 years, you will qualify for a first-day benefit plan.</p>
-
-<p>That plan covers you from day one, with the death benefit phased in over time.</p>
-
-<p><strong>Best Option:</strong> First-day benefit plan</p>
 
 <p><br>Lying about current drug abuse on a life insurance application is fraud. If a drug-related death happens during the contestability period, there is a good chance the insurance company will investigate your drug history, and if it finds a false answer, it is not required to pay the death benefit to your beneficiary.</p>
 
@@ -285,10 +279,6 @@ Level death benefit</p>
 </ul>
 
 <p>If you answer “yes,” list the type of drugs, the amount, how often and how long you used them, and when you last used them.</p>
-
-<p>Don’t worry about law enforcement agencies using the substance abuse history on your application against you. Your rights are protected under HIPPA Laws (Health Insurance Portability and Accountability Act 1996).</p>
-
-<p>HIPPA guarantees the “privacy of individually identifiable health information,” so everything you disclose on your application stays private and confidential.</p>
 
 <p><br><strong>#2 PRESCRIPTION HISTORY CHECK</strong></p>
 

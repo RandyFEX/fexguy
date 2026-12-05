@@ -187,7 +187,7 @@ sidebar: true
 
 <p>Burial insurance also gives your family flexibility, because no funeral home holds the funds. They aren’t locked into funeral choices you made a decade ago and can decide where and how to hold your funeral according to your wishes.</p>
 
-<p>Burial insurance is easy to get.&#160;You can buy a policy online or by phone without a <a href="/burial-insurance/life-insurance-no-exam/" target="_blank" rel="noreferrer noopener">medical exam</a> or health questions.</p>
+<p>Burial insurance is easy to get.&#160;You can buy a policy online or by phone without a <a href="/burial-insurance/life-insurance-no-exam/" target="_blank" rel="noreferrer noopener">medical exam</a>.</p>
 
 <p><strong>You can still qualify for burial insurance if you need coverage but have some medical issues.</strong></p>
 
@@ -241,7 +241,7 @@ sidebar: true
 
 <p><br><strong>What happens to a client’s family’s money in a pre-need account if the funeral home goes out of business?</strong></p>
 
-<p>Ask in writing how your money is protected. State laws require that all pre-need contracts be transferred to the new owner when a funeral home is sold. Other times they are not.</p>
+<p>Ask in writing how your money is protected.</p>
 
 <p><br><strong>What is a pre-Need plan?</strong></p>
 
@@ -269,7 +269,7 @@ sidebar: true
 
 <p><br><strong>Can you pay for direct cremation in advance?</strong></p>
 
-<p>The law varies by state, but most states don’t allow you to pay for direct cremation in advance. However, funeral homes may offer “preneed” or “prepaid” direct cremations or burials, where the family agrees to arrange and pay for the funeral before the person dies.</p>
+<p>Funeral homes may offer “preneed” or “prepaid” direct cremations or burials, where the family agrees to arrange and pay for the funeral before the person dies.</p>
 
 <p><br><strong>What does a pre-paid funeral plan cover?</strong></p>
 
@@ -318,10 +318,6 @@ sidebar: true
 
 <p>The Federal Trade Commission, but as noted above, the FTC has no laws regulating prepaid funeral plans.</p>
 
-<p><br><strong>Is it possible to get a refund on a prepaid funeral plan?</strong></p>
-
-<p>No. You can’t get your deposit back, even if you change your mind or select different funeral arrangements.</p>
-
 <p><br><strong>How can I compare the prices of prepaid burial plans?</strong></p>
 
 <p>Get written price quotes from at least three local providers and choose the one that offers the most value.</p>
@@ -329,14 +325,6 @@ sidebar: true
 <p><br><strong>What are the benefits of a prepaid funeral plan instead of an insurance policy?</strong></p>
 
 <p>Benefits of a prepaid funeral plan over an insurance policy: a funeral home can’t receive payment from your insurance company, only from you, the client; there are no cash surrender fees or withdrawal penalties; and you lock in today’s price for future services.</p>
-
-<p><br><strong>Can I cancel my funeral plan if it doesn’t suit me?</strong></p>
-
-<p>No. It is illegal to cancel prepaid plans within ten days according to FTC regulations (Titles 16 and 45 CFR 41 Section 101 et seq.), and the funeral home can keep your money.</p>
-
-<p><br><strong>Do I receive any kind of refund if I cancel a prepaid funeral plan?</strong></p>
-
-<p>No. You forfeit all interest in your funds once you sign the contract, and you may even be charged with breaking the contract and held liable for court costs and legal fees.</p>
 
 <p><br><strong>What should I watch out for when buying a prepaid funeral plan?</strong></p>
 

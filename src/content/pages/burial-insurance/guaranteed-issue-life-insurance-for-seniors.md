@@ -45,7 +45,7 @@ sidebar: true
 
 <p>Most guaranteed issue life insurance policies apply a two-year graded death benefit period to natural and medical causes of death.</p>
 
-<p>If you die from an illness or other natural cause during those two years, your beneficiary won’t receive the full face amount, only a refund of the premiums you paid plus a small interest credit (often between 7-10%), depending on the company and contract.</p>
+<p>If you die from an illness or other natural cause during those two years, your beneficiary won’t receive the full face amount, only a refund of the premiums you paid plus 10% interest.</p>
 
 <p>Accidental death is handled very differently during the two-year period: if the death meets the policy’s definition of an accident, most guaranteed issue contracts pay the full death benefit even during the waiting period.</p>
 
@@ -67,7 +67,7 @@ sidebar: true
 
 <p>The gap becomes painfully clear when someone dies early in the contract.</p>
 
-<p>Sarah, age 76, bought a $15,000 guaranteed issue plan after an upbeat commercial promised “coverage you cannot be turned down for.” She died 14 months later from complications of a severe infection. Her beneficiary received only the premiums she had paid, $900 in total, plus a small interest credit, which covered a fraction of her funeral home’s bill.</p>
+<p>Sarah, age 76, bought a $15,000 guaranteed issue plan after an upbeat commercial promised “coverage you cannot be turned down for.” She died 14 months later from complications of a severe infection. Her beneficiary received only the premiums she had paid plus a small interest credit, which covered a fraction of her funeral home’s bill.</p>
 
 <p>Now look at Dennis, a 67-year-old insulin-using diabetic who assumed he needed guaranteed issue. After a thorough review, he qualified for simplified issue first-day coverage. When he passed 9 months into the policy, his family received the full death benefit because his contract carried no waiting period.</p>
 
@@ -133,7 +133,7 @@ sidebar: true
 
 <p>A guaranteed issue policy capped at $5,000 or $10,000 may leave a large gap between the benefit and the actual funeral bill.</p>
 
-<p>Because all guaranteed issue policies carry two-year waiting periods that reduce early payouts to premium refunds, your family may receive less than the funeral costs when they need the money most.</p>
+<p>Because guaranteed issue policies carry two-year waiting periods that reduce early payouts to premium refunds, your family may receive less than the funeral costs when they need the money most.</p>
 
 <p>In one example, a senior man bought a $7,500 guaranteed issue policy believing it would “cover everything.” When he died of natural causes after 14 months, the benefit was only his refunded premiums plus interest, nowhere near the $8,300 median cost of his service and burial, and his family put the rest on credit cards.</p>
 
@@ -183,7 +183,7 @@ sidebar: true
 
 <p>Next, review how the policy handles the two-year waiting period for natural causes of death.</p>
 
-<p>Some carriers refund premiums plus a 7-10% interest credit, while others return only the premiums with no meaningful additional amount. These details decide whether the policy behaves like quality life insurance in its early years or more like a savings refund.</p>
+<p>Some carriers refund premiums plus 10% interest, while others return only the premiums with no meaningful additional amount. These details decide whether the policy behaves like quality life insurance in its early years or more like a savings refund.</p>
 
 <p>Lifetime premium cost matters too.</p>
 
@@ -419,7 +419,7 @@ sidebar: true
 
 <p><strong>Who is eligible for guaranteed life insurance?</strong></p>
 
-<p>Anyone who meets the age and residency requirements is approved for guaranteed issue coverage regardless of medical history, including applicants with recent cancer, advanced heart conditions, oxygen use or other high-risk issues that simplified issue carriers won’t accept. Eligibility doesn’t make it your best choice, because many seniors assume they’re uninsurable when they aren’t. Even if your health condition is unstable, you may still qualify for first-day coverage, and a quick review with Funeral Funds can tell you which category you fall into.</p>
+<p>Anyone who meets the age and residency requirements is approved for guaranteed issue coverage regardless of medical history, including applicants with recent cancer, advanced heart conditions, oxygen use or other high-risk issues that simplified issue carriers won’t accept. Eligibility doesn’t make it your best choice, because many seniors assume they’re uninsurable when they aren’t. A quick review with Funeral Funds can tell you which category you fall into.</p>
 
 <p><strong>Can an 80 year old get a guaranteed issue life insurance policy?</strong></p>
 

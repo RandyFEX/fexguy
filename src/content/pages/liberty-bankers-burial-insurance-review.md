@@ -248,7 +248,7 @@ sidebar: true
 <li>Your MIB file</li>
 </ol>
 
-<p>Your answers to the health questions matter most. The questionnaire has three parts: 1. knockout questions, 2. standard questions, 3. questions for Modified Whole Life insurance.</p>
+<p>Your answers to the health questions matter most. The questionnaire has three parts: 1. knockout questions, 2. questions for Modified Whole Life insurance, 3. standard questions.</p>
 
 <h3 id="h-what-are-liberty-bankers-application-questions"><strong>What are Liberty Bankers’ application questions?</strong></h3>
 
@@ -322,7 +322,7 @@ sidebar: true
 
 <h3><strong>Who is suited for Liberty Bankers Life insurance?</strong></h3>
 
-<p>Most applicants qualify for SIMPL Standard. It’s Liberty Bankers’ best plan with the most competitive rate, and its rates are spectacular for people with difficult health issues.</p>
+<p>Most applicants qualify for SIMPL Standard. It’s Liberty Bankers’ best plan, and its rates are spectacular for people with difficult health issues.</p>
 
 <p><strong>SIMPL Standard gives first-day coverage for serious illnesses such as:</strong></p>
 
@@ -632,7 +632,7 @@ sidebar: true
 
 <details>
 <summary><b>Is Liberty Bankers Insurance legitimate?</b></summary>
-Yes. Liberty Bankers is a legitimate insurer, licensed to do business in all 50 states, with an A- rating from A.M. Best. It is also a member of the National Association of Insurance Commissioners and the American Insurance Association.
+Yes. Liberty Bankers is a legitimate insurer, licensed to do business in all 50 states, with an A- rating from A.M. Best.
 </details>
 
 <details>
@@ -642,7 +642,7 @@ Liberty Bankers is a subsidiary of Liberty Bankers Insurance Group.
 
 <details>
 <summary><b>Is Liberty Bankers a good company?</b></summary>
-A.M. Best’s A- rating indicates Liberty Bankers is a financially sound company. Its membership in the NAIC and the American Insurance Association indicates it exceeds the standards those organizations set.
+A.M. Best’s A- rating indicates Liberty Bankers is a financially sound company.
 </details>
 
 <details>

@@ -74,7 +74,7 @@ sidebar: true
 
 <h2>Lung disease with comorbidities</h2>
 
-<p>Several medical problems at once significantly raise your total insurance risk, because secondary diseases often worsen the primary cancer. Lung disease often brings high blood pressure or sleep apnea because your body is under constant stress, and diabetes or heart disease raises the insurer’s risk further because one condition can make the other much worse. Buy your policy now, because these secondary problems often develop as lung disease progresses.</p>
+<p>Several medical problems at once significantly raise your total insurance risk, because secondary diseases often worsen the primary lung disease. Lung disease often brings high blood pressure or sleep apnea because your body is under constant stress, and diabetes or heart disease raises the insurer’s risk further because one condition can make the other much worse. Buy your policy now, because these secondary problems often develop as lung disease progresses.</p>
 
 <p>Controlled lung disease can qualify seniors for immediate level burial insurance coverage, depending on any secondary health issues.</p>
 
@@ -138,7 +138,7 @@ sidebar: true
 
 <h2>Lung disease underwriting and medication history</h2>
 
-<p>Insurance carriers verify your medical stability through your prescription history, which shows whether you take maintenance drugs to keep your cancer from returning or have already been cured. Taking your maintenance medications exactly as prescribed shows the insurer you’re a responsible applicant and lowers the chance of a sudden emergency. Even daily nebulizer use is seen by some top carriers as a stable routine rather than an uncontrolled crisis.</p>
+<p>Insurance carriers verify your medical stability through your prescription history. Taking your maintenance medications exactly as prescribed shows the insurer you’re a responsible applicant and lowers the chance of a sudden emergency. Even daily nebulizer use is seen by some top carriers as a stable routine rather than an uncontrolled crisis.</p>
 
 <p>A recent hospitalization for a breathing crisis triggers a postponement, not a permanent decline.</p>
 

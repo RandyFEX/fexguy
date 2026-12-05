@@ -53,7 +53,7 @@ sidebar: true
 <li><a href="#who-can-apply-for-burial-insurance">Who Can Apply for Burial Insurance</a></li>
 <li><a href="#burial-insurance-requirements">Burial Insurance Requirements</a></li>
 <li><a href="#applying-for-burial-insurance">How to Apply for Burial Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help</a></li>
+<li><a href="#how-can-funeral-funds-help">How Can Funeral Funds Help</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -191,7 +191,7 @@ sidebar: true
 
 <p>Guaranteed issue whole life insurance requires no medical exam and no health questions. Whatever your medical condition, you’re approved if you meet the age requirement.</p>
 
-<p>A guaranteed issue plan has a two-year waiting period. If you pass away during the first two years, the company refunds all your premiums plus 7-10% interest.</p>
+<p>A guaranteed issue plan has a two-year waiting period. If you pass away during the first two years, the company refunds all your premiums plus 10% interest.</p>
 
 <p>Once you live past the waiting period, the company pays 100% of the death benefit, and a covered accidental death is paid in full even during the waiting period.</p>
 
@@ -200,12 +200,12 @@ sidebar: true
 <ul>
 <li>Terminal illness</li>
 <li>Alzheimer’s disease or dementia</li>
-<li>End-stage renal failure requiring dialysis</li>
 <li>You are in a hospital or nursing facility</li>
 <li>Organ transplant</li>
-<li>Oxygen use because of a respiratory disorder</li>
 <li>HIV or AIDS</li>
 </ul>
+
+<p>One insurance company does offer first-day coverage for dialysis or oxygen use when it is your only health condition. You must meet its underwriting, and its plan must be available in your state.</p>
 
 <h2 id="what-is-covered-by-burial-insurance"> <br><strong>What is covered by burial insurance? </strong></h2>
 
@@ -350,7 +350,7 @@ sidebar: true
 
 <p><br><strong>What are the different types of burial insurance?</strong></p>
 
-<p>There are 3 types of burial insurance: first-day coverage, graded coverage and guaranteed issue.</p>
+<p>There are 4 types of burial insurance: first-day coverage, graded coverage, modified coverage and guaranteed issue.</p>
 
 <p><br><strong>Is burial insurance right for you?</strong></p>
 
@@ -442,10 +442,6 @@ sidebar: true
 
 <p>No. Anyone buying a burial insurance policy on you needs your consent.</p>
 
-<p><br><strong>Do I get my money back if I cancel my burial insurance?</strong></p>
-
-<p>No. If you cancel your burial insurance policy, you won’t get any money back.</p>
-
 <p><br><strong>What reasons will burial insurance not pay?</strong></p>
 
 <p>Burial insurance won’t pay if you cancel your policy or if you die by suicide during the first two years of the policy.</p>
@@ -464,9 +460,9 @@ sidebar: true
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate founded Funeral Funds to give people clear, simple help with life insurance. He’s licensed in most states and helps clients with whole life, burial, cremation, funeral coverage, term life, disability insurance, and IUL. Randy uses every modern tool available to help clients qualify for the lowest rates, and he works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos written in plain language, with accurate details and practical steps for making smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
@@ -494,7 +490,7 @@ May 15, 2022 at 7:07 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-21228">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Mildred: We are happy to help you with this. Visit this page to get a quote. <a href="/free-quote/" rel="ugc">https://funeralfunds.com/free-quote/</a></p>
 <div class="comment-meta">
 May 18, 2022 at 3:09 pm                    
@@ -510,7 +506,7 @@ March 1, 2023 at 8:35 am
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-28606">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p><a href="/free-quote/" rel="ugc">https://funeralfunds.com/free-quote/</a></p>
 <div class="comment-meta">
 March 27, 2023 at 10:52 am                    

@@ -453,8 +453,6 @@ The prepaid cremation contract that couldn’t move
 
 <p>The Department of Health or Board of Funeral Directors enforces sanitation, equipment and identification procedures to prevent mishandling or mix-ups.</p>
 
-<p>When you prepay for cremation through insurance or a trust, oversight extends to the National Association of Insurance Commissioners (NAIC), which regulates how prepaid funds are held so the company doesn’t spend or mismanage them.</p>
-
 <p>Verify any license on your state’s Department of Insurance or state funeral board website.</p>
 
 <p>Check complaint data with the Better Business Bureau (BBB), and check the A.M. Best financial strength rating if an insurance policy or trust fund is involved.</p>

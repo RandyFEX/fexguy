@@ -61,7 +61,7 @@ sidebar: true
 
 <p>Great Assurance provides first-day coverage, with no wait for the death benefit: it pays 100% of the death benefit when you pass away.</p>
 
-<p>Great Assurance also adds value by increasing the death benefit by 120%: if you bought $10,000 of coverage, your death benefit would be $12,000 when you pass away.</p>
+<p>Great Assurance also adds value by increasing the death benefit to 120%: if you bought $10,000 of coverage, your death benefit would be $12,000 when you pass away.</p>
 
 <table class="table-wrap" id="tablepress-29">
 <thead>

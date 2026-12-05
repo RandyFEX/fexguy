@@ -106,13 +106,13 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     family: 'health',
     crumb: 'Help with Transferring',
     quickAnswer:
-      'If you currently need another person’s help transferring between your bed, a chair, the toilet, or a wheelchair, you won’t qualify for first-day coverage, but you can still buy burial insurance. Guaranteed acceptance burial insurance asks no health questions and is the option for anyone who needs help with an activity of daily living. It carries a two-year waiting period: a covered accidental death can pay the full benefit right away, while a natural death in the first two years refunds your premiums plus a contract-specified amount, typically 7% to 10%.',
+      'If you currently need another person’s help transferring between your bed, a chair, the toilet, or a wheelchair, you won’t qualify for first-day coverage, but you can still buy burial insurance. Guaranteed acceptance burial insurance asks no health questions and is the option for anyone who needs help with an activity of daily living. It carries a two-year waiting period: a covered accidental death can pay the full benefit right away, while a natural death in the first two years refunds your premiums plus 10% interest.',
   },
   '/burial-insurance/need-help-with-dressing-activities-of-daily-living-adl/': {
     family: 'health',
     crumb: 'Help with Dressing',
     quickAnswer:
-      'If another person currently helps you get dressed, guaranteed acceptance burial insurance is the option we recommend, because plans that ask health questions will decline you while you need this help. Guaranteed acceptance asks no health questions, but it costs more and has a two-year waiting period for natural death. If you die of natural causes during those two years, your beneficiaries get your premiums back plus an additional amount set by the policy, typically 7% to 10%, while a covered accidental death can pay the full benefit from day one.',
+      'If another person currently helps you get dressed, guaranteed acceptance burial insurance is the option we recommend, because plans that ask health questions will decline you while you need this help. Guaranteed acceptance asks no health questions, but it costs more and has a two-year waiting period for natural death. If you die of natural causes during those two years, your beneficiaries get your premiums back plus an additional amount set by the policy, typically 10%, while a covered accidental death can pay the full benefit from day one.',
   },
   '/burial-insurance/stent/': {
     family: 'health',
@@ -127,7 +127,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/hospitalized/': {
     family: 'health',
     quickAnswer:
-      'Burial insurance after a hospital stay depends on how recent the stay was and what caused it. No insurance company offers first-day coverage to people who are currently hospitalized, so guaranteed acceptance burial insurance with no health questions is your only option, with a two-year waiting period for natural death. If you die of natural causes during those two years, your beneficiary receives the premiums paid plus an additional amount set by the policy, typically 7% to 10%. If your condition improves and enough time passes, better options can open up.',
+      'Burial insurance after a hospital stay depends on how recent the stay was and what caused it. No insurance company offers first-day coverage to people who are currently hospitalized, so guaranteed acceptance burial insurance with no health questions is your only option, with a two-year waiting period for natural death. If you die of natural causes during those two years, your beneficiary receives the premiums paid plus an additional amount set by the policy, typically 10%. If your condition improves and enough time passes, better options can open up.',
   },
   '/burial-insurance/blood-thinner/': {
     family: 'health',
@@ -174,7 +174,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance-with-lung-cancer/': {
     family: 'health',
     quickAnswer:
-      'If you currently have lung cancer or are in remission, you need guaranteed acceptance whole life insurance, which has a two-year waiting period. If you die of lung cancer or another illness in those first two years, the policy refunds your premiums plus an additional amount set by the policy, typically 7% to 10%. If your doctor has declared you cancer-free but you were treated within the last 24 months, most companies will only offer a graded or guaranteed acceptance plan with a waiting period, but one insurance company may offer first-day coverage, depending on its eligibility rules and your state. Once you’ve finished treatment for over two years and are cancer-free, you’re eligible for first-day coverage with companies that only look back two years for lung cancer.',
+      'If you currently have lung cancer or are in remission, you need guaranteed acceptance whole life insurance, which has a two-year waiting period. If you die of lung cancer or another illness in those first two years, the policy refunds your premiums plus an additional amount set by the policy, typically 10%. If your doctor has declared you cancer-free but you were treated within the last 24 months, most companies will only offer a graded or guaranteed acceptance plan with a waiting period, but one insurance company may offer first-day coverage, depending on its eligibility rules and your state. Once you’ve finished treatment for over two years and are cancer-free, you’re eligible for first-day coverage with companies that only look back two years for lung cancer.',
   },
   '/burial-insurance/adl-activities-of-daily-living/': {
     family: 'health', crumb: 'Activities of Daily Living',
@@ -239,7 +239,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     family: 'health',
     crumb: 'Help with Bathing',
     quickAnswer:
-      'If another person currently helps you bathe, guaranteed acceptance burial insurance is the only option among the plans this site recommends. Plans with health questions decline applicants who currently need help with bathing or any other activity of daily living (ADL). Guaranteed acceptance asks no health questions but has a two-year waiting period for the full natural-death benefit: a natural death during that time returns your premiums plus the interest set by the contract, typically 7% to 10%, while a covered accidental death can pay the full benefit right away.',
+      'If another person currently helps you bathe, guaranteed acceptance burial insurance is the only option among the plans this site recommends. Plans with health questions decline applicants who currently need help with bathing or any other activity of daily living (ADL). Guaranteed acceptance asks no health questions but has a two-year waiting period for the full natural-death benefit: a natural death during that time returns your premiums plus 10% interest, while a covered accidental death can pay the full benefit right away.',
   },
   '/burial-insurance/bipolar-disorder/': {
     crumb: 'Bipolar Disorder',
@@ -251,7 +251,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     crumb: 'Bladder Cancer',
     family: 'health',
     quickAnswer:
-      'Burial insurance is still available to many people with bladder cancer, especially when the cancer was early-stage and treated successfully. Insurance companies focus on recurrence risk, stability and time since treatment, not just the diagnosis, and many require around 2 years cancer-free before offering better coverage options. If you currently have bladder cancer, are in remission or are in treatment, you need a guaranteed acceptance policy, which has a two-year waiting period.',
+      'Burial insurance is still available to many people with bladder cancer, especially when the cancer was early-stage and treated successfully. Insurance companies focus on recurrence risk, stability and time since treatment, not just the diagnosis, and many require around 2 years cancer-free before offering better coverage options. If you currently have bladder cancer or are in treatment, you need a guaranteed acceptance policy, which has a two-year waiting period.',
   },
   '/burial-insurance/blind/': {
     crumb: 'Burial Insurance for the Blind',
@@ -348,7 +348,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/colorectal-cancer/': {
     family: 'health',
     quickAnswer:
-      'Yes, but your options depend heavily on timing and your current health. If you have colorectal cancer now, are in remission or are in active treatment, first-day coverage isn’t available, so you need guaranteed acceptance coverage, which has a two-year waiting period and a higher premium. Colorectal cancer survivors can qualify for first-day coverage once they’ve been cancer-free and treatment-free for at least two years.',
+      'Yes, but your options depend heavily on timing and your current health. If you have colorectal cancer now or are in active treatment, first-day coverage isn’t available, so you need guaranteed acceptance coverage, which has a two-year waiting period and a higher premium. Colorectal cancer survivors can qualify for first-day coverage once they’ve been cancer-free and treatment-free for at least two years.',
   },
   '/burial-insurance/congestive-heart-failure/': {
     crumb: 'CHF Burial Insurance',
@@ -360,7 +360,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     family: 'health',
     crumb: 'Help with Continence',
     quickAnswer:
-      'Needing another person’s help with toileting or transferring is an activity of daily living (ADL) limitation, and for the options recommended on this site that means guaranteed acceptance burial insurance only. Guaranteed acceptance plans ask no health questions but carry a 2-year waiting period: a natural death during that time refunds premiums plus a contract-set extra amount, typically 7% to 10%, while a covered accidental death can pay the full benefit. Occasional leakage, absorbent underwear or a catheter you manage yourself is not the same as needing another person’s help with toileting, so your options then depend on your health and each company’s application questions.',
+      'Needing another person’s help with toileting or transferring is an activity of daily living (ADL) limitation, and for the options recommended on this site that means guaranteed acceptance burial insurance only. Guaranteed acceptance plans ask no health questions but carry a 2-year waiting period: a natural death during that time refunds premiums plus a contract-set extra amount, typically 10%, while a covered accidental death can pay the full benefit. Occasional leakage, absorbent underwear or a catheter you manage yourself is not the same as needing another person’s help with toileting, so your options then depend on your health and each company’s application questions.',
   },
   '/burial-insurance/coronary-artery-disease/': {
     crumb: 'Coronary Artery Disease',
@@ -384,7 +384,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     crumb: 'Dementia and Alzheimer’s',
     family: 'health',
     quickAnswer:
-      'Once someone has been diagnosed with dementia or Alzheimer’s, guaranteed acceptance burial insurance is the only option; first-day and graded plans are not available. Guaranteed acceptance plans ask no health questions, so memory medications such as Aricept or Namenda don’t block approval. They carry a 2-year waiting period: a natural death in that time refunds the premiums plus a contract-set extra amount, typically 7% to 10%, while a covered accidental death can pay the full benefit. The person must still be able to understand and sign the application, so applying early matters.',
+      'Once someone has been diagnosed with dementia or Alzheimer’s, guaranteed acceptance burial insurance is the only option; first-day and graded plans are not available. Guaranteed acceptance plans ask no health questions, so memory medications such as Aricept or Namenda don’t block approval. They carry a 2-year waiting period: a natural death in that time refunds the premiums plus a contract-set extra amount, typically 10%, while a covered accidental death can pay the full benefit. The person must still be able to understand and sign the application, so applying early matters.',
   },
   '/burial-insurance/depression/': {
     crumb: 'Depression',
@@ -435,7 +435,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     crumb: 'Dialysis Patients',
     family: 'health',
     quickAnswer:
-      'Yes, you can get burial insurance on dialysis. Most life insurance companies won’t offer immediate coverage to dialysis patients, but one insurance company may approve them for first-day coverage in certain states, depending on eligibility, such as being under a doctor’s care and taking prescribed medications. If you don’t qualify, a guaranteed acceptance policy asks no health questions but has a two-year waiting period: a natural death in that time returns the premiums paid plus an additional amount set by the policy, typically 7% to 10%.',
+      'Yes, you can get burial insurance on dialysis. Most life insurance companies won’t offer immediate coverage to dialysis patients, but one insurance company may approve them for first-day coverage in certain states, depending on eligibility, such as being under a doctor’s care and taking prescribed medications. If you don’t qualify, a guaranteed acceptance policy asks no health questions but has a two-year waiting period: a natural death in that time returns the premiums paid plus 10% interest.',
   },
   '/burial-insurance/disability/': {
     crumb: 'Burial Insurance With Disability',
@@ -453,7 +453,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     crumb: 'Down Syndrome',
     family: 'health',
     quickAnswer:
-      'Guaranteed acceptance burial insurance is the option for someone with Down syndrome, because insurance companies don’t offer first-day or graded coverage for Down syndrome. A guaranteed acceptance plan asks no health questions but has a two-year waiting period: a natural death during that time refunds the premiums paid plus an additional amount set by the policy, typically 7% to 10%, and the full benefit is paid after that. The person being insured must be able to understand and sign the application.',
+      'Guaranteed acceptance burial insurance is the option for someone with Down syndrome, because insurance companies don’t offer first-day or graded coverage for Down syndrome. A guaranteed acceptance plan asks no health questions but has a two-year waiting period: a natural death during that time refunds the premiums paid plus 10% interest, and the full benefit is paid after that. The person being insured must be able to understand and sign the application.',
   },
   '/burial-insurance/drug-abuse-treatment/': {
     crumb: 'Drug Abuse Treatment',
@@ -595,7 +595,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     family: 'health',
     crumb: 'Hospice Patients',
     quickAnswer:
-      'Hospice patients can’t qualify for first-day burial insurance, so guaranteed acceptance is the only option. Guaranteed acceptance plans accept you without health questions, but the full natural-death benefit has a two-year waiting period. If death from natural causes happens during that time, your family receives the premiums paid plus an extra amount set by the contract, typically 7% to 10%, not the full benefit. When life expectancy is much shorter than two years, we generally don’t recommend buying a new policy, and savings or a prepaid funeral plan may make more sense.',
+      'Hospice patients can’t qualify for first-day burial insurance, so guaranteed acceptance is the only option. Guaranteed acceptance plans accept you without health questions, but the full natural-death benefit has a two-year waiting period. If death from natural causes happens during that time, your family receives the premiums paid plus an extra amount set by the contract, typically 10%, not the full benefit. When life expectancy is much shorter than two years, we generally don’t recommend buying a new policy, and savings or a prepaid funeral plan may make more sense.',
   },
   '/burial-insurance/huntingtons-disease/': {
     crumb: 'Huntington’s Disease',
@@ -711,7 +711,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     family: 'health',
     crumb: 'Nursing Home Residents',
     quickAnswer:
-      'A nursing home resident can usually get burial insurance through a guaranteed acceptance plan, the option we recommend, because traditional and first-day plans are not available to nursing home residents. Guaranteed acceptance asks no health questions but costs more, and it pays the full benefit for a natural death only after a two-year waiting period. Before then, it refunds premiums plus an additional amount set by the policy, typically 7% to 10%, which is not automatically better than saving the money yourself. Weigh the premiums against your life expectancy and what your family will need.',
+      'A nursing home resident can usually get burial insurance through a guaranteed acceptance plan, the option we recommend, because traditional and first-day plans are not available to nursing home residents. Guaranteed acceptance asks no health questions but costs more, and it pays the full benefit for a natural death only after a two-year waiting period. Before then, it refunds premiums plus an additional amount set by the policy, typically 10%, which is not automatically better than saving the money yourself. Weigh the premiums against your life expectancy and what your family will need.',
   },
   '/burial-insurance/organ-transplant/': {
     crumb: 'Organ Transplant',
@@ -762,7 +762,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     crumb: 'Prion Disease',
     family: 'health',
     quickAnswer:
-      'Prion disease is one of the most severe conditions you can have when applying for burial insurance. Most life insurance companies won’t offer a first-day coverage plan, so it usually means a guaranteed acceptance plan, which asks no health questions but has a 2-year waiting period. During that period, a covered accidental death can pay 100%, depending on the contract; if you die from an illness, your beneficiary gets your premiums back plus an additional amount set by the policy, typically 7% to 10%.',
+      'Prion disease is one of the most severe conditions you can have when applying for burial insurance. Most life insurance companies won’t offer a first-day coverage plan, so it usually means a guaranteed acceptance plan, which asks no health questions but has a 2-year waiting period. During that period, a covered accidental death can pay 100%, depending on the contract; if you die from an illness, your beneficiary gets your premiums back plus 10% interest.',
   },
   '/burial-insurance/prostate-cancer/': {
     family: 'health',
@@ -821,7 +821,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/terminally-ill-patients/': {
     family: 'health',
     quickAnswer:
-      'Yes, terminally ill patients can get burial insurance, but guaranteed acceptance coverage with no health questions is the only option. Guaranteed acceptance plans have a two-year waiting period: a covered accidental death can pay the full death benefit right away, while a natural death in the first two years refunds the premiums plus the interest or additional amount the contract specifies, typically 7% to 10%. We can help you get a guaranteed acceptance policy, but we generally don’t recommend buying a new one when death is expected within the two-year waiting period.',
+      'Yes, terminally ill patients can get burial insurance, but guaranteed acceptance coverage with no health questions is the only option. Guaranteed acceptance plans have a two-year waiting period: a covered accidental death can pay the full death benefit right away, while a natural death in the first two years refunds the premiums plus 10% interest. We can help you get a guaranteed acceptance policy, but we generally don’t recommend buying a new one when death is expected within the two-year waiting period.',
   },
   '/burial-insurance/testicular-cancer/': {
     family: 'health',
@@ -910,7 +910,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     family: 'review',
     crumb: 'Life Insurance Savings Group',
     quickAnswer:
-      'Life Insurance Savings Group isn’t an insurance company. It is a SelectQuote marketing brand: its website’s terms say the site is operated by SelectQuote Insurance Services or its affiliates, and its TV commercials promote guaranteed acceptance life insurance. Those plans carry a two-year waiting period, so a natural death in that time returns your premiums plus an additional amount set by the contract instead of the full death benefit. Many people can qualify for first-day coverage at a lower price by comparing several companies through an independent agent.',
+      'Life Insurance Savings Group isn’t an insurance company. It is a SelectQuote marketing brand: its website’s terms say the site is operated by SelectQuote Insurance Services or its affiliates, and its TV commercials promote guaranteed acceptance life insurance. Those plans carry a two-year waiting period, so a natural death in that time returns your premiums plus 10% interest instead of the full death benefit. Many people can qualify for first-day coverage at a lower price by comparing several companies through an independent agent.',
   },
   '/trustage-life-insurance-review/': {
     family: 'review',
@@ -1010,7 +1010,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/open-care-life-insurance-review/': {
     family: 'review', crumb: 'Open Care',
     quickAnswer:
-      'Open Care is a marketing company, not an insurer: responding to its ads connects you with a call center representative, and other carriers underwrite the policies and pay the claims. Open Care markets mostly guaranteed acceptance products, which cost more than first-day coverage for people who qualify for it, and most of its policies have a 2-year waiting period during which a death from natural causes returns only the premiums paid plus an additional amount that varies by product. Many seniors with controlled conditions still qualify for first-day coverage at lower rates.',
+      'Open Care is a marketing company, not an insurer: responding to its ads connects you with a call center representative, and other carriers underwrite the policies and pay the claims. Open Care markets mostly guaranteed acceptance products, which cost more than first-day coverage for people who qualify for it, and most of its policies have a 2-year waiting period during which a death from natural causes returns only the premiums paid plus about 10% interest. Many seniors with controlled conditions still qualify for first-day coverage at lower rates.',
   },
   '/phoenix-life-burial-insurance-review-pros-cons/': {
     family: 'review', crumb: 'Phoenix Life',
@@ -1176,7 +1176,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/no-questions-asked/': {
     section: 'burialInsurance',
     quickAnswer:
-      'No questions asked burial insurance is guaranteed acceptance whole life insurance: no medical exam, no health questions, and guaranteed approval regardless of your medical conditions. The catch is the two-year waiting period for natural death. A natural death during those two years pays your family your premiums back plus an additional amount set by the contract, typically 7% to 10%. If you qualify, burial insurance with a few health questions is better, because it gives you immediate first-day coverage at a lower premium.',
+      'No questions asked burial insurance is guaranteed acceptance whole life insurance: no medical exam, no health questions, and guaranteed approval regardless of your medical conditions. The catch is the two-year waiting period for natural death. A natural death during those two years pays your family your premiums back plus an additional amount set by the contract, typically 10%. If you qualify, burial insurance with a few health questions is better, because it gives you immediate first-day coverage at a lower premium.',
   },
   '/burial-insurance/online/': {
     section: 'burialInsurance',
@@ -1306,7 +1306,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     crumb: 'Guaranteed Issue Life Insurance',
     section: 'burialInsurance',
     quickAnswer:
-      'Guaranteed acceptance life insurance, also called guaranteed issue, is a small whole life policy that accepts you with no health questions and no medical exam. On the guaranteed acceptance plans we recommend, the full natural-death benefit has a two-year waiting period: if you die of natural causes in that time, your family receives the premiums you paid plus an extra amount set by the contract, typically 7% to 10%, while a covered accidental death can pay the full benefit from day one. Because these plans cost more, check first whether you qualify for first-day coverage.',
+      'Guaranteed acceptance life insurance, also called guaranteed issue, is a small whole life policy that accepts you with no health questions and no medical exam. On the guaranteed acceptance plans we recommend, the full natural-death benefit has a two-year waiting period: if you die of natural causes in that time, your family receives the premiums you paid plus an extra amount set by the contract, typically 10%, while a covered accidental death can pay the full benefit from day one. Because these plans cost more, check first whether you qualify for first-day coverage.',
   },
   '/burial-insurance/life-insurance-for-seniors/': {
     section: 'burialInsurance', crumb: 'Life Insurance for Seniors',
@@ -1429,7 +1429,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/burial-insurance/veterans/': {
     section: 'burialInsurance',
     quickAnswer:
-      'Burial insurance for veterans fills the gap VA burial benefits leave. The VA helps with burial allowances, transportation, and gravesites in national cemeteries, but those payments are limited and often reimburse only part of the cost. Burial insurance pays your family cash directly so they can cover every final expense. No medical exam is required, and most veterans can answer the health questions and get approved for simplified issue coverage with no waiting period. Veterans with dementia, or who need another person’s help with bathing, dressing, eating, toileting or transferring, qualify only for guaranteed acceptance, which has a two-year waiting period for natural death, and dialysis usually means guaranteed acceptance as well.',
+      'Burial insurance for veterans fills the gap VA burial benefits leave. The VA helps with burial allowances, transportation, and gravesites in national cemeteries, but those payments are limited and often reimburse only part of the cost. Burial insurance pays your family cash directly so they can cover every final expense. No medical exam is required, and most veterans can answer the health questions and get approved for simplified issue coverage with no waiting period. Veterans with dementia, or who need another person’s help with bathing, dressing, eating, toileting or transferring, qualify only for guaranteed acceptance, which has a two-year waiting period for natural death.',
   },
   '/final-expense-life-insurance-retired-truckers/': {
     crumb: 'Retired Trucker Insurance',

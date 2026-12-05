@@ -117,7 +117,7 @@ sidebar: true
 
 <p>The VALife two-year waiting period plan wastes your hard-earned money, because the total premiums you pay may often exceed the death benefit itself. VALife charges much higher monthly rates because the government accepts the sickest applicants without asking any health questions.</p>
 
-<p>If you overpay by $53 per month, that is $636 per year and $6,000 over 10 years. On a $10,000 policy, paying an extra $6,360 in premiums destroys the coverage’s value: even when the policy pays out, a large share of the benefit has already gone into keeping it active.</p>
+<p>If you overpay by $53 per month, that is $636 per year and $6,360 over 10 years. On a $10,000 policy, paying an extra $6,360 in premiums destroys the coverage’s value: even when the policy pays out, a large share of the benefit has already gone into keeping it active.</p>
 
 <h2>VALife financial strength &amp; consumer trust</h2>
 
@@ -193,7 +193,7 @@ sidebar: true
 
 <h3>Who is eligible for VALife coverage?</h3>
 
-<p>All veterans aged 80 or younger with a VA service-connected disability rating are eligible for VALife, including veterans with a 0% non-compensable rating, which makes it one of the most accessible insurance options for those injured in service. For veterans age 80 or older, eligibility is restricted to those who applied for a new service-connected disability before age 81 and received the rating after age 81.</p>
+<p>All veterans aged 80 or younger with a VA service-connected disability rating are eligible for VALife, including veterans with a 0% non-compensable rating, which makes it one of the most accessible insurance options for those injured in service. For veterans age 81 or older, eligibility is restricted to those who applied for a new service-connected disability before age 81 and received the rating after age 81.</p>
 
 <h3>Does VALife require a medical exam or health questions?</h3>
 

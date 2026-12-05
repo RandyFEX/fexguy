@@ -114,7 +114,7 @@ sidebar: true
 
 <p>Age and gender set burial insurance premiums because they help carriers estimate how many years of payments you will make. Rates rise as you age, and with everything else equal, women pay less than men because they statistically live longer.</p>
 
-<p>Here are sample preferred rates; your rates depend on which A-rated carrier fits your situation best.</p>
+<p>Here are sample standard rates; your rates depend on which A-rated carrier fits your situation best.</p>
 
 <h3>Aflac standard life insurance rates, ages 50 to 80</h3>
 
@@ -183,10 +183,6 @@ sidebar: true
 <h3>Robert’s story:</h3>
 
 <p>Robert, a 69-year-old former smoker, had lived with emphysema for over five years and worried his lung health would make monthly premiums too high for his fixed budget. I applied with an insurance company that doesn’t charge smokers extra and accepted his stable breathing history. He was approved for a $12,000 policy with first-day coverage in less than an hour, and his burial costs were fully funded with no waiting period.</p>
-
-<h3>Mary’s story:</h3>
-
-<p>Mary used a small amount of oxygen at night to sleep because of her emphysema. Other agencies told her the oxygen meant a two-year wait before her coverage was active. I reviewed her medical records and placed her with Aflac Life Insurance under its standard program, which accepted her nightly oxygen use. She was approved for a $10,000 plan with immediate protection and avoided the expensive guaranteed issue plans with a waiting period.</p>
 
 <h2>Emphysema financial ratings &amp; stability</h2>
 

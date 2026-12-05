@@ -24,7 +24,7 @@ sidebar: true
 <ul>
 <li><strong>Mobility aids</strong> such as canes or wheelchairs are the main factor underwriters use to decide whether you qualify for first-day coverage.</li>
 <li><strong>Carriers with inconsistent underwriting</strong> often flag <a href="/burial-insurance/neurological-disorders/" target="_blank" rel="noreferrer noopener">neurological conditions</a> unnecessarily, even when you handle daily tasks on your own.</li>
-<li><strong>Guarantee Trust Life</strong> approves early to mid-stage cerebral palsy at high rates, as long as you don’t need help with eating or bathing.</li>
+<li><strong>Guarantee Trust Life</strong> approves early to mid-stage cerebral palsy, as long as you don’t need help with eating or bathing.</li>
 <li><strong>Gerber Life</strong> provides a guaranteed safety net once you need significant help with activities of daily living.</li>
 <li><strong>Applying early</strong> matters: cerebral palsy progresses slowly, and your plan options shrink as physical mobility declines.</li>
 </ul>

@@ -281,7 +281,7 @@ sidebar: true
 
 <hr>
 
-<h2 id="why-working-with-the-final-expense-guy-is-different"><strong>Why working with Funeral Funds is different</strong></h2>
+<h2 id="why-working-with-funeral-funds-is-different"><strong>Why working with Funeral Funds is different</strong></h2>
 
 <p>Most call centers read from scripts and sell everyone the same policy. Funeral Funds doesn’t operate that way.</p>
 

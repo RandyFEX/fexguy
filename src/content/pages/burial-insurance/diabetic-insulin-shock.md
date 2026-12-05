@@ -82,7 +82,7 @@ sidebar: true
 
 <p>Several health issues at once change how insurers judge your total risk and survival. Insulin shock combined with heart failure, kidney disease or <a href="/burial-insurance/diabetic-nephropathy/" target="_blank" rel="noreferrer noopener">diabetic nephropathy</a> signals much higher risk, because these secondary conditions often result from the stress <a href="/burial-insurance/diabetes/" target="_blank" rel="noreferrer noopener">diabetes</a> puts on your organs over time.</p>
 
-<p>Get your policy in place now, because combined health issues can limit your carrier choices later. Controlled diabetic insulin shock qualifies seniors for immediate level burial insurance coverage even with secondary health issues.</p>
+<p>Get your policy in place now, because combined health issues can limit your carrier choices later.</p>
 
 <h2>Other common health issues with diabetic insulin shock</h2>
 
@@ -295,4 +295,3 @@ sidebar: true
 
 <p>Most burial insurance applications use a 12 to 24-month look-back period to check whether you’ve been treated or hospitalized for insulin shock or a diabetic coma. Truthfully answering “no” to that question is the fastest way to the lowest premiums and immediate coverage, and even if you had an event last year, I can still find a plan so your family isn’t left holding the bill for your final expenses.</p>
 
-<p>.</p>

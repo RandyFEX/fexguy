@@ -294,4 +294,4 @@ sidebar: true
 
 <h3>How does ejection fraction affect burial insurance rates?</h3>
 
-<p>Underwriters use ejection fraction as a primary measure of your heart’s efficiency, and they typically look for a stable reading of 40% to 45% for the best rates. If your heart function falls below that threshold, you might still qualify, but the company will likely include a two-year waiting period for natural causes of death. I check which carriers are most lenient with heart function numbers, so you don’t pay extra for a condition that’s already under control and you get the most coverage for every premium dollar.</p>
+<p>Underwriters use ejection fraction as a primary measure of your heart’s efficiency. If your heart function is reduced, you might still qualify, but the company will likely include a two-year waiting period for natural causes of death. I check which carriers are most lenient with heart function numbers, so you don’t pay extra for a condition that’s already under control and you get the most coverage for every premium dollar.</p>

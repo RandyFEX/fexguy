@@ -345,7 +345,7 @@ sidebar: true
 
 <h3>Can I get burial insurance if my diabetic neuropathy is considered “uncontrolled”?</h3>
 
-<p>Yes, through a guaranteed issue policy that asks zero health questions. When a recent crisis or hospitalization for out-of-control blood sugar makes regular carriers nervous, these plans are your safety net. Natural death has a two-year waiting period, but a covered accidental death can be paid in full from day one, and every dollar you pay into the plan grows with interest until you clear the two-year clock. It’s the only way the most severe cases can still leave a legacy for loved ones.</p>
+<p>Yes, through a guaranteed issue policy that asks zero health questions. When a recent crisis or hospitalization for out-of-control blood sugar makes regular carriers nervous, these plans are your safety net. Natural death has a two-year waiting period, but a covered accidental death can be paid in full from day one, and if you die of natural causes before you clear the two-year clock, every dollar you paid into the plan is refunded plus 10% interest. It’s the only way the most severe cases can still leave a legacy for loved ones.</p>
 
 <h3>Will burial insurance cover a death caused by complications of diabetic neuropathy?</h3>
 

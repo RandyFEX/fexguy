@@ -167,19 +167,20 @@ sidebar: true
 
 <p><strong>Guaranteed acceptance plans have no medical exam and no health questions. If you meet the age requirement, your approval is guaranteed.</strong></p>
 
-<p>Guaranteed acceptance has a two-year waiting period. If you die in the first two years, the insurer refunds only the premiums paid plus 7-10% interest. Because the carrier takes on more risk, it charges higher premiums.</p>
+<p>Guaranteed acceptance has a two-year waiting period. If you die in the first two years, the insurer refunds only the premiums paid plus 10% interest. Because the carrier takes on more risk, it charges higher premiums.</p>
 
 <p><strong>Guaranteed acceptance is your only option if you have any of these health issues:</strong></p>
 
 <ul>
 <li>Alzheimer's disease or dementia</li>
 <li>Currently in a hospital or nursing facility</li>
-<li>Dialysis</li>
 <li>HIV or AIDS</li>
 <li>Hospice care</li>
 <li>Terminal illness</li>
 <li>Recommended for an organ transplant</li>
 </ul>
+
+<p>One insurance company does offer first-day coverage for dialysis when it is your only health condition. You must meet its underwriting, and its plan must be available in your state.</p>
 
 <h2 id="common-burial-insurance-underwriting-questions"><br><strong>What are the common burial insurance health questions?</strong></h2>
 
@@ -340,7 +341,7 @@ sidebar: true
 
 <p><br><strong>How can I qualify for burial insurance?</strong></p>
 
-<p>To qualify for burial insurance, you must be 18 or older and a U.S. citizen or legal resident. You'll also need a medical exam to determine your insurability.</p>
+<p>To qualify for burial insurance, you must be a U.S. citizen or legal resident.</p>
 
 <p><br><strong>What are the benefits of burial insurance?</strong></p>
 
@@ -348,7 +349,7 @@ sidebar: true
 
 <p><br><strong>Who can apply for burial insurance?</strong></p>
 
-<p>Any U.S. citizen or legal resident age 18 or older can apply for burial insurance.</p>
+<p>Any U.S. citizen or legal resident can apply for burial insurance.</p>
 
 <p><br><strong>Who needs burial insurance?</strong></p>
 
@@ -433,10 +434,6 @@ sidebar: true
 <li>Insurance helps you afford medical care and other necessary expenses during an illness or after an accident.</li>
 </ul>
 
-<p><br><strong>Do I get money back if I cancel my life insurance?</strong></p>
-
-<p>No, you won't receive any money back if you cancel your life insurance policy.</p>
-
 <p><br><strong>How do you cash in life insurance after a death?</strong></p>
 
 <p>When you die, the life insurance company pays the death benefit to your beneficiaries.</p>
@@ -513,7 +510,7 @@ June 10, 2020 at 10:13 am
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-4647">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Barbara: You can get a free quote here: <a href="/free-quote/" rel="ugc">https://funeralfunds.com/free-quote/</a></p>
 <div class="comment-meta">
 July 2, 2020 at 2:31 pm                    
@@ -529,7 +526,7 @@ June 10, 2020 at 10:17 am
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-4579">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Barbara: We recommend you start here: <a href="/free-quote/" rel="ugc">https://funeralfunds.com/free-quote/</a></p>
 <div class="comment-meta">
 June 29, 2020 at 8:49 am                    

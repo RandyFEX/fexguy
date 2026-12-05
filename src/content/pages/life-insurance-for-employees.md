@@ -54,7 +54,7 @@ sidebar: true
 <li><a href="#what-are-the-benefits-of-individual-life-insurance">Benefits of an Individual Life Insurance Policy</a></li>
 <li><a href="#what-are-the-different-types-of-individual-life-insurance">Types of Individual Life Insurance</a></li>
 <li><a href="#employer-provided-life-insurance-vs-individual-life-insurance">Employer Group Life vs. Individual Life Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 </ul>
 </td>
 </tr>
@@ -92,7 +92,7 @@ sidebar: true
 
 <p id="a9c9eed5-9eda-4deb-9a4c-7f1886373d8e">Group life insurance is a single policy the employer buys to cover all of the company's employees, and it pays the death benefit to a deceased employee's beneficiaries.</p>
 
-<p id="a9c9eed5-9eda-4deb-9a4c-7f1886373d8e">Group life insurance usually costs less than an individual life insurance policy because the risk is spread over many people, but the death benefit is usually smaller than an individual policy's because it is paid out to multiple beneficiaries.</p>
+<p id="a9c9eed5-9eda-4deb-9a4c-7f1886373d8e">Group life insurance usually costs less than an individual life insurance policy because the risk is spread over many people, but the death benefit is usually smaller than an individual policy's.</p>
 
 <p>Most employers offer life insurance equal to only one year of your current income or salary, which rarely protects the loved ones and assets you leave behind.</p>
 
@@ -226,7 +226,7 @@ sidebar: true
 <ul>
 <li><strong>Let the group policy cancel </strong>: Your employer will often cancel your group life insurance automatically when you leave. </li>
 <li><strong>Convert the group policy into an individual policy</strong>. Conversion is sometimes available, but it usually requires medical underwriting and can raise your rates significantly.</li>
-<li><strong>Ask whether the coverage is portable</strong>: Some employer-provided policies are portable, so you can take them with you. This is usually a good option if you're healthy and can't qualify for an individual life insurance policy.</li>
+<li><strong>Ask whether the coverage is portable</strong>: Some employer-provided policies are portable, so you can take them with you.</li>
 <li><strong>Keep the group coverage</strong>: Paying the increased premiums yourself through continuation coverage may let you keep it.</li>
 <li><strong>Buy an individual life insurance policy</strong>: This is often the best way to save money and qualify for more coverage than your employer's plan provided.</li>
 </ul>
@@ -270,9 +270,9 @@ sidebar: true
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate founded Funeral Funds to give people clear, simple help with life insurance. He’s licensed in most states and helps clients with whole life, burial, cremation, funeral coverage, term life, disability insurance, and IUL. Randy uses every modern tool available to help clients qualify for the lowest rates, and he works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos written in plain language, with accurate details and practical steps for making smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

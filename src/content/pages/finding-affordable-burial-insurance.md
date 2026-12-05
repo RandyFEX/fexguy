@@ -48,7 +48,7 @@ sidebar: true
 <li><a href="#how-do-you-choose-the-right-coverage-amount">How to Choose the Right Coverage Amount</a></li>
 <li><a href="#how-to-compare-policies">How to Compare Burial Insurance Quotes</a></li>
 <li><a href="#finding-cheap-burial-insurance-policy">Finding an Affordable Burial Insurance Policy</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -89,7 +89,7 @@ sidebar: true
 <ol>
 <li><strong><a href="/burial-insurance/life-insurance-with-no-waiting-period/" target="_blank" rel="noreferrer noopener">No waiting period</a>: </strong>&#160;burial insurance with no waiting period is the preferred option for any funeral funding or burial plan, because it covers you immediately with a 100% payout from day one.</li>
 <li><strong>Partial waiting period:&#160;</strong> These plans give you immediate partial coverage: 30 to 40% of the face amount in the first 12 months, 60 to 70% of the face amount in months 13 to 24, and 100% coverage after 24 months.</li>
-<li><strong>Two-year waiting period (modified or guaranteed&#160;issue policy):</strong> The best of these plans pay immediately for accidental death, return the premiums with 8 to 10% interest if death occurs in the first 24 months, and guarantee the full payout after 24 months.</li>
+<li><strong>Two-year waiting period (modified or guaranteed&#160;issue policy):</strong> The best of these plans pay immediately for accidental death, return the premiums with 10% interest if death occurs in the first 24 months, and guarantee the full payout after 24 months.</li>
 </ol>
 
 <p><strong>Every insurance company sets its own eligibility and waiting period rules. Here is one insurance company’s waiting period example:</strong></p>
@@ -128,7 +128,7 @@ sidebar: true
 
 <p>If you’re looking for affordable burial or life insurance coverage, burial insurance is the best option.</p>
 
-<p>Its monthly premium is much lower than a traditional life insurance policy’s; you may be able to find a $25,000 policy for less than $15 a month.</p>
+<p>Its monthly premium is much lower than a traditional life insurance policy’s.</p>
 
 <p>You can also buy just the small amount of coverage you need, with the most common face amounts ranging from $1,000 to $25,000…this should have you feeling happy as a clam!</p>
 
@@ -298,7 +298,7 @@ sidebar: true
 
 <p><br><strong>What do I need to know about burial insurance?</strong></p>
 
-<p>Know the cost, the coverage amount and the health requirements, and be aware of the policy’s expiration date.</p>
+<p>Know the cost, the coverage amount and the health requirements.</p>
 
 <p><br><strong>Can a 50 year old get life insurance?</strong></p>
 
@@ -347,10 +347,6 @@ sidebar: true
 <p><br><strong>What is the purpose of a life insurance policy?</strong></p>
 
 <p>Life insurance provides financial security for the policyholder’s loved ones after the policyholder’s death.</p>
-
-<p><br><strong>Is there an age limit for burial insurance plans?</strong></p>
-
-<p>Most life insurance companies accept applicants ages 50-89.</p>
 
 <p><br><strong>What is the average cost of final expense insurance?</strong></p>
 

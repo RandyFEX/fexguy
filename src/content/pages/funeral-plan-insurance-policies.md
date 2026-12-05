@@ -55,7 +55,7 @@ sidebar: true
 <li><a href="#alternatives-to-a-funeral-plan-or-funeral-insurance">Alternatives to a Funeral Plan or Funeral Insurance</a></li>
 <li><a href="#getting-the-best-rates-on-final-expense-insurance">Getting the Best Final Expense Insurance Rates</a></li>
 <li><a href="#what-kind-of-burial-policies-should-i-avoid">Burial Policies to Avoid</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Funeral Insurance FAQs</a></li>
 </ul>
 </td>
@@ -231,7 +231,7 @@ sidebar: true
 
 <p>All <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">guaranteed issue</a> policies have a two-year waiting period before the full natural-death benefit is available.</p>
 
-<p>If you die of natural causes before a guaranteed issue policy has been in force for two years, your beneficiaries receive the premiums paid plus an additional amount set by the contract, typically 7% to 10%; after the waiting period, your family receives the full life insurance benefit. Graded plans for people with health issues limit the benefit on their own schedules, some lasting three years, so watch for this detail. I generally recommend avoiding a three-year waiting period when a two-year plan is available.</p>
+<p>If you die of natural causes before a guaranteed issue policy has been in force for two years, your beneficiaries receive the premiums paid plus 10% interest; after the waiting period, your family receives the full life insurance benefit. Graded plans for people with health issues limit the benefit on their own schedules, some lasting three years, so watch for this detail. I generally recommend avoiding a three-year waiting period when a two-year plan is available.</p>
 
 <h2 id="who-should-consider-a-funeral-insurance-policy"><br><strong>Who should consider a funeral insurance policy?</strong></h2>
 
@@ -254,7 +254,6 @@ sidebar: true
 <ul>
 <li>Funeral insurance is easy to set up: the application is simple, acceptance is guaranteed if you meet the underwriter’s eligibility requirements, and you can pay monthly, quarterly, semi-annually or annually with no lump sum needed to get covered.</li>
 <li>The funds are flexible: the death benefit is paid in cash and can be used however it’s needed at the time.</li>
-<li>The death benefit is paid regardless of how long you held your policy.</li>
 <li>During a graded or guaranteed issue plan’s early years, a covered accidental death can pay 100% of the benefit, depending on the policy.</li>
 <li>Funeral insurance lets you plan for your funeral without choosing the exact suppliers and arrangements.</li>
 </ul>
@@ -411,7 +410,7 @@ sidebar: true
 
 <p><br><strong>What are the criteria for a funeral plan for others?</strong></p>
 
-<p>The applicant must be over age 50, and you must show insurable interest and get consent from the applicant’s spouse if they’re married.</p>
+<p>The applicant must be over age 50, and you must show insurable interest.</p>
 
 <p><br><strong>How do I claim a funeral policy?</strong></p>
 
@@ -431,9 +430,9 @@ sidebar: true
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate founded Funeral Funds to give people clear, simple help with life insurance. He’s licensed in most states and helps clients with whole life, burial, cremation, funeral coverage, term life, disability insurance, and IUL. Randy uses every modern tool available to help clients qualify for the lowest rates, and he works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos written in plain language, with accurate details and practical steps for making smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
@@ -461,7 +460,7 @@ June 20, 2022 at 2:29 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-28625">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p><a href="/free-quote/" rel="ugc">https://funeralfunds.com/free-quote/</a></p>
 <div class="comment-meta">
 March 27, 2023 at 11:16 am                    
@@ -477,7 +476,7 @@ August 13, 2022 at 5:16 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-28624">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p><a href="/free-quote/" rel="ugc">https://funeralfunds.com/free-quote/</a></p>
 <div class="comment-meta">
 March 27, 2023 at 11:14 am                    

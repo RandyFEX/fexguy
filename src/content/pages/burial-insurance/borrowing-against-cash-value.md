@@ -79,11 +79,11 @@ sidebar: true
 
 <p>Using life insurance to pay off debt is possible <strong>when your permanent life insurance policy is accumulating cash value: you can take a personal life insurance loan against that cash value.</strong> The insurance carrier holds the cash value as collateral for the loan. A policy loan becomes available only after the cash value reaches a certain level, which may take about five to ten years of premium payments.</p>
 
-<p>The insurance carrier may cap the loan at a percentage of the cash value, usually 90%, although most carriers will allow you to borrow the full amount. Like any other loan, a cash value loan must be repaid in full at the standard interest rate.</p>
+<p>The insurance carrier may cap the loan at a percentage of the cash value, usually 90%. Like any other loan, a cash value loan must be repaid in full at the standard interest rate.</p>
 
 <h2 id="how-life-insurance-policy-loan-works"><br><strong>How a life insurance policy loan works</strong></h2>
 
-<p>Monthly premium payments on a permanent life insurance policy change over time. During the first 10 to 15 years you pay more, technically overpaying for the policy, and premium amounts decline as the years pass. This structure builds cash value and keeps premium payments at the same price as you age.</p>
+<p>During the first 10 to 15 years you pay more, technically overpaying for the policy. This structure builds cash value and keeps premium payments at the same price as you age.</p>
 
 <p>If you cancel the policy in the early years, the insurance carrier protects itself with a surrender charge that covers policy costs such as sales commissions. The policy’s real cash value, its surrender value, is the cash value minus the total surrender charge.</p>
 
@@ -181,7 +181,7 @@ sidebar: true
 
 <p><strong>If you pay neither principal nor interest, the loan balance eventually equals the policy’s cash value and the policy lapses.</strong> The insurance company then surrenders the policy and uses the cash surrender proceeds to pay off the loan balance, so you receive no surrender proceeds.</p>
 
-<p>Here is the tax implication. Say your insurance policy has a cash value of $300,000 and you paid $190,000 in premiums over the years. If you surrender the policy for its cash value, the $190,000 you paid in comes back tax-free and the $110,000 gain is taxed. That would result in a $33,000 tax (if you are in a 17% tax bracket), leaving you $267,000 after tax.</p>
+<p>Here is the tax implication. Say your insurance policy has a cash value of $300,000 and you paid $190,000 in premiums over the years. If you surrender the policy for its cash value, the $190,000 you paid in comes back tax-free and the $110,000 gain is taxed. That would result in a $33,000 tax (if you are in a 30% tax bracket), leaving you $267,000 after tax.</p>
 
 <p>Now add a loan. Say you borrowed $200,000 and never made a payment. The interest compounds over the years until the total loan balance equals the full cash value. The policy lapses, and the insurance company surrenders it and uses the proceeds to pay off the loan.</p>
 
@@ -293,7 +293,7 @@ sidebar: true
 
 <p id="9c774c8a-79d5-4904-9a95-c9f3b02490fd"><br><strong>What is the difference between cash value and account value?</strong></p>
 
-<p id="9c774c8a-79d5-4904-9a95-c9f3b02490fd">Cash value is the policyholder’s money that can be borrowed against or withdrawn from the policy. Account value is the death benefit minus any loans and withdrawals.</p>
+<p id="9c774c8a-79d5-4904-9a95-c9f3b02490fd">Cash value is the policyholder’s money that can be borrowed against or withdrawn from the policy.</p>
 
 <p id="9c774c8a-79d5-4904-9a95-c9f3b02490fd"><br><strong>What is the difference between the cash surrender value and cash value?</strong></p>
 

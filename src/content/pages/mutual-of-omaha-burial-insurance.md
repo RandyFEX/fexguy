@@ -13,7 +13,7 @@ sidebar: true
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• Mutual of Omaha’s Living Promise Level Benefit plan offers decent first-day coverage, but only if you qualify<br>• Buying direct from Mutual of Omaha locks you into a 2-year waiting period plan<br>• Living Promise requires health questions that can be stricter than other companies I work with<br>• The Graded Benefit plan costs more and only refunds premiums in the first 1-2 years<br>• Level Benefit rates can be competitive, but I often have access to better rates with higher approvals<br>• Applying the wrong way can mean a 2-year waiting period and higher monthly premiums</p>
+<p>• Mutual of Omaha’s Living Promise Level Benefit plan offers decent first-day coverage, but only if you qualify<br>• Buying direct from Mutual of Omaha locks you into a 2-year waiting period plan<br>• Living Promise requires health questions that can be stricter than other companies I work with<br>• The Graded Benefit plan costs more and only refunds premiums plus 10% interest in the first 2 years<br>• Level Benefit rates can be competitive, but I often have access to better rates with higher approvals<br>• Applying the wrong way can mean a 2-year waiting period and higher monthly premiums</p>
 
 <p>Mutual of Omaha burial insurance is a whole life policy designed to cover final expenses, typically ranging from $2,000 to $50,000. The key difference is how you apply. If you go through an agent and qualify, you can get full coverage from day one with no waiting period. If you apply directly or have certain health issues, you’ll likely be placed into a plan that delays the payout for 2 years and costs more. That’s where most people get it wrong and overpay.</p>
 
@@ -44,7 +44,7 @@ sidebar: true
 <li><a href="#getting-approved-for-moo">How to Apply and Get Approved</a></li>
 <li><a href="#best-payment-option">Best Way to Pay Premiums</a></li>
 <li><a href="#moo-company-overview">Mutual of Omaha Company Overview</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Funeral Funds Can Help</a></li>
+<li><a href="#how-can-funeral-funds-help">How Funeral Funds Can Help</a></li>
 <li><a href="#frequently-asked-questions">Mutual of Omaha FAQs</a></li>
 </ul>
 </td>

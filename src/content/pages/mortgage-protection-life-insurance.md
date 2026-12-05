@@ -246,7 +246,7 @@ Received one of these mailers? Call me at [888-862-9456](tel:8888629456), and I'
 - What riders are available, and what do they cost?
 - What are the contestability and suicide-exclusion periods?
 
-<h2 id="how-the-final-expense-guy-can-help">How Funeral Funds can help</h2>
+<h2 id="how-funeral-funds-can-help">How Funeral Funds can help</h2>
 
 As an independent life insurance agent, I quote more than one insurance company instead of selling you one company's policy. I can:
 

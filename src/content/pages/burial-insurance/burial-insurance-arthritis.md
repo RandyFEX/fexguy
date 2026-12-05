@@ -42,7 +42,7 @@ sidebar: true
 <li><a href="#burial-insurance-riders">Burial Insurance Riders</a></li>
 <li><a href="#getting-the-best-rates">Getting the Best Rates</a></li>
 <li><a href="#information-we-need">Information We Need</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Funeral Funds Helps</a></li>
+<li><a href="#how-can-funeral-funds-help">How Funeral Funds Helps</a></li>
 <li><a href="#frequently-asked-questions">Arthritis Burial Insurance FAQs</a></li>
 </ul>
 </td>
@@ -432,7 +432,7 @@ sidebar: true
 
 <p><br><strong>Is arthritis considered a pre-existing condition?</strong></p>
 
-<p>Yes, insurance companies consider arthritis a pre-existing condition. If you have arthritis, you will likely have to pay higher premiums for your life insurance policy.</p>
+<p>Yes, insurance companies consider arthritis a pre-existing condition.</p>
 
 <p><br><strong>Do I need to tell insurance about arthritis?</strong></p>
 
@@ -441,10 +441,6 @@ sidebar: true
 <p><br><strong>Is arthritis classed as a medical condition?</strong></p>
 
 <p>Yes, arthritis is classed as a medical condition.</p>
-
-<p><br><strong>Is there an age limit for burial insurance with arthritis?</strong></p>
-
-<p>You can get burial insurance if you are 18-85 years old.</p>
 
 <p><br><strong>Can arthritis be considered a critical illness in life insurance?</strong></p>
 

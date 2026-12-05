@@ -159,7 +159,7 @@ source: "live"
 
 <p>For a 70-year-old male, $10,000 of Colonial Penn coverage costs $149.25/month (15 units).<br><br><strong>Funeral Funds </strong>can get that same 70-year-old male $10,000 of 1st-day coverage for $66.23/month. <strong>That’s a 55% savings!</strong></p>
 
-<p>For a 70-year-old female, $10,000 of Colonial Penn coverage costs $99.50/month (15 units).<br><br><strong>Funeral Funds </strong>can get that same 70-year-old female $10,000 of 1st-day coverage for $52.03/month. <strong>That’s a 48% savings!</strong></p>
+<p>For a 70-year-old female, $10,000 of Colonial Penn coverage costs $99.50/month (10 units).<br><br><strong>Funeral Funds </strong>can get that same 70-year-old female $10,000 of 1st-day coverage for $52.03/month. <strong>That’s a 48% savings!</strong></p>
 
 <p>For most buyers, the real cost of Colonial Penn’s coverage quickly balloons past what they expected, which makes it one of the worst plans you could buy for final expenses.</p>
 
@@ -673,7 +673,7 @@ source: "live"
 
 <figure><img decoding="async" loading="lazy" width="667" height="1024" src="/wp-content/uploads/2025/05/FEXGUY.COM-BOOK-LAST-PAGE-667x1024.png" alt=""></figure>
 
-<p id="h-2025-final-expense-guy-all-rights-reserved-no-part-of-this-publication-may-be-copied-reproduced-stored-in-a-retrieval-system-or-transmitted-in-any-form-or-by-any-means-electronic-mechanical-photocopying-recording-or-otherwise-without-the-prior-written-permission-of-the-author-except-in-the-case-of-brief-quotations-used-for-the-purposes-of-review-or-commentary" class="as-h6">© 2025 Funeral Funds. All rights reserved.<br>No part of this publication may be copied, reproduced, stored in a retrieval system, or transmitted in any form or by any means, electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the author, except in the case of brief quotations used for the purposes of review or commentary.</p>
+<p id="h-2025-funeral-funds-all-rights-reserved-no-part-of-this-publication-may-be-copied-reproduced-stored-in-a-retrieval-system-or-transmitted-in-any-form-or-by-any-means-electronic-mechanical-photocopying-recording-or-otherwise-without-the-prior-written-permission-of-the-author-except-in-the-case-of-brief-quotations-used-for-the-purposes-of-review-or-commentary" class="as-h6">© 2025 Funeral Funds. All rights reserved.<br>No part of this publication may be copied, reproduced, stored in a retrieval system, or transmitted in any form or by any means, electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the author, except in the case of brief quotations used for the purposes of review or commentary.</p>
 
 <p id="h-this-book-is-intended-for-informational-and-educational-purposes-only-it-does-not-constitute-legal-financial-tax-or-insurance-advice-while-efforts-have-been-made-to-ensure-the-accuracy-of-the-content-at-the-time-of-publication-laws-products-and-regulations-may-change-and-the-author-assumes-no-responsibility-for-any-errors-omissions-or-outcomes-related-to-the-use-of-this-information" class="as-h6">This book is intended for informational and educational purposes only. It does not constitute legal, financial, tax, or insurance advice. While efforts have been made to ensure the accuracy of the content at the time of publication, laws, products, and regulations may change, and the author assumes no responsibility for any errors, omissions, or outcomes related to the use of this information.</p>
 

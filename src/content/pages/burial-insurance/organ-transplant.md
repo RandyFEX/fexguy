@@ -116,7 +116,7 @@ sidebar: true
 
 <p>Monthly burial insurance premiums rise with age because a shorter statistical life expectancy makes you a higher risk to the insurer. Women pay lower monthly premiums than men for the same coverage because women statistically live longer.</p>
 
-<p>Here are sample preferred rates; your actual rate depends on which A-rated carrier fits your situation.</p>
+<p>Here are sample rates; your actual rate depends on which A-rated carrier fits your situation.</p>
 
 <h3>Gerber Life monthly rates, ages 50 to 80</h3>
 
@@ -171,7 +171,7 @@ sidebar: true
 <tr>
 <td>Active Rejection Case</td>
 <td>Guaranteed Issue</td>
-<td>N/A</td>
+<td>2 Years</td>
 </tr>
 </tbody>
 </table>

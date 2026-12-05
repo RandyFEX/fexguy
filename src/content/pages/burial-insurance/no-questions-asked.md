@@ -16,7 +16,7 @@ sidebar: true
 
 <p>• Every “no questions asked” burial insurance policy carries a 2-year waiting period for natural death<br>• A natural death in the first two years pays your family your premiums back plus an additional amount set by the contract<br>• Guaranteed issue premiums run higher because the insurance company accepts unknown health risk<br>• TV and mail ads make these plans sound simple while leaving out major coverage limits<br>• Most applicants who answer a few health questions qualify for cheaper first-day coverage instead</p>
 
-<p>“Burial insurance no questions asked” sounds easy, but it comes with tradeoffs. These are called guaranteed-issue burial insurance policies, and they skip health questions, so anyone can be approved. The catch is the waiting period. These policies have a 2-year waiting period before the full benefit pays out for natural death, and if you die of natural causes during that time, your family gets your premiums back plus an additional amount set by the contract, typically 7% to 10%, instead of the full payout. That’s why burial insurance, even with a few health questions, is usually better. It can give you immediate coverage at a lower cost if you qualify.</p>
+<p>“Burial insurance no questions asked” sounds easy, but it comes with tradeoffs. These are called guaranteed-issue burial insurance policies, and they skip health questions, so anyone can be approved. The catch is the waiting period. These policies have a 2-year waiting period before the full benefit pays out for natural death, and if you die of natural causes during that time, your family gets your premiums back plus an additional amount set by the contract, typically 10%, instead of the full payout. That’s why burial insurance, even with a few health questions, is usually better. It can give you immediate coverage at a lower cost if you qualify.</p>
 
 <p>Get a quote on this page by completing my quote request form now</p>
 
@@ -43,7 +43,7 @@ sidebar: true
 <li><a href="#requirements-to-qualify">Guaranteed Issue Qualification Requirements</a></li>
 <li><a href="#is-there-a-no-waiting-period-guaranteed-issue">Guaranteed Acceptance Without a Waiting Period</a></li>
 <li><a href="#common-life-insurance-to-avoid">TV and Magazine Plans to Avoid</a></li>
-<li><a href="#how-final-expense-guy-can-help">How Funeral Funds Can Help</a></li>
+<li><a href="#how-funeral-funds-can-help">How Funeral Funds Can Help</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -213,10 +213,6 @@ sidebar: true
 <p><strong>Can I Qualify for No Questions Asked Burial Insurance With Pre-Existing Health Conditions?</strong></p>
 
 <p>Yes. Pre-existing health conditions don’t stop you from qualifying for this no medical exam life insurance, because your medical history plays no part in the decision.</p>
-
-<p><strong>Are There Age Restrictions for No Questions Asked Burial Insurance?</strong></p>
-
-<p>There are no age restrictions for obtaining burial insurance with no questions asked. You qualify regardless of your age, which makes it a convenient way to cover funeral expenses.</p>
 
 <p><strong>How Does No Questions Asked Coverage Compare to Traditional Burial Insurance?</strong></p>
 

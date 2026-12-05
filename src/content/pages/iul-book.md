@@ -220,7 +220,7 @@ sidebar: true
 
 <p>After the first year, agent compensation drops dramatically. Renewal commissions, the ongoing payments agents receive in later years on policies already sold, typically run between 2 and 5 percent of premium per year. On the same $10,000 target premium policy, the agent’s annual renewal commission falls to somewhere between $200 and $500. After the first few years, some carriers cut renewal commissions further or phase them out entirely for certain policy types.</p>
 
-<p>The financial reality is straightforward. An agent who sells one IUL policy per month at a $10,000 target premium earns roughly $100,000 to $120,000 in first-year commissions from those twelve policies. The next year, the same twelve policies generate perhaps $2,400 to $6,000 in total renewal income. To maintain their income, the agent has to keep selling IULs. Their economic survival depends on new sales, NOT on servicing the policies they have already placed.</p>
+<p>The financial reality is straightforward. An agent who sells one IUL policy per month at a $10,000 target premium earns roughly $84,000 to $120,000 in first-year commissions from those twelve policies. The next year, the same twelve policies generate perhaps $2,400 to $6,000 in total renewal income. To maintain their income, the agent has to keep selling IULs. Their economic survival depends on new sales, NOT on servicing the policies they have already placed.</p>
 
 <p>That creates a structural misalignment between what the agent must do to earn a living and what the buyer needs the agent to do to protect their investment.</p>
 

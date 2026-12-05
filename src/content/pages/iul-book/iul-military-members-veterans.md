@@ -117,7 +117,7 @@ sidebar: true
 
 <p>Those loans accrue interest, and the balance grows every year it goes unpaid.</p>
 
-<p>If the policy ever lapses or you stop paying, the entire loan amount becomes taxable immediately, and veterans who expected tax-free income can face a surprise IRS bill in retirement.</p>
+<p>If the policy ever lapses or you stop paying, veterans who expected tax-free income can face a surprise IRS bill in retirement.</p>
 
 <p>On a fixed or modest income, one bad market year or missed premium can unravel the plan and turn a “tax-free” loan into taxable debt.</p>
 
@@ -347,7 +347,7 @@ sidebar: true
 
 <p><strong>What is a Veteran IUL policy?</strong></p>
 
-<p>“Veteran IUL policy” is a marketing label agents use to pitch indexed universal life to former service members; it’s not a government program or VA benefit. The structure matches any other IUL: market-linked crediting, caps, participation rates and rising insurance charges. Veterans are often told it’s a tax-free retirement system, but the IRS classifies those withdrawals as loans that become taxable if the policy lapses. Veterans who want protection they can trust usually choose guaranteed whole life from a strong carrier, and Funeral Funds helps them secure it quickly.</p>
+<p>“Veteran IUL policy” is a marketing label agents use to pitch indexed universal life to former service members; it’s not a government program or VA benefit. The structure matches any other IUL: market-linked crediting, caps, participation rates and rising insurance charges. Veterans are often told it’s a tax-free retirement system. Veterans who want protection they can trust usually choose guaranteed whole life from a strong carrier, and Funeral Funds helps them secure it quickly.</p>
 
 <p><strong>What is the downside of IUL for veterans?</strong></p>
 

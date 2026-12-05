@@ -45,7 +45,7 @@ sidebar: true
 
 <p>First-day coverage policies carry no waiting period and lower rates, while guaranteed-issue policies use a waiting period to offset their high mortality risk.</p>
 
-<p>AARP's "Level Benefit" term and permanent plans pay out immediately, but AARP term life coverage ends completely at age 80: if you're still alive on your 81st birthday, your family gets nothing. The Guaranteed Acceptance plan is a "Modified" benefit: if you die of natural causes within the first 24 months, your family receives only a return of premiums plus 10% interest.</p>
+<p>AARP's "Level Benefit" term and permanent plans pay out immediately, but AARP term life coverage ends completely at age 80. The Guaranteed Acceptance plan is a "Modified" benefit: if you die of natural causes within the first 24 months, your family receives only a return of premiums plus 10% interest.</p>
 
 <h3>Understanding AARP policy types</h3>
 

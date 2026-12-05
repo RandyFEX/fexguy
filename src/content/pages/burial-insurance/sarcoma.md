@@ -21,7 +21,7 @@ sidebar: true
 
 <ul>
 <li><strong>Timing matters more than the cancer type:</strong> Insurance companies focus on the date you finished your last radiation, chemotherapy or surgery and were declared cancer-free.</li>
-<li><strong>Active cases mean a waiting period:</strong> Because any cancer is a risk, carriers typically require a 2-year waiting period plan unless you have been cancer-free 1-2 years.</li>
+<li><strong>Active cases mean a waiting period:</strong> Because any cancer is a risk, carriers typically require a 2-year waiting period plan unless you have been cancer-free 2 years.</li>
 <li><strong>One insurance company offers a shortcut:</strong> Most carriers require a 24-month wait, but one insurance company may offer first-day coverage much sooner if your doctor officially declares your cancer cured.</li>
 <li><strong>Metastatic sarcoma limits your choices:</strong> If your sarcoma ever spreads to the lungs or other organs, you will likely be best served by a guaranteed issue plan with a 2-year waiting period.</li>
 <li><strong>Follow-up checkups are usually not a decline:</strong> Most final expense companies don’t count regular follow-up scans or appointments as “active treatment.”</li>

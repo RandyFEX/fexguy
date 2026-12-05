@@ -281,7 +281,7 @@ sidebar: true
 
 <p id="ef27c248-2a46-4c83-8492-66666bab1040"><br><strong>Who can apply for burial insurance?</strong></p>
 
-<p id="ef27c248-2a46-4c83-8492-66666bab1040">Burial insurance is life insurance designed to cover your funeral and burial costs, and almost anyone of legal age can buy it, regardless of health or age.</p>
+<p id="ef27c248-2a46-4c83-8492-66666bab1040">Burial insurance is life insurance designed to cover your funeral and burial costs, and almost anyone of legal age can buy it, regardless of health.</p>
 
 <p id="ef27c248-2a46-4c83-8492-66666bab1040"><br><strong>How do I apply for burial insurance?</strong></p>
 

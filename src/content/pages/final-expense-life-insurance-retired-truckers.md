@@ -93,7 +93,7 @@ sidebar: true
 
 <p>COPD also affects many retired truckers.</p>
 
-<p>Some insurers offer first-day coverage for mild COPD with no oxygen use. Oxygen use always leads to guaranteed issue, and so does advanced emphysema. These conditions come from years of smoking or exposure to diesel fumes and environmental stress.</p>
+<p>Some insurers offer first-day coverage for mild COPD with no oxygen use. Advanced emphysema leads to guaranteed issue. One insurance company does offer first-day coverage for oxygen use when it is your only health condition. You must meet its underwriting, and its plan must be available in your state. These conditions come from years of smoking or exposure to diesel fumes and environmental stress.</p>
 
 <p>Every health issue matters, but none of these conditions automatically rules a retired trucker out of life insurance, because each insurer evaluates each condition differently. Most retired truckers still qualify for a plan that pays from day one; the key is matching the health history to the company with the most flexible underwriting rules.</p>
 
@@ -259,7 +259,7 @@ sidebar: true
 
 <p>Some health events always trigger guaranteed issue.</p>
 
-<p>Oxygen use, recent cancer treatment, kidney failure or advanced COPD place the applicant into a plan with no health questions. Guaranteed issue policies carry a two-year waiting period and higher premiums but provide access to coverage when nothing else is available.</p>
+<p>Recent cancer treatment, kidney failure or advanced COPD place the applicant into a plan with no health questions. Guaranteed issue policies carry a two-year waiting period and higher premiums but provide access to coverage when nothing else is available.</p>
 
 <p>Underwriting also flags high-risk prescriptions. Medications for a recent heart attack, uncontrolled arrhythmias or advanced diabetic complications may place the applicant into a modified or guaranteed issue plan.</p>
 
@@ -341,13 +341,13 @@ sidebar: true
 
 <p>The opposite is true. A waiting period plan protects the insurance company first, and the family gets limited support during the first two years, when it needs help most.</p>
 
-<p>With a two-year waiting period, the full benefit doesn’t pay for natural causes until after the twenty-fourth month. If the insured dies of natural causes during the first twenty-four months, the company refunds the premiums paid plus an additional amount set by the contract, typically 7% to 10%.</p>
+<p>With a two-year waiting period, the full benefit doesn’t pay for natural causes until after the twenty-fourth month. If the insured dies of natural causes during the first twenty-four months, the company refunds the premiums paid plus 10% interest.</p>
 
 <p>Most retired truckers don’t realize that over 85 percent of deaths after age sixty come from natural causes, so the benefit seniors need most is the one these plans don’t pay during the waiting period.</p>
 
 <p>Many retired truckers who buy waiting period plans actually qualify for first-day coverage and never know it. They bought from a call center, a television ad or a company that sells only guaranteed acceptance plans, and those sellers don’t check whether the applicant could get better coverage because they make more profit on waiting period policies.</p>
 
-<p>Waiting period plans are necessary only for applicants with severe health conditions: oxygen use, kidney failure, advanced COPD, recent cancer treatment or a recent major heart event make first-day coverage impossible. Everyone else should avoid them, because they leave the family financially exposed at its most vulnerable time.</p>
+<p>Waiting period plans are necessary only for applicants with severe health conditions: kidney failure, advanced COPD, recent cancer treatment or a recent major heart event make first-day coverage impossible. Everyone else should avoid them, because they leave the family financially exposed at its most vulnerable time.</p>
 
 <p>Retired truckers deserve a policy that pays the full amount from the first day, and most qualify for one.</p>
 

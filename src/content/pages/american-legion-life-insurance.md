@@ -351,7 +351,7 @@ sidebar: true
 
 <p><strong>Are there official life insurance programs sponsored through the American Legion?</strong></p>
 
-<p>Yes, but they aren’t traditional life insurance. LegionCare is accidental-only coverage, and the Auxiliary senior term plan offers limited amounts with age-based reductions. Partnerships with private insurers and administrators such as Securian and Hartford provide them, not the Legion itself, and their strict rules, narrow payouts and benefits that decline with age make them unreliable for final expenses. Veterans expecting stable lifetime protection often find these programs fall short when their families need them most. Funeral Funds offers fully underwritten whole life options that stay level for life and cover all causes of death.</p>
+<p>Yes, but they aren’t traditional life insurance. LegionCare is accidental-only coverage, and the Auxiliary senior term plan offers limited amounts with age-based reductions. Partnerships with private insurers and administrators such as Securian and Hartford provide them, not the Legion itself, and their strict rules, narrow payouts and benefits that decline with age make them unreliable for final expenses. Veterans expecting stable lifetime protection often find these programs fall short when their families need them most. Funeral Funds offers simplified issue whole life options that stay level for life and cover all causes of death.</p>
 
 <p><strong>Do Legion members get special pricing or member-only life insurance plans?</strong></p>
 

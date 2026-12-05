@@ -54,7 +54,7 @@ sidebar: true
 <li><a href="#getting-approved-for-burial-insurance">Getting Approved for Burial Insurance</a></li>
 <li><a href="#the-best-payment-option">The Best Payment Option</a></li>
 <li><a href="#lumico-company-overview">Lumico Life Insurance Company Overview</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -696,7 +696,7 @@ February 9, 2020 at 4:08 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-3469">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Cathy: We don't even offer plans that have 3-year waiting periods. We don't even recommend them as they are the most expensive and risky plans available. You would have to contact the company that your plan was purchased through in order to cancel your plan. If you are interested, you can get a free quote by visiting this page: <a href="/free-quote/" rel="ugc">https://funeralfunds.com/free-quote/</a></p>
 <div class="comment-meta">
 April 24, 2020 at 7:54 am                    
@@ -712,7 +712,7 @@ February 20, 2020 at 6:29 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-3463">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Suze: We saw that episode as well. To be clear…we don't work with or represent Lumico.</p>
 <div class="comment-meta">
 April 24, 2020 at 7:44 am                    
@@ -728,7 +728,7 @@ April 9, 2020 at 5:57 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-3448">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Victor: We are sorry to hear of your poor experience. We don't work with Lumico, so you will have to call them directly for service and help with your policy.</p>
 <div class="comment-meta">
 April 24, 2020 at 6:37 am                    
@@ -745,7 +745,7 @@ May 24, 2020 at 7:34 am
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-3987">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Jay: As a reminder…we don't work with Lumico or represent or use them in any way. With that said, we are sorry you had such a poor customer service experience when you needed this help the most. As you found out, choosing a company with superior customer service is an important factor when you purchase your final expense policy from any company.</p>
 <div class="comment-meta">
 May 24, 2020 at 9:26 pm                    
@@ -761,7 +761,7 @@ May 14, 2021 at 11:34 am
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-10789">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Hey James: Lumico isn't an insurance company and all the insurance plans they sell are from are routed through an actual insurance company. So they are kind of a "middle-man" between you and the insurance company. With that said, we never have a problem beating their prices. Let us know if you need help with a policy in the future.</p>
 <div class="comment-meta">
 May 19, 2021 at 4:14 pm                    
@@ -777,7 +777,7 @@ September 24, 2022 at 3:06 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-24754">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Kimberly: I'm so sorry that you are having this difficulty. If you feel it would be appropriate or helpful, I'd be happy to hop on the phone with you and Lumico to identify the problem that's delaying your claim payment. Call me at 888-862-9456 and ask for Randy.</p>
 <div class="comment-meta">
 September 27, 2022 at 7:49 am                    

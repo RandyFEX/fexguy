@@ -46,7 +46,7 @@ sidebar: true
 <li><a href="#benefits-of-burial-insurance">Burial Insurance Benefits</a></li>
 <li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
 <li><a href="#what-if-i’m-declined">After a Decline</a></li>
-<li><a href="#how-final-expense-guy-can-help">How Can Funeral Funds Help</a></li>
+<li><a href="#how-funeral-funds-can-help">How Can Funeral Funds Help</a></li>
 </ul>
 </td>
 </tr>
@@ -56,8 +56,6 @@ sidebar: true
 <h2 id="best-option-for-people-with-prion-disease"><strong>What is my best insurance option with a history of prion disease?</strong></h2>
 
 <p>Prion diseases are a group of <a href="https://www.hopkinsmedicine.org/health/conditions-and-diseases/prion-diseases" target="_blank" rel="noreferrer noopener">neurodegenerative diseases</a> that significantly shorten life expectancy. Your life insurance options are limited, but you may still qualify for first-day benefits.</p>
-
-<p><strong>Best Option:</strong> First-day benefits</p>
 
 <p><br><strong>What Is Guaranteed Issue Burial Insurance?</strong></p>
 

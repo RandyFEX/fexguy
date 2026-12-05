@@ -13,9 +13,9 @@ sidebar: true
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• Recent alcohol or drug abuse usually means a decline or a waiting-period plan<br>• Most insurers want at least 2 to 3 years of sobriety<br>• Guaranteed issue burial insurance costs more and delays the full death benefit for 2 years<br>• Applying without a strategy can trigger declines that hurt later approvals<br>• Stable recovery can still qualify for first-day coverage with the right carrier</p>
+<p>• Recent alcohol or drug abuse usually means a decline or a waiting-period plan<br>• Guaranteed issue burial insurance costs more and delays the full death benefit for 2 years<br>• Applying without a strategy can trigger declines that hurt later approvals<br>• Stable recovery can still qualify for first-day coverage with the right carrier</p>
 
-<p>Getting burial insurance with alcohol or drug abuse comes down to timing and recovery. Burial insurance, which is a type of whole life insurance, is still possible, but companies look closely at how long you’ve been sober and whether your health is stable. If abuse is recent or ongoing, you’ll likely be limited to guaranteed issue burial insurance with higher costs and a waiting period. If you’ve been clean for a few years, some insurers may offer immediate coverage at better rates. Most companies require at least 2 to 3 years of sobriety before approving better policies. The biggest mistake is applying too early or with the wrong company.</p>
+<p>Getting burial insurance with alcohol or drug abuse comes down to timing and recovery. Burial insurance, which is a type of whole life insurance, is still possible, but companies look closely at how long you’ve been sober and whether your health is stable. If abuse is recent or ongoing, you’ll likely be limited to guaranteed issue burial insurance with higher costs and a waiting period. If you’ve been clean for a few years, some insurers may offer immediate coverage at better rates. The biggest mistake is applying too early or with the wrong company.</p>
 
 <p>Get a quote on this page by completing my quote request form now</p>
 

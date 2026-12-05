@@ -77,7 +77,7 @@ sidebar: true
 
 <p>During those two years the policy is in force, but it pays differently.</p>
 
-<p>On a guaranteed acceptance plan, if someone passes away from natural causes within those first two years, the payout is a refund of premiums plus an additional amount set by the contract, typically 7% to 10%. After the waiting period ends, the full benefit becomes available with no limitations.</p>
+<p>On a guaranteed acceptance plan, if someone passes away from natural causes within those first two years, the payout is a refund of premiums plus an additional amount set by the contract, typically 10%. After the waiting period ends, the full benefit becomes available with no limitations.</p>
 
 <p>Accidental death is often covered in full, even during the waiting period.</p>
 
@@ -136,8 +136,6 @@ sidebar: true
 <p>Final expense insurance exists because funeral and cremation costs put immediate financial pressure on families, and most people don’t have cash set aside for them.</p>
 
 <p>When someone dies, the funeral home asks for payment long before proceeds from larger life insurance policies are settled, which is why these smaller whole life plans matter. They’re built to pay quickly and give families enough stability to make decisions without panic.</p>
-
-<p>The National Funeral Directors Association reports that traditional funerals with burial often fall within the general range of $7,000, which includes the service, casket, and burial vault.</p>
 
 <p>Cremation can cost less, but you still pay for the cremation itself, the service and any memorial arrangements. These bills arrive all at once, not over weeks or months, and that sudden expense is what makes a final expense plan practical.</p>
 
@@ -343,7 +341,7 @@ sidebar: true
 
 <p>The beneficiary has full control over the money. Some families pay the funeral home immediately, while others handle bills first and then make arrangements; the flexibility is intentional because every family handles these moments differently.</p>
 
-<p>If a death from natural causes occurred during the waiting period on a guaranteed acceptance policy, the claim payout is different. Instead of the full benefit, the insurer refunds the premiums paid in, plus an additional amount set by the contract, typically 7% to 10%. If the death occurred after the waiting period or under a simplified issue policy with first day coverage, the full benefit is paid without reduction.</p>
+<p>If a death from natural causes occurred during the waiting period on a guaranteed acceptance policy, the claim payout is different. Instead of the full benefit, the insurer refunds the premiums paid in, plus an additional amount set by the contract, typically 10%. If the death occurred after the waiting period or under a simplified issue policy with first day coverage, the full benefit is paid without reduction.</p>
 
 <p>Many policies pay the full benefit for an accidental death even during a waiting period, because that risk isn’t tied to health, though the exact details depend on the policy’s specific language.</p>
 

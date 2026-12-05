@@ -52,7 +52,7 @@ sidebar: true
 <li><a href="#getting-approved-for-burial-insurance">How to Get Approved for Oxford Life Coverage</a></li>
 <li><a href="#the-best-payment-option">The Best Way to Pay Your Premium</a></li>
 <li><a href="#oxford-life-company-overview">Oxford Life Insurance Company Overview</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Oxford Life Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -513,7 +513,7 @@ sidebar: true
 
 <p><br><strong>How long has Oxford Life been in business?</strong></p>
 
-<p>Oxford Life was founded in 1965 and has been in business for 57 years.</p>
+<p>Oxford Life was founded in 1965 and has been in business for 61 years.</p>
 
 <p><br><strong>What is Oxford Life’s financial strength rating?</strong></p>
 
@@ -553,10 +553,6 @@ sidebar: true
 
 <p>Oxford Life Insurance Company is headquartered in Phoenix, Arizona.</p>
 
-<p><br><strong>What life insurance products does Oxford Life offer?</strong></p>
-
-<p>Oxford Life offers term life, whole life, universal life and variable life insurance policies.</p>
-
 <p><br><strong>Where can I find Oxford Life insurance reviews?</strong></p>
 
 <p>This review shows how Oxford Life measures up against other burial insurance companies.</p>
@@ -580,10 +576,6 @@ sidebar: true
 <p><br><strong>Where can I check complaints against Oxford Life?</strong></p>
 
 <p>Search for Oxford Life Insurance by name on the National Association of Insurance Commissioners (NAIC) complaint search at https://www.naic.org/complaint_search.htm.</p>
-
-<p><br><strong>What is the minimum age to apply for Oxford Life coverage?</strong></p>
-
-<p>You must be at least 18 to apply for Oxford Life insurance coverage.</p>
 
 <p><br><strong>Can I buy Oxford Life insurance if I’m not a U.S. citizen?</strong></p>
 
@@ -689,7 +681,7 @@ June 15, 2021 at 10:54 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-11303">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Michael: Here is our buyer's guide page for you to check out. <a href="/buyers-guide/" rel="ugc">https://funeralfunds.com/buyers-guide/</a></p>
 <div class="comment-meta">
 June 16, 2021 at 3:18 pm                    

@@ -40,7 +40,7 @@ sidebar: true
 <li><a href="#what-does-cancer-insurance-cover">What Does Cancer Insurance Pay For?</a></li>
 <li><a href="#what-are-the-benefits-of-cancer-insurance">What Are the Benefits of a Cancer Insurance Policy?</a></li>
 <li><a href="#why-should-you-buy-cancer-insurance">When Does Cancer Insurance Make Sense?</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me Compare Plans?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me Compare Plans?</a></li>
 </ul>
 </td>
 </tr>
@@ -82,7 +82,7 @@ sidebar: true
 
 <p>Cancer is the second most common cause of death in the United States, killing hundreds of thousands of people every year. According to the <a href="https://www.cancer.org/" target="_blank" rel="noreferrer noopener">American Cancer Society</a>, 39 out of 100 men and 38 out of 100 women will develop cancer during their lifetime.</p>
 
-<p>Your cancer risk rises with a family history of cancer, a <a href="/burial-insurance/for-smokers/" target="_blank" rel="noreferrer noopener">smoking</a> history and age. Family history only accounts for 5-10% of cancer. It means 90% will still get cancer even if you don’t have any risk factors. That’s why everyone needs cancer insurance.</p>
+<p>Your cancer risk rises with a family history of cancer, a <a href="/burial-insurance/for-smokers/" target="_blank" rel="noreferrer noopener">smoking</a> history and age. Family history only accounts for 5-10% of cancer.</p>
 
 <h2 id="what-does-cancer-insurance-cover"><br><strong>What does cancer insurance pay for?</strong></h2>
 
@@ -90,7 +90,7 @@ sidebar: true
 
 <ul>
 <li><strong>Experimental medicines and trial drugs</strong>: Medicare only covers certain experimental drugs when they’re part of a clinical trial.</li>
-<li><strong>Second opinions </strong>: You may need another doctor to confirm your diagnosis or treatment plan, and Medicare will only cover one-second opinion per diagnosis.</li>
+<li><strong>Second opinions </strong>: You may need another doctor to confirm your diagnosis or treatment plan.</li>
 <li><strong>Out-of-pocket costs</strong>: Even with Medicare, you may owe deductibles, copayments and coinsurance for cancer treatment. Cancer insurance helps pay them.</li>
 <li>Transportation: Traveling for cancer treatment means gas, tolls, parking, rental cars and airfare, and cancer insurance helps cover them.</li>
 <li>Hotels or lodging: When treatment is out of town, cancer insurance helps pay for a hotel or other lodging.</li>
@@ -126,7 +126,7 @@ sidebar: true
 
 <p>You need cancer insurance if you don’t have enough savings to pay for cancer treatment. That makes it a wise investment against the cost of chemotherapy, radiation therapy and other expensive care.&#160;</p>
 
-<h2 id="how-can-final-expense-guy-help-me"><br><strong>How can Funeral Funds help me compare plans?</strong></h2>
+<h2 id="how-can-funeral-funds-help-me"><br><strong>How can Funeral Funds help me compare plans?</strong></h2>
 
 <p>Funeral Funds is an independent life insurance agency that helps people find the life insurance policy that fits their needs, and we’ll help you compare cancer insurance plans side by side.</p>
 

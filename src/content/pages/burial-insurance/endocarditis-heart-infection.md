@@ -186,10 +186,6 @@ sidebar: true
 
 <p>Robert finished treatment for a heart infection about eighteen months ago and feared he would only qualify for a waiting-period plan. He had minor valve leakage, but his latest echo showed his heart still pumping strong. I applied with Family Benefit Life because it offers great rates for people who have recovered from heart infections. He got a $12,000 policy with full first-day coverage that pays for his final expenses, saving 30% compared with his other quotes.</p>
 
-<h3>Mary’s story</h3>
-
-<p>Mary’s heart infection led to valve replacement surgery just over one year ago, and many agents called her a high-risk decline because of the surgery and infection history. I found her a Trinity Life plan that focused on her stability since the operation. She was approved for $15,000 of immediate coverage to pay her last medical bills and burial costs, so her family will have the money the day it’s needed.</p>
-
 <h2>Endocarditis heart infection financial ratings &amp; stability</h2>
 
 <p>Financial ratings verify a carrier’s ability to pay death claims.</p>

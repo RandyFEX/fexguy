@@ -29,7 +29,7 @@ sidebar: true
 
 <h2>Expert 5-star burial insurance rating</h2>
 
-<p>★★★☆☆ Lowest Price<br>★★★★☆ First-Day Coverage<br>★★★☆☆ Burial Insurance Suitability<br>★★☆☆☆☆ Underwriting Flexibility</p>
+<p>★★★☆☆ Lowest Price<br>★★★★☆ First-Day Coverage<br>★★★☆☆ Burial Insurance Suitability<br>★★☆☆☆ Underwriting Flexibility</p>
 
 <h2>Royal Neighbors of America burial insurance basics</h2>
 

@@ -221,7 +221,7 @@ sidebar: true
 <p id="e58fa7d2-11d4-49fb-99eb-25c70f967d1e">If the person died at home and you weren't with them, you should:</p>
 
 <ol>
-<li>Call 911 (if foul play is suspected).</li>
+<li>Call 911.</li>
 <li>Notify the person’s next of kin.</li>
 </ol>
 
@@ -250,16 +250,15 @@ sidebar: true
 
 <p id="e58fa7d2-11d4-49fb-99eb-25c70f967d1e"><br><strong>What to do when a loved one dies?</strong></p>
 
-<p id="852d3746-5076-4fbd-ab10-54d1a690c98c">If the death happens at home, call the doctor first and notify the next of kin; in a hospital, nursing home or hospice, the staff usually take care of everything. The steps that follow are listed under "What happens after someone dies?" above.</p>
+<p id="852d3746-5076-4fbd-ab10-54d1a690c98c">In a hospital, nursing home or hospice, the staff usually take care of everything. The steps that follow are listed under "What happens after someone dies?" above.</p>
 
 <p id="e58fa7d2-11d4-49fb-99eb-25c70f967d1e"><br><strong>What do you do straight after someone dies?</strong></p>
 
-<p id="e58fa7d2-11d4-49fb-99eb-25c70f967d1e">Call 911 first, unless the person was terminally ill.</p>
+<p id="e58fa7d2-11d4-49fb-99eb-25c70f967d1e">Call 911 first, unless the death was hospice-related.</p>
 
 <p id="e58fa7d2-11d4-49fb-99eb-25c70f967d1e"><br><strong>What not to do when someone dies?</strong></p>
 
 <ul>
-<li>Don't try to revive the person: this could be dangerous.</li>
 <li>Don't touch the body if you suspect foul play.</li>
 <li>Don't move the body unless it's necessary.</li>
 </ul>
@@ -340,7 +339,7 @@ sidebar: true
 
 <p id="e58fa7d2-11d4-49fb-99eb-25c70f967d1e"><br><strong>What should I do a few days after a loved one’s death?</strong></p>
 
-<p id="e58fa7d2-11d4-49fb-99eb-25c70f967d1e">Start settling their affairs: canceling their credit cards, transferring their assets and updating their will. Also take time to grieve and remember your loved one.</p>
+<p id="e58fa7d2-11d4-49fb-99eb-25c70f967d1e">Start settling their affairs: canceling their credit cards and transferring their assets. Also take time to grieve and remember your loved one.</p>
 
 <p id="e58fa7d2-11d4-49fb-99eb-25c70f967d1e"><br><strong>What happens to a bank account when someone dies?</strong></p>
 
@@ -395,9 +394,9 @@ sidebar: true
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate founded Funeral Funds to give people clear, simple help with life insurance. He’s licensed in most states and helps clients with whole life, burial, cremation, funeral coverage, term life, disability insurance, and IUL. Randy uses every modern tool available to help clients qualify for the lowest rates, and he works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos written in plain language, with accurate details and practical steps for making smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
@@ -425,7 +424,7 @@ August 31, 2021 at 11:58 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-12963">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Taylor: Sorry for your friends loss.</p>
 <div class="comment-meta">
 September 1, 2021 at 1:25 pm                    

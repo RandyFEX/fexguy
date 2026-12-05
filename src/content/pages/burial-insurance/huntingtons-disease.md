@@ -167,7 +167,7 @@ sidebar: true
 
 <h2>Real life Huntington’s disease success stories</h2>
 
-<p>These real-world examples show how seniors with Huntington’s disease secure day-one protection of $5,000 to $25,000 for burial, cremation, funeral expenses, final expenses, money left to loved ones, final bills, or a combination of these.</p>
+<p>These real-world examples show how seniors with Huntington’s disease secure protection of $5,000 to $25,000 for burial, cremation, funeral expenses, final expenses, money left to loved ones, final bills, or a combination of these.</p>
 
 <h3>Robert’s story:</h3>
 

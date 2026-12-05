@@ -43,7 +43,7 @@ sidebar: true
 
 <p>Benefit limits change at this age too.</p>
 
-<p>Many insurers cap simplified issue coverage at around $10,000 to $15,000 after age 80, based on realistic funeral costs and the higher risk of insuring older applicants. The face amounts are smaller, but the protection still matters.</p>
+<p>The face amounts are smaller, but the protection still matters.</p>
 
 <p>Qualifying for first-day coverage after 80 means your family won’t face a payout delay when every day counts.</p>
 
@@ -84,8 +84,6 @@ sidebar: true
 <p>NFDA data shows the median cremation service cost above $6,000 in many locations. Add transportation, service fees and any memorial, and the bill exceeds what many older policies were written to cover.</p>
 
 <p>Seniors over 80 choosing a death benefit need to plan around today’s funeral prices, not prices from decades ago.</p>
-
-<p>That’s why insurers set realistic maximums in the $10,000 to $15,000 range at older ages: those limits match the current cost of final arrangements.</p>
 
 <p>Updating coverage to modern funeral costs keeps your family from facing surprise out-of-pocket bills at a stressful time.</p>
 
@@ -511,7 +509,7 @@ sidebar: true
 
 <p>Final expense insurance pays a guaranteed death benefit your family can use right away, which reduces stress and prevents financial strain at a difficult time.</p>
 
-<table> <thead> <tr> <th>Policy Feature</th> <th>What Seniors Expect</th> <th>What Actually Happens</th> <th>Impact on Your Family</th> </tr> </thead> <tbody> <tr> <td>Age limits</td> <td>All companies follow the same cutoff</td> <td>Cutoffs vary from 80 to 85</td> <td>More options exist than expected</td> </tr> <tr> <td>Pricing</td> <td>Rates stay steady over time</td> <td>Rates rise with age</td> <td>Delaying increases monthly cost</td> </tr> <tr> <td>Wills and savings</td> <td>Funds are available immediately</td> <td>Access can be delayed by legal steps</td> <td>Families face upfront expenses</td> </tr> </tbody> </table>
+<table> <thead> <tr> <th>Policy Feature</th> <th>What Seniors Expect</th> <th>What Actually Happens</th> <th>Impact on Your Family</th> </tr> </thead> <tbody> <tr> <td>Age limits</td> <td>All companies follow the same cutoff</td> <td>Cutoffs vary from 80 to 89</td> <td>More options exist than expected</td> </tr> <tr> <td>Pricing</td> <td>Rates stay steady over time</td> <td>Rates rise with age</td> <td>Delaying increases monthly cost</td> </tr> <tr> <td>Wills and savings</td> <td>Funds are available immediately</td> <td>Access can be delayed by legal steps</td> <td>Families face upfront expenses</td> </tr> </tbody> </table>
 
 <hr>
 
@@ -787,7 +785,7 @@ sidebar: true
 
 <hr>
 
-<h2 id="how-the-final-expense-guy-compares-options-for-seniors-over"><strong>How Funeral Funds compares final expense options for seniors over 80</strong></h2>
+<h2 id="how-funeral-funds-compares-options-for-seniors-over"><strong>How Funeral Funds compares final expense options for seniors over 80</strong></h2>
 
 <p>Seniors over 80 often assume they have only one or two coverage choices because they heard one company’s price and believe every insurer works the same way. A proper comparison shows how different the results can be.</p>
 
@@ -885,7 +883,7 @@ February 23, 2022 at 3:04 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-19153">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Leroy, you can get a quote here: <a href="/free-quote/" rel="ugc">https://funeralfunds.com/free-quote/</a></p>
 <div class="comment-meta">
 March 18, 2022 at 10:32 am                    
@@ -901,7 +899,7 @@ October 12, 2022 at 11:47 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-25187">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Hey Melissa: Thank you for allowing us to help you with this. You can use the quoting tool on this page to get a quote for your grandmother. Feel free to call us at 888-862-9456 if you have any more questions.</p>
 <div class="comment-meta">
 October 13, 2022 at 3:08 am                    

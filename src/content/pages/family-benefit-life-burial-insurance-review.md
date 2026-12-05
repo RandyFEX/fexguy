@@ -109,7 +109,7 @@ sidebar: true
 <li>The Golden Eagle first-day coverage plan is available</li>
 <li>Social Security payday billing is an option</li>
 <li>The application doesn’t ask about current felonies or misdemeanors</li>
-<li>Type 1 &amp; Type 2 diabetics qualify for first-day coverage</li>
+<li>Type 2 diabetics qualify for first-day coverage</li>
 <li>The application and approval are simple and done over the phone</li>
 <li>Accelerated living benefits are included at no additional cost</li>
 <li>Family Benefit Life premiums are lower than almost all other insurance companies’</li>
@@ -358,7 +358,7 @@ sidebar: true
 
 <h3 id="Financial-Rating"><strong>What is Family Benefit Life’s rating?</strong></h3>
 
-<p>Family Benefit Life holds an A+ (excellent) rating from the <a href="https://www.bbb.org/us/ok/tulsa/profile/holding-company/first-trinity-financial-corporation-1025-20000887" target="_blank" rel="noreferrer noopener nofollow">Better Business Bureau</a>, a rating that reflects the company’s excellent customer service and ability to pay claims.</p>
+<p>Family Benefit Life holds an A+ (excellent) rating from the <a href="https://www.bbb.org/us/ok/tulsa/profile/holding-company/first-trinity-financial-corporation-1025-20000887" target="_blank" rel="noreferrer noopener nofollow">Better Business Bureau</a>, a rating that reflects the company’s excellent customer service.</p>
 
 <h3><strong>Does Family Benefit Life have consumer complaints?</strong></h3>
 

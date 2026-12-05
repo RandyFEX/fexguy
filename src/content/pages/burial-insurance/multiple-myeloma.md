@@ -105,7 +105,7 @@ sidebar: true
 
 <p>Monthly burial insurance premiums rise with age because the statistical risk of a claim rises. Women statistically live longer than men, so carriers charge them lower monthly premiums at the same age.</p>
 
-<p>These are preferred rates if you have cancer now; your rates can be significantly lower once your cancer is cured.</p>
+<p>These are guaranteed issue rates if you have cancer now; your rates can be significantly lower once your cancer is cured.</p>
 
 <h3>Gerber Life rates, ages 50 to 80</h3>
 
@@ -167,7 +167,7 @@ sidebar: true
 
 <h2>Real-life burial insurance stories with multiple myeloma</h2>
 
-<p>These real cases show how people with multiple myeloma can get day-one protection of $5,000 to $25,000 for burial, cremation or final expenses.</p>
+<p>These real cases show how people with multiple myeloma can get protection of $5,000 to $25,000 for burial, cremation or final expenses.</p>
 
 <h3>Robert’s story</h3>
 

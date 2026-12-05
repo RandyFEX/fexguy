@@ -36,7 +36,7 @@ sidebar: true
 <ul>
 <li><a href="#what-kind-of-burial-policies-should-i-avoid">Burial Policies to Avoid</a></li>
 <li><a href="#why-choose-funeral-funds-for-my-burial-policy">Why Choose Funeral Funds for Your Burial Policy</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Funeral Funds Can Help You</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Funeral Funds Can Help You</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -274,7 +274,7 @@ sidebar: true
 
 <p><br><strong>What are some of the benefits offered by burial insurance policies?</strong></p>
 
-<p>Burial insurance policies often include coverage for funeral and burial expenses, a death benefit for final expenses, and a waiver of premium so that premiums will not have to be paid after the policyholder dies.</p>
+<p>Burial insurance policies often include coverage for funeral and burial expenses and a death benefit for final expenses.</p>
 
 <p><br><strong>Is there a waiting period before I can receive benefits from my burial insurance policy?</strong></p>
 
@@ -316,4 +316,4 @@ sidebar: true
 
 <p><br><strong>What happens to life insurance after age 85?</strong></p>
 
-<p>After age 85, you can no longer apply for life insurance, but if you already have a policy, most life insurance companies let you keep your coverage.</p>
+<p>If you already have a policy, most life insurance companies let you keep your coverage.</p>

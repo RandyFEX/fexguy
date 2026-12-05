@@ -192,7 +192,7 @@ sidebar: true
 
 <h3>Can a breast cancer survivor get a “Preferred” burial insurance rate?</h3>
 
-<p>Yes. Breast cancer survivors can qualify for “Preferred” rates, the lowest available, after a significant time cancer-free, typically five to ten years. For a very early-stage diagnosis (Stage 0 or 1), some carriers may offer preferred rates as soon as three years after treatment. A preferred rating means paying the same low premium as someone who has never had a serious medical condition.</p>
+<p>Yes. Breast cancer survivors can qualify for “Preferred” rates, the lowest available, after a significant time cancer-free. A preferred rating means paying the same low premium as someone who has never had a serious medical condition.</p>
 
 <h3>Why should I use an independent broker for breast cancer burial insurance?</h3>
 

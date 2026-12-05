@@ -52,7 +52,7 @@ sidebar: true
 <li><a href="#why-do-insurance-companies-care">Why Do Insurance Companies Care?</a></li>
 <li><a href="#underwriting-for-diabetes">Underwriting For Diabetes</a></li>
 <li><a href="#information-we-need">Information We Need</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help</a></li>
+<li><a href="#how-can-funeral-funds-help">How Can Funeral Funds Help</a></li>
 <li><a href="#faq">FAQ</a></li>
 </ul>
 </td>
@@ -137,7 +137,7 @@ sidebar: true
 
 <p>Guaranteed issue whole life insurance has a two-year waiting period and higher premiums than first-day coverage. If you die during the waiting period, your beneficiary doesn’t receive the full death benefit.</p>
 
-<p>Instead, your beneficiary receives the premiums you paid plus 7-10% interest, depending on the carrier, so know these terms before you sign.</p>
+<p>Instead, your beneficiary receives the premiums you paid plus 10% interest, so know these terms before you sign.</p>
 
 <h2 id="best-insurance-option"><strong>What is my best burial insurance option with diabetic complications?</strong></h2>
 
@@ -260,8 +260,6 @@ sidebar: true
 
 <p>Uncontrolled diabetes damages nerves and blood vessels and leads to heart disease and stroke.</p>
 
-<p>According to the American Diabetes Association (ADA), over 30 million Americans have diabetes, 95% of them type 2, and nearly 84 million people have prediabetes.</p>
-
 <h2 id="underwriting-for-diabetes"><strong>Burial insurance underwriting for diabetic complications</strong></h2>
 
 <p>First-day coverage plans review your answers to the application’s health questions and your prescription history.</p>
@@ -360,9 +358,9 @@ sidebar: true
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate founded Funeral Funds to give people clear, simple help with life insurance. He’s licensed in most states and helps clients with whole life, burial, cremation, funeral coverage, term life, disability insurance, and IUL. Randy uses every modern tool available to help clients qualify for the lowest rates, and he works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos written in plain language, with accurate details and practical steps for making smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

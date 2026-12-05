@@ -82,7 +82,7 @@ sidebar: true
 
 <ul>
 <li><strong>Antiplatelets</strong>: Plavix or Brilinta prevent blood clots from forming inside the new stent mesh.</li>
-<li><strong>Statins</strong>: Atorvastatin (Lipitor) lowers cholesterol and prevents new plaque buildup in your veins.</li>
+<li><strong>Statins</strong>: Atorvastatin (Lipitor) lowers cholesterol and prevents new plaque buildup in your arteries.</li>
 <li><strong>Antihypertensives</strong>: Lisinopril or Metoprolol help maintain a safe blood pressure for your heart.</li>
 </ul>
 

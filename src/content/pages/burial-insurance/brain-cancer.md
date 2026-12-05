@@ -100,7 +100,7 @@ sidebar: true
 
 <ul>
 <li><strong>Level:</strong> Level burial insurance gives first-day coverage, paying the full death benefit from day one. Certain companies may offer it if you are recently cured; for anyone cancer-free for over 2 years, I recommend Aflac, Trinity Life, and Family Benefit Life.</li>
-<li><strong>Graded:</strong> Graded burial insurance limits the benefit for health- or medical-related deaths during the first 12 to 24 months. It is often an option if you are in remission but still take certain maintenance medications.</li>
+<li><strong>Graded:</strong> Graded burial insurance limits the benefit for health- or medical-related deaths during the first 12 to 24 months.</li>
 <li><strong>Guaranteed Issue:</strong> Guaranteed issue burial insurance asks no health questions and has a 2-year waiting period before it pays for health- or medically related causes of death. I recommend Gerber Life for anyone currently in treatment or needing help with daily activities.</li>
 </ul>
 

@@ -274,7 +274,7 @@ sidebar: true
 
 <p>Insurance underwriters typically treat a battery replacement or generator change as a new circulatory surgery, which can reset your 2-year clock for immediate coverage.</p>
 
-<p>It sounds like a minor “maintenance” visit to you, but the insurance company considers any chest-opening procedure high-risk, so after a battery swap in the last 12 months most carriers will try to impose a two-year waiting period. I run a quick check of your prescriptions and surgical dates to find the few lenient companies that ignore battery changes, which saves you from paying a “convenience tax” that only benefits the insurance company’s bottom line.</p>
+<p>It sounds like a minor “maintenance” visit to you, but after a battery swap in the last 12 months most carriers will try to impose a two-year waiting period. I run a quick check of your prescriptions and surgical dates to find the few lenient companies that ignore battery changes, which saves you from paying a “convenience tax” that only benefits the insurance company’s bottom line.</p>
 
 <h3>How do burial insurance companies view the reason for the pacemaker?</h3>
 

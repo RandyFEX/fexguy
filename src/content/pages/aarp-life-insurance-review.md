@@ -407,7 +407,7 @@ I reviewed her application history, confirmed her health answers qualified for s
 
 <p>The Guaranteed Acceptance waiting period is the deal breaker for most families. AARP promotes it as protection, but for two years it works more like a savings plan, which can leave families with nothing when they need help most.</p>
 
-<p>Permanent Life offers first-day coverage but can cost nearly twice as much as comparable whole life policies sold through independent brokers, and Term Life disappears after age 80, which makes it useless for burial or legacy planning.</p>
+<p>Permanent Life offers first-day coverage but can cost more than comparable whole life policies sold through independent brokers, and Term Life disappears after age 80, which makes it useless for burial or legacy planning.</p>
 
 <table>
 <thead>
@@ -539,7 +539,7 @@ December 1, 2020 at 11:39 am
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-7481">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Gracie: There are no insurance companies that offer insurance for someone who is 90 years old.</p>
 <div class="comment-meta">
 December 4, 2020 at 6:58 am                    

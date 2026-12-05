@@ -49,7 +49,7 @@ sidebar: true
 <li><a href="#what-to-do-if-your-claim-was-denied">What to Do If a Claim Is Denied</a></li>
 <li><a href="#benefits-of-burial-&-funeral-insurance">Burial and Funeral Insurance Benefits</a></li>
 <li><a href="#uses-of-final-expense-insurance">Other Uses for Final Expense Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help?</a></li>
+<li><a href="#how-can-funeral-funds-help">How Can Funeral Funds Help?</a></li>
 <li><a href="#frequently-asked-questions">Burial Insurance and Suicide FAQs</a></li>
 </ul>
 </td>

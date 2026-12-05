@@ -52,7 +52,7 @@ sidebar: true
 <li><a href="#getting-approved-for-burial-insurance">How to Get Approved for Phoenix Life Coverage</a></li>
 <li><a href="#the-best-payment-option">The Best Way to Pay Your Premium</a></li>
 <li><a href="#phoenix-life-company-overview">Phoenix Life and Nassau Re Company Overview</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 </ul>
 </td>
 </tr>

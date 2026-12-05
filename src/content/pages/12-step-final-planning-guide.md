@@ -81,7 +81,6 @@ search: true
 <ul>
 <li>Not every religion accepts cremation.</li>
 <li>Cremation is permanent and irreversible: the remains can't be exhumed later.</li>
-<li>Cremation is not widely available.</li>
 </ul>
 
 <div class="button-link"><a href="/burial-vs-cremation/" target="_blank" rel="noreferrer noopener">READ THE FULL WEEK 2 ARTICLE</a></div>
@@ -482,7 +481,7 @@ search: true
 
 <p><strong>Deuteronomy 31:8</strong>: The Lord himself goes before you and will be with you; he will never leave you nor forsake you.</p>
 
-<p><strong>Corinthians 1:5</strong>: For as we share abundantly in Christ’s sufferings, so through Christ, we share abundantly in comfort too.</p>
+<p><strong>2 Corinthians 1:5</strong>: For as we share abundantly in Christ’s sufferings, so through Christ, we share abundantly in comfort too.</p>
 
 <p><strong>2 Corinthians 1:3-4</strong>: who comforts us in all our affliction so that we will be able to comfort those who are in any affliction with the comfort with which we ourselves are comforted by God.</p>
 

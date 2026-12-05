@@ -43,7 +43,7 @@ sidebar: true
 <li><a href="#smoker-and-insurance-rates">Smoker Rates for Burial Insurance</a></li>
 <li><a href="#benefits-of-burial-&-funeral-insurance">Benefits of Burial &amp; Funeral Insurance</a></li>
 <li><a href="#uses-of-final-expense-life-insurance">Uses of Final Expense Life Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Funeral Funds Can Help</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Funeral Funds Can Help</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -95,7 +95,7 @@ sidebar: true
 
 <p><br><strong>MARIJUANA SMOKING</strong></p>
 
-<p>You can get coverage even if you smoke marijuana. Depending on the insurance company, you may or may not be classified as a smoker. However, you will be charged a smoker rate if you qualify for coverage.</p>
+<p>You can get coverage even if you smoke marijuana. Depending on the insurance company, you may or may not be classified as a smoker.</p>
 
 <p>If you use medical marijuana, your premium depends on the medical condition it treats. Some insurance companies ask about any illegal drug use, and that answer can lead to a decline.</p>
 
@@ -496,10 +496,6 @@ sidebar: true
 <p><br><strong>Is insurance higher for smokers?</strong></p>
 
 <p>Yes, smokers typically pay higher premiums than nonsmokers because insurers consider them higher risk.</p>
-
-<p><br><strong>Can life insurance tell if you smoke cigarettes?</strong></p>
-
-<p>No, life insurance companies can’t tell if you smoke cigarettes, but they ask about your smoking habits on the application.</p>
 
 <p><br><strong>Can I get life insurance if I’m a smoker and have cancer?</strong></p>
 

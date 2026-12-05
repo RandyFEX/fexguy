@@ -55,7 +55,7 @@ sidebar: true
 <li><a href="#can-you-get-life-insurance-if-you-were-declined">Coverage After an HIV Decline</a></li>
 <li><a href="#benefits-of-burial-insurance">Benefits of Burial Insurance</a></li>
 <li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help</a></li>
+<li><a href="#how-can-funeral-funds-help">How Can Funeral Funds Help</a></li>
 </ul>
 </td>
 </tr>
@@ -85,7 +85,7 @@ sidebar: true
 <ol>
 <li>Guaranteed acceptance policies&#160;<strong>require no medical exams</strong>, so people in poor health, such as dialysis patients, receive coverage automatically, and with no medical underwriting, approval takes days, not weeks.</li>
 <li>Like traditional term life insurance, guaranteed life insurance pays cash to a beneficiary when the insured dies.</li>
-<li>A pre-existing condition can't get you turned down: you qualify as long as you are a US citizen and meet the age requirement of 40-85.</li>
+<li>A pre-existing condition can't get you turned down: you qualify as long as you are a US citizen and meet the age requirement.</li>
 <li>Small face amounts. Most guaranteed issue policies start as low as $5,000, so you buy only the coverage you need to pay your final expenses.</li>
 </ol>
 
@@ -103,7 +103,7 @@ sidebar: true
 
 <p>A&#160;<strong>natural cause of death</strong>&#160;is any death caused by an illness, such as heart disease, cancer, stroke or diabetes.</p>
 
-<p>If the insured dies of natural causes during the waiting period, insurance companies refund all premiums paid to the beneficiary plus 7-10% interest.</p>
+<p>If the insured dies of natural causes during the waiting period, insurance companies refund all premiums paid to the beneficiary plus 10% interest.</p>
 
 <p>Guaranteed acceptance policies can cover&#160;<strong>accidental deaths</strong>&#160;immediately, such as motor vehicle accidents, slips and falls or natural disasters, as long as the death meets the policy's definition of an accident.</p>
 
@@ -279,7 +279,7 @@ sidebar: true
 
 <p>You're required to disclose your current health status only when an insurance company asks for it as part of the application. If the application doesn't ask about HIV infection or any health-related issues, you don't have to share that information.</p>
 
-<p><strong>Answer every health question honestly, including questions asked during a medical exam for HIV life insurance. </strong></p>
+<p><strong>Answer every health question honestly. </strong></p>
 
 <p>Most life insurance policies have a contestability clause lasting two years from purchase, and during that period the insurance company can challenge a claim or cancel your policy if it finds you lied about your health.</p>
 
@@ -337,9 +337,9 @@ sidebar: true
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate founded Funeral Funds to give people clear, simple help with life insurance. He’s licensed in most states and helps clients with whole life, burial, cremation, funeral coverage, term life, disability insurance, and IUL. Randy uses every modern tool available to help clients qualify for the lowest rates, and he works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos written in plain language, with accurate details and practical steps for making smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
@@ -367,7 +367,7 @@ May 5, 2018 at 12:36 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-7">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Jonathan,</p>
 <p>We do have some options for your husband. We would need to know a little bit more about his specific situation to best help you two out. Give us a call and we will help you understand your options.</p>
 <p>Funeral Funds</p>

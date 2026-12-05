@@ -39,7 +39,7 @@ sidebar: true
 <li><a href="#best-funeral-insurance">Best Funeral Insurance</a></li>
 <li><a href="#finding-the-best-funeral-insurance">Finding The Best Funeral Insurance</a></li>
 <li><a href="#types-of-funeral-insurance-to-avoid">Types Of Funeral Insurance To Avoid</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -205,7 +205,7 @@ sidebar: true
 
 <p>Face amount options: $1,000-$50,000</p>
 
-<p>TransAmerica offers two immediate-coverage plans, Preferred and Standard, both with no waiting period and competitive pricing at most ages. The TransAmerica Immediate Solution plan has no medical exam or health questions and offers no waiting period to people with COPD, emphysema or kidney disease.</p>
+<p>TransAmerica offers two immediate-coverage plans, Preferred and Standard, both with no waiting period and competitive pricing at most ages. The TransAmerica Immediate Solution plan has no medical exam and offers no waiting period to people with COPD, emphysema or kidney disease.</p>
 
 <p><br><strong>AIG (A: Excellent)</strong></p>
 
@@ -231,7 +231,7 @@ sidebar: true
 
 <p>First Year in Business: 1967</p>
 
-<p>Age Limits: 50-85</p>
+<p>Age Limits: 50-80</p>
 
 <p>Face amount options: $5,000 to $25,000</p>
 
@@ -287,7 +287,7 @@ sidebar: true
 
 <p><strong>Avoid any policy that increases in price every year or ends at a certain age. You don’t want your family hung out to dry when they need this coverage the most.</strong></p>
 
-<h3 id="h-why-choose-final-expense-guy-for-my-burial-policy"><strong>Why choose Funeral Funds for my burial policy?</strong></h3>
+<h3 id="h-why-choose-funeral-funds-for-my-burial-policy"><strong>Why choose Funeral Funds for my burial policy?</strong></h3>
 
 <p>Most life insurance agents are fine, respectable people.</p>
 

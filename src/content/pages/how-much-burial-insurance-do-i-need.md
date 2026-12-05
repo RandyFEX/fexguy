@@ -47,7 +47,7 @@ sidebar: true
 <ul>
 <li><a href="#how-much-burial-insurance-do-i-need">How Much Burial Insurance Do I Need?</a></li>
 <li><a href="#burial-insurance-costs">Burial Insurance Premiums and Rate Factors</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Burial Insurance Coverage FAQs</a></li>
 </ul>
 </td>
@@ -135,7 +135,7 @@ sidebar: true
 
 <p>Because the insurance company takes on more risk, a guaranteed acceptance policy costs more than first-day coverage for the same applicant and the same coverage amount.</p>
 
-<p>Guaranteed issue life insurance has a graded benefit for the first two years. The two-year waiting period applies to death from natural causes: if you die of natural causes during those two years, your beneficiary receives only the premiums you paid plus 7-10% interest. </p>
+<p>Guaranteed issue life insurance has a graded benefit for the first two years. The two-year waiting period applies to death from natural causes: if you die of natural causes during those two years, your beneficiary receives only the premiums you paid plus 10% interest. </p>
 
 <p>A covered accidental death can be paid in full even during the two-year waiting period, with your beneficiary receiving 100% of the death benefit. After the waiting period, you’re covered for life, and your beneficiary receives the 100% death benefit if you die for any reason.</p>
 
@@ -389,14 +389,14 @@ December 28, 2024 at 8:01 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-51972">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Call me at 888-862-9456 and I can get you some options.</p>
 <div class="comment-meta">
 January 3, 2025 at 5:12 pm                    
 </div>
 </div>
 <div class="comment" id="comment-52466">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p><a href="/free-quote/" rel="ugc">https://funeralfunds.com/free-quote/</a></p>
 <div class="comment-meta">
 February 6, 2025 at 12:55 pm                    

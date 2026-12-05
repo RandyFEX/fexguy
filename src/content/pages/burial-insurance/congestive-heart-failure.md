@@ -27,7 +27,7 @@ sidebar: true
 <li><strong>Best-Case Offer:</strong> The top choice is a carrier that may offer first-day coverage in certain states for stable heart failure. </li>
 </ul>
 
-<p>More carriers may eventually expand immediate-coverage options for people with <a href="https://en.wikipedia.org/wiki/Heart_failure" target="_blank" rel="noreferrer noopener">congestive heart failure</a>. Most people will have no trouble qualifying for and affording an instant-approval policy.</p>
+<p>More carriers may eventually expand immediate-coverage options for people with <a href="https://en.wikipedia.org/wiki/Heart_failure" target="_blank" rel="noreferrer noopener">congestive heart failure</a>.</p>
 
 <figure><img fetchpriority="high" decoding="async" loading="eager" width="1024" height="536" src="/wp-content/uploads/2026/01/Congestive-Heart-Failure-Burial-Insurance-Image-2-1024x536.png" alt=""></figure>
 

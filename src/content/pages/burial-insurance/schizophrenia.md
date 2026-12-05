@@ -228,7 +228,7 @@ sidebar: true
 
 <h3>Michael’s story: approved for Aflac first-day coverage</h3>
 
-<p>Michael, 66, had lived with schizophrenia and been stable on his medications for over 5 years. Local agents had turned him down, telling him he was too high a risk for anything but a waiting-period plan. I sat down with him and reviewed his 57 months of clean psychiatric history, then helped him apply for the Aflac preferred program, which accepted his stability and gave him first-day coverage. He secured a $12,000 policy and saved 20% compared with those “rip-off” plans advertised on late-night TV. Now Michael knows his family won’t have to pass the hat to pay for his funeral.</p>
+<p>Michael, 66, had lived with schizophrenia and been stable on his medications. Local agents had turned him down, telling him he was too high a risk for anything but a waiting-period plan. I sat down with him and reviewed his 57 months of clean psychiatric history, then helped him apply for the Aflac preferred program, which accepted his stability and gave him first-day coverage. He secured a $12,000 policy and saved 20% compared with those “rip-off” plans advertised on late-night TV. Now Michael knows his family won’t have to pass the hat to pay for his funeral.</p>
 
 <h3>Deborah’s story: schizophrenia and high blood pressure</h3>
 

@@ -793,7 +793,7 @@ sidebar: true
 <tr>
 <td>Aetna</td>
 <td>A</td>
-<td>Ages 45-89</td>
+<td>Ages 40-89</td>
 <td>Moderate to High</td>
 <td>Excellent for Controlled Conditions</td>
 </tr>

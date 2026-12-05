@@ -100,7 +100,7 @@ sidebar: true
 
 <p><a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">Guaranteed acceptance</a> is easy to get, but it has a graded death benefit: a two-year waiting period.</p>
 
-<p>If your mom dies during the <a href="/burial-insurance/life-insurance-with-no-waiting-period/" target="_blank" rel="noreferrer noopener">waiting period</a>, her beneficiaries receive only the premiums paid plus 7% to 10% interest, not the full death benefit. The full death benefit is paid only if she dies after the waiting period.</p>
+<p>If your mom dies during the <a href="/burial-insurance/life-insurance-with-no-waiting-period/" target="_blank" rel="noreferrer noopener">waiting period</a>, her beneficiaries receive only the premiums paid plus 10% interest, not the full death benefit. The full death benefit is paid only if she dies after the waiting period.</p>
 
 <p>Whether your mom is over 60 or over 70, no-medical-exam life insurance for parents is still possible. The insurance company looks at her current health and her past health issues, and the older she is, the more the policy costs.</p>
 
@@ -176,7 +176,7 @@ sidebar: true
 
 <p>If you're the policy owner, the insurance company requires proof of your insurable interest.</p>
 
-<p><strong>The payor</strong>: the person who pays the premium, who is also considered the policy owner.</p>
+<p><strong>The payor</strong>: the person who pays the premium.</p>
 
 <p><strong>The beneficiary</strong>: the person named to receive the death benefit. You can be the beneficiary of your mom's policy.</p>
 
@@ -284,14 +284,7 @@ sidebar: true
 
 <p>Yes, you can name yourself as the beneficiary.</p>
 
-<p><br><strong>What happens if I outlive my mother?</strong></p>
-
-<p>If you outlive your mother, the policy pays the death benefit to the secondary or contingent beneficiary.</p>
-
 <p><br><strong>How long does it take for a life insurance policy to go into effect?</strong></p>
 
 <p><strong>L</strong>ife insurance policies with no medical exam go into effect immediately upon approval or your first payment.</p>
 
-<p><br><strong>Is there a limit to how much burial insurance I can have on my mother?</strong></p>
-
-<p>No, there is no limit to how much burial insurance you can have on your mother.</p>

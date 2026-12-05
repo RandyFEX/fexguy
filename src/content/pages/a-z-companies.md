@@ -13,7 +13,7 @@ sidebar: true
 
 <h2 id="h-funeral-insurance-companies-a-z"><br><strong>Final expense insurance companies in the USA</strong></h2>
 
-<p><strong>Below are the most common WHOLE LIFE final expense insurance companies in the United States, in alphabetical order, with my brief comments on each one's plans, pricing and underwriting. Most offer between $2,500 to $50,0000 in coverage, depending on your age, health and state: </strong></p>
+<p><strong>Below are the most common WHOLE LIFE final expense insurance companies in the United States, in alphabetical order, with my brief comments on each one's plans, pricing and underwriting. Most offer between $2,500 to $50,000 in coverage, depending on your age, health and state: </strong></p>
 
 <ul>
 <li><strong>AAA Life Insurance:</strong> Sells only 2-year waiting period plans. Expensive. Asks no health questions.</li>
@@ -31,7 +31,6 @@ sidebar: true
 <li><strong><a href="/foresters-burial-insurance-review/" target="_blank" rel="noreferrer noopener">Foresters</a>: </strong>A fraternal company with moderate rates. Good for a few niche illnesses.</li>
 <li><strong><a href="/gerber-life-insurance-review/" target="_blank" rel="noreferrer noopener">Gerber</a>:</strong> Sells only 2-year waiting period plans. Expensive. Asks no health questions.</li>
 <li><strong><a href="/globe-life-price-increase/" target="_blank" rel="noreferrer noopener">Globe Life</a>: </strong>Term life insurance that costs little at first, then has large 5-year price increases. Coverage cancels after age 80.</li>
-<li><strong><a href="/great-western-burial-insurance-review/" target="_blank" rel="noreferrer noopener">Great Western</a>:</strong> Sells only 2-year waiting period plans. Expensive. Asks no health questions.</li>
 <li><strong>Grange Insurance:</strong> Average pricing from a little-known company.</li>
 <li><strong>Greek Catholic Union:</strong> Average pricing, more restrictive underwriting and limited state availability.</li>
 <li><strong><a href="/guarantee-trust-life-insurance-review/" target="_blank" rel="noreferrer noopener">Guarantee Trust Life</a>:</strong> GREAT for CHF, COPD, heart problems and other serious health issues.</li>

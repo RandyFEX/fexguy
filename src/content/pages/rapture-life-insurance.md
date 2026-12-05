@@ -540,7 +540,7 @@ sidebar: true
 
 <p>Always compare multiple insurance companies before you apply, or let Funeral Funds compare them for you.</p>
 
-<p>A licensed, independent agent can match you with the right carrier for your health and budget. Never trust anyone who claims to represent twenty or thirty companies at once.</p>
+<p>A licensed, independent agent can match you with the right carrier for your health and budget.</p>
 
 <p>Review your current coverage or get real first-day coverage quotes at www.funeralfunds.com or by calling 888-862-9456. An experienced agent makes sure your policy is legally valid, financially sound and built to protect your family for life.</p>
 

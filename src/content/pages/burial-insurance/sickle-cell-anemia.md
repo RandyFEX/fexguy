@@ -42,7 +42,7 @@ sidebar: true
 <li><a href="#information-we-need-if-you-have-sickle-cell-anemia">Information We Need for Your Quote</a></li>
 <li><a href="#benefits-of-burial-&-funeral-insurance">Burial and Funeral Insurance Benefits</a></li>
 <li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Funeral Funds Helps</a></li>
+<li><a href="#how-can-funeral-funds-help">How Funeral Funds Helps</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -86,7 +86,7 @@ sidebar: true
 
 <p>Worsening anemia can enlarge the spleen and require multiple blood transfusions. With severe anemia, you may need to buy guaranteed issue life insurance.</p>
 
-<p>Guaranteed issue policies carry a slightly higher monthly premium than underwritten plans and a two-year waiting period. If you die from natural causes during the waiting period, your beneficiary receives a refund of your premiums plus an additional amount set by the contract, typically 7% to 10%.</p>
+<p>Guaranteed issue policies carry a slightly higher monthly premium than underwritten plans and a two-year waiting period. If you die from natural causes during the waiting period, your beneficiary receives a refund of your premiums plus an additional amount set by the contract, typically 10%.</p>
 
 <p><strong>Best Option:</strong> Guaranteed issue burial insurance</p>
 
@@ -114,11 +114,9 @@ sidebar: true
 
 <p><strong>Chest pain or treatment in the last 2 years</strong></p>
 
-<p>Every life insurance company asks about chest pain or angina in its health questions. If you had chest pain or angina and you’ve been treated within the last 24 months, you can qualify for a level death benefit plan with first-day benefits.</p>
+<p>Every life insurance company asks about chest pain or angina in its health questions.</p>
 
 <p>Our article on burial insurance with <a href="/burial-insurance/angina/" target="_blank" rel="noreferrer noopener">angina</a> explains your life insurance options with chest pain in detail.</p>
-
-<p> <strong>Best Option:</strong> Level death benefit plan with first-day benefits</p>
 
 <p><br><strong>BURIAL INSURANCE WITH SPLEEN SEQUESTRATION</strong></p>
 
@@ -147,10 +145,6 @@ sidebar: true
 <p><br><strong>BURIAL INSURANCE WITH PULMONARY HYPERTENSION</strong></p>
 
 <p>Hypertension is one of the most common complications of sickle cell anemia, especially in adult patients.</p>
-
-<p>Most burial insurance companies don’t treat hypertension as an issue, so you could still qualify for a level death benefit.</p>
-
-<p><strong>Best Option:</strong> Level death benefit plan with first-day coverage</p>
 
 <p><br><strong>BURIAL INSURANCE WITH VISION LOSS</strong></p>
 
@@ -450,10 +444,6 @@ sidebar: true
 <p><br><strong>Does sickle cell anemia affect life expectancy?</strong></p>
 
 <p>Yes, sickle cell anemia can shorten life expectancy. However, with advances in treatment, many people with the disease now live into their 70s and 80s.</p>
-
-<p><br><strong>Is sickle cell a disability?</strong></p>
-
-<p>No, sickle cell anemia is not a disability, but its complications can make working or participating in activities difficult.</p>
 
 <p><br><strong>Is sickle cell a death sentence?</strong></p>
 

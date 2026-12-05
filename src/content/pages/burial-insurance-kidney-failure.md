@@ -21,7 +21,7 @@ sidebar: true
 
 <p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Kidney failure limits most applicants to the most expensive burial insurance plans<br>• Most people with kidney failure only qualify for policies with a 2-year waiting period<br>• Dialysis usually rules out first-day coverage options entirely<br>• Coverage amounts are smaller and monthly premiums much higher<br>• Applying to the wrong company wastes time and can lead to a denial</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Kidney failure limits most applicants to the most expensive burial insurance plans<br>• Most people with kidney failure only qualify for policies with a 2-year waiting period<br>• Coverage amounts are smaller and monthly premiums much higher<br>• Applying to the wrong company wastes time and can lead to a denial</p>
 
 <p>Getting burial insurance with kidney failure is still possible, but your options are very limited. Burial insurance is a type of whole life insurance designed to cover funeral costs when other coverage isn’t available. If you have kidney failure or are on dialysis, most companies will only offer guaranteed issue policies with no health questions. These plans come with a 2-year waiting period, meaning your family won’t get full benefits right away. If your condition is less severe, you may have better options, but advanced cases usually don’t.</p>
 
@@ -51,7 +51,7 @@ sidebar: true
 <li><a href="#information-we-need">Information We Need</a></li>
 <li><a href="#best-burial-insurance-companies">Best Burial Insurance Companies</a></li>
 <li><a href="#finding-the-best-burial-insurance">Finding The Best Burial Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help?</a></li>
+<li><a href="#how-can-funeral-funds-help">How Can Funeral Funds Help?</a></li>
 <li><a href="#faq">FAQ</a></li>
 </ul>
 </td>
@@ -259,9 +259,9 @@ sidebar: true
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate founded Funeral Funds to give people clear, simple help with life insurance. He’s licensed in most states and helps clients with whole life, burial, cremation, funeral coverage, term life, disability insurance, and IUL. Randy uses every modern tool available to help clients qualify for the lowest rates, and he works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos written in plain language, with accurate details and practical steps for making smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

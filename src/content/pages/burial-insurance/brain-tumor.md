@@ -23,7 +23,7 @@ sidebar: true
 
 <ul>
 <li><strong>First-Day Coverage for Most Benign Tumors:</strong> If your tumor is non-cancerous and your doctor hasn’t recommended surgery, I can usually find a plan that protects your family from the very first day.</li>
-<li><strong>Cancer-Free Milestones Matter:</strong> After 1 to 24 months cancer-free following surgery, you can move from a waiting-period plan to an immediate-approval policy with lower rates.</li>
+<li><strong>Cancer-Free Milestones Matter:</strong> After 24 months cancer-free following surgery, you can move from a waiting-period plan to an immediate-approval policy with lower rates.</li>
 <li><strong>A Brain Tumor Isn’t a Deal-Breaker:</strong> Most people assume a tumor makes them uninsurable, but there is a plan for every situation, and a benign tumor is often treated like any other stable health issue.</li>
 <li><strong>Stable Medications Help Your Case:</strong> Taking maintenance medications such as steroids or anti-seizure pills consistently shows the insurance company you are managing your health, which helps me get you a better rate.</li>
 <li><strong>Malignant Tumors Still Have a Safety Net:</strong> If your tumor is active or cancerous, I can still get you a guaranteed-approval policy that gives your family the cash they need for your final expenses.</li>

@@ -158,7 +158,7 @@ sidebar: true
 
 <p>The wrong plan leaves a family without the money it expects.</p>
 
-<p>All two-year waiting period plans are guaranteed acceptance products. They are heavily advertised to seniors and look appealing because they skip medical questions, but they delay the full benefit for two full years. Insurers structure them this way because they accept every applicant regardless of health and must limit their early risk.</p>
+<p>Guaranteed acceptance products are two-year waiting period plans. They are heavily advertised to seniors and look appealing because they skip medical questions, but they delay the full benefit for two full years. Insurers structure them this way because they accept every applicant regardless of health and must limit their early risk.</p>
 
 <p>First-day coverage is available to the majority of Elks members, even with common health issues such as controlled blood pressure, cholesterol, diabetes, sleep apnea, and mild heart conditions.</p>
 

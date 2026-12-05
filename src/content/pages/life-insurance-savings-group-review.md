@@ -49,7 +49,7 @@ sidebar: true
 <li><a href="#what-is-guaranteed-acceptance-life-insurance">What Is Guaranteed Acceptance Life Insurance?</a></li>
 <li><a href="#drawbacks-of-guaranteed-acceptance-insurance">Drawbacks of Guaranteed Acceptance Insurance</a></li>
 <li><a href="#dangers-of-buying-insurance-from-agency-selling-one-policy-only">Dangers of Buying the One Policy a TV Ad Pushes</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help</a></li>
+<li><a href="#how-can-funeral-funds-help">How Can Funeral Funds Help</a></li>
 </ul>
 </td>
 </tr>
@@ -118,7 +118,7 @@ sidebar: true
 
 <p>The Life Insurance Savings Group commercial doesn't mention that every guaranteed acceptance life insurance policy has a two-year waiting period (because most people wouldn't be interested if they knew)!</p>
 
-<p>If you die within the first two policy years, your beneficiaries get no death benefit at all; the insurance company returns only the premiums you paid plus some interest.</p>
+<p>If you die within the first two policy years, your beneficiaries get no death benefit at all; the insurance company returns only the premiums you paid plus 10% interest.</p>
 
 <p>The waiting period exists because these policies are meant only for the sickest of the sick. People in average health should <strong>NEVER</strong> buy guaranteed acceptance life insurance: most people qualify for 1st-day coverage through Funeral Funds.</p>
 
@@ -132,9 +132,9 @@ sidebar: true
 
 <p>The disclaimer shows that the <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">guaranteed issue</a> policies sold through this commercial come from AIG, through American General Life Insurance Company.</p>
 
-<p>The danger is that you can't compare rates and policies from other companies to get the best deal, and you're stuck with a two-year waiting period before your beneficiaries can collect the full death benefit; a natural death in those first two years returns only your premiums plus an additional amount set by the contract.</p>
+<p>The danger is that you can't compare rates and policies from other companies to get the best deal, and you're stuck with a two-year waiting period before your beneficiaries can collect the full death benefit; a natural death in those first two years returns only your premiums plus 10% interest.</p>
 
-<h2 id="how-can-final-expense-guy-help"><br><strong>How can Funeral Funds help me?</strong></h2>
+<h2 id="how-can-funeral-funds-help"><br><strong>How can Funeral Funds help me?</strong></h2>
 
 <p>Funeral Funds is an independent life insurance agency offering life insurance policies from many different companies. We are not affiliated with Life Insurance Savings Group or any other marketing brand.&#160;</p>
 
@@ -146,9 +146,9 @@ sidebar: true
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate founded Funeral Funds to give people clear, simple help with life insurance. He’s licensed in most states and helps clients with whole life, burial, cremation, funeral coverage, term life, disability insurance, and IUL. Randy uses every modern tool available to help clients qualify for the lowest rates, and he works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos written in plain language, with accurate details and practical steps for making smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

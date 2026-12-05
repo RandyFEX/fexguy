@@ -46,7 +46,7 @@ sidebar: true
 <td>
 <ul>
 <li><a href="#why-not-guaranteed-acceptance-life-insurance">Why Skip Guaranteed Acceptance?</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Funeral Funds Can Help</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Funeral Funds Can Help</a></li>
 <li><a href="#frequently-asked-questions">Colonial Penn FAQs</a></li>
 </ul>
 </td>
@@ -74,7 +74,7 @@ sidebar: true
 
 <p><br><strong>Coverage can’t be canceled</strong></p>
 
-<p>Colonial Penn’s guaranteed issue life insurance offers coverage that can’t be canceled after you turn 80, and it lasts a lifetime as long as you pay your monthly premiums on time. The same is true of every other company we work with at Funeral Funds.</p>
+<p>Colonial Penn’s guaranteed issue life insurance offers coverage that can’t be canceled, and it lasts a lifetime as long as you pay your monthly premiums on time. The same is true of every other company we work with at Funeral Funds.</p>
 
 <p><br><strong>Flexible payment options</strong></p>
 
@@ -174,7 +174,7 @@ sidebar: true
 
 <p>Select Male or Female in the Get Pricing box on this page for a free quote.</p>
 
-<h2 id="how-can-final-expense-guy-help-me"><br><strong>How can Funeral Funds help me?</strong></h2>
+<h2 id="how-can-funeral-funds-help-me"><br><strong>How can Funeral Funds help me?</strong></h2>
 
 <p>An independent agent can shop plans without long waiting periods or inflated pricing.</p>
 
@@ -200,7 +200,7 @@ sidebar: true
 
 <p id="block-5a1985a8-d6e0-44f2-ae22-95e5480e74ac"><br><strong>Are Colonial Life and Colonial Penn the same company?</strong></p>
 
-<p id="block-3523849f-bbf1-45a1-b885-c1b20907072f">No. Colonial Life is a division of Jefferson National that sells through independent agents.</p>
+<p id="block-3523849f-bbf1-45a1-b885-c1b20907072f">No.</p>
 
 <p id="block-7033daab-5d49-4833-8cd2-ea3b6e32b434"><br><strong>What is the Colonial Penn 9.95 plan?</strong></p>
 
@@ -264,7 +264,7 @@ sidebar: true
 
 <p id="block-09a05028-236f-4dd0-ab29-e8292eeaea68"><br><strong>Do Colonial Penn whole life policies increase in value?</strong></p>
 
-<p id="block-eacfed18-4c4a-4136-ac6b-2d063a56ca39">Yes, Colonial Penn whole life policies increase in value. This means that the policyholder’s beneficiary will receive a payout upon death, regardless of when it occurs.</p>
+<p id="block-eacfed18-4c4a-4136-ac6b-2d063a56ca39">Yes, Colonial Penn whole life policies increase in value. This means that the policyholder’s beneficiary will receive a payout upon death.</p>
 
 <p id="block-96ec8d44-24c0-423f-a4ca-48e7b571c38f"><br><strong>What is the minimum age to apply for Colonial Penn?</strong></p>
 
@@ -308,7 +308,7 @@ sidebar: true
 
 <p id="block-c4fcfd7f-fb4c-4400-888e-69ffd7d2cbaa"><br><strong>What insurance did Alex Trebek advertise?</strong></p>
 
-<p id="block-106a0686-46b7-43bb-9f30-0ddc1f296545">Colonial Penn life insurance. Alex Trebek has been the spokesman for Colonial Penn since 1988.</p>
+<p id="block-106a0686-46b7-43bb-9f30-0ddc1f296545">Colonial Penn life insurance. Alex Trebek was the spokesman for Colonial Penn starting in 1988.</p>
 
 <p id="block-cb8c0b2e-8cb8-4057-abb0-174216c2b8a8"><br><strong>Does Jonathan really work at Colonial Penn?</strong></p>
 
@@ -329,7 +329,7 @@ sidebar: true
 <li>A wide range of accepted ages (50-85 in most states)</li>
 </ul>
 
-<h2 class="as-h5" id="about-final-expense-guy">About Funeral Funds</h2>
+<h2 class="as-h5" id="about-funeral-funds">About Funeral Funds</h2>
 
 <picture><img decoding="async" loading="lazy" width="300" height="65" src="/images/logo/funeral-funds-logo-400.webp" srcset="/images/logo/funeral-funds-logo-400.webp 400w, /images/logo/funeral-funds-logo-800.webp 800w" sizes="300px" alt="Funeral Funds"></picture>
 
@@ -361,7 +361,7 @@ June 8, 2023 at 11:42 am
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-32515">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Visit this page for quotes: <a href="/free-quote/" rel="ugc">https://funeralfunds.com/free-quote/</a></p>
 <div class="comment-meta">
 September 14, 2023 at 8:08 am                    

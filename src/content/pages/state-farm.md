@@ -29,7 +29,7 @@ sidebar: true
 
 <h2>State Farm burial insurance star rating</h2>
 
-<p>★☆☆☆☆ Lowest Premiums<br>★☆☆☆☆ First-Day Coverage<br>★☆☆☆☆ Burial Insurance Suitability<br>★★★★★★ Underwriting Flexibility (guaranteed issue)</p>
+<p>★☆☆☆☆ Lowest Premiums<br>★☆☆☆☆ First-Day Coverage<br>★☆☆☆☆ Burial Insurance Suitability<br>★★★★★ Underwriting Flexibility (guaranteed issue)</p>
 
 <h2>State Farm burial insurance basics</h2>
 
@@ -214,7 +214,7 @@ sidebar: true
 
 <h3>What is the maximum coverage for State Farm burial insurance?</h3>
 
-<p>State Farm caps its guaranteed issue final expense coverage at $15,000 in most states. That’s lower than companies such as Mutual of Omaha or Gerber Life, which may offer up to $25,000 or $40,000. For families who need a larger benefit to cover both a funeral and outstanding medical debts, State Farm’s small cap might not be enough.</p>
+<p>State Farm caps its guaranteed issue final expense coverage at $15,000 in most states. That’s lower than companies such as Mutual of Omaha or Gerber Life, which may offer up to $25,000. For families who need a larger benefit to cover both a funeral and outstanding medical debts, State Farm’s small cap might not be enough.</p>
 
 <h3>What happens if I move to a different state with State Farm?</h3>
 

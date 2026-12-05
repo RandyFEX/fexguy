@@ -46,7 +46,7 @@ sidebar: true
 <td>
 <ul>
 <li><a href="#how-to-spend-down-on-life-insurance">How to Spend Down a Life Insurance Policy</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -184,7 +184,7 @@ sidebar: true
 
 <p>Your parents can sell their policy to relatives or friends at its cash surrender value, and the buyer pays the premiums to keep it active. Because your parents no longer own the policy, the policy itself won’t count as their asset, but the money they receive counts, and selling for less than the policy is worth can be treated as a transfer under the look-back rules.</p>
 
-<p>A viatical settlement is another way to sell life insurance: a settlement company buys the policy, becomes the beneficiary and takes over the premiums. It’s a good option for people with a life expectancy of 20 years or less.</p>
+<p>A viatical settlement is another way to sell life insurance: a settlement company buys the policy, becomes the beneficiary and takes over the premiums.</p>
 
 <p>The cash from selling a life insurance policy can put your parents over the asset limit, so they’ll need to spend it on medical bills, credit cards, home modifications and outstanding debts.</p>
 
@@ -316,7 +316,7 @@ sidebar: true
 
 <p><br><strong>Is Medicaid a welfare program?</strong></p>
 
-<p>Medicaid is not a welfare program. It is a health insurance program for people with low incomes.</p>
+<p>It is a health insurance program for people with low incomes.</p>
 
 <p><br><strong>Can I get Medicaid if I am not a U.S. citizen?</strong></p>
 

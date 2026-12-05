@@ -40,7 +40,7 @@ sidebar: true
 <li><a href="#choosing-the-right-coverage-amount">Choosing the Right Coverage Amount</a></li>
 <li><a href="#cost-of-burial-insurance">Cost of Burial Insurance</a></li>
 <li><a href="#burial-insurance-to-avoid">Burial Insurance to Avoid</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Funeral Funds Can Help</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Funeral Funds Can Help</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -115,7 +115,7 @@ sidebar: true
 <ol>
 <li><strong>No waiting period: </strong>&#160;life insurance with no waiting period is the preferred option for every funeral funding and burial plan because it pays 100% of the death benefit from day one.</li>
 <li><strong>Partial waiting period:&#160;</strong> These graded plans give you partial coverage immediately: 30 to 40% of the face amount in the first 12 months, 60 to 70% in months 13 to 24, and 100% after 24 months.</li>
-<li><strong>Two-year waiting period (or Modified waiting period):</strong> The best modified plans pay immediately for accidental death, return premiums with 8 to 10% interest if death occurs in the first 24 months, and guarantee the full payout after 24 months.</li>
+<li><strong>Two-year waiting period (or Modified waiting period):</strong> The best modified plans pay immediately for accidental death, return premiums with 10% interest if death occurs in the first 24 months, and guarantee the full payout after 24 months.</li>
 </ol>
 
 <p><strong>Every insurance company sets its own eligibility and waiting period rules. Here is one insurance company’s waiting period schedule:</strong></p>
@@ -222,7 +222,7 @@ sidebar: true
 
 <p>And after you cancel? You die without coverage, having wasted every dollar on a policy that got more expensive as you aged. </p>
 
-<h3 id="h-why-choose-final-expense-guy-for-my-burial-policy"><br><strong>Why choose Funeral Funds for my burial policy?</strong></h3>
+<h3 id="h-why-choose-funeral-funds-for-my-burial-policy"><br><strong>Why choose Funeral Funds for my burial policy?</strong></h3>
 
 <p>Most life insurance agents are fine, respectable people.</p>
 
@@ -296,7 +296,7 @@ sidebar: true
 
 <ul>
 <li>If death is a covered accident, the full benefit can be paid immediately.</li>
-<li>Otherwise, premiums are refunded with 7 to 10% interest during the first 24 months.</li>
+<li>Otherwise, premiums are refunded with 10% interest during the first 24 months.</li>
 <li>After two years, you’re fully covered, no questions asked.</li>
 </ul>
 
@@ -386,7 +386,7 @@ sidebar: true
 
 <p>Skip the overhyped, overpriced policies and work with a broker who puts your needs first.</p>
 
-<h2 id="how-can-final-expense-guy-help-me"><strong>How can Funeral Funds help you?</strong></h2>
+<h2 id="how-can-funeral-funds-help-me"><strong>How can Funeral Funds help you?</strong></h2>
 
 <p>Some agents don’t know what they’re doing and sell overpriced burial insurance. Don’t let that happen to you.</p>
 

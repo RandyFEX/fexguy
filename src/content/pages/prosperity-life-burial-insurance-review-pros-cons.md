@@ -52,7 +52,7 @@ sidebar: true
 <li><a href="#getting-approved-for-burial-insurance">Getting Approved for Prosperity Life Coverage</a></li>
 <li><a href="#the-best-payment-option">The Best Way to Pay Your Premium</a></li>
 <li><a href="#prosperity-company-overview">Prosperity Life Company Overview</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Prosperity Life FAQs</a></li>
 </ul>
 </td>
@@ -157,7 +157,7 @@ sidebar: true
 
 <p>The Modified Benefit plan is Prosperity Life's highest-risk and most expensive plan, and it comes with a two-year waiting period.</p>
 
-<p>Prosperity designed the Modified Benefit plan for applicants with multiple or severe medical conditions who did qualify for the Level Benefit and Graded Benefit plans.</p>
+<p>Prosperity designed the Modified Benefit plan for applicants with multiple or severe medical conditions who did not qualify for the Level Benefit and Graded Benefit plans.</p>
 
 <p><strong>Face amounts:</strong> Between $1,500 and $35,000</p>
 
@@ -181,7 +181,7 @@ sidebar: true
 
 <h2 id="when-does-prosperity-make-the-most-sense"><br><strong>When does Prosperity Life burial insurance make the most sense?</strong></h2>
 
-<p>Prosperity Life underwrites liberally: it accepts all minor health issues and absorbs higher-risk conditions. If you have any medical conditions, you will still qualify for a Level Benefit plan with first-day coverage, including:</p>
+<p>Prosperity Life underwrites liberally: it accepts all minor health issues and absorbs higher-risk conditions. If you have any of these medical conditions, you will still qualify for a Level Benefit plan with first-day coverage:</p>
 
 <ul>
 <li>Asthma</li>

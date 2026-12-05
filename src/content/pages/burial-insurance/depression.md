@@ -148,7 +148,7 @@ sidebar: true
 
 <h2>Depression underwriting and medication history</h2>
 
-<p>Your prescription history is how insurance carriers verify medical stability and confirm you’re consistently managing your conditions. Taking your medication exactly as your doctor prescribes is a significant advantage on the application, because it’s objective proof that you’re responsible and your depression is under control. Underwriters don’t want to see a history of “rescue” medications or frequent dosage changes; they want a steady routine that has worked for at least a year. A recent hospitalization for a crisis triggers postponement rather than a permanent decline.</p>
+<p>Your prescription history is how insurance carriers verify medical stability and confirm you’re consistently managing your conditions. Taking your medication exactly as your doctor prescribes is a significant advantage on the application, because it’s objective proof that you’re responsible and your depression is under control. Underwriters don’t want to see a history of “rescue” medications or frequent dosage changes; they want a steady routine that has worked for at least a year.</p>
 
 <table>
 <thead>

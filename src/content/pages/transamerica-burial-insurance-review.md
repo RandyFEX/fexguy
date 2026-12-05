@@ -54,7 +54,7 @@ sidebar: true
 <li><a href="#getting-approved-for-burial-insurance">How to Get Approved With Transamerica</a></li>
 <li><a href="#the-best-payment-option">The Best Way to Pay Premiums</a></li>
 <li><a href="#transamerica-company-overview">Transamerica Company Overview</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -651,13 +651,9 @@ and you're not eligible for any coverage.</p>
 
 <p>You must be 18 to apply for Transamerica life insurance coverage.</p>
 
-<p><br><strong>What is the maximum age limit for Transamerica life insurance?</strong></p>
-
-<p>The maximum age for Transamerica life insurance is 89.</p>
-
 <p><br><strong>Are there any restrictions on who can apply for Transamerica life insurance?</strong></p>
 
-<p>Yes. Besides the age limits of 18 to 89, you must be a U.S. citizen or permanent resident.</p>
+<p>Yes. You must be a U.S. citizen or permanent resident.</p>
 
 <p><br><strong>Can you get first-day coverage with Transamerica?</strong></p>
 

@@ -153,9 +153,9 @@ sidebar: true
 
 <p>Instead of a nurse visit or blood work, insurance companies verify your health through your prescription history and the Medical Information Bureau (MIB). Underwriters review your medication list to judge how well you manage conditions such as high blood pressure or diabetes, which lets them evaluate your risk quickly and accurately.</p>
 
-<h3><strong>Understanding the four primary approval tiers</strong></h3>
+<h3><strong>Understanding the three primary approval tiers</strong></h3>
 
-<p>Underwriting places you in one of four primary approval categories, and each tier sets your premium and when the death benefit pays in full.</p>
+<p>Underwriting places you in one of three primary approval categories, and each tier sets your premium and when the death benefit pays in full.</p>
 
 <ul>
 <li><strong>Level Benefit:</strong> The best category: the full death benefit from the first day.</li>
@@ -290,7 +290,7 @@ sidebar: true
 <ul>
 <li><strong>Level Benefit:</strong> What you want: first-day coverage for both natural and accidental death.</li>
 <li><strong>Graded or Modified:</strong> Both terms signal a waiting period. Graded plans usually pay a percentage (e.g., 30% or 40%) in the first two years, while modified plans often only refund premiums plus interest for natural deaths during that time. If you were promised “immediate coverage” but see these terms, call your agent right away.</li>
-<li><strong>Guarantee Issue 2-Year Waiting Period: </strong>If death from natural causes (a medical or health-related death) occurs within the first 24 months, the insurer won’t pay the full death benefit; it refunds the premiums you paid plus an additional amount set by the contract, typically 7% to 10%. A covered accidental death can still pay the full amount from day one, while health-related deaths get the full benefit starting in the 25th month.</li>
+<li><strong>Guarantee Issue 2-Year Waiting Period: </strong>If death from natural causes (a medical or health-related death) occurs within the first 24 months, the insurer won’t pay the full death benefit; it refunds the premiums you paid plus an additional amount set by the contract, typically 10%. A covered accidental death can still pay the full amount from day one, while health-related deaths get the full benefit starting in the 25th month.</li>
 </ul>
 
 <h4><strong>Reviewing the premium schedule</strong></h4>
@@ -369,7 +369,7 @@ sidebar: true
 <p>The main compromise with guaranteed issue insurance is its waiting period, which almost always lasts 24 months.</p>
 
 <ul>
-<li><strong>Natural Death:</strong> If you die from natural causes, such as an illness or chronic condition, within the first two years, the policy doesn’t pay the full death benefit. The insurer refunds every premium dollar you paid plus an additional amount set by the contract, typically 7% to 10%.</li>
+<li><strong>Natural Death:</strong> If you die from natural causes, such as an illness or chronic condition, within the first two years, the policy doesn’t pay the full death benefit. The insurer refunds every premium dollar you paid plus an additional amount set by the contract, typically 10%.</li>
 <li><strong>Accidental Death:</strong> A covered accidental death can still pay the full benefit from the first day.</li>
 <li><strong>Full Payout:</strong> From the 25th month, you’re fully covered for any cause of death, regardless of your health at that time.</li>
 </ul>

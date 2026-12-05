@@ -13,7 +13,7 @@ sidebar: true
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• Supplemental oxygen use can put you in the highest risk category right away<br>• Most insurance companies won’t offer first-day burial insurance coverage to oxygen users at all<br>• Continuous 24/7 oxygen use commonly leads to a plan with a 2-year waiting period<br>• On a guaranteed issue plan, a natural death in the first two years returns premiums plus an additional amount set by the contract, not the full death benefit<br>• Guaranteed issue plans cost more and give less protection up front<br>• Hiding your oxygen use on the application will get your claim denied later</p>
+<p>• Supplemental oxygen use can put you in the highest risk category right away<br>• Most insurance companies won’t offer first-day burial insurance coverage to oxygen users at all<br>• Continuous 24/7 oxygen use commonly leads to a plan with a 2-year waiting period<br>• On a guaranteed issue plan, a natural death in the first two years returns premiums plus 10% interest, not the full death benefit<br>• Guaranteed issue plans cost more and give less protection up front<br>• Hiding your oxygen use on the application will get your claim denied later</p>
 
 <p>Burial insurance with oxygen use is one of the toughest situations to get approved for immediate coverage. Insurance companies treat oxygen as a sign of serious lung or heart issues, so many will only offer graded or guaranteed issue whole life burial insurance with a waiting period. That means if you pass away in the first 2 years, your family usually only gets your premiums back plus interest, not the full benefit. The main exceptions are limited cases like oxygen for sleep apnea, and treatment varies by carrier. If you apply the wrong way, you’ll overpay and still have delayed protection.</p>
 
@@ -23,10 +23,9 @@ sidebar: true
 
 <ul>
 <li><strong>Temporary vs. Chronic Use:</strong> Why you used oxygen matters most. If you needed supplemental oxygen only temporarily, for a bout of pneumonia or after a recent surgery, you can often qualify for first-day coverage once you’ve been off the tank for a specific period.</li>
-<li><strong>The Two-Year Waiting Period Standard:</strong> For chronic conditions such as <a href="/burial-insurance/copd/" target="_blank" rel="noreferrer noopener">COPD</a> or <a href="/burial-insurance/emphysema/" target="_blank" rel="noreferrer noopener">Emphysema</a> that require daily oxygen, most carriers impose a 24-month waiting period. If death from natural causes occurs during those 24 months, the company typically refunds 110% of the premiums paid.</li>
+<li><strong>The Two-Year Waiting Period Standard:</strong> For chronic conditions such as <a href="/burial-insurance/copd/" target="_blank" rel="noreferrer noopener">COPD</a> or <a href="/burial-insurance/emphysema/" target="_blank" rel="noreferrer noopener">Emphysema</a> that require daily oxygen, most carriers impose a 24-month waiting period. If death from natural causes occurs during those 24 months, the company typically refunds the premiums paid plus 10% interest.</li>
 <li><strong>Oxygen for Sleep Apnea Is Different:</strong> If you use oxygen strictly at night for sleep apnea, you may still qualify for immediate, first-day coverage with specialized carriers. Make that distinction clear on the application to avoid an unnecessary waiting period.</li>
 <li><strong>Tobacco Use Affects Eligibility:</strong> Smoking while on oxygen puts you in the highest possible risk tier. Certain carriers specialize in “smoker-friendly” rates, so you can still secure a permanent policy without the steep price increases standard companies charge.</li>
-<li><strong>Guaranteed Approval Without Medical Exams:</strong> For daily oxygen users, the “Simplified Issue” process is a game-changer: no lung function tests and no physician notes. As long as you meet the age requirements, approval is guaranteed and you lock in your rate immediately.</li>
 </ul>
 
 <p>More carriers have expanded immediate-coverage options for people with controlled oxygen use, and many applicants can still qualify for and afford an instant-approval policy.</p>

@@ -473,7 +473,7 @@ I suggested he replace the policy with a $750,000 term life plan for end-of-life
 
 <hr>
 
-<h2 id="how-the-final-expense-guy-evaluates-life-insurance-for-truck"><strong>How Funeral Funds evaluates life insurance for truckers</strong></h2>
+<h2 id="how-funeral-funds-evaluates-life-insurance-for-truck"><strong>How Funeral Funds evaluates life insurance for truckers</strong></h2>
 
 <p>Funeral Funds puts guarantees, affordability and reliability ahead of projections and assumptions.</p>
 

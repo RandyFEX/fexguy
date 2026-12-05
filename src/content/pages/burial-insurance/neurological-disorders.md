@@ -43,7 +43,6 @@ sidebar: true
 
 <ul>
 <li><strong>Diagnosis timeline:</strong> Insurers check whether your condition is newly diagnosed or has a long history of stable symptoms.</li>
-<li><strong>Seizure frequency:</strong> For epilepsy, companies typically look for fewer than 12 seizures per year before offering their best rates.</li>
 <li><strong>Mobility aids:</strong> Using a wheelchair or scooter because of a chronic illness can significantly limit your policy options.</li>
 </ul>
 
@@ -268,7 +267,7 @@ sidebar: true
 
 <h3>Is dementia covered by burial insurance plans?</h3>
 
-<p>Burial insurance for dementia or Alzheimer’s falls in the “Guaranteed Issue” category.<sup></sup> Because these cognitive disorders are progressive and irreversible, insurers require a two-year waiting period before the full death benefit is payable for natural causes. If the insured dies of natural causes during those first 24 months, the company refunds all premiums paid plus an additional amount set by the contract, typically 7% to 10%.</p>
+<p>Burial insurance for dementia or Alzheimer’s falls in the “Guaranteed Issue” category.<sup></sup> Because these cognitive disorders are progressive and irreversible, insurers require a two-year waiting period before the full death benefit is payable for natural causes. If the insured dies of natural causes during those first 24 months, the company refunds all premiums paid plus 10% interest.</p>
 
 <h3>Can I qualify for burial insurance if I have epilepsy or seizures?</h3>
 

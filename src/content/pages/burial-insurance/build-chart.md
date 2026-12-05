@@ -236,7 +236,7 @@ The agent who quoted Preferred
 
 <p>Mutual of Omaha, for example, often allows broader weight tolerance for seniors.</p>
 
-<p>Prosperity Life tends to be more forgiving for men with higher BMI, while Aetna’s build table leans tighter.</p>
+<p>Prosperity Life tends to be more forgiving for men with higher BMI.</p>
 
 <p><strong>The takeaway is simple:</strong> one rejection doesn’t make you uninsurable. It means you applied with the wrong company.</p>
 
@@ -300,7 +300,7 @@ The no-questions shortcut
 <ol>
 <li><strong>Preferred Plus or Preferred:</strong> The top tier, for people within tight height and weight limits with no health issues. Very few applicants qualify, and these policies carry the lowest possible rates.</li>
 <li><strong>Standard or Regular:</strong> Where most healthy adults qualify. You might be slightly over the “ideal” build but still inside the insurer’s range for normal risk.</li>
-<li><strong>Substandard or Table-Rated Classes:</strong> Where build becomes a pricing factor. Instead of denying you, the insurer approves your policy with a table rating.<br><br>Each table level adds about 25% to your premium.<br><br>A Table 2 rating is roughly 50% higher than Standard, and a Table 8 rating is about double. Table ratings can go as high as 16, depending on the company’s underwriting guidelines.</li>
+<li><strong>Substandard or Table-Rated Classes:</strong> Where build becomes a pricing factor. Instead of denying you, the insurer approves your policy with a table rating.<br><br>Each table level adds about 25% to your premium.<br><br>A Table 2 rating is roughly 50% higher than Standard, and a Table 4 rating is about double. Table ratings can go as high as 16, depending on the company’s underwriting guidelines.</li>
 <li><strong>Decline:</strong> If your build falls completely outside the insurer’s tolerance, or your weight combines with serious health issues, the application can be declined. You still have options: a company with broader charts, or a simplified issue policy designed for seniors and higher-risk applicants.<br><br>Even a slight weight difference can add hundreds of dollars over the life of the policy, so compare multiple companies instead of trusting a single quote engine that assumes a Preferred rate.</li>
 </ol>
 

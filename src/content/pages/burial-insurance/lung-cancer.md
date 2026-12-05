@@ -23,7 +23,7 @@ sidebar: true
 <li><strong>First-Day Coverage May Become Available:</strong> Carriers view surgical removal of a lung tumor more favorably than ongoing radiation, because surgery gives underwriters a clear end date, but surgery alone does not guarantee immediate coverage.</li>
 <li><strong>Remission Counts as Active Risk:</strong> Most insurance companies treat lung cancer in remission the same as active cancer, because the disease is still technically present in your body.</li>
 <li><strong>Prescription Records Reveal the Truth:</strong> Underwriters may review anti-nausea medications and steroids to confirm whether you’re in chemotherapy or active radiation.</li>
-<li><strong>Remission Timing Sets Your Price:</strong> You must reach the two-year milestone of being cancer-free and off all medications to qualify for the lowest possible benefit levels.</li>
+<li><strong>Remission Timing Sets Your Price:</strong> You must reach the two-year milestone of being cancer-free and off all medications to qualify for the lowest possible rates.</li>
 <li><strong>Pending Tests Cause Delays:</strong> An upcoming biopsy or diagnostic scan stops an application for level or graded coverage until a final report shows no new cancer growth.</li>
 </ul>
 
@@ -129,7 +129,7 @@ sidebar: true
 
 <h3>David’s story</h3>
 
-<p>David is 67 and finished his lung cancer radiation treatments exactly 26 months ago. He wanted a plan that would pay for his cremation without making his family wait for years. He had passed the 2-year mark and was off maintenance medications, so I found him a Level plan with Aflac (specialized high-risk carrier). It saved him 25% compared with the waiting-period policies he saw on TV, and his family now has $15,000 of coverage active from day one.</p>
+<p>David is 67 and finished his lung cancer radiation treatments exactly 26 months ago. He wanted a plan that would pay for his cremation without making his family wait for years. He had passed the 2-year mark and was off maintenance medications, so I found him a Level plan with Aflac. It saved him 25% compared with the waiting-period policies he saw on TV, and his family now has $15,000 of coverage active from day one.</p>
 
 <h3>Linda’s story</h3>
 

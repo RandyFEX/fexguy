@@ -267,7 +267,7 @@ sidebar: true
 
 <h3>Can you get burial insurance with COPD?</h3>
 
-<p>People with COPD can almost always get <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">life insurance</a>; the cost and plan type depend on how severe the diagnosis is. With mild COPD and no smoking or oxygen use, you can frequently qualify for “Standard” or “Preferred” rates with immediate coverage. If your COPD is severe or</p>
+<p>People with COPD can almost always get <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">life insurance</a>; the cost and plan type depend on how severe the diagnosis is. With mild COPD and no smoking or oxygen use, you can frequently qualify for “Standard” or “Preferred” rates with immediate coverage.</p>
 
 <h3>Is sarcoidosis a high-risk condition for burial insurance?</h3>
 
@@ -299,4 +299,4 @@ sidebar: true
 
 <h3>How does supplemental oxygen affect burial insurance eligibility?</h3>
 
-<p>Supplemental oxygen use typically triggers a mandatory two-year waiting period with most insurance providers. Underwriters see the need for an oxygen tank as a sign of advanced-stage respiratory failure, so they usually move these applicants to a “Graded” or “Guaranteed Issue” plan. On a guaranteed issue plan, if you die from natural causes within the first 24 months, your beneficiaries receive a refund of your premiums plus an additional amount set by the contract, typically 7% to 10%. Graded plans limit the benefit in the early years under their own schedules.</p>
+<p>Supplemental oxygen use typically triggers a mandatory two-year waiting period with most insurance providers. Underwriters see the need for an oxygen tank as a sign of advanced-stage respiratory failure, so they usually move these applicants to a “Graded” or “Guaranteed Issue” plan. On a guaranteed issue plan, if you die from natural causes within the first 24 months, your beneficiaries receive a refund of your premiums plus an additional amount set by the contract, typically 10%. Graded plans limit the benefit in the early years under their own schedules.</p>

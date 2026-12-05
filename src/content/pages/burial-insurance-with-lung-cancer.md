@@ -56,7 +56,7 @@ sidebar: true
 <li><a href="#information-we-need-if-you-have-lung-cancer">Information Needed for Your Quote</a></li>
 <li><a href="#benefits-of-burial-&-funeral-insurance">Burial and Funeral Insurance Benefits</a></li>
 <li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Funeral Funds Can Help</a></li>
+<li><a href="#how-can-funeral-funds-help">How Funeral Funds Can Help</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>

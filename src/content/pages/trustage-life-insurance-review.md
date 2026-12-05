@@ -52,7 +52,7 @@ sidebar: true
 <li><a href="#getting-approved-for-burial-insurance">How to Get Approved</a></li>
 <li><a href="#the-best-payment-option">Best Way to Pay Your Premium</a></li>
 <li><a href="#trustage-company-overview">TruStage and CMFG Life Company Overview</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">TruStage FAQ</a></li>
 </ul>
 </td>
@@ -674,14 +674,6 @@ sidebar: true
 
 <p>The TruStage life insurance phone number is 1-855-383-9623.</p>
 
-<p><br><strong>What are TruStage operating hours?</strong></p>
-
-<p>TruStage is open Monday to Friday, 7 a.m. to 9 p.m. CST, and Saturday, 8 a.m. to 4 p.m. CST.</p>
-
-<p><br><strong>What is TruStage’s email address?</strong></p>
-
-<p>TruStage’s email address is trustage@cuna.coop.</p>
-
 <p><br><strong>What is the mailing address for TruStage?</strong></p>
 
 <p>TruStage’s mailing address is P.O. Box 7801, Madison, WI 53707-7801.</p>
@@ -742,10 +734,6 @@ sidebar: true
 
 <p>You must be at least 18 to apply for TruStage coverage.</p>
 
-<p><br><strong>Can I get life insurance through TruStage if I am not a credit union member?</strong></p>
-
-<p>No, TruStage life insurance coverage requires credit union membership.</p>
-
 <p><br><strong>Can you get first-day coverage with TruStage?</strong></p>
 
 <p>Yes, TruStage offers first-day coverage.</p>
@@ -753,10 +741,6 @@ sidebar: true
 <p><br><strong>What are the pros and cons of TruStage life insurance?</strong></p>
 
 <p>The pros and cons sections of this review break down TruStage life insurance.</p>
-
-<p><br><strong>How much life insurance can you get with TruStage life insurance?</strong></p>
-
-<p>TruStage offers up to $500,000 in life insurance coverage.</p>
 
 <p><br><strong>Which is better term life or whole life insurance?</strong></p>
 
@@ -793,10 +777,6 @@ sidebar: true
 <p><br><strong>Does TruStage have a waiting period?</strong></p>
 
 <p>No, TruStage Term Life has no waiting period.</p>
-
-<p><br><strong>Does TruStage life insurance accumulate cash value?</strong></p>
-
-<p>No, TruStage life insurance doesn’t accumulate cash value.</p>
 
 <p><br><strong>Can you borrow against term life insurance?</strong></p>
 
@@ -872,7 +852,7 @@ June 10, 2021 at 2:04 am
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-11216">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Carlota: Thank you for your comments…even if they do leave us confused.</p>
 <p>Please read this article again if you are confused. This article is a review of one company only: Trustage Life Insurance. </p>
 <p>Baltimore Life Insurance would need to have its own review article if we wanted to write one about them. </p>

@@ -47,7 +47,7 @@ sidebar: true
 <li><a href="#how-much-final-expense-insurance-do-i-need">How Much Final Expense Insurance Do I Need?</a></li>
 <li><a href="#how-to-get-final-expense-insurance">How to Get Final Expense Insurance</a></li>
 <li><a href="#what-kind-of-final-expense-policies-should-i-avoid">Which Final Expense Policies Should I Avoid?</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Final Expense Insurance Cost FAQs</a></li>
 </ul>
 </td>
@@ -257,7 +257,7 @@ sidebar: true
 
 <p>Being male or female also sets the cost of a burial insurance plan.</p>
 
-<p>The sample premium tables above show life insurance costing more for men than for women. Men always pay more because, on average, women live longer: average life expectancy is 81.1 years for women and 76.2 years for men, so women live 5% longer.</p>
+<p>The sample premium tables above show life insurance costing more for men than for women. Men always pay more because, on average, women live longer: average life expectancy is 81.1 years for women and 76.2 years for men, so women live 6% longer.</p>
 
 <p>No exam final expense life insurance rates are based on life expectancy. Because men are expected to die several years sooner, life insurance companies treat them as a higher risk and charge them more than women of the same age.</p>
 
@@ -370,7 +370,7 @@ sidebar: true
 
 <p><strong>Avoid policies that rise in price every year or end at a certain age. You don’t want your family hung out to dry when they need this coverage most.</strong></p>
 
-<h3 id="h-why-choose-final-expense-guy-for-my-burial-policy"><strong>Why choose Funeral Funds for my burial policy?</strong></h3>
+<h3 id="h-why-choose-funeral-funds-for-my-burial-policy"><strong>Why choose Funeral Funds for my burial policy?</strong></h3>
 
 <p>Most life insurance agents are fine, respectable people.</p>
 

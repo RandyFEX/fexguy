@@ -272,7 +272,7 @@ sidebar: true
 
 <h3>Can I get burial insurance if I have a pending bone marrow biopsy?</h3>
 
-<p>Insurance companies postpone your application while a bone marrow biopsy is pending because they can’t accurately price your risk with a major diagnosis in limbo. Applying while you wait on test results is a “bad deal” that will likely end in a flat-out denial. Wait until your results are back and your treatment plan is set; then I can help you find the carrier most lenient with your specific diagnosis.</p>
+<p>Insurance companies postpone your application while a bone marrow biopsy is pending because they can’t accurately price your risk with a major diagnosis in limbo. Wait until your results are back and your treatment plan is set; then I can help you find the carrier most lenient with your specific diagnosis.</p>
 
 <h3>What happens to my burial insurance application if I am on disability (SSDI) for MDS?</h3>
 

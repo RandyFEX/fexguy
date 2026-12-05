@@ -432,7 +432,7 @@ sidebar: true
 
 <p><strong>How much does an IUL cost a month?</strong></p>
 
-<p>There is no standard monthly IUL cost, because pricing varies by age, coverage amount and how aggressively the policy is funded. What’s consistent is that IULs are always more expensive than term or whole life for the same death benefit. Teachers are told they can “adjust payments,” but skipping or lowering premiums quickly undermines the policy, and without steady, high contributions an IUL loses value over time. Funeral Funds helps teachers find plans with clear, fixed pricing that never surprises you later.</p>
+<p>There is no standard monthly IUL cost, because pricing varies by age, coverage amount and how aggressively the policy is funded. Teachers are told they can “adjust payments,” but skipping or lowering premiums quickly undermines the policy, and without steady, high contributions an IUL loses value over time. Funeral Funds helps teachers find plans with clear, fixed pricing that never surprises you later.</p>
 
 <p><strong>How much money do you need to start an IUL?</strong></p>
 

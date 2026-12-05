@@ -172,7 +172,7 @@ sidebar: true
 <li><strong>Terminal Illness Rider: </strong>Lets the insured access the death benefit after a terminal illness diagnosis with a life expectancy of 12 months or less.</li>
 <li><strong>Nursing Home Confinement Rider: </strong>Lets the insured access the death benefit while continuously confined to a nursing home and expected to remain there until death.</li>
 <li><strong>Chronic Illness Rider</strong>: Pays up to 25% of the death benefit early when the insured is diagnosed with a chronic illness.</li>
-<li><strong>Limited-Pay Feature</strong>: Once you reach your maximum payment age, set by gender, face amount and age, premiums stop and coverage stays in force until age 100.</li>
+<li><strong>Limited-Pay Feature</strong>: Once you reach your maximum payment age, set by gender, face amount and age, premiums stop.</li>
 <li><strong>Policy Loans: </strong> Borrow up to 100% of your cash value, tax-free. Loans reduce your cash value and are subtracted from the death benefit, and policy loan interest varies by state.</li>
 </ul>
 

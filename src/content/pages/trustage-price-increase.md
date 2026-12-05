@@ -53,7 +53,7 @@ sidebar: true
 <li><a href="#what's-wrong-with-trustage-term-life-insurance">What’s Wrong With TruStage Term Life?</a></li>
 <li><a href="#trustage-price-increases">TruStage Price Increases by Age Band</a></li>
 <li><a href="#bottom-line">Bottom Line</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">TruStage Price Increase FAQ</a></li>
 </ul>
 </td>
@@ -204,7 +204,7 @@ premium factor for death benefits of $101,000 through $300,000.”</p>
 
 <p><br><strong>How long has TruStage been in business?</strong></p>
 
-<p>TruStage has been in business for over 50 years.</p>
+<p>TruStage has been in business for over 90 years.</p>
 
 <p><br><strong>What is TruStage’s financial rating?&#160;</strong></p>
 

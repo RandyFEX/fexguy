@@ -237,7 +237,7 @@ sidebar: true
 
 <hr>
 
-<h2 id="why-the-final-expense-guy-is-a-reliable-option-for-lions-clu"><strong>Why Funeral Funds is a reliable option for Lions Club members</strong></h2>
+<h2 id="why-funeral-funds-is-a-reliable-option-for-lions-clu"><strong>Why Funeral Funds is a reliable option for Lions Club members</strong></h2>
 
 <p>Funeral Funds works with companies that offer simplified issue whole life, term coverage, and guaranteed issue options for members with serious health conditions, so you can compare multiple plans built around your age and health.</p>
 

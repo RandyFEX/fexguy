@@ -150,7 +150,7 @@ health questions that you may see on the application:</strong></p>
 
 <ul>
 <li>A mandatory two to four-year waiting period (NEVER choose a plan with a 3-4 year waiting period!) applies before the insurance company pays the full death benefit for death from natural causes.</li>
-<li>If you die during the waiting period, the insurance company refunds all your premiums plus 7-10% interest. </li>
+<li>If you die during the waiting period, the insurance company refunds all your premiums plus 10% interest. </li>
 <li>Once you outlive the waiting period, the company pays your beneficiary the full death benefit.</li>
 <li>A covered accidental death is paid at 100% of the cash death benefit, even during the waiting period.</li>
 </ul>
@@ -205,7 +205,7 @@ health questions that you may see on the application:</strong></p>
 <li>Burial insurance plans cost a little more than traditional life insurance.</li>
 <li>Stop paying your premium for a significant period and the policy is canceled, with no refund of your premiums.</li>
 <li>Low coverage amounts, averaging $5,000 to $25,000.</li>
-<li>A waiting period on some plans: guaranteed issue burial insurance has one, and death from natural causes during it returns only your premiums plus 7-10% interest.</li>
+<li>A waiting period on some plans: guaranteed issue burial insurance has one, and death from natural causes during it returns only your premiums plus 10% interest.</li>
 <li>A contestability period: burial insurance policies have a two-year contestability period in which the company can investigate your death. If it finds you died of a medical condition you didn’t disclose on your application, your beneficiary is denied the death benefit.</li>
 </ol>
 
@@ -234,7 +234,7 @@ health questions that you may see on the application:</strong></p>
 
 <p>Every final expense company sets a premium for each specific age. </p>
 
-<p>Some price each single age (50, then 51, and so on); others price by age bracket, typically in increments of 5, such as one price for ages 50-55 and another for 56-60. It’s wise to avoid these term life policies, as they grow more expensive over time.</p>
+<p>Some price each single age (50, then 51, and so on); others price by age bracket, typically in increments of 5, such as one price for ages 50-55 and another for 56-60.</p>
 
 <p>Most life insurance companies show an 8-10% annual premium difference for each year of age, so each year you wait significantly raises your monthly premium. </p>
 
@@ -244,7 +244,7 @@ health questions that you may see on the application:</strong></p>
 
 <p>Being male or female also sets the cost of burial insurance. </p>
 
-<p>Men pay higher premiums than women because women live longer on average: average life expectancy is 83.5 years for women and only 79.5 years for men, so women live 5% longer.</p>
+<p>Men pay higher premiums than women because women live longer on average.</p>
 
 <p>Because burial insurance rates are based on life expectancy, women pay less, and men, as the higher risk to life insurance companies, pay more for coverage.</p>
 
@@ -319,10 +319,6 @@ health questions that you may see on the application:</strong></p>
 <p><br><strong>How much do you get from burial insurance when someone dies?</strong></p>
 
 <p>A burial insurance death benefit is usually between $5,000 and $25,000.</p>
-
-<p><br><strong>How long after someone dies can you claim burial insurance?</strong></p>
-
-<p>You can usually claim burial insurance within 24 hours of the claim approval.</p>
 
 <p><br><strong>Is burial insurance right for you?</strong></p>
 

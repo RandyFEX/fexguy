@@ -611,8 +611,6 @@ sidebar: true
 
 <p><strong>Financial Rating</strong>: B++ (Very Good) by A.M. Best Company</p>
 
-<p><strong>Age Availability: </strong>18-80</p>
-
 <p><strong>Face Amount Range: </strong>$2,500 to $20,000</p>
 
 <p><strong>Lowest Rate: </strong>$12.54 per month* </p>
@@ -692,7 +690,7 @@ sidebar: true
 <li>Every medical condition accepted, no health questions asked</li>
 <li>Easy phone approval with an email signature process</li>
 <li>Accidental death pays the full face amount from the first day</li>
-<li>100% return of premium if death occurs in the first 24 months</li>
+<li>110% return of premium if death occurs in the first 24 months</li>
 <li>Terminal illness &amp; chronic illness riders included free</li>
 <li>Available in almost all states</li>
 </ul>

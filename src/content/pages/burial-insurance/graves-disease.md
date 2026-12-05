@@ -42,7 +42,7 @@ sidebar: true
 <li><a href="#benefits-of-burial-&-funeral-insurance">Benefits Of Burial &amp; Funeral Insurance</a></li>
 <li><a href="#uses-of-final-expense-insurance">Uses Of Final Expense Insurance</a></li>
 <li><a href="#getting-the-best-insurance-rates">Getting The Best Insurance Rates</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>

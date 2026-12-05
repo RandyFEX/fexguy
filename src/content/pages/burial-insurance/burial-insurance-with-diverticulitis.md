@@ -42,7 +42,7 @@ sidebar: true
 <li><a href="#information-we-need">Information We Need</a></li>
 <li><a href="#benefits-of-burial-insurance">Benefits of Burial Insurance</a></li>
 <li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Funeral Funds Helps</a></li>
+<li><a href="#how-can-funeral-funds-help">How Funeral Funds Helps</a></li>
 <li><a href="#frequently-asked-questions">Diverticulitis Burial Insurance FAQs</a></li>
 </ul>
 </td>
@@ -447,10 +447,6 @@ sidebar: true
 <p><br><strong>What does life insurance cost with diverticulitis?</strong></p>
 
 <p>Premiums for life and burial insurance with diverticulitis depend on your age, gender, location, coverage amount and health.</p>
-
-<p><br><strong>Can you be denied insurance for diverticulitis?</strong></p>
-
-<p>No, you cannot be denied insurance for diverticulitis, because most life insurance companies don’t ask about it on their health questionnaire.</p>
 
 <p><br><strong>Is there a waiting period for life insurance with diverticulitis?</strong></p>
 

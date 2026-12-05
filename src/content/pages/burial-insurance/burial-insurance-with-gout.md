@@ -42,7 +42,7 @@ sidebar: true
 <li><a href="#benefits-of-burial-insurance">Burial Insurance Benefits</a></li>
 <li><a href="#uses-of-final-expense-insurance">Uses of Final Expense Insurance</a></li>
 <li><a href="#getting-the-best-rate">Getting the Lowest Rate With Gout</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Funeral Funds Can Help</a></li>
+<li><a href="#how-can-funeral-funds-help">How Funeral Funds Can Help</a></li>
 <li><a href="#frequently-asked-questions">Gout Life Insurance FAQs</a></li>
 </ul>
 </td>
@@ -66,7 +66,7 @@ sidebar: true
 
 <p>Guaranteed issue (guaranteed acceptance) burial insurance asks no health questions, so approval is guaranteed even with severe gout and ADL limitations.</p>
 
-<p>The trade-offs: guaranteed issue burial insurance costs more than a level death benefit plan and carries a two-year waiting period. During those two years it can pay the full death benefit for a covered accidental death, but a natural death pays your beneficiary only the premiums you paid plus 7-10% interest.</p>
+<p>The trade-offs: guaranteed issue burial insurance costs more than a level death benefit plan and carries a two-year waiting period. During those two years it can pay the full death benefit for a covered accidental death, but a natural death pays your beneficiary only the premiums you paid plus 10% interest.</p>
 
 <p><strong>Best Option:</strong> Guaranteed issue burial insurance</p>
 
@@ -362,7 +362,7 @@ sidebar: true
 
 <p><br><strong>Is gout a pre-existing condition for life insurance?</strong></p>
 
-<p>Yes, gout counts as a pre-existing condition for life insurance, so a gout diagnosis may mean completing a medical exam as part of the application process.</p>
+<p>Yes, gout counts as a pre-existing condition for life insurance.</p>
 
 <p><br><strong>Do I need to disclose gout on a life insurance application?</strong></p>
 

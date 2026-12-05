@@ -37,7 +37,7 @@ sidebar: true
 <td>
 <ul>
 <li><a href="#how-to-get-burial-insurance">How to Apply on Someone Else</a></li>
-<li><a href="#how-can-final-expense-guy-help">How Can Funeral Funds Help?</a></li>
+<li><a href="#how-can-funeral-funds-help">How Can Funeral Funds Help?</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -261,7 +261,7 @@ sidebar: true
 
 <p><br><strong>What is the difference between a policy owner and a beneficiary?</strong></p>
 
-<p>The policy owner owns the life insurance policy; the beneficiary does not. A policy owner can be a beneficiary, but a beneficiary cannot be a policy owner.</p>
+<p>The policy owner owns the life insurance policy; the beneficiary does not. A policy owner can be a beneficiary.</p>
 
 <p><br><strong>Can I take out life insurance on my friend?</strong></p>
 
@@ -269,7 +269,7 @@ sidebar: true
 
 <p><br><strong>Can my children own my life insurance policy?</strong></p>
 
-<p>Yes. Your children must be the primary or secondary beneficiaries, and you must name them as the owner in the policy.</p>
+<p>Yes. You must name them as the owner in the policy.</p>
 
 <p><br><strong>Who should be my beneficiary if you are single?</strong></p>
 
@@ -278,10 +278,6 @@ sidebar: true
 <p><br><strong>Can I get life insurance on my grandmother without her knowing?</strong></p>
 
 <p>No. You need her consent to take out a policy on her.</p>
-
-<p><br><strong>Can I name my best friend as the beneficiary of my life insurance policy?</strong></p>
-
-<p>No. To be a life insurance beneficiary, you must have an insurable interest in the person, meaning you would face financial hardship if they died.</p>
 
 <p><br><strong>Can I get life insurance for my grandfather?</strong></p>
 

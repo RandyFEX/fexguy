@@ -48,7 +48,7 @@ sidebar: true
 <ul>
 <li><a href="#different-types-of-cremation-insurance">Level, Graded and Modified Cremation Insurance</a></li>
 <li><a href="#what-to-look-for-in-a-cremation-insurance-policy">How to Compare Cremation Insurance Policies</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Can Funeral Funds Help Me?</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Can Funeral Funds Help Me?</a></li>
 <li><a href="#frequently-asked-questions">Aquamation and Cremation Insurance FAQs</a></li>
 </ul>
 </td>
@@ -225,7 +225,7 @@ permanent resident to buy cremation insurance</p>
 
 <p>The modified plan has a two-year waiting period. </p>
 
-<p>If you die of natural causes during the waiting period, the insurance company doesn’t pay the full death benefit; it returns 100% of your premiums plus 7-10% interest. The insurance company can pay the full death benefit for a covered accidental death, even during the waiting period.</p>
+<p>If you die of natural causes during the waiting period, the insurance company doesn’t pay the full death benefit; it returns 100% of your premiums plus 10% interest. The insurance company can pay the full death benefit for a covered accidental death, even during the waiting period.</p>
 
 <h2><br><strong>Guaranteed issue cremation insurance (no health questions)</strong></h2>
 
@@ -249,7 +249,7 @@ permanent resident to buy cremation insurance</p>
 <li>Needing help with activities of daily living such as bathing, dressing, toileting, continence and transferring </li>
 </ul>
 
-<p>Guaranteed issue cremation insurance has a two-year waiting period. If you die of natural causes in the first two years, the insurance company refunds only your premiums plus 7-10% interest. </p>
+<p>Guaranteed issue cremation insurance has a two-year waiting period. If you die of natural causes in the first two years, the insurance company refunds only your premiums plus 10% interest. </p>
 
 <h2 id="what-to-look-for-in-a-cremation-insurance-policy"><br><strong>How to compare cremation insurance policies </strong></h2>
 
@@ -403,15 +403,11 @@ permanent resident to buy cremation insurance</p>
 
 <p>Flameless cremation time depends on the size and type of body, but it’s typically shorter than traditional cremation, usually lasting several hours.</p>
 
-<p><br><strong>What is cold cremation?</strong></p>
-
-<p>Cold cremation is a type of aquamation that breaks the body down with extremely cold temperatures. Like traditional cremation it reduces the body, but it uses no fire.</p>
-
 <h2 class="as-h5">About Funeral Funds</h2>
 
-<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
+<picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Funeral Funds"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate founded Funeral Funds to give people clear, simple help with life insurance. He’s licensed in most states and helps clients with whole life, burial, cremation, funeral coverage, term life, disability insurance, and IUL. Randy uses every modern tool available to help clients qualify for the lowest rates, and he works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos written in plain language, with accurate details and practical steps for making smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
@@ -439,7 +435,7 @@ September 25, 2019 at 5:17 pm
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-1388">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Hi Teresa! Flameless cremation as not in all states yet,  but it is increasing in popularity. To the best of our knowledge, it is available in these states: Oregon, Missouri, Minnesota, Maryland, Maine, Kansas, Illinois, Florida, Colorado, Georgia, Wyoming, Idaho, Nevada, California, and Utah.</p>
 <div class="comment-meta">
 September 26, 2019 at 5:15 am                    
@@ -455,7 +451,7 @@ April 13, 2020 at 11:53 am
 </div>
 <div class="comment-replies">
 <div class="comment" id="comment-3445">
-<h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
+<h3 class="comment-name as-h6">Randy VanderVaate </h3>                                            
 <p>Franklin: We are happy that you found our article informative. Thank you for visiting our website!</p>
 <div class="comment-meta">
 April 24, 2020 at 6:30 am                    

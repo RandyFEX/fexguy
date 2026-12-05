@@ -37,7 +37,7 @@ sidebar: true
 <ul>
 <li><a href="#what’s-the-best-thing-about-burial-insurance">Best Thing About Burial Insurance Over 80</a></li>
 <li><a href="#what-kind-of-burial-policies-should-i-avoid">Burial Policies to Avoid</a></li>
-<li><a href="#how-can-final-expense-guy-help-me">How Funeral Funds Can Help You</a></li>
+<li><a href="#how-can-funeral-funds-help-me">How Funeral Funds Can Help You</a></li>
 <li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
 </ul>
 </td>
@@ -179,7 +179,7 @@ sidebar: true
 
 <figure><img fetchpriority="high" decoding="async" loading="eager" width="749" height="350" src="/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png" alt=""></figure>
 
-<h3 id="h-why-choose-final-expense-guy-for-my-burial-policy"><strong>Why choose Funeral Funds for your burial policy</strong></h3>
+<h3 id="h-why-choose-funeral-funds-for-my-burial-policy"><strong>Why choose Funeral Funds for your burial policy</strong></h3>
 
 <p>Most life insurance agents are fine, respectable people, but the classic “snake oil” agents will sell you the easiest and most expensive policy available. Guaranteed issue sellers claim you don’t even need to talk to an agent, yet you’ll wait two years for your coverage to begin, even if you’re healthy. Answering a few health questions often gets you immediate coverage and MUCH better rates.</p>
 
@@ -215,7 +215,7 @@ sidebar: true
 
 <p><br><strong>What is the maximum age to buy burial or life insurance?</strong></p>
 
-<p>The maximum age to apply is usually 85, but some companies issue policies to people over 90.</p>
+<p>The maximum age to apply is usually 85.</p>
 
 <p><br><strong>Is it harder to get life insurance if you are over 80?</strong></p>
 
