@@ -20,11 +20,18 @@
 // trustedFormCertUrl / leadId (no TrustedForm or Jornaya on the funnel), health (answered later;
 // see the report for the update contract the dialer still needs).
 
-import { createHmac } from 'node:crypto';
+import { createHmac, timingSafeEqual } from 'node:crypto';
 import { STATE_ABBR } from './comments.js';
 import { funnelSource, funnelUrl } from './crm.js';
+import { HEALTH_QUESTIONS, HEIGHT_PROMPT } from './application.js';
 
 const TIMEOUT_MS = 5000;
+/** Automatic retry schedule (minutes after each failed attempt); after MAX_ATTEMPTS the item needs attention. */
+export const BACKOFF_MIN = [1, 2, 4, 8, 15, 30, 60];
+export const MAX_ATTEMPTS = 20;
+
+/** The dialer's update endpoint, derived from the configured intake URL (…/api/leads/intake → …/api/leads/update). @param {Record<string, string | undefined>} env */
+export const dialerUpdateUrl = (env) => String(env.FFD_LEAD_INTAKE_URL ?? '').trim().replace(/\/intake\/?$/, '/update');
 
 /** @param {Record<string, string | undefined>} env */
 export const dialerConfigured = (env) => Boolean(env.FFD_LEAD_INTAKE_URL && env.FFD_LEAD_INTAKE_SIGNING_SECRET);
@@ -88,7 +95,7 @@ export function dialerPayload(record, displayed = null) {
  * @param {Record<string, string | undefined>} env @param {Record<string, unknown>} payload @param {string} key Idempotency-Key @param {typeof fetch} [fetchImpl]
  * @returns {Promise<{ status: 'delivered' | 'duplicate' | 'rejected' | 'failed' | 'not-configured', http?: number, id?: string, error?: string }>}
  */
-export async function postToDialer(env, payload, key, fetchImpl = fetch) {
+export async function postToDialer(env, payload, key, fetchImpl = fetch, url = String(env.FFD_LEAD_INTAKE_URL ?? '').trim()) {
   if (!dialerConfigured(env)) return { status: 'not-configured' };
   const body = JSON.stringify(payload); // serialized once: the signature covers exactly these bytes
   const signature = createHmac('sha256', String(env.FFD_LEAD_INTAKE_SIGNING_SECRET).trim()).update(body).digest('hex');
@@ -98,7 +105,7 @@ export async function postToDialer(env, payload, key, fetchImpl = fetch) {
   /** @type {Response} */
   let res;
   try {
-    res = await fetchImpl(String(env.FFD_LEAD_INTAKE_URL).trim(), { method: 'POST', headers, body, redirect: 'manual', signal: AbortSignal.timeout(TIMEOUT_MS) });
+    res = await fetchImpl(url, { method: 'POST', headers, body, redirect: 'manual', signal: AbortSignal.timeout(TIMEOUT_MS) });
   } catch (e) {
     return { status: 'failed', error: /** @type {any} */ (e)?.name === 'TimeoutError' ? 'timeout' : 'network-error' };
   }
@@ -126,9 +133,112 @@ export async function deliverLeadToDialer(env, store, record, displayed, iso, te
   if (!dialerConfigured(env)) return { status: 'not-configured' };
   if (!dialerEligible(record, test)) return { status: 'skipped-test' };
   if (record.dialer?.status === 'delivered' || record.dialer?.status === 'duplicate') return { status: 'already-delivered' };
-  const r = await postToDialer(env, dialerPayload(record, displayed), record.leadId, fetchImpl).catch(() => ({ status: /** @type {const} */ ('failed'), error: 'error' }));
+  // V11: once queued, only the recovery run (or the manual script) sends this lead again.
+  if (record.dialer?.queued) return { status: 'queued' };
+  const payload = dialerPayload(record, displayed);
+  const r = await postToDialer(env, payload, record.leadId, fetchImpl).catch(() => ({ status: /** @type {const} */ ('failed'), error: 'error' }));
   record.dialer = { ...r, at: iso, attempts: (record.dialer?.attempts ?? 0) + 1, auto: true };
+  // V11: a failed or rejected first attempt goes to the durable outbox (automatic retries / attention list).
+  if (r.status === 'failed' || r.status === 'rejected') {
+    const item = { id: record.leadId, kind: 'lead', leadId: record.leadId, key: record.leadId, payload, createdAt: iso, attempts: 1, status: r.status, http: r.http ?? null, error: r.error ?? null, nextAt: Date.parse(iso) + BACKOFF_MIN[0] * 60_000 };
+    if (await store.outboxAdd(item).catch(() => false)) {
+      if (r.status === 'rejected') await store.outboxSave(item, 'attention').catch(() => {});
+      record.dialer.queued = true;
+    }
+  }
   await store.event(record.leadId, { at: iso, type: `dialer-${r.status}`, http: r.http ?? null, error: r.error ?? null }).catch(() => {});
   console.log(JSON.stringify({ event: 'quote-dialer', type: r.status, funnel: record.funnel, http: r.http ?? null }));
   return r;
+}
+
+/** The 10 Easy Questions answers as question/answer pairs (the questionnaire's exact prompts and option labels). @param {any} ans */
+export function applicationHealth(ans) {
+  return [
+    { question: HEIGHT_PROMPT, answer: `${ans.heightFeet} ft ${ans.heightInches} in, ${ans.weight} lb` },
+    ...HEALTH_QUESTIONS.map((q) => ({ question: q.prompt, answer: (ans.health?.[q.id] ?? []).map((/** @type {string} */ id) => q.options.find((o) => o.id === id)?.label ?? id).join(', ') })),
+  ];
+}
+
+/**
+ * V11: queues a later change for the dialer (POST /api/leads/update), once per website event. The item id is also
+ * the Idempotency-Key, so every retry carries the same key. Nothing is sent here (no waiting in the quote handler):
+ * the recovery run delivers it, normally within a minute.
+ * @param {Record<string, string | undefined>} env @param {any} store @param {any} record @param {boolean} test
+ * @param {{ type: 'coverage' | 'application', event: string | number, at: string, coverageAmount?: number, monthlyPremium?: number, health?: { question: string, answer: string }[] }} u
+ */
+export async function queueDialerUpdate(env, store, record, test, u) {
+  if (!dialerConfigured(env) || !dialerEligible(record, test)) return false;
+  const id = `${record.leadId}:${u.type}:${u.event}`;
+  /** @type {Record<string, unknown>} */
+  const payload = { websiteLeadId: record.leadId, type: u.type, at: u.at };
+  if (u.coverageAmount && u.coverageAmount > 0) payload.coverageAmount = u.coverageAmount;
+  if (u.monthlyPremium && u.monthlyPremium > 0) payload.monthlyPremium = u.monthlyPremium;
+  if (u.health?.length) payload.health = u.health;
+  const added = await store.outboxAdd({ id, kind: 'update', leadId: record.leadId, key: id, payload, createdAt: u.at, attempts: 0, status: 'pending', nextAt: 0 });
+  if (added) await store.event(record.leadId, { at: u.at, type: 'dialer-update-queued', update: u.type, event: String(u.event) }).catch(() => {});
+  return added;
+}
+
+/**
+ * V11 automatic recovery: sends due outbox items (initial leads first, then updates, oldest first), in a bounded batch
+ * under a lock, with backoff. Delivered/duplicate items leave the outbox; rejected (400/401/422) and exhausted items
+ * move to the attention list for manual recovery (scripts/dialer-deliver.mjs); temporary failures are retried.
+ * @param {Record<string, string | undefined>} env @param {any} store @param {number} now @param {typeof fetch} [fetchImpl]
+ */
+export async function runDialerRecovery(env, store, now, fetchImpl = fetch, { batch = 20, budgetMs = 20_000 } = {}) {
+  const out = { delivered: 0, retrying: 0, needsAttention: 0, pending: 0, skipped: /** @type {string | null} */ (null) };
+  if (!dialerConfigured(env)) return { ...out, skipped: 'not-configured' };
+  const holder = `${now}-${Math.random()}`;
+  if (!(await store.lockOutbox(holder, 60_000))) return { ...out, skipped: 'another run is in progress' };
+  try {
+    const items = (await Promise.all((await store.outboxPendingIds()).map((/** @type {string} */ id) => store.outboxGet(id)))).filter(Boolean);
+    const due = items.filter((i) => (i.nextAt ?? 0) <= now).sort((a, b) => (a.kind === b.kind ? String(a.createdAt).localeCompare(String(b.createdAt)) : a.kind === 'lead' ? -1 : 1)).slice(0, batch);
+    const start = Date.now();
+    for (const item of due) {
+      if (Date.now() - start > budgetMs) break;
+      const url = item.kind === 'update' ? dialerUpdateUrl(env) : String(env.FFD_LEAD_INTAKE_URL).trim();
+      const r = await postToDialer(env, item.payload, item.key, fetchImpl, url).catch(() => ({ status: /** @type {const} */ ('failed'), error: 'error' }));
+      const next = { ...item, attempts: (item.attempts ?? 0) + 1, status: r.status, http: r.http ?? null, error: r.error ?? null, lastAttemptAt: new Date(now).toISOString() };
+      if (r.status === 'delivered' || r.status === 'duplicate') { await store.outboxSave({ ...next, deliveredAt: next.lastAttemptAt }, 'done'); out.delivered++; }
+      else if (r.status === 'rejected' || next.attempts >= MAX_ATTEMPTS) { await store.outboxSave({ ...next, status: r.status === 'rejected' ? 'rejected' : 'exhausted' }, 'attention'); }
+      else { await store.outboxSave({ ...next, nextAt: now + BACKOFF_MIN[Math.min(next.attempts - 1, BACKOFF_MIN.length - 1)] * 60_000 }, 'pending'); out.retrying++; }
+      await store.event(item.leadId, { at: next.lastAttemptAt, type: `dialer-${item.kind}-${r.status}`, item: item.id, attempt: next.attempts, http: r.http ?? null }).catch(() => {});
+      console.log(JSON.stringify({ event: 'quote-dialer-recovery', kind: item.kind, type: r.status, attempt: next.attempts, http: r.http ?? null }));
+    }
+    out.pending = (await store.outboxPendingIds()).length;
+    out.needsAttention = (await store.outboxAttentionIds()).length;
+    return out;
+  } finally {
+    await store.unlockOutbox(holder).catch(() => {});
+  }
+}
+
+/**
+ * POST /api/dialer-recovery/ (V11): called by the Funeral Funds Dialer's background worker every minute (its existing
+ * Supabase pg_cron schedule), so the website needs no scheduler. Authenticated with the shared signing secret:
+ * x-ffd-signature = HMAC-SHA256 of the exact body {"purpose":"ffd-delivery-recovery","ts":"<ISO>"}; ts within 5 minutes.
+ * Returns only counts (no lead data).
+ * @param {Request} request @param {Record<string, string | undefined>} env @param {{ stores: any[], now?: () => number, fetchImpl?: typeof fetch }} deps
+ */
+export async function handleDialerRecovery(request, env, deps) {
+  const json = (/** @type {number} */ status, /** @type {unknown} */ body) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } });
+  if (request.method !== 'POST') return json(405, { error: 'method-not-allowed' });
+  if (!dialerConfigured(env)) return json(503, { error: 'not-configured' });
+  const raw = await request.text();
+  if (raw.length > 1024) return json(413, { error: 'too-large' });
+  const expected = createHmac('sha256', String(env.FFD_LEAD_INTAKE_SIGNING_SECRET).trim()).update(raw).digest('hex');
+  const got = String(request.headers.get('x-ffd-signature') ?? '').trim().toLowerCase();
+  if (got.length !== expected.length || !timingSafeEqual(Buffer.from(got), Buffer.from(expected))) return json(401, { error: 'unauthorized' });
+  const now = (deps.now ?? Date.now)();
+  /** @type {any} */
+  let body = null;
+  try { body = JSON.parse(raw); } catch {}
+  if (body?.purpose !== 'ffd-delivery-recovery' || !(Math.abs(now - Date.parse(body.ts)) <= 5 * 60_000)) return json(401, { error: 'unauthorized' });
+  const total = { ok: true, delivered: 0, retrying: 0, needsAttention: 0, pending: 0, skipped: /** @type {string[]} */ ([]) };
+  for (const store of deps.stores.filter(Boolean)) {
+    const r = await runDialerRecovery(env, store, now, deps.fetchImpl).catch(() => ({ delivered: 0, retrying: 0, needsAttention: 0, pending: 0, skipped: 'error' }));
+    total.delivered += r.delivered; total.retrying += r.retrying; total.needsAttention += r.needsAttention; total.pending += r.pending;
+    if (r.skipped) total.skipped.push(`${store.ns}: ${r.skipped}`);
+  }
+  return json(200, total);
 }

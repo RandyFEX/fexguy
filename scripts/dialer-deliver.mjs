@@ -6,6 +6,10 @@
 //
 //   node scripts/dialer-deliver.mjs --lead <id> --by <name> --reason <why>          show the status
 //   node scripts/dialer-deliver.mjs --lead <id> --by <name> --reason <why> --send   re-send a failed or never-sent lead
+//   node scripts/dialer-deliver.mjs --attention --by <name> --reason <why>          list deliveries that need attention (V11)
+//   node scripts/dialer-deliver.mjs --item <id> --by <name> --reason <why> --requeue   put one back for automatic delivery
+// V11: automatic retries run every minute (POST /api/dialer-recovery/); rejected (400/401/422) and exhausted
+// deliveries, initial leads and updates alike, wait in the attention list until fixed and requeued here.
 //
 // Needs KV_REST_API_URL / KV_REST_API_TOKEN, and FFD_LEAD_INTAKE_URL / FFD_LEAD_INTAKE_SIGNING_SECRET
 // (+ FFD_VERCEL_BYPASS_SECRET for a protected deployment) for --send. Reading is access-logged like
@@ -22,18 +26,37 @@ const opt = (n) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : un
 const id = opt('--lead');
 const by = opt('--by');
 const reason = opt('--reason');
-if (!id || !by || !reason) { console.error('--lead, --by and --reason are required.'); process.exit(2); }
+const itemId = opt('--item');
+if ((!id && !itemId && !args.includes('--attention')) || !by || !reason) { console.error('--lead, --item or --attention, plus --by and --reason, are required.'); process.exit(2); }
 const cfg = redisConfig(process.env);
 if (!cfg) { console.error('No store credentials (KV_REST_API_URL / KV_REST_API_TOKEN).'); process.exit(2); }
 const env = { ...process.env, VERCEL_ENV: process.env.VERCEL_ENV || 'production' };
 const raw = upstashStore(cfg);
 const store = quoteStore(raw, env);
-await store.logAccess({ at: new Date().toISOString(), by, reason, what: { leads: [id], dialer: args.includes('--send') ? 'send' : 'status' } });
+await store.logAccess({ at: new Date().toISOString(), by, reason, what: { leads: id ? [id] : [], item: itemId ?? null, dialer: args.includes('--send') ? 'send' : args.includes('--requeue') ? 'requeue' : 'status' } });
+const brief = (i) => i && { id: i.id, kind: i.kind, status: i.status, attempts: i.attempts, http: i.http ?? null, error: i.error ?? null, createdAt: i.createdAt, lastAttemptAt: i.lastAttemptAt ?? null };
+if (args.includes('--attention')) {
+  const ids = await store.outboxAttentionIds();
+  console.log(JSON.stringify({ attention: (await Promise.all(ids.map((x) => store.outboxGet(x)))).map(brief), pending: (await store.outboxPendingIds()).length }, null, 2));
+  process.exit(0);
+}
+if (itemId) {
+  const item = await store.outboxGet(itemId);
+  if (!item) { console.error('No such delivery item.'); process.exit(1); }
+  console.log(JSON.stringify(brief(item), null, 2));
+  if (!args.includes('--requeue')) process.exit(0);
+  if (['delivered', 'duplicate'].includes(item.status)) { console.error('Already accepted by the dialer. Nothing changed.'); process.exit(1); }
+  await store.outboxRequeue({ ...item, status: 'pending', attempts: 0, nextAt: 0, requeuedBy: by, requeuedAt: new Date().toISOString() });
+  console.log('Requeued: the next recovery run (within about a minute) delivers it.');
+  process.exit(0);
+}
 const record = await store.getLead(id);
 if (!record) { console.error('No such lead.'); process.exit(1); }
 console.log(JSON.stringify({ lead: id, submittedAt: record.submittedAt, funnel: record.funnel, dialer: record.dialer ?? null }, null, 2));
 if (!args.includes('--send')) process.exit(0);
 if (['delivered', 'duplicate'].includes(record.dialer?.status)) { console.error('Already accepted by the dialer. Nothing sent.'); process.exit(1); }
+const queued = await store.outboxGet(id);
+if (queued) { console.error(`This lead is in the automatic delivery outbox (status ${queued.status}). Use --item ${id} --requeue instead.`); process.exit(1); }
 let displayed = null;
 try { const loaded = await loadRateEngine(raw, env); displayed = displayedCoverage(record.quoteAtSubmission, priceCategories(loaded.engine, record.quoteAtSubmission, record.funnel)); } catch {}
 const iso = new Date().toISOString();

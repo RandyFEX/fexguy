@@ -13,6 +13,9 @@
     "api/price-explorer.js": {
       "maxDuration": 10
     },
+    "api/dialer-recovery.js": {
+      "maxDuration": 30
+    },
     "api/quote.js": {
       "maxDuration": 20
     },

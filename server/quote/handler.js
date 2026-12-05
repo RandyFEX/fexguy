@@ -33,7 +33,7 @@ import { TOKEN_TTL_MS, newToken, quoteLines, vcardNote } from './vcard.js';
 import { applicationLines, parseApplication } from './application.js';
 import { commentRates, commentsSummary } from './comments.js';
 import { deliverLeadToDbga } from './dbga.js';
-import { deliverLeadToDialer, dialerConfigured, dialerEligible } from './dialer.js';
+import { applicationHealth, deliverLeadToDialer, dialerConfigured, dialerEligible, queueDialerUpdate } from './dialer.js';
 
 /** Direct preview access (preview/local only): the one fixed sample record and its quote. */
 export const PREVIEW_SAMPLE_LEAD = '00000000-0000-4000-8000-000000000000';
@@ -516,6 +516,9 @@ export async function handleQuote(request, env, deps) {
         record.application = { at: iso, quote, rateLines, answers, answerLines: applicationLines(answers), comments: commentsSummary(record, quote, commentRates(categories), answers), crm: { delivered: false } };
         await store.putLead(v.leadId, record);
         await store.event(v.leadId, { at: iso, type: 'application-submitted' });
+        // Funeral Funds Dialer (V11): queued once per application submission (event = its timestamp); sent by the recovery run.
+        const shown = displayedCoverage(quote, categories);
+        await queueDialerUpdate(env, store, record, test, { type: 'application', event: iso, at: iso, health: applicationHealth(answers), ...(shown ? { coverageAmount: shown.coverage, monthlyPremium: Number(shown.monthlyPremium) } : {}) }).catch(() => false);
       }
       if (!live) return json(200, { status: 'ok', saved: true, testMode: true, crmPreview: crmPreview() });
       const app = record.application;
@@ -568,6 +571,8 @@ export async function handleQuote(request, env, deps) {
       if ((latest.coverageSync?.seq ?? 0) >= seq) return json(200, { status: 'ok', skipped: 'stale' });
       latest.coverageSync = { ...d, seq, at: iso, delivered: crm.sent && crm.ok === true };
       await store.putLead(v.leadId, latest);
+      // Funeral Funds Dialer (V11): one update per coverage change (event = seq); sent by the recovery run.
+      await queueDialerUpdate(env, store, latest, test, { type: 'coverage', event: seq, at: iso, coverageAmount: d.coverage, monthlyPremium: Number(d.monthlyPremium) }).catch(() => false);
       await store.event(v.leadId, { at: iso, type: live ? (crm.ok ? 'crm-coverage-updated' : crm.sent ? 'crm-coverage-failed' : 'crm-coverage-skipped') : 'coverage-sync-test', ...d, status: crm.status ?? null, error: crm.error ?? null }).catch(() => {});
       if (live) console.log(JSON.stringify({ event: 'quote-crm', type: crm.ok ? 'crm-coverage-updated' : crm.sent ? 'crm-coverage-failed' : 'crm-coverage-skipped', funnel: record.funnel, status: crm.status ?? null }));
       return json(200, { status: 'ok', synced: live && crm.ok === true, fields, ...(!live ? { testMode: true, crmPreview: { contact: 'existing contact (none in test mode)', newContact: false, tag: false, note: false, fields } } : {}) });
