@@ -13,6 +13,8 @@
 //   QUOTE_SMS_DAILY_LIMIT (optional, default 300)        global daily SMS cap
 //   AGENT_CRM_TOKEN, AGENT_CRM_LOCATION_ID (optional)    Agent CRM contacts (GoHighLevel API)
 //   FUNNEL_TEST_PASSWORD (optional, 12+ characters)      owner test mode at /test/ (server/quote/owner-test.js)
+//   FFD_LEAD_INTAKE_URL, FFD_LEAD_INTAKE_SIGNING_SECRET  Funeral Funds Dialer delivery (server/quote/dialer.js)
+//   FFD_VERCEL_BYPASS_SECRET (optional)                  the dialer deployment's protection bypass
 
 import { handleQuote } from '../server/quote/handler.js';
 import { quoteStore } from '../server/quote/store.js';

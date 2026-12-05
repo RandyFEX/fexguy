@@ -14,7 +14,7 @@
       "maxDuration": 10
     },
     "api/quote.js": {
-      "maxDuration": 15
+      "maxDuration": 20
     },
     "api/quote-vcard.js": {
       "maxDuration": 15,

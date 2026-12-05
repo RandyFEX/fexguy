@@ -994,3 +994,89 @@ test('DBGA: GHL_LEAD_DELIVERY=off sends nothing to GoHighLevel, accepts the lead
   assert.equal((await tc.call(startBody())).http, 200);
   assert.equal(t.dbgaCalls.length + t.ghl.calls.length, 0);
 });
+
+// Funeral Funds Dialer (Website-to-Dialer Integration V1.0): mocked receiving endpoint only.
+const FFD = { FFD_LEAD_INTAKE_URL: 'https://dialer.test/api/leads/intake', FFD_LEAD_INTAKE_SIGNING_SECRET: 's'.repeat(40), FFD_VERCEL_BYPASS_SECRET: 'b'.repeat(32) };
+function fakeAll({ ghlFail = false, dialer = () => Response.json({ ok: true, id: 'li_x', status: 'queued' }, { status: 202 }) } = {}) {
+  const both = fakeBoth({ ghlFail });
+  const dialerCalls = [];
+  const fetchImpl = async (url, init) => {
+    if (String(url) === FFD.FFD_LEAD_INTAKE_URL) { dialerCalls.push({ headers: init.headers, body: init.body }); return dialer(dialerCalls.length); }
+    return both.fetchImpl(url, init);
+  };
+  return { ...both, dialerCalls, fetchImpl };
+}
+const { createHmac: hmacOf } = await import('node:crypto');
+
+test('Dialer: both funnels delivered once with source, mapping, exact-body signature, bypass and idempotency; GHL/DBGA unchanged', async () => {
+  for (const [funnel, page, source] of [['free-quote', '/free-quote/', 'Website'], ['get-rates', '/get-rates/', 'Facebook']]) {
+    const base = fakeBoth();
+    const r0 = await client(DB, { fetchImpl: base.fetchImpl }).call(startBody({ funnel, page }), PO);
+    const f = fakeAll();
+    const c = client({ ...DB, ...FFD }, { fetchImpl: f.fetchImpl });
+    const r = await c.call({ ...startBody({ funnel, page, source: { page, utmSource: 'facebook', utmMedium: 'paid', utmCampaign: 'fe-dec', referrer: 'm.facebook.com' } }), givenName: 'Mary', lastName: 'Smith', firstName: 'Mary Smith' }, PO);
+    assert.equal(r.http, 200); assert.equal(r0.http, 200);
+    assert.deepEqual([f.ghl.calls.length, f.dbgaCalls.length], [base.ghl.calls.length, base.dbgaCalls.length], 'existing deliveries unchanged');
+    assert.equal(f.dialerCalls.length, 1);
+    const { headers, body } = f.dialerCalls[0];
+    assert.equal(headers['x-ffd-signature'], hmacOf('sha256', FFD.FFD_LEAD_INTAKE_SIGNING_SECRET).update(body).digest('hex'));
+    assert.equal(headers['x-vercel-protection-bypass'], FFD.FFD_VERCEL_BYPASS_SECRET);
+    assert.equal(headers['Content-Type'], 'application/json');
+    assert.equal(headers['Idempotency-Key'], r.body.lead);
+    const p = JSON.parse(body);
+    assert.deepEqual([p.firstName, p.lastName, p.phone, p.email, p.state, p.source, p.pageUrl], ['Mary', 'Smith', p.phone, 'pat@example.com', 'OH', source, `https://funeralfunds.com${page}`]);
+    assert.match(p.phone, /^\d{10}$/);
+    assert.deepEqual([p.utm_source, p.utm_medium, p.utm_campaign, p.campaign, p.referrer], ['facebook', 'paid', 'fe-dec', 'fe-dec', 'm.facebook.com']);
+    assert.deepEqual([p.consentSms, p.consentCalls, p.consentText, p.consentTimestamp], [true, true, CONSENT_TEXT, p.submittedAt]);
+    assert.equal(p.coverageAmount, 10000); assert.equal(typeof p.monthlyPremium, 'number');
+    assert.deepEqual([p.ipAddress, p.userAgent, p.websiteLeadId, p.age, p.gender, p.tobacco12Months], [p.ipAddress, 'TestAgent/1.0', r.body.lead, 70, 'female', false]);
+    assert.match(p.ipAddress, /^10\.0\.0\./);
+    for (const k of ['dob', 'zip', 'carrier', 'coverageType', 'preference', 'health', 'leadId', 'trustedFormCertUrl', 'adSet', 'adId', 'test']) assert.ok(!(k in p), k);
+    for (const secret of [FFD.FFD_LEAD_INTAKE_SIGNING_SECRET]) assert.ok(!body.includes(secret));
+    assert.equal((await c.store.getLead(r.body.lead)).dialer.status, 'delivered');
+  }
+});
+
+test('Dialer: failures never block the visitor; re-sends reuse the same Idempotency-Key; delivered/duplicate leads are not re-sent', async () => {
+  // Dialer down: the visitor still sees rates; the failure is kept on the lead.
+  const down = fakeAll({ dialer: () => { throw new Error('reset'); } });
+  const c1 = client({ ...DB, ...FFD }, { fetchImpl: down.fetchImpl });
+  const r1 = await c1.call(startBody(), PO);
+  assert.equal(r1.http, 200);
+  assert.equal((await c1.store.getLead(r1.body.lead)).dialer.status, 'failed');
+  // GoHighLevel fails (502) and the dialer answers 503: the visitor's retry re-sends with the same key; then 200 duplicate.
+  const f = fakeAll({ ghlFail: true, dialer: (n) => (n === 1 ? Response.json({ error: 'Could not store the lead' }, { status: 503 }) : Response.json({ ok: true, duplicate: true, id: 'li_x' })) });
+  const c = client({ ...DB, ...FFD }, { fetchImpl: f.fetchImpl });
+  const a = await c.call(startBody(), PO);
+  assert.equal(a.http, 502);
+  const b = await c.call({ ...startBody(), retry: a.body.lead }, PO);
+  assert.equal(b.body.lead, a.body.lead);
+  assert.equal(f.dialerCalls.length, 2);
+  assert.equal(f.dialerCalls[0].headers['Idempotency-Key'], f.dialerCalls[1].headers['Idempotency-Key']);
+  assert.equal((await c.store.getLead(a.body.lead)).dialer.status, 'duplicate');
+  await c.call({ ...startBody(), retry: a.body.lead }, PO);
+  assert.equal(f.dialerCalls.length, 2, 'not re-sent once accepted');
+  // 422 is recorded as rejected (no automatic re-send).
+  const rj = fakeAll({ dialer: () => Response.json({ error: 'valid 10-digit US phone required (phone)' }, { status: 422 }) });
+  const c3 = client({ ...DB, ...FFD }, { fetchImpl: rj.fetchImpl });
+  const r3 = await c3.call(startBody(), PO);
+  assert.equal(r3.http, 200);
+  assert.equal((await c3.store.getLead(r3.body.lead)).dialer.status, 'rejected');
+});
+
+test('Dialer: previews send only synthetic TEST leads (marked test); not configured sends nothing', async () => {
+  const f = fakeAll();
+  const c = client({ ...PREVIEW, ...FFD }, { fetchImpl: f.fetchImpl });
+  assert.equal((await c.call(startBody())).http, 200);
+  assert.equal(f.dialerCalls.length, 0, 'real-looking preview lead not sent');
+  const t = await c.call(startBody({ firstName: 'TEST Synthetic', funnel: 'get-rates', page: '/get-rates/' }));
+  assert.equal(t.http, 200);
+  assert.equal(f.dialerCalls.length, 1);
+  const p = JSON.parse(f.dialerCalls[0].body);
+  assert.deepEqual([p.firstName, p.lastName, p.source, p.test], ['TEST', 'Synthetic', 'Facebook', true]);
+  assert.equal(f.ghl.calls.length + f.dbgaCalls.length, 0, 'previews still send nothing to GoHighLevel/DBGA');
+  const n = fakeAll();
+  const nc = client(DB, { fetchImpl: n.fetchImpl });
+  assert.equal((await nc.call(startBody(), PO)).http, 200);
+  assert.equal(n.dialerCalls.length, 0);
+});

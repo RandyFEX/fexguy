@@ -33,6 +33,7 @@ import { TOKEN_TTL_MS, newToken, quoteLines, vcardNote } from './vcard.js';
 import { applicationLines, parseApplication } from './application.js';
 import { commentRates, commentsSummary } from './comments.js';
 import { deliverLeadToDbga } from './dbga.js';
+import { deliverLeadToDialer, dialerConfigured, dialerEligible } from './dialer.js';
 
 /** Direct preview access (preview/local only): the one fixed sample record and its quote. */
 export const PREVIEW_SAMPLE_LEAD = '00000000-0000-4000-8000-000000000000';
@@ -271,10 +272,21 @@ export async function handleQuote(request, env, deps) {
         record.crm = { delivered, at: iso, contactId: crm.contactId ?? record.crm?.contactId ?? null, ...(ghlOff ? { disabled: true } : {}) };
         // DBGA CRM: every genuine production lead, once, at this lead creation event (server/quote/dbga.js).
         await deliverLeadToDbga(env, store, record, rates, iso, deps.fetchImpl).catch(() => null);
+        // Funeral Funds Dialer (server/quote/dialer.js): once, same Idempotency-Key on any re-send; never blocks the visitor.
+        await deliverLeadToDialer(env, store, record, displayed, iso, false, deps.fetchImpl).catch(() => null);
         if (delivered || ghlOff) record.accepted = true;
         await store.putLead(leadId, record);
         if (!delivered && !ghlOff)
           return json(502, { status: 'delivery-failed', lead: leadId, message: `We could not send your request just now. Please try again, or call ${FUNNEL_PHONE}.` });
+      }
+      // Previews / owner test mode: only a synthetic lead named TEST... goes to the dialer (when configured).
+      if (test && dialerConfigured(env) && dialerEligible(record, true)) {
+        const loaded = deps.getEngine ? await deps.getEngine().catch(() => null) : null;
+        /** @type {{ coverage: number, monthlyPremium: string } | null} */
+        let shown = null;
+        try { shown = loaded ? displayedCoverage(quote, priceCategories(loaded.engine, quote, record.funnel)) : null; } catch {}
+        await deliverLeadToDialer(env, store, record, shown, iso, true, deps.fetchImpl).catch(() => null);
+        await store.putLead(leadId, record);
       }
 
       const sid = newSid();
