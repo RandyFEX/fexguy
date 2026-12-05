@@ -201,10 +201,9 @@ test('V1.6 /get-rates/: the two lowest of Transamerica, Mutual of Omaha and Aetn
   const fb = priceCategories(engine, input(), 'get-rates');
   assert.deepEqual(fb.map((c) => c.id), ['lowest-preferred', 'average-standard']);
   assert.ok(fb[0].monthlyPremiumCents <= fb[1].monthlyPremiumCents, 'lower price first');
-  // Three-column comparison V1.1 (Randy, December 2026): the two cards are always Mutual of Omaha and
-  // Transamerica, lowest first; Aetna Preferred moved to the comparison column.
-  const all = ['transamerica-fe-express-select', 'moo-living-promise-level'].map((productId) => engine.quote({ ...input(), state: 'TX', productId })).sort((a, b) => a.monthlyPremiumCents - b.monthlyPremiumCents);
-  assert.deepEqual(fb.map((c) => c.monthlyPremium), [all[0].monthlyPremium, all[1].monthlyPremium], 'Transamerica and Mutual of Omaha, lowest first');
+  // Primary carrier selection (Randy, December 2026): the two lowest of the three preferred carriers.
+  const all = ['transamerica-fe-express-select', 'moo-living-promise-level', 'aetna-accendo-preferred'].map((productId) => engine.quote({ ...input(), state: 'TX', productId })).sort((a, b) => a.monthlyPremiumCents - b.monthlyPremiumCents);
+  assert.deepEqual(fb.map((c) => c.monthlyPremium), [all[0].monthlyPremium, all[1].monthlyPremium], 'the two lowest preferred carriers, lowest first');
   assert.ok(!names(fb).includes('Gerber Life'));
   // Funnel synchronization V1.0 (Randy, November 2026): /free-quote/ prices exactly like /get-rates/.
   assert.deepEqual(priceCategories(engine, input(), 'free-quote'), fb, '/free-quote/ matches /get-rates/');
@@ -212,5 +211,5 @@ test('V1.6 /get-rates/: the two lowest of Transamerica, Mutual of Omaha and Aetn
   const price = { 'transamerica-fe-express-select': (a) => (a < 70 ? 1000 : 3000), 'moo-living-promise-level': () => 2000, 'aetna-accendo-preferred': (a) => (a < 70 ? 2500 : 1500) };
   const swap = { quote: (i) => { const cents = price[i.productId]?.(i.age) ?? 9999; return { ok: true, productId: i.productId, monthlyPremiumCents: cents, monthlyPremium: (cents / 100).toFixed(2) }; } };
   assert.deepEqual(names(priceCategories(swap, input({ age: 60 }), 'get-rates')), ['Transamerica', 'Mutual of Omaha']);
-  assert.deepEqual(names(priceCategories(swap, input({ age: 75 }), 'get-rates')), ['Mutual of Omaha', 'Transamerica']);
+  assert.deepEqual(names(priceCategories(swap, input({ age: 75 }), 'get-rates')), ['Aetna', 'Mutual of Omaha']);
 });
