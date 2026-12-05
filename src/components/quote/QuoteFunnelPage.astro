@@ -283,7 +283,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                   <span class="qf-meter__bar" aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
                   <p class="qf-meter__level">High</p>
                 </div>
-                <a class="btn qf-card__call qf-card__mail" href={phone.href}><span class="qf-card__mail-lines"><span>Take the Next Step</span><span>Click Here Within 10 Minutes</span></span></a>
+                <a class="btn qf-card__call qf-card__mail" href={phone.href}><span class="qf-card__mail-lines"><span>CALL US NOW</span><span>Click Here</span></span></a>
                 <button type="button" data-qf-apply-q disabled hidden>Mail Me a Policy</button>
                 <button class="btn qf-card__call qf-card__save" type="button" data-qf-save disabled hidden>SAVE THIS QUOTE TO YOUR PHONE</button>
                 <p class="qf-card__save-status" role="status" aria-live="polite" data-qf-save-status></p>
@@ -295,7 +295,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                 are blurred stand-ins (never real carriers or prices). */}
             {fb && (
               <article class="qf-card qf-cmp" aria-labelledby="qf-cmp-title">
-                <h3 class="qf-cmp__title" id="qf-cmp-title">Which Rates Can We Qualify You For?</h3>
+                <h3 class="qf-cmp__title" id="qf-cmp-title">Other Companies That May or May Not Approve You</h3>
                 <div class="qf-cmp__box">
                   <p class="qf-cmp__head" aria-hidden="true"><span>Company</span><span>Monthly Premium</span></p>
                   <ol class="qf-cmp__list" data-qf-cmp aria-label="More insurance company monthly premiums, lowest first">
@@ -304,7 +304,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                     ))}
                   </ol>
                 </div>
-                <a class="btn qf-card__call qf-card__mail qf-cmp__cta" href={phone.href}>SEE WHAT YOU CAN QUALIFY ME FOR</a>
+                <a class="btn qf-card__call qf-card__mail qf-cmp__cta" href={phone.href}><span class="qf-card__mail-lines"><span>CALL US NOW</span><span>Click Here</span></span></a>
               </article>
             )}
           </div>
@@ -821,8 +821,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-cmp__list :global(.qf-cmp__tag) { font-size: 0.625rem; font-weight: 600; color: #4a5551; white-space: nowrap; }
   .qf-cmp__list :global(.qf-cmp__price) { margin-left: auto; flex: none; font-weight: 800; color: #173f35; font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
   .qf-cmp__list :global(.qf-cmp__empty) { padding: 0.375rem 0; font-size: 0.8125rem; color: #4a5551; }
-  .qf-card .qf-cmp__cta { margin-top: auto; font-size: min(1rem, calc((100vw - 124px) / 24)); white-space: normal; text-align: center; line-height: 1.2; padding-inline: 0.5rem; }
-  @media (min-width: 52rem) { .qf-card .qf-cmp__cta { font-size: min(1rem, calc((min((100vw - 163px) / 3, 283px) - 32px) / 22)); } }
+  .qf-card .qf-cmp__cta { margin-top: auto; }
   /* V1.15: the carrier cards' dark green border (unchanged from .qf-card) on a pale green fill. */
   .qf-randy { background: #f0f7f2; display: flex; flex-direction: column; gap: var(--space-2); }
   @media (min-width: 52rem) { .qf-randy { display: flex; grid-row: span 9; } }
