@@ -871,12 +871,12 @@ if (root) {
     // Quote expiration V1.0 (Randy, November 2026): /get-rates/ and /free-quote/ read "Call
     // 888-656-4648 to Qualify for These Rates Within <24-hour countdown>"; /apply/ keeps its own line.
     if (fbResults) {
-      // Results update (Randy, December 2026): "Call Now: 888-656-4648" and "This Page Closes In"
+      // Results update (Randy, December 2026): "Book a Consultation: 888-656-4648" (was "Call Now:") and "This Page Closes In"
       // with the 10-minute countdown (the 24-hour countdown stays in the cards).
       pageCd = document.createElement('span');
       pageCd.className = 'qf-cd';
       pageCd.setAttribute('role', 'timer');
-      resultsTitle.replaceChildren('Call Now: ', call, ' This Page Closes In ', pageCd);
+      resultsTitle.replaceChildren('Book a Consultation: ', call, ' This Page Closes In ', pageCd);
     }
     else resultsTitle.replaceChildren('Call ', call, ' for even lower-cost state-specific plans.');
     resultsTitle.classList.remove('visually-hidden');
