@@ -32,6 +32,11 @@ const SOURCES = [
   // "for 3 years if under age 65, 2 years if age 65 or older"; issue ages 50-75 in MO, 50-76 in NJ; $5,000 minimum in WA.
   { file: 'carriers/american-amicable/pricing/american-amicable-senior-choice-return-of-premium-3079-2-20.json', id: 'american-amicable-senior-choice-rop', name: 'American Amicable', carrier: 'American Amicable', classification: 'Senior Choice Return of Premium',
     wait: true, waitByAge: [{ minAge: 50, maxAge: 64, label: '3-Yr Wait' }, { minAge: 65, maxAge: 85, label: '2-Yr Wait' }], stateOverrides: true },
+  // Aflac Final Expense Whole Life, Preferred: (rate x units + $48) x 0.0875, rounded half up (live quote 2026-12-05: 65 male NS $10,000 = $55.81).
+  { file: 'carriers/aflac/pricing/aflac-final-expense-whole-life-preferred-rate-sheet.json', id: 'aflac-final-expense-preferred', name: 'Aflac', label: 'Preferred', carrier: 'Aflac', classification: 'Final Expense Whole Life, Preferred' },
+  // GTL Heritage Plan (graded: year 1 premiums paid plus 5%, year 2 50%, full face from year 3), rate sheet 16D217 (1/1/26):
+  // (rate x units + $54) x 0.08333, rounded half up (live quotes 2026-12-05: 65 male $5,000 = $50.75, $10,000 = $97.00).
+  { file: 'carriers/guarantee-trust-life/pricing/guarantee-trust-life-heritage-plan-graded-16d217-1-1-26.json', id: 'gtl-heritage-graded', name: 'GTL', carrier: 'Guarantee Trust Life', classification: 'Heritage Plan Graded', wait: true },
 ];
 
 function csv(path) {
@@ -72,7 +77,7 @@ for (const s of SOURCES) {
       const inp = { underwriting_class: s.cls, gender, tobacco };
       const colKey = vmap.inputs.map((i) => inp[i]).join('|');
       const col = vmap.columns[colKey];
-      const v = row[col];
+      const v = row[col]?.replace(/^\$/, '');
       if (v && /^\d+\.\d{2}$/.test(v)) rates[`${keyIn.age}|${gender}|${tobacco}`] = v;
     }
   }
@@ -95,7 +100,7 @@ for (const s of SOURCES) {
     if (i.mode !== 'monthly' || (s.cls && i.underwriting_class !== s.cls)) continue;
     // Aetna's 2020 quote-tool screenshots match no class (Preferred included); the rate guide's own example and Randy's benchmark are checked below.
     if (s.cls && ex.source_type === 'carrier_quote_result') continue;
-    const r = rates[`${i.age}|${i.gender}|${i.tobacco}`];
+    const r = rates[`${i.age}|${i.gender}|${i.tobacco ?? 'non_tobacco'}`]; // no tobacco input = no tobacco classes (GTL)
     const got = r ? toFixed(monthlyPremium({ coverage: i.face_amount, annualRatePer1000: r, policyFee: fee, modalFactor: factor }), 2) : null;
     checked++;
     if (got !== String(ex.expected?.premium ?? ex.expected_premium ?? ex.expected)) bad++;
