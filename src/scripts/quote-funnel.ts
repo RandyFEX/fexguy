@@ -368,14 +368,17 @@ if (root) {
   const cmpList = root.querySelector<HTMLElement>('[data-qf-cmp]');
   const cmpStandIns = cmpList?.innerHTML ?? '';
   const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
-  function renderComparison(rows: CmpRow[] | undefined) {
+  // Desired Premium (Randy, December 2026): the second heading reads Coverage Amount and each row shows only its coverage.
+  const cmpValueHead = root.querySelector<HTMLElement>('[data-qf-cmp-value-head]');
+  function renderComparison(rows: CmpRow[] | undefined, byPremium = false) {
     if (!cmpList) return;
+    if (cmpValueHead) cmpValueHead.textContent = byPremium ? 'Coverage Amount' : 'Monthly Premium';
     if (!rows) {
       cmpList.innerHTML = cmpStandIns;
       return;
     }
     cmpList.innerHTML = rows.length
-      ? rows.map((r) => `<li class="qf-cmp__row"><span class="qf-cmp__co">${esc(r.name)}</span>${r.label ? `<span class="qf-cmp__tag">${esc(r.label)}</span>` : ''}${r.wait ? `<span class="qf-cmp__tag">${esc(r.waitLabel ?? '2-Yr Wait')}</span>` : ''}${r.coverageDiffers ? `<span class="qf-cmp__tag">${money(r.coverage)}<span class="visually-hidden"> coverage</span></span>` : ''}<span class="qf-cmp__price">$${esc(r.monthlyPremium)}<span class="visually-hidden"> per month</span></span></li>`).join('')
+      ? rows.map((r) => `<li class="qf-cmp__row"><span class="qf-cmp__co">${esc(r.name)}</span>${r.label ? `<span class="qf-cmp__tag">${esc(r.label)}</span>` : ''}${r.wait ? `<span class="qf-cmp__tag">${esc(r.waitLabel ?? '2-Yr Wait')}</span>` : ''}${byPremium ? `<span class="qf-cmp__price">${money(r.coverage)}<span class="visually-hidden"> coverage</span></span>` : `${r.coverageDiffers ? `<span class="qf-cmp__tag">${money(r.coverage)}<span class="visually-hidden"> coverage</span></span>` : ''}<span class="qf-cmp__price">$${esc(r.monthlyPremium)}<span class="visually-hidden"> per month</span></span>`}</li>`).join('')
       : '<li class="qf-cmp__empty">No other rates are available for these choices.</li>';
   }
   let shown: { quote: PriceQuote; categories: Category[] } | null = null;
@@ -639,7 +642,7 @@ if (root) {
   }
   function render(quote: PriceQuote, categories: Category[], comparison?: CmpRow[]) {
     shown = { quote, categories };
-    renderComparison(comparison);
+    renderComparison(comparison, typeof quote.premium === 'string');
     // The first quote shown is already on the contact; the server skips an unchanged one without an Agent CRM call.
     scheduleCoverageSync(quote);
     for (const cat of categories) {

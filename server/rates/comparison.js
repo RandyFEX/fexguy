@@ -156,8 +156,8 @@ export function priceComparison(engine, data, input, shown, state) {
   }
   const cp = colonialPenn(data?.colonialPenn, age, gender, input.coverage ?? 0, byPremium ? input.premium : null);
   if (cp) rows.push({ name: 'Colonial Penn', wait: true, carrier: 'Colonial Penn', classification: `Guaranteed Acceptance, ${cp.units} unit${cp.units === 1 ? '' : 's'}`, monthlyPremium: (cp.cents / 100).toFixed(2), cents: cp.cents, coverage: cp.coverage, units: cp.units });
-  // V1.1 (Randy): always lowest premium first (with a Desired Premium, every premium is at most that amount).
-  rows.sort((a, b) => a.cents - b.cents || b.coverage - a.coverage || a.name.localeCompare(b.name));
+  // V1.1 (Randy): lowest premium first. Desired Premium (Randy, December 2026): most coverage first.
+  rows.sort((a, b) => (byPremium ? b.coverage - a.coverage || a.cents - b.cents : a.cents - b.cents || b.coverage - a.coverage) || a.name.localeCompare(b.name));
   // Coverage is shown only when it differs from the selected amount (unit plans, Desired Premium).
   return rows.map(({ cents, ...r }) => ({ ...r, coverageDiffers: byPremium || r.coverage !== input.coverage }));
 }
