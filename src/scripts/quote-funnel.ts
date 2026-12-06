@@ -773,10 +773,19 @@ if (root) {
   });
   adjPremiumInput.addEventListener('input', () => adjust.dispatchEvent(new Event('change')));
   // Desired Premium: the input opens (and takes focus) at once.
+  // V12.1 coverage selection history: each deliberate coverage choice by the visitor (a real click or key press,
+  // never a rerender, recalculation or refresh) is sent once, at once, with its own id and order. The server prices it
+  // with the same engine and queues it for the dialer; keepalive lets it finish when the page closes.
+  let selectionN = 0;
   adjust.querySelectorAll<HTMLInputElement>('input[name="coverage"]').forEach((r) =>
-    r.addEventListener('change', () => {
+    r.addEventListener('change', (e) => {
       adjPremium.hidden = r.value !== 'premium';
       if (r.value === 'premium') adjPremiumInput.focus();
+      const q = e.isTrusted && r.checked && Number(r.value) > 0 ? readAdjust() : null;
+      if (q?.coverage) {
+        const body = JSON.stringify({ action: 'coverage-select', quote: q, selectionId: crypto.randomUUID(), n: ++selectionN, at: new Date().toISOString() });
+        fetch('/api/quote/', { method: 'POST', headers: jsonHeaders(), body, credentials: 'same-origin', keepalive: true }).catch(() => {});
+      }
     }),
   );
   adjust.addEventListener('submit', (e) => e.preventDefault());

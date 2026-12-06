@@ -174,6 +174,7 @@ export async function queueDialerUpdate(env, store, record, test, u) {
   if (u.coverageAmount && u.coverageAmount > 0) payload.coverageAmount = u.coverageAmount;
   if (u.monthlyPremium && u.monthlyPremium > 0) payload.monthlyPremium = u.monthlyPremium;
   if (u.health?.length) payload.health = u.health;
+  if (u.selection) payload.selection = u.selection;
   const added = await store.outboxAdd({ id, kind: 'update', leadId: record.leadId, key: id, payload, createdAt: u.at, attempts: 0, status: 'pending', nextAt: 0 });
   if (added) await store.event(record.leadId, { at: u.at, type: 'dialer-update-queued', update: u.type, event: String(u.event) }).catch(() => {});
   return added;

@@ -540,6 +540,29 @@ export async function handleQuote(request, env, deps) {
     // (production only) updates coverage_amount and monthly_premium on the
     // lead's EXISTING contact. Never an upsert, tag, note or conversion; test
     // mode (previews, /test/) sends nothing and returns what it would send.
+    // V12.1 coverage selection history: one deliberate coverage choice (client-generated selectionId, page order n).
+    // Priced here with the same engine as the page (no premium when pricing is unavailable). Stored and queued for
+    // the dialer once per selectionId (a retried request adds nothing); genuine repeats have new ids.
+    case 'coverage-select': {
+      const v = await verifiedLead(request, env, store, now);
+      if (!v) return json(401, { status: 'verify-required' });
+      const quote = parsePricingInput(body.quote);
+      const sid = typeof body.selectionId === 'string' && /^[0-9a-f-]{36}$/i.test(body.selectionId) ? body.selectionId.toLowerCase() : null;
+      const n = Number.isSafeInteger(body.n) && body.n > 0 && body.n < 10_000 ? body.n : null;
+      const t = typeof body.at === 'string' ? Date.parse(body.at) : NaN;
+      if (!quote || !quote.coverage || !sid || !n) return bad();
+      if (await store.limit([{ key: `sel:h:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 120, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
+      const record = await store.getLead(v.leadId);
+      if (!record) return json(401, { status: 'verify-required' });
+      // Client time orders the history; it is bounded to the last hour so a wrong clock cannot misplace it.
+      const at = Number.isFinite(t) && t <= now && t > now - HOUR ? new Date(t).toISOString() : iso;
+      const loaded = deps.getEngine ? await deps.getEngine().catch(() => null) : null;
+      const d = loaded ? displayedCoverage(quote, priceCategories(loaded.engine, quote, record.funnel)) : null;
+      const premium = d && d.coverage === quote.coverage ? Number(d.monthlyPremium) : undefined;
+      const queued = await queueDialerUpdate(env, store, record, test, { type: 'coverage', event: `sel:${sid}`, at, coverageAmount: quote.coverage, monthlyPremium: premium, selection: { id: sid, sequence: n, funnel: record.funnel ?? null } }).catch(() => false);
+      await store.event(v.leadId, { at, type: 'coverage-selected', selectionId: sid, n, coverage: quote.coverage, monthlyPremium: premium ?? null, funnel: record.funnel ?? null }).catch(() => {});
+      return json(200, { status: 'ok', queued });
+    }
     case 'coverage-sync': {
       const v = await verifiedLead(request, env, store, now);
       if (!v) return json(401, { status: 'verify-required' });

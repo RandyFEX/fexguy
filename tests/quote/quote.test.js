@@ -1191,3 +1191,28 @@ test('Dialer V11: preview updates only for synthetic TEST leads', async () => {
   assert.equal((await t.store.outboxPendingIds()).length, 1);
   assert.equal(JSON.parse(f.dialerCalls[0].body).test, true);
 });
+
+test('Dialer V12.1: each deliberate coverage selection is queued once with its own id, order and server-priced premium', async () => {
+  const q5 = { age: 70, gender: 'female', tobacco: false, coverage: 5000 };
+  const f = fakeAll({ dialer: () => Response.json({ ok: true, id: 'x', status: 'queued' }, { status: 202 }) });
+  const updates = [];
+  const fetchImpl = async (url, init) => (String(url) === 'https://dialer.test/api/leads/update' ? (updates.push({ headers: init.headers, body: init.body }), Response.json({ ok: true, id: 'lu', status: 'queued' }, { status: 202 })) : f.fetchImpl(url, init));
+  const env = { ...DB, ...FFD };
+  const c = client(env, { fetchImpl, ns: `dlr${++nsN}` });
+  const start = await c.call(startBody({ quote: q5, funnel: 'free-quote', page: '/free-quote/' }), PO);
+  assert.equal(start.http, 200);
+  const initial = JSON.parse(f.dialerCalls[0].body);
+  const base = Date.now() - 60_000;
+  const picks = [10000, 15000, 25000, 10000].map((cov, i) => ({ action: 'coverage-select', quote: { ...q5, coverage: cov }, selectionId: crypto.randomUUID(), n: i + 1, at: new Date(base + i * 1000).toISOString() }));
+  for (const p of picks) assert.equal((await c.call(p, PO)).body.queued, true);
+  assert.equal((await c.call(picks[1], PO)).body.queued, false, 'retried request adds nothing');
+  assert.equal((await c.call({ ...picks[0], selectionId: 'nope' }, PO)).http, 400);
+  const r = await runDialerRecovery(env, c.store, Date.now(), fetchImpl);
+  assert.equal(r.delivered, 4);
+  const bodies = updates.map((u) => JSON.parse(u.body));
+  assert.deepEqual(bodies.map((b) => [b.coverageAmount, b.selection.sequence, b.selection.funnel]), [[10000, 1, 'free-quote'], [15000, 2, 'free-quote'], [25000, 3, 'free-quote'], [10000, 4, 'free-quote']]);
+  assert.ok(bodies.every((b) => b.monthlyPremium > 0 && b.type === 'coverage'));
+  assert.equal(bodies[0].monthlyPremium, bodies[3].monthlyPremium, 'same coverage, same premium');
+  assert.ok(bodies[2].monthlyPremium > bodies[1].monthlyPremium && bodies[1].monthlyPremium > bodies[0].monthlyPremium);
+  if (process.env.V121_OUT) (await import('node:fs')).writeFileSync(process.env.V121_OUT, JSON.stringify({ initial, updates: [...bodies, bodies[1]], keys: updates.map((u) => u.headers['Idempotency-Key']) }));
+});
