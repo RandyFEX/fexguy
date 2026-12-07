@@ -206,7 +206,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
               </div>
             </div>
             <!-- V13.5.2 (Telnyx campaign C171S87): optional SMS consent, unchecked by default, never required for quotes. -->
-            <label class="qf-sms" for="qf-sms-consent"><input type="checkbox" id="qf-sms-consent" name="smsConsent" data-qf-sms-consent /><span>{SMS_CONSENT_LABEL}</span></label>
+            <label class="qf-sms" for="qf-sms-consent"><svg class="qf-sms__arrow" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M2 9.5h11V4l9 8-9 8v-5.5H2z" fill="currentColor" /></svg><input type="checkbox" id="qf-sms-consent" name="smsConsent" data-qf-sms-consent /><span>{SMS_CONSENT_LABEL}</span></label>
             <button class="btn qf-continue qf-btn-cta" type="submit" aria-describedby="qf-disclosure" data-qf-submit>SEE MY 13 QUOTES INSTANTLY</button>
             <!-- Contact form V1.2 (Randy, November 2026): directly under the button, above the consent text. -->
             <p class="qf-reassure qf-reassure--tight">No Spam Calls, No Junk Mail, Just Affordable Quotes.</p>
@@ -575,6 +575,8 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   @media (max-width: 21.5rem) { .qf-grid > .qf-field:nth-child(n + 3) { grid-column: 1 / -1; } }
   /* V3.8: the consent disclosure directly under SEE MY RATES: smaller muted gray, still legible. */
   .qf-disclosure { margin: calc(-1 * var(--space-2)) 0 0; font-size: 0.875rem; line-height: 1.4; color: #5b6560; text-align: center; text-wrap: pretty; }
+  /* V13.5.9: 12px / 1.3, with the same space below the reassurance line as above it. */
+  .qf-form--contact .qf-disclosure { margin-top: 0; font-size: 12px; line-height: 1.3; }
   .qf-disclosure a { color: inherit; font-weight: 700; text-decoration: underline; }
   /* V13.5.2: optional SMS consent checkbox, centered above the button; the whole label is clickable.
      V13.5.4: the button's orange (--color-cta), bold, with a matching orange box and a white check when checked. */
@@ -584,6 +586,11 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-sms input:checked { background: var(--color-cta); }
   .qf-sms input:checked::before { transform: scale(1); }
   .qf-sms input:focus-visible { outline: 3px solid var(--color-cta); outline-offset: 2px; }
+  /* V13.5.9: orange arrow pointing at the checkbox; blinks gently while unchecked, steady once checked. */
+  .qf-sms__arrow { flex: none; display: block; color: var(--color-cta); animation: qf-sms-blink 1.2s ease-in-out infinite; }
+  .qf-sms:has(input:checked) .qf-sms__arrow { animation: none; }
+  @keyframes qf-sms-blink { 50% { opacity: 0.25; } }
+  @media (prefers-reduced-motion: reduce) { .qf-sms__arrow { animation: none; } }
   @media (forced-colors: active) { .qf-sms input { appearance: auto; -webkit-appearance: auto; } .qf-sms input::before { content: none; } }
   /* Rate text note under the phone field (Randy, November 2026): the disclosure's supporting-text style; only "an accurate quote" is highlighted. */
   .qf-field-note { margin: var(--space-1) 0 0; font-size: 0.875rem; line-height: 1.4; color: #5b6560; }
