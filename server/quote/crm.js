@@ -95,8 +95,9 @@ export function crmNote(record, rates = []) {
     s.originUrl ? `Article: ${s.originUrl}` : null,
     record.firstName ? `Full name: ${String(record.firstName).trim()}` : null,
     record.consent?.given
-      ? `Consent to calls/texts: Yes, ${record.consent.method === 'button-submission' ? 'by clicking SEE MY RATES under the disclosure' : 'box checked'} (${record.consent.at}, ${record.consent.version})`
+      ? `Consent to ${record.consent.sms ? 'calls' : 'calls/texts'}: Yes, ${record.consent.method === 'button-submission' ? 'by clicking SEE MY 13 QUOTES INSTANTLY under the disclosure' : 'box checked'} (${record.consent.at}, ${record.consent.version})`
       : 'Consent to calls/texts: Not given',
+    record.consent?.sms ? `SMS consent checkbox: ${record.consent.sms.given ? `CHECKED (${record.consent.sms.at})` : 'NOT checked (no text messages)'}` : null,
     record.consent?.given && record.consent.text ? `Consent text: ${record.consent.text}` : null,
     // V3.3: no SMS verification; the number is exactly as the visitor typed it.
     `Phone verification: ${v.provider === 'temporary-public-test-code' ? 'not SMS-verified (temporary access code)' : 'not verified (no SMS verification)'}`,

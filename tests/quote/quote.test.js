@@ -12,7 +12,7 @@ import { handleQuote, SUBMIT_LIMITS } from '../../server/quote/handler.js';
 import { quoteStore } from '../../server/quote/store.js';
 import { COOKIE, sign, sessionKey, verifiedLead, SESSION_MS } from '../../server/quote/session.js';
 import { toE164US } from '../../server/quote/phone.js';
-import { CONSENT_METHOD, CONSENT_TEXT, CONSENT_VERSION } from '../../server/quote/consent.js';
+import { CONSENT_METHOD, CONSENT_TEXT, CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION } from '../../server/quote/consent.js';
 import { handlePriceExplorer } from '../../server/rates/public-pricing.js';
 import { priceCategories } from '../../server/rates/pricing-categories.js';
 import { RATE_FIELD_KEY, COVERAGE_FIELD_KEY, PREMIUM_FIELD_KEY } from '../../server/quote/crm.js';
@@ -133,7 +133,7 @@ test('V3.3: SEE MY RATES saves the lead, delivers it to Agent CRM (upsert, tag, 
   assert.deepEqual(crm.calls[2].body, { tags: ['Funeral Funds - Website Quote'] });
   assert.equal((await c.store.events(start.body.lead)).find((e) => e.type === 'crm-delivered').customFields, 'accepted');
   const note = crm.calls[3].body.body;
-  for (const line of [`Lead ID: ${start.body.lead}`, 'Coverage requested: $10,000', 'Estimated monthly rate, ', 'Lead source: facebook / paid', 'UTM source: facebook', 'UTM campaign: launch', 'Full name: Mary Ann Smith', 'Consent to calls/texts: Yes, by clicking SEE MY RATES under the disclosure', `Consent text: ${CONSENT_TEXT}`, `(${rec.consent.at}, ${CONSENT_VERSION})`, 'Phone verification: not verified (no SMS verification)'])
+  for (const line of [`Lead ID: ${start.body.lead}`, 'Coverage requested: $10,000', 'Estimated monthly rate, ', 'Lead source: facebook / paid', 'UTM source: facebook', 'UTM campaign: launch', 'Full name: Mary Ann Smith', 'Consent to calls: Yes, by clicking SEE MY 13 QUOTES INSTANTLY under the disclosure', 'SMS consent checkbox: NOT checked (no text messages)', `Consent text: ${CONSENT_TEXT}`, `(${rec.consent.at}, ${CONSENT_VERSION})`, 'Phone verification: not verified (no SMS verification)'])
     assert.ok(note.includes(line), `note lacks ${line}:\n${note}`);
   assert.ok(!note.includes('TEST LEAD') && !note.includes('pit-test-token'));
   // The record never claims the phone was verified.
@@ -310,9 +310,9 @@ test('evidence: consent, verification, quote, source and client recorded; surviv
 });
 
 test('V3.8 consent: no checkbox; clicking SEE MY RATES under the disclosure is recorded as button submission with the exact text, version and time; no checkbox flag is required or recorded; old/unknown versions refused', async () => {
-  assert.equal(CONSENT_VERSION, 'ff-quote-consent-v5-2026-11');
+  assert.equal(CONSENT_VERSION, 'ff-quote-consent-v7-2026-12');
   assert.equal(CONSENT_METHOD, 'button-submission');
-  assert.equal(CONSENT_TEXT, 'By clicking "see my rates", you agree to our Privacy Policy and consent to receive phone calls and SMS text messages from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.');
+  assert.equal(CONSENT_TEXT, 'By clicking "see my 13 quotes instantly", you agree to our Privacy Policy and consent to receive phone calls from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.');
   // Accepted without any consent flag; a stray old checkbox flag changes nothing.
   for (const o of [{}, { consent: false }, { consent: true }]) {
     const c = client(PREVIEW);
@@ -993,4 +993,18 @@ test('DBGA: GHL_LEAD_DELIVERY=off sends nothing to GoHighLevel, accepts the lead
   const tc = client({ ...DB, VERCEL_ENV: 'preview' }, { fetchImpl: t.fetchImpl });
   assert.equal((await tc.call(startBody())).http, 200);
   assert.equal(t.dbgaCalls.length + t.ghl.calls.length, 0);
+});
+test('V13.4: SMS consent comes only from the optional checkbox; checked selection, wording, version and time reach GoHighLevel and the record', async () => {
+  const f = fakeBoth();
+  const c = client(DB, { fetchImpl: f.fetchImpl });
+  const r = await c.call({ ...startBody({ funnel: 'get-rates', page: '/get-rates/' }), smsConsent: true, smsConsentVersion: SMS_CONSENT_VERSION }, PO);
+  assert.equal(r.http, 200);
+  const rec = await c.store.getLead(r.body.lead);
+  assert.deepEqual([rec.consent.given, rec.consent.sms.given, rec.consent.sms.text, rec.consent.sms.version, typeof rec.consent.sms.at], [true, true, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, 'string']);
+  const note = f.ghl.calls.find((x) => x.url.endsWith('/notes')).body.body;
+  assert.ok(note.includes(`SMS consent checkbox: CHECKED (${rec.consent.sms.at})`), note);
+  assert.equal(f.dbgaCalls.length, 1, 'DBGA unchanged');
+  const stale = client(DB, { fetchImpl: fakeBoth().fetchImpl });
+  assert.equal((await stale.call({ ...startBody({}), smsConsent: true, smsConsentVersion: 'old' }, PO)).http, 400, 'checked box with unknown wording refused');
+  assert.ok(!/SMS text messages/.test(CONSENT_TEXT), 'button disclosure no longer covers texts');
 });

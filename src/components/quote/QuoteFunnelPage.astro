@@ -21,7 +21,7 @@ import ApplicationQuestions from '@/components/quote/ApplicationQuestions.astro'
 import { PAGE_PHONES } from '@/config/phones';
 import { US_STATES } from '@/lib/lead/lead-form';
 import { AGES, COVERAGE } from '../../../server/rates/pricing-categories.js';
-import { CONSENT_LINK_TEXT, CONSENT_TEXT, CONSENT_VERSION } from '../../../server/quote/consent.js';
+import { CONSENT_LINK_TEXT, CONSENT_TEXT, CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_CONSENT_VERSION, SMS_DISCLOSURE_TEXT } from '../../../server/quote/consent.js';
 import { QUOTE_INTRO } from '@/config/quote-intro';
 
 const ages = Array.from({ length: AGES.max - AGES.min + 1 }, (_, i) => AGES.min + i);
@@ -112,6 +112,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
     data-funnel={funnel}
     data-apply-page={apply ? 'true' : undefined}
     data-consent-version={CONSENT_VERSION}
+    data-sms-consent-version={SMS_CONSENT_VERSION}
     data-funnel-phone={phone.display}
   >
     {apply && (
@@ -204,10 +205,13 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                 <p class="qf-error" id="qf-phone-error" hidden></p>
               </div>
             </div>
-            <button class="btn qf-continue qf-btn-cta" type="submit" aria-describedby="qf-disclosure" data-qf-submit>SEE MY RATES INSTANTLY</button>
+            <!-- V13.5.2 (Telnyx campaign C171S87): optional SMS consent, unchecked by default, never required for quotes. -->
+            <label class="qf-sms" for="qf-sms-consent"><input type="checkbox" id="qf-sms-consent" name="smsConsent" data-qf-sms-consent /><span>{SMS_CONSENT_LABEL}</span></label>
+            <button class="btn qf-continue qf-btn-cta" type="submit" aria-describedby="qf-sms-disclosure qf-disclosure" data-qf-submit>SEE MY 13 QUOTES INSTANTLY</button>
             <!-- Contact form V1.2 (Randy, November 2026): directly under the button, above the consent text. -->
-            <p class="qf-reassure qf-reassure--tight">No spam calls, no junk mail, just affordable rates.</p>
-            <!-- V3.8 (Randy, November 2026): no checkbox; clicking the button under this disclosure is the consent. -->
+            <p class="qf-reassure qf-reassure--tight">No spam calls, no junk mail, just affordable quotes.</p>
+            <p class="qf-disclosure" id="qf-sms-disclosure" data-qf-sms-disclosure>{SMS_DISCLOSURE_TEXT} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            <!-- Telephone consent (separate from SMS consent): clicking the button under this disclosure is the consent. -->
             <p class="qf-disclosure" id="qf-disclosure" data-qf-disclosure>{consentBefore}<a href="/privacy-policy/" target="_blank" rel="noopener">{CONSENT_LINK_TEXT}<span class="visually-hidden"> (opens in a new tab)</span></a>{consentAfter}</p>
             <p class="qf-status" role="status" aria-live="polite" tabindex="-1" data-qf-contact-status></p>
           </form>
@@ -573,6 +577,9 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   /* V3.8: the consent disclosure directly under SEE MY RATES: smaller muted gray, still legible. */
   .qf-disclosure { margin: calc(-1 * var(--space-2)) 0 0; font-size: 0.875rem; line-height: 1.4; color: #5b6560; text-align: center; text-wrap: pretty; }
   .qf-disclosure a { color: inherit; font-weight: 700; text-decoration: underline; }
+  /* V13.5.2: optional SMS consent checkbox, centered above the button; the whole label is clickable. */
+  .qf-sms { display: flex; justify-content: center; align-items: center; gap: 0.5rem; margin: 0 auto var(--space-2); cursor: pointer; font-size: 1rem; font-weight: 700; line-height: 1.3; color: #173f35; text-align: center; }
+  .qf-sms input { flex: none; width: 1.25rem; height: 1.25rem; margin: 0; accent-color: #173f35; cursor: pointer; }
   /* Rate text note under the phone field (Randy, November 2026): the disclosure's supporting-text style; only "an accurate quote" is highlighted. */
   .qf-field-note { margin: var(--space-1) 0 0; font-size: 0.875rem; line-height: 1.4; color: #5b6560; }
   .qf-field-note__mark { padding: 0 0.15em; background: #fff59d; color: #1f2926; font-weight: 700; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
