@@ -865,8 +865,8 @@ for (const file of [...pages, join(DIST, '404.html')].filter((f) => existsSync(f
 // module's Male/Female choices (data-gp-gender) and ordinary editorial links
 // (no button class), unless their text is an old pricing label.
 const CTA_TEXT = 'SEE PRICES NOW';
-// The pricing module's green header reads Randy's V14.1 wording.
-const CTA_MODULE_TEXT = 'GET 3 RATES NOW';
+// The pricing module's green header reads Randy's wording (V14.1; GET 13 RATES NOW, December 2026).
+const CTA_MODULE_TEXT = 'GET 13 RATES NOW';
 // Every orange quote button (hero, pre-footer, article and page buttons) reads
 // Randy's V14.9 wording; the green menu button and the /roku/ top link keep CTA_TEXT.
 const CTA_ORANGE_TEXT = 'GET 3 RATES NOW';
