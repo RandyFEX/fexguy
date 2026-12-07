@@ -66,9 +66,15 @@ export function dialerPayload(record, displayed = null) {
     referrer: src.referrer,
     coverageAmount: displayed?.coverage,
     monthlyPremium: displayed ? Number(displayed.monthlyPremium) : undefined,
-    consentSms: consent.given === true,
+    // V13.4: SMS consent is the separate checkbox when the lead has one; older leads (v5 disclosure covered texts) keep
+    // the recorded button consent.
+    consentSms: consent.sms ? consent.sms.given === true : consent.given === true,
     consentCalls: consent.given === true,
-    consentText: consent.text ?? undefined,
+    consentText: consent.sms ? `${consent.text ?? ''} | SMS checkbox ${consent.sms.given ? `CHECKED at ${consent.sms.at}` : 'NOT checked'}: ${consent.sms.text}` : consent.text ?? undefined,
+    smsConsentText: consent.sms?.text,
+    smsConsentVersion: consent.sms?.version,
+    smsConsentTimestamp: consent.sms?.at ?? undefined,
+    smsConsentMethod: consent.sms ? 'unchecked-by-default checkbox' : undefined,
     consentTimestamp: consent.at ?? undefined,
     formVersion: consent.version ? `${record.funnel ?? 'free-quote'} ${consent.version}` : record.funnel,
     ipAddress: record.client?.ip && record.client.ip !== 'unknown' ? record.client.ip : undefined,

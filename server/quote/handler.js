@@ -20,7 +20,7 @@
 // it is. Personal data never goes into logs, URLs or analytics.
 
 import { createHmac, randomUUID } from 'node:crypto';
-import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSIONS } from './consent.js';
+import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSIONS, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION } from './consent.js';
 import { firstNameOf, isValidName } from './name.js';
 import { toE164US } from './phone.js';
 import { APPLICATION_TAG, COVERAGE_FIELD_KEY, FUNNEL_URL_FIELD_KEY, PREMIUM_FIELD_KEY, RATE_FIELD_COVERAGE, crmContact, crmSource, displayedCoverage, funnelSource, funnelUrl, sendApplicationToCrm, sendCoverageToCrm, sendLeadToCrm } from './crm.js';
@@ -172,6 +172,9 @@ export async function handleQuote(request, env, deps) {
       // V3.8: no checkbox. Clicking SEE MY RATES under the disclosure is the
       // consent; the page must have shown the current disclosure version.
       if (body.consentVersion !== CONSENT_VERSION) return bad('Please reload the page and try again.');
+      // V13.4: SMS consent only from the optional checkbox, and only with the wording this page showed.
+      const smsGiven = body.smsConsent === true;
+      if (smsGiven && body.smsConsentVersion !== SMS_CONSENT_VERSION) return bad('Please reload the page and try again.');
       // The session will belong to this visit (tab) only.
       const visit = visitOf(request);
       if (!visit) return bad('Please reload the page and try again.');
@@ -214,6 +217,8 @@ export async function handleQuote(request, env, deps) {
           at: iso,
           version: CONSENT_VERSION,
           text: consentText,
+          // V13.4: separate optional SMS checkbox (unchecked = no SMS consent; never inferred from the phone number).
+          sms: { given: smsGiven, method: 'checkbox', at: smsGiven ? iso : null, version: SMS_CONSENT_VERSION, text: SMS_CONSENT_TEXT },
         },
         // V3.3: the phone number is never verified (no SMS, no code).
         verification: { status: 'not-required', phoneVerified: false, provider: 'none', verifiedAt: null },

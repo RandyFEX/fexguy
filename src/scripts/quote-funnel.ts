@@ -277,6 +277,9 @@ if (root) {
     const { http, body } = await api({
       action: 'start', firstName, givenName, lastName, phone: phoneInput.value.trim(), email, state: answers.state, quote,
       consentVersion: root!.dataset.consentVersion,
+      // V13.4: the optional SMS checkbox exactly as the visitor left it (false when unchecked).
+      smsConsent: root!.querySelector<HTMLInputElement>('[data-qf-sms-consent]')?.checked === true,
+      smsConsentVersion: root!.dataset.smsConsentVersion,
       // V4.42: which quote page this is (/free-quote/ or /get-rates/); the server validates it.
       funnel: root!.dataset.funnel,
       // V1.8: the quote page the funnel was completed on (its own URL is kept as the lead's entry URL).

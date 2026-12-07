@@ -232,7 +232,7 @@ for (const [name, opts] of [['mobile', devices['iPhone 13']], ['desktop', { view
     const consent = await page.$eval('[data-qf-disclosure]', (e) => { const cs = getComputedStyle(e); return { fs: parseFloat(cs.fontSize), lines: Math.round(e.getBoundingClientRect().height / parseFloat(cs.lineHeight)) }; });
     assert(consent.fs >= 13 && consent.fs < 16 && (name !== 'desktop' || consent.lines <= 4), `consent text ${JSON.stringify(consent)}`);
     assert(!(await page.$('[data-step="6"] input[type="checkbox"], [data-qf-consent]')), 'a consent checkbox is on the contact step');
-    assert((await page.textContent('[data-qf-disclosure]')).trim() === 'By clicking "see my rates", you agree to our Privacy Policy (opens in a new tab) and consent to receive phone calls and SMS text messages from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.', 'disclosure text');
+    assert((await page.textContent('[data-qf-disclosure]')).trim() === 'By clicking "see my rates", you agree to our Privacy Policy (opens in a new tab) and consent to receive phone calls from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.', 'disclosure text');
     assert((await page.getAttribute('[data-qf-disclosure] a', 'href')) === '/privacy-policy/', 'privacy link');
     assert((await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)) <= 0, 'horizontal scroll');
     await page.fill('#qf-first', NAMES[name]); await page.fill('#qf-last', 'Tester');
@@ -600,7 +600,7 @@ await check('evidence: the two journeys\' leads, consent records, intended use a
   for (const r of v)
     assert(
       (r.firstName === 'Mary Smith' || r.firstName === 'Mary Ann Smith') && r.state === 'Ohio' && !('intendedUse' in r) &&
-        r.consent.given === true && r.consent.version === 'ff-quote-consent-v5-2026-11' && r.consent.method === 'button-submission' && r.verification.status === 'not-required' && r.mode === 'test' &&
+        r.consent.given === true && r.consent.version === 'ff-quote-consent-v6-2026-12' && r.consent.method === 'button-submission' && r.verification.status === 'not-required' && r.mode === 'test' &&
         r.applications[0].attribution[0] === 'FF-102' && r.applications[1].attribution[0] === 'FF-103' && r.applications.length === 5 && r.applications.map((x) => x.categoryId).join() === 'average-standard,lowest-preferred,guaranteed-acceptance,lowest-preferred,lowest-preferred' && r.applications[3].quote.coverage === 25000,
       JSON.stringify(r.applications.map((a) => [a.categoryId, a.attribution])),
     );
