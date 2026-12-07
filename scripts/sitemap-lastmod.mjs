@@ -5,11 +5,11 @@
 // page-level records. astro.config.mjs reads it to add <lastmod> to the sitemap.
 // Vercel builds from a shallow clone without history, so the dates are generated
 // here (full history: `git fetch --unshallow`) and committed. Re-run after
-// content changes:  npm run build && node scripts/sitemap-lastmod.mjs
+// content changes (commit them first):  npm run build && node scripts/sitemap-lastmod.mjs
 //
 // Rule, per page (its own source file, plus the page-specific component and
 // data folders of the few hand-built .astro pages):
-// 1. The author date of the most recent commit on main that changed the page's
+// 1. The author date of the most recent commit (on HEAD) that changed the page's
 //    WORDS: visible body text, title or description. Changes to punctuation,
 //    capitalization, markup, links' targets, image paths, JSON-LD or other
 //    frontmatter are not counted (e.g. the Nov 2 en dash normalization). The
@@ -23,7 +23,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = new URL('..', import.meta.url).pathname;
-const REF = process.env.LASTMOD_REF ?? 'origin/main';
+const REF = process.env.LASTMOD_REF ?? 'HEAD'; // the branch being committed (includes main's history)
 const IMPORT_COMMITS = new Set(['0e24d71f', 'e07e79b9']); // Phase 1 migration of the live WordPress pages
 const git = (...args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] });
 if (git('rev-parse', '--is-shallow-repository').trim() === 'true') throw new Error('Shallow clone: run `git fetch --unshallow` first.');
