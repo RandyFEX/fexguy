@@ -25,9 +25,17 @@
 // v3 (Randy, November 2026): Randy's friendlier opening sentence. The
 // subject (life insurance) and the automated-messages disclosure of v2 are
 // kept in a second sentence; the rest is unchanged.
-export const CONSENT_VERSION = 'ff-quote-consent-v5-2026-11';
+// v6 (Randy, December 2026, Telnyx campaign C171S87): the button disclosure covers phone calls only; SMS consent is
+// the separate, optional, unchecked checkbox below (SMS_CONSENT_TEXT). v5 stays in CONSENT_VERSIONS for older leads.
+export const CONSENT_VERSION = 'ff-quote-consent-v6-2026-12';
 export const CONSENT_TEXT =
+  'By clicking "see my rates", you agree to our Privacy Policy and consent to receive phone calls from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.';
+const CONSENT_V5 =
   'By clicking "see my rates", you agree to our Privacy Policy and consent to receive phone calls and SMS text messages from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.';
+/** Optional SMS consent checkbox (unchecked by default; not required to see rates). Exact wording shown next to it. */
+export const SMS_CONSENT_VERSION = 'ff-sms-consent-v1-2026-12';
+export const SMS_CONSENT_TEXT =
+  'I agree to receive text messages from Funeral Funds about my life insurance inquiry. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not required to purchase.';
 /** The consent mechanism recorded with every lead (V3.8). */
 export const CONSENT_METHOD = 'button-submission';
 const CONSENT_V4 =
@@ -61,5 +69,5 @@ const VERIFY_NOTICE_V1 = 'We will text a 6-digit code to this number to verify i
 const VERIFY_NOTICE_V2 = "We'll text a 6-digit verification code to your mobile number. Msg & data rates may apply.";
 
 /** Text of every version ever shown (never remove an entry: old evidence refers to it). */
-export const CONSENT_VERSIONS = { 'ff-quote-consent-v1-draft-2026-11': CONSENT_V1, 'ff-quote-consent-v2-2026-11': CONSENT_V2, 'ff-quote-consent-v3-2026-11': CONSENT_V3, 'ff-quote-consent-v4-2026-11': CONSENT_V4, [CONSENT_VERSION]: CONSENT_TEXT };
+export const CONSENT_VERSIONS = { 'ff-quote-consent-v1-draft-2026-11': CONSENT_V1, 'ff-quote-consent-v2-2026-11': CONSENT_V2, 'ff-quote-consent-v3-2026-11': CONSENT_V3, 'ff-quote-consent-v4-2026-11': CONSENT_V4, 'ff-quote-consent-v5-2026-11': CONSENT_V5, [CONSENT_VERSION]: CONSENT_TEXT };
 export const VERIFY_NOTICE_VERSIONS = { 'ff-quote-verify-notice-v1-2026-11': VERIFY_NOTICE_V1, 'ff-quote-verify-notice-v2-2026-11': VERIFY_NOTICE_V2, 'ff-quote-verify-notice-v3-2026-11': VERIFY_NOTICE_V3, [VERIFY_NOTICE_VERSION]: VERIFY_NOTICE_TEXT };

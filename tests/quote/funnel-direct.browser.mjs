@@ -97,7 +97,7 @@ const layout = (page) =>
     };
   });
 
-const CONSENT = 'By clicking "see my rates", you agree to our Privacy Policy (opens in a new tab) and consent to receive phone calls and SMS text messages from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.';
+const CONSENT = 'By clicking "see my rates", you agree to our Privacy Policy (opens in a new tab) and consent to receive phone calls from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.';
 function common(l) {
   assert(l.heading === 'Your Contact Information', `heading ${l.heading}`);
   assert(l.name === 'Randy VanderVaate' && l.role === 'Independent Life Insurance Broker' && l.intro === 'Funeral Funds isn’t a call center. When you call, you’ll deal directly with Randy. As a senior himself, Randy understands what matters most to people planning for their families. You’ll have the same agent helping you with your policy for life.' && l.tagline === '5-Star Service + Affordable Rates.' && l.photo.w >= 85, `identification ${JSON.stringify([l.name, l.role, l.intro])}`);
