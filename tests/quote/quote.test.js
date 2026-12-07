@@ -133,7 +133,7 @@ test('V3.3: SEE MY RATES saves the lead, delivers it to Agent CRM (upsert, tag, 
   assert.deepEqual(crm.calls[2].body, { tags: ['Funeral Funds - Website Quote'] });
   assert.equal((await c.store.events(start.body.lead)).find((e) => e.type === 'crm-delivered').customFields, 'accepted');
   const note = crm.calls[3].body.body;
-  for (const line of [`Lead ID: ${start.body.lead}`, 'Coverage requested: $10,000', 'Estimated monthly rate, ', 'Lead source: facebook / paid', 'UTM source: facebook', 'UTM campaign: launch', 'Full name: Mary Ann Smith', 'Consent to calls: Yes, by clicking SEE MY 13 QUOTES INSTANTLY under the disclosure', 'SMS consent checkbox: NOT checked (no text messages)', `Consent text: ${CONSENT_TEXT}`, `(${rec.consent.at}, ${CONSENT_VERSION})`, 'Phone verification: not verified (no SMS verification)'])
+  for (const line of [`Lead ID: ${start.body.lead}`, 'Coverage requested: $10,000', 'Estimated monthly rate, ', 'Lead source: facebook / paid', 'UTM source: facebook', 'UTM campaign: launch', 'Full name: Mary Ann Smith', 'Consent to calls: Yes, by clicking SEE MY 13 QUOTES INSTANTLY under the disclosure', 'SMS consent checkbox: NOT checked (no text messages) [sms-checkbox-orange-v2]', `Consent text: ${CONSENT_TEXT}`, `(${rec.consent.at}, ${CONSENT_VERSION})`, 'Phone verification: not verified (no SMS verification)'])
     assert.ok(note.includes(line), `note lacks ${line}:\n${note}`);
   assert.ok(!note.includes('TEST LEAD') && !note.includes('pit-test-token'));
   // The record never claims the phone was verified.
@@ -1000,7 +1000,7 @@ test('V13.4: SMS consent comes only from the optional checkbox; checked selectio
   const r = await c.call({ ...startBody({ funnel: 'get-rates', page: '/get-rates/' }), smsConsent: true, smsConsentVersion: SMS_CONSENT_VERSION }, PO);
   assert.equal(r.http, 200);
   const rec = await c.store.getLead(r.body.lead);
-  assert.deepEqual([rec.consent.given, rec.consent.sms.given, rec.consent.sms.text, rec.consent.sms.version, typeof rec.consent.sms.at], [true, true, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, 'string']);
+  assert.deepEqual([rec.consent.given, rec.consent.sms.given, rec.consent.sms.text, rec.consent.sms.version, typeof rec.consent.sms.at, rec.consent.sms.presentation], [true, true, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, 'string', 'sms-checkbox-orange-v2']);
   const note = f.ghl.calls.find((x) => x.url.endsWith('/notes')).body.body;
   assert.ok(note.includes(`SMS consent checkbox: CHECKED (${rec.consent.sms.at})`), note);
   assert.equal(f.dbgaCalls.length, 1, 'DBGA unchanged');
