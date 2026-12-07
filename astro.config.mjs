@@ -10,6 +10,11 @@ import { hubNavPlugin } from './src/lib/hub-nav.ts';
 // Keep in sync with `url` in src/config/site.ts.
 const SITE_URL = 'https://funeralfunds.com';
 
+// <lastmod> per page: the last content modification established from page-level
+// records (scripts/sitemap-lastmod.mjs; never build or deployment time). Pages
+// without a reliable date get no <lastmod>.
+const LASTMOD = JSON.parse(readFileSync(new URL('./src/data/sitemap-lastmod.json', import.meta.url), 'utf8'));
+
 // Fully static output: every page is pre-rendered HTML served from Vercel's
 // CDN. No adapter: the single biggest lever for Core Web Vitals. The only
 // server code is the separate Vercel Function api/health-search.js (the
@@ -100,6 +105,10 @@ export default defineConfig({
           path !== '/trin-fbl/' &&
           !excluded.has(path)
         );
+      },
+      serialize: (item) => {
+        const lastmod = LASTMOD[new URL(item.url).pathname];
+        return lastmod ? { ...item, lastmod } : item;
       },
     }),
   ],
