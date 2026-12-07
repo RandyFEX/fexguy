@@ -36,11 +36,11 @@ const titleId = `${id}-title`;
   role="region"
   aria-labelledby={titleId}
 >
-  <p class="quote-box__title gp__title" id={titleId}><span class="gp__title-text" data-gp-title>GET 13 RATES NOW</span></p>
+  <p class="quote-box__title gp__title" id={titleId}><span class="gp__title-text" data-gp-title>GET 13 QUOTES NOW</span></p>
   <div class="gp__body">
     <p class="gp__q">I need quotes for a...</p>
     <GenderChoice as="link" />
-    <p class="gp__note">13 rates in 30 seconds.</p>
+    <p class="gp__note">13 quotes in 30 seconds.</p>
     {/* V14.4 (Randy): the v5.9 CALL NOW button under the choices was removed. */}
   </div>
 </div>
@@ -51,14 +51,14 @@ const titleId = `${id}-title`;
      cap for the wide tablet copy). CSS
      sizes it from the bar's width (safe without JavaScript); the script
      below then sets the exact largest size for the visitor's actual font. */
-  /* GET 13 RATES NOW (Randy, December 2026): as large as fits on one line, with
+  /* GET 13 QUOTES NOW (Randy, December 2026): as large as fits on one line, with
      equal visible space (8px) between the lettering and all four edges. The
-     script trims the line box to the letters' cap height so top and bottom
+     script trims the line box to the letters' height (cap tops to the Q's tail) so top and bottom
      match the sides; this CSS is the no-JavaScript fallback. */
   .gp .gp__title { padding: 8px; container-type: inline-size; letter-spacing: 0; line-height: 1; }
   .gp .gp__title-text {
     display: block; position: relative; white-space: nowrap; color: #ffeb3b; font-weight: 900;
-    font-size: max(26px, calc(100cqi / 9.6)); line-height: 1;
+    font-size: max(20px, calc(100cqi / 10.4)); line-height: 1;
   }
   .gp__body { padding: var(--space-4) var(--space-3); background: var(--color-bg); }
   .gp__q { margin: 0 0 var(--space-3); text-align: center; font-weight: 800; font-size: 1.125rem; line-height: 1.3; color: var(--color-primary); }
@@ -150,7 +150,7 @@ const titleId = `${id}-title`;
 
   // The header text (Randy, December 2026): the largest size whose lettering
   // (ink, not the font's line box) fills the bar's content width on one line,
-  // then the line box is trimmed to the letters' cap height and the letters
+  // then the line box is trimmed to the letters' height (cap tops to the Q's tail) and the letters
   // shifted onto it, so the visible space is the bar's padding on all four
   // sides. Measured with the visitor's actual font; re-fit when the bar resizes.
   const ctx = document.createElement('canvas').getContext('2d');
@@ -165,13 +165,15 @@ const titleId = `${id}-title`;
     const m = ctx.measureText(label);
     const ink = m.actualBoundingBoxLeft + m.actualBoundingBoxRight;
     if (!ink || !m.actualBoundingBoxAscent) return;
-    const size = Math.max(26, Math.floor((100 * avail) / ink * 10) / 10);
+    const size = Math.max(16, Math.floor((100 * avail) / ink * 10) / 10);
     const k = size / 100;
     const cap = m.actualBoundingBoxAscent * k;
+    // Letters that reach below the baseline (the tail of the Q) count too.
+    const below = Math.max(0, m.actualBoundingBoxDescent) * k;
     // No transition while sizing (the reduced-motion rule gives every element one).
     text.style.setProperty('transition', 'none', 'important');
     text.style.fontSize = `${size}px`;
-    text.style.lineHeight = `${cap}px`;
+    text.style.lineHeight = `${cap + below}px`;
     text.style.top = '0px';
     // Where the browser actually puts the baseline in that line box: a zero-size
     // probe aligned to the baseline. Move the cap tops onto the box's top edge
