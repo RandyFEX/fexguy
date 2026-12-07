@@ -1234,3 +1234,18 @@ test('V13.4: SMS consent comes only from the optional checkbox; unchecked leads 
   assert.deepEqual([p1.consentSms, p1.consentCalls, p1.smsConsentText, typeof p1.smsConsentTimestamp, p1.smsConsentVersion], [true, true, SMS_CONSENT_TEXT, 'string', SMS_CONSENT_VERSION]);
   assert.ok(!/SMS text messages/.test(CONSENT_TEXT), 'button disclosure no longer covers texts');
 });
+
+test('V13.5: SMS consent comes only from the optional checkbox; checked selection, wording, version and time reach GoHighLevel and the record', async () => {
+  const f = fakeBoth();
+  const c = client(DB, { fetchImpl: f.fetchImpl });
+  const r = await c.call({ ...startBody({ funnel: 'get-rates', page: '/get-rates/' }), smsConsent: true, smsConsentVersion: SMS_CONSENT_VERSION }, PO);
+  assert.equal(r.http, 200);
+  const rec = await c.store.getLead(r.body.lead);
+  assert.deepEqual([rec.consent.given, rec.consent.sms.given, rec.consent.sms.text, rec.consent.sms.version, typeof rec.consent.sms.at], [true, true, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, 'string']);
+  const note = f.ghl.calls.find((x) => x.url.endsWith('/notes')).body.body;
+  assert.ok(note.includes(`SMS consent checkbox: CHECKED (${rec.consent.sms.at})`), note);
+  assert.equal(f.dbgaCalls.length, 1, 'DBGA unchanged');
+  const stale = client(DB, { fetchImpl: fakeBoth().fetchImpl });
+  assert.equal((await stale.call({ ...startBody({}), smsConsent: true, smsConsentVersion: 'old' }, PO)).http, 400, 'checked box with unknown wording refused');
+  assert.ok(!/SMS text messages/.test(CONSENT_TEXT), 'button disclosure no longer covers texts');
+});
