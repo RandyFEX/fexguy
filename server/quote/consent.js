@@ -29,8 +29,13 @@
 // the separate, optional, unchecked checkbox below (SMS_CONSENT_TEXT). v5 stays in CONSENT_VERSIONS for older leads.
 // v7 (Randy, December 2026, V13.5.2): the button now reads SEE MY 13 QUOTES INSTANTLY, so the phone-call disclosure names
 // that button; otherwise identical to v6.
-export const CONSENT_VERSION = 'ff-quote-consent-v7-2026-12';
-export const CONSENT_TEXT =
+// v8 (Randy, December 2026, V13.5.8): one consolidated disclosure under the button covers both the phone-call consent
+// (clicking the button) and the separate optional SMS checkbox. CONSENT_TEXT is the whole block as shown.
+export const CONSENT_VERSION = 'ff-quote-consent-v8-2026-12';
+export const CONSENT_DISCLOSURE =
+  'By clicking "See My 13 Quotes Instantly," you consent to receive phone calls from Funeral Funds at the number provided about your insurance request. By checking the box, you also agree to receive marketing texts about insurance quotes and offers. Message frequency varies. Msg & data rates may apply. Reply STOP to opt out or HELP for help. Mobile information is not shared with third parties for marketing or promotional purposes. SMS consent is optional. Consent is not a condition of purchase.';
+export const CONSENT_TEXT = `${CONSENT_DISCLOSURE} Privacy Policy | Terms of Use.`;
+const CONSENT_V7 =
   'By clicking "see my 13 quotes instantly", you agree to our Privacy Policy and consent to receive phone calls from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.';
 const CONSENT_V6 =
   'By clicking "see my rates", you agree to our Privacy Policy and consent to receive phone calls from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.';
@@ -38,11 +43,13 @@ const CONSENT_V5 =
   'By clicking "see my rates", you agree to our Privacy Policy and consent to receive phone calls and SMS text messages from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.';
 /** Optional SMS consent checkbox (unchecked by default; not required to see rates). Exact wording shown next to it. */
 // V13.5.2: checkbox label plus the SMS disclosure shown under the button (both recorded with a checked box).
-export const SMS_CONSENT_VERSION = 'ff-sms-consent-v2-2026-12';
+export const SMS_CONSENT_VERSION = 'ff-sms-consent-v3-2026-12';
 export const SMS_CONSENT_LABEL = 'Text me my 13 quotes & savings opportunities!';
 export const SMS_DISCLOSURE_TEXT =
   'By checking this box, you agree to receive marketing texts from Funeral Funds about insurance quotes and offers. Frequency varies. Msg & data rates may apply. Reply STOP to opt out or HELP for help. Consent is optional. Mobile information is not shared with third parties for marketing or promotional purposes.';
-export const SMS_CONSENT_TEXT = `Checkbox: "${SMS_CONSENT_LABEL}" Disclosure: ${SMS_DISCLOSURE_TEXT} Privacy Policy | Terms of Use`;
+const SMS_CONSENT_V2 = `Checkbox: "${SMS_CONSENT_LABEL}" Disclosure: ${SMS_DISCLOSURE_TEXT} Privacy Policy | Terms of Use`;
+// v3 (V13.5.8): the same checkbox with the consolidated disclosure (SMS_DISCLOSURE_TEXT is kept for the v2 record).
+export const SMS_CONSENT_TEXT = `Checkbox: "${SMS_CONSENT_LABEL}" Disclosure: ${CONSENT_TEXT}`;
 /** Every SMS consent wording ever shown (never remove an entry). v1 was never deployed to production. */
 const SMS_CONSENT_V1 =
   'I agree to receive text messages from Funeral Funds about my life insurance inquiry. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not required to purchase.';
@@ -79,9 +86,9 @@ const VERIFY_NOTICE_V1 = 'We will text a 6-digit code to this number to verify i
 const VERIFY_NOTICE_V2 = "We'll text a 6-digit verification code to your mobile number. Msg & data rates may apply.";
 
 /** Text of every version ever shown (never remove an entry: old evidence refers to it). */
-export const CONSENT_VERSIONS = { 'ff-quote-consent-v1-draft-2026-11': CONSENT_V1, 'ff-quote-consent-v2-2026-11': CONSENT_V2, 'ff-quote-consent-v3-2026-11': CONSENT_V3, 'ff-quote-consent-v4-2026-11': CONSENT_V4, 'ff-quote-consent-v5-2026-11': CONSENT_V5, 'ff-quote-consent-v6-2026-12': CONSENT_V6, [CONSENT_VERSION]: CONSENT_TEXT };
+export const CONSENT_VERSIONS = { 'ff-quote-consent-v1-draft-2026-11': CONSENT_V1, 'ff-quote-consent-v2-2026-11': CONSENT_V2, 'ff-quote-consent-v3-2026-11': CONSENT_V3, 'ff-quote-consent-v4-2026-11': CONSENT_V4, 'ff-quote-consent-v5-2026-11': CONSENT_V5, 'ff-quote-consent-v6-2026-12': CONSENT_V6, 'ff-quote-consent-v7-2026-12': CONSENT_V7, [CONSENT_VERSION]: CONSENT_TEXT };
 export const VERIFY_NOTICE_VERSIONS = { 'ff-quote-verify-notice-v1-2026-11': VERIFY_NOTICE_V1, 'ff-quote-verify-notice-v2-2026-11': VERIFY_NOTICE_V2, 'ff-quote-verify-notice-v3-2026-11': VERIFY_NOTICE_V3, [VERIFY_NOTICE_VERSION]: VERIFY_NOTICE_TEXT };
-export const SMS_CONSENT_VERSIONS = { 'ff-sms-consent-v1-2026-12': SMS_CONSENT_V1, [SMS_CONSENT_VERSION]: SMS_CONSENT_TEXT };
+export const SMS_CONSENT_VERSIONS = { 'ff-sms-consent-v1-2026-12': SMS_CONSENT_V1, 'ff-sms-consent-v2-2026-12': SMS_CONSENT_V2, [SMS_CONSENT_VERSION]: SMS_CONSENT_TEXT };
 /** V13.5.4: SMS checkbox presentation, recorded with each lead so check rates can be compared. Leads before this
  *  field existed showed the green treatment (V13.5.2). Never remove an entry. */
 export const SMS_PRESENTATION_VERSION = 'sms-checkbox-orange-v2';

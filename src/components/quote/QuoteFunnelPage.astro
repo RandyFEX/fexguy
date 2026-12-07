@@ -21,7 +21,7 @@ import ApplicationQuestions from '@/components/quote/ApplicationQuestions.astro'
 import { PAGE_PHONES } from '@/config/phones';
 import { US_STATES } from '@/lib/lead/lead-form';
 import { AGES, COVERAGE } from '../../../server/rates/pricing-categories.js';
-import { CONSENT_LINK_TEXT, CONSENT_TEXT, CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_CONSENT_VERSION, SMS_DISCLOSURE_TEXT, SMS_PRESENTATION_VERSION } from '../../../server/quote/consent.js';
+import { CONSENT_DISCLOSURE, CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION } from '../../../server/quote/consent.js';
 import { QUOTE_INTRO } from '@/config/quote-intro';
 
 const ages = Array.from({ length: AGES.max - AGES.min + 1 }, (_, i) => AGES.min + i);
@@ -43,7 +43,6 @@ const PLAN_STAND_INS = ['Whole Life Plan', 'Final Expense Plan', 'Life Insurance
 // messages (the script reads it from data-funnel-phone, so it never ships in
 // the JavaScript). Build-time HTML only; every other page keeps its number.
 const phone = { ...PAGE_PHONES.ctv, href: 'tel:+18886564648' };
-const [consentBefore, consentAfter] = CONSENT_TEXT.split(CONSENT_LINK_TEXT);
 const TOTAL = 5;
 
 
@@ -208,12 +207,11 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             </div>
             <!-- V13.5.2 (Telnyx campaign C171S87): optional SMS consent, unchecked by default, never required for quotes. -->
             <label class="qf-sms" for="qf-sms-consent"><input type="checkbox" id="qf-sms-consent" name="smsConsent" data-qf-sms-consent /><span>{SMS_CONSENT_LABEL}</span></label>
-            <button class="btn qf-continue qf-btn-cta" type="submit" aria-describedby="qf-sms-disclosure qf-disclosure" data-qf-submit>SEE MY 13 QUOTES INSTANTLY</button>
+            <button class="btn qf-continue qf-btn-cta" type="submit" aria-describedby="qf-disclosure" data-qf-submit>SEE MY 13 QUOTES INSTANTLY</button>
             <!-- Contact form V1.2 (Randy, November 2026): directly under the button, above the consent text. -->
-            <p class="qf-reassure qf-reassure--tight">No spam calls, no junk mail, just affordable quotes.</p>
-            <p class="qf-disclosure" id="qf-sms-disclosure" data-qf-sms-disclosure>{SMS_DISCLOSURE_TEXT} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a></p>
-            <!-- Telephone consent (separate from SMS consent): clicking the button under this disclosure is the consent. -->
-            <p class="qf-disclosure" id="qf-disclosure" data-qf-disclosure>{consentBefore}<a href="/privacy-policy/" target="_blank" rel="noopener">{CONSENT_LINK_TEXT}<span class="visually-hidden"> (opens in a new tab)</span></a>{consentAfter}</p>
+            <p class="qf-reassure qf-reassure--tight">No Spam Calls, No Junk Mail, Just Affordable Quotes.</p>
+            <!-- V13.5.8: one consolidated disclosure: phone-call consent (clicking the button) and the optional SMS checkbox. -->
+            <p class="qf-disclosure" id="qf-disclosure" data-qf-disclosure>{CONSENT_DISCLOSURE} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
             <p class="qf-status" role="status" aria-live="polite" tabindex="-1" data-qf-contact-status></p>
           </form>
           <!-- Form order V1.0 (Randy, November 2026): the form first, then Randy's credibility section (Why Choose Funeral Funds removed). -->

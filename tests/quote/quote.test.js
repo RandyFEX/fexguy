@@ -310,9 +310,9 @@ test('evidence: consent, verification, quote, source and client recorded; surviv
 });
 
 test('V3.8 consent: no checkbox; clicking SEE MY RATES under the disclosure is recorded as button submission with the exact text, version and time; no checkbox flag is required or recorded; old/unknown versions refused', async () => {
-  assert.equal(CONSENT_VERSION, 'ff-quote-consent-v7-2026-12');
+  assert.equal(CONSENT_VERSION, 'ff-quote-consent-v8-2026-12');
   assert.equal(CONSENT_METHOD, 'button-submission');
-  assert.equal(CONSENT_TEXT, 'By clicking "see my 13 quotes instantly", you agree to our Privacy Policy and consent to receive phone calls from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.');
+  assert.equal(CONSENT_TEXT, 'By clicking "See My 13 Quotes Instantly," you consent to receive phone calls from Funeral Funds at the number provided about your insurance request. By checking the box, you also agree to receive marketing texts about insurance quotes and offers. Message frequency varies. Msg & data rates may apply. Reply STOP to opt out or HELP for help. Mobile information is not shared with third parties for marketing or promotional purposes. SMS consent is optional. Consent is not a condition of purchase. Privacy Policy | Terms of Use.');
   // Accepted without any consent flag; a stray old checkbox flag changes nothing.
   for (const o of [{}, { consent: false }, { consent: true }]) {
     const c = client(PREVIEW);
