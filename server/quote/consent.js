@@ -82,3 +82,7 @@ const VERIFY_NOTICE_V2 = "We'll text a 6-digit verification code to your mobile 
 export const CONSENT_VERSIONS = { 'ff-quote-consent-v1-draft-2026-11': CONSENT_V1, 'ff-quote-consent-v2-2026-11': CONSENT_V2, 'ff-quote-consent-v3-2026-11': CONSENT_V3, 'ff-quote-consent-v4-2026-11': CONSENT_V4, 'ff-quote-consent-v5-2026-11': CONSENT_V5, 'ff-quote-consent-v6-2026-12': CONSENT_V6, [CONSENT_VERSION]: CONSENT_TEXT };
 export const VERIFY_NOTICE_VERSIONS = { 'ff-quote-verify-notice-v1-2026-11': VERIFY_NOTICE_V1, 'ff-quote-verify-notice-v2-2026-11': VERIFY_NOTICE_V2, 'ff-quote-verify-notice-v3-2026-11': VERIFY_NOTICE_V3, [VERIFY_NOTICE_VERSION]: VERIFY_NOTICE_TEXT };
 export const SMS_CONSENT_VERSIONS = { 'ff-sms-consent-v1-2026-12': SMS_CONSENT_V1, [SMS_CONSENT_VERSION]: SMS_CONSENT_TEXT };
+/** V13.5.4: SMS checkbox presentation, recorded with each lead so check rates can be compared. Leads before this
+ *  field existed showed the green treatment (V13.5.2). Never remove an entry. */
+export const SMS_PRESENTATION_VERSION = 'sms-checkbox-orange-v2';
+export const SMS_PRESENTATION_VERSIONS = ['sms-checkbox-green-v1', SMS_PRESENTATION_VERSION];
