@@ -162,7 +162,7 @@ for (const [name, opts] of [['mobile', devices['iPhone 13']], ['desktop', { view
           note: b.querySelector('.gp__note').textContent.trim(), noCall: !b.querySelector('[data-gp-call], a[href^="tel:"]'), noteLast: b.querySelector('.gp__body').lastElementChild === b.querySelector('.gp__note'),
           prev: prev?.tagName ?? null, next: next?.tagName ?? null };
       });
-      assert(t.title === 'GET 13 RATES NOW' && t.q === 'I need pricing for a...' && t.links.join() === 'Male,Female', JSON.stringify(t));
+      assert(t.title === 'GET 13 RATES NOW' && t.q === 'I need quotes for a...' && t.links.join() === 'Male,Female', JSON.stringify(t));
       assert(name === 'desktop' ? t.stacked : t.sideBySide, `layout ${JSON.stringify(t)}`);
       // V14.4: no call button in the module; the note is the last element.
       assert(t.note === '13 rates in 30 seconds.' && t.noCall && t.noteLast, `module note / no call button ${JSON.stringify(t)}`);
