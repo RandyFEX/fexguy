@@ -13,8 +13,11 @@
     "api/price-explorer.js": {
       "maxDuration": 10
     },
+    "api/dialer-recovery.js": {
+      "maxDuration": 30
+    },
     "api/quote.js": {
-      "maxDuration": 15
+      "maxDuration": 20
     },
     "api/quote-vcard.js": {
       "maxDuration": 15,

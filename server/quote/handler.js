@@ -33,6 +33,7 @@ import { TOKEN_TTL_MS, newToken, quoteLines, vcardNote } from './vcard.js';
 import { applicationLines, parseApplication } from './application.js';
 import { commentRates, commentsSummary } from './comments.js';
 import { deliverLeadToDbga } from './dbga.js';
+import { applicationHealth, deliverLeadToDialer, dialerConfigured, dialerEligible, queueDialerUpdate } from './dialer.js';
 
 /** Direct preview access (preview/local only): the one fixed sample record and its quote. */
 export const PREVIEW_SAMPLE_LEAD = '00000000-0000-4000-8000-000000000000';
@@ -278,10 +279,24 @@ export async function handleQuote(request, env, deps) {
         record.crm = { delivered, at: iso, contactId: crm.contactId ?? record.crm?.contactId ?? null, ...(ghlOff ? { disabled: true } : {}) };
         // DBGA CRM: every genuine production lead, once, at this lead creation event (server/quote/dbga.js).
         await deliverLeadToDbga(env, store, record, rates, iso, deps.fetchImpl).catch(() => null);
-        if (delivered || ghlOff) record.accepted = true;
+        // Funeral Funds Dialer (server/quote/dialer.js): once, same Idempotency-Key on any re-send; never blocks the visitor.
+        await deliverLeadToDialer(env, store, record, displayed, iso, false, deps.fetchImpl).catch(() => null);
+        // Dialer independence (December 2026): a lead the dialer accepted, or that is held in the durable dialer
+        // outbox for automatic retry, is accepted even if GoHighLevel failed, so GoHighLevel is never required.
+        const dialerHas = ['delivered', 'duplicate'].includes(record.dialer?.status) || record.dialer?.queued === true;
+        if (delivered || ghlOff || dialerHas) record.accepted = true;
         await store.putLead(leadId, record);
-        if (!delivered && !ghlOff)
+        if (!delivered && !ghlOff && !dialerHas)
           return json(502, { status: 'delivery-failed', lead: leadId, message: `We could not send your request just now. Please try again, or call ${FUNNEL_PHONE}.` });
+      }
+      // Previews / owner test mode: only a synthetic lead named TEST... goes to the dialer (when configured).
+      if (test && dialerConfigured(env) && dialerEligible(record, true)) {
+        const loaded = deps.getEngine ? await deps.getEngine().catch(() => null) : null;
+        /** @type {{ coverage: number, monthlyPremium: string } | null} */
+        let shown = null;
+        try { shown = loaded ? displayedCoverage(quote, priceCategories(loaded.engine, quote, record.funnel)) : null; } catch {}
+        await deliverLeadToDialer(env, store, record, shown, iso, true, deps.fetchImpl).catch(() => null);
+        await store.putLead(leadId, record);
       }
 
       const sid = newSid();
@@ -511,6 +526,9 @@ export async function handleQuote(request, env, deps) {
         record.application = { at: iso, quote, rateLines, answers, answerLines: applicationLines(answers), comments: commentsSummary(record, quote, commentRates(categories), answers), crm: { delivered: false } };
         await store.putLead(v.leadId, record);
         await store.event(v.leadId, { at: iso, type: 'application-submitted' });
+        // Funeral Funds Dialer (V11): queued once per application submission (event = its timestamp); sent by the recovery run.
+        const shown = displayedCoverage(quote, categories);
+        await queueDialerUpdate(env, store, record, test, { type: 'application', event: iso, at: iso, health: applicationHealth(answers), ...(shown ? { coverageAmount: shown.coverage, monthlyPremium: Number(shown.monthlyPremium) } : {}) }).catch(() => false);
       }
       if (!live) return json(200, { status: 'ok', saved: true, testMode: true, crmPreview: crmPreview() });
       const app = record.application;
@@ -532,6 +550,29 @@ export async function handleQuote(request, env, deps) {
     // (production only) updates coverage_amount and monthly_premium on the
     // lead's EXISTING contact. Never an upsert, tag, note or conversion; test
     // mode (previews, /test/) sends nothing and returns what it would send.
+    // V12.1 coverage selection history: one deliberate coverage choice (client-generated selectionId, page order n).
+    // Priced here with the same engine as the page (no premium when pricing is unavailable). Stored and queued for
+    // the dialer once per selectionId (a retried request adds nothing); genuine repeats have new ids.
+    case 'coverage-select': {
+      const v = await verifiedLead(request, env, store, now);
+      if (!v) return json(401, { status: 'verify-required' });
+      const quote = parsePricingInput(body.quote);
+      const sid = typeof body.selectionId === 'string' && /^[0-9a-f-]{36}$/i.test(body.selectionId) ? body.selectionId.toLowerCase() : null;
+      const n = Number.isSafeInteger(body.n) && body.n > 0 && body.n < 10_000 ? body.n : null;
+      const t = typeof body.at === 'string' ? Date.parse(body.at) : NaN;
+      if (!quote || !quote.coverage || !sid || !n) return bad();
+      if (await store.limit([{ key: `sel:h:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 120, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
+      const record = await store.getLead(v.leadId);
+      if (!record) return json(401, { status: 'verify-required' });
+      // Client time orders the history; it is bounded to the last hour so a wrong clock cannot misplace it.
+      const at = Number.isFinite(t) && t <= now && t > now - HOUR ? new Date(t).toISOString() : iso;
+      const loaded = deps.getEngine ? await deps.getEngine().catch(() => null) : null;
+      const d = loaded ? displayedCoverage(quote, priceCategories(loaded.engine, quote, record.funnel)) : null;
+      const premium = d && d.coverage === quote.coverage ? Number(d.monthlyPremium) : undefined;
+      const queued = await queueDialerUpdate(env, store, record, test, { type: 'coverage', event: `sel:${sid}`, at, coverageAmount: quote.coverage, monthlyPremium: premium, selection: { id: sid, sequence: n, funnel: record.funnel ?? null } }).catch(() => false);
+      await store.event(v.leadId, { at, type: 'coverage-selected', selectionId: sid, n, coverage: quote.coverage, monthlyPremium: premium ?? null, funnel: record.funnel ?? null }).catch(() => {});
+      return json(200, { status: 'ok', queued });
+    }
     case 'coverage-sync': {
       const v = await verifiedLead(request, env, store, now);
       if (!v) return json(401, { status: 'verify-required' });
@@ -563,6 +604,8 @@ export async function handleQuote(request, env, deps) {
       if ((latest.coverageSync?.seq ?? 0) >= seq) return json(200, { status: 'ok', skipped: 'stale' });
       latest.coverageSync = { ...d, seq, at: iso, delivered: crm.sent && crm.ok === true };
       await store.putLead(v.leadId, latest);
+      // Funeral Funds Dialer (V11): one update per coverage change (event = seq); sent by the recovery run.
+      await queueDialerUpdate(env, store, latest, test, { type: 'coverage', event: seq, at: iso, coverageAmount: d.coverage, monthlyPremium: Number(d.monthlyPremium) }).catch(() => false);
       await store.event(v.leadId, { at: iso, type: live ? (crm.ok ? 'crm-coverage-updated' : crm.sent ? 'crm-coverage-failed' : 'crm-coverage-skipped') : 'coverage-sync-test', ...d, status: crm.status ?? null, error: crm.error ?? null }).catch(() => {});
       if (live) console.log(JSON.stringify({ event: 'quote-crm', type: crm.ok ? 'crm-coverage-updated' : crm.sent ? 'crm-coverage-failed' : 'crm-coverage-skipped', funnel: record.funnel, status: crm.status ?? null }));
       return json(200, { status: 'ok', synced: live && crm.ok === true, fields, ...(!live ? { testMode: true, crmPreview: { contact: 'existing contact (none in test mode)', newContact: false, tag: false, note: false, fields } } : {}) });

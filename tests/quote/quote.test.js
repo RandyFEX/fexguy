@@ -60,9 +60,9 @@ function fakeCrm({ fail = false, smsFail = false } = {}) {
   return { calls, fetchImpl };
 }
 
-function client(env, { fetchImpl, ip = `10.0.0.${++ipCounter}`, now, visit = `visit${String(++ipCounter).padStart(12, '0')}` } = {}) {
+function client(env, { fetchImpl, ip = `10.0.0.${++ipCounter}`, now, visit = `visit${String(++ipCounter).padStart(12, '0')}`, ns } = {}) {
   let cookie = '';
-  const store = quoteStore(redis.store, env);
+  const store = quoteStore(redis.store, env, ns ? { ns } : {});
   const deps = { store, getEngine: async () => ({ engine }), fetchImpl, now };
   const call = async (body, { origin = ORIGIN, withCookie = true } = {}) => {
     const res = await handleQuote(new Request('https://x.test/api/quote/', {
@@ -994,7 +994,246 @@ test('DBGA: GHL_LEAD_DELIVERY=off sends nothing to GoHighLevel, accepts the lead
   assert.equal((await tc.call(startBody())).http, 200);
   assert.equal(t.dbgaCalls.length + t.ghl.calls.length, 0);
 });
-test('V13.4: SMS consent comes only from the optional checkbox; checked selection, wording, version and time reach GoHighLevel and the record', async () => {
+
+// Funeral Funds Dialer (Website-to-Dialer Integration V1.0): mocked receiving endpoint only.
+let nsN = 0;
+const FFD = { FFD_LEAD_INTAKE_URL: 'https://dialer.test/api/leads/intake', FFD_LEAD_INTAKE_SIGNING_SECRET: 's'.repeat(40), FFD_VERCEL_BYPASS_SECRET: 'b'.repeat(32) };
+function fakeAll({ ghlFail = false, dialer = () => Response.json({ ok: true, id: 'li_x', status: 'queued' }, { status: 202 }) } = {}) {
+  const both = fakeBoth({ ghlFail });
+  const dialerCalls = [];
+  const fetchImpl = async (url, init) => {
+    if (String(url) === FFD.FFD_LEAD_INTAKE_URL) { dialerCalls.push({ headers: init.headers, body: init.body }); return dialer(dialerCalls.length); }
+    return both.fetchImpl(url, init);
+  };
+  return { ...both, dialerCalls, fetchImpl };
+}
+const { createHmac: hmacOf } = await import('node:crypto');
+const { runDialerRecovery, handleDialerRecovery, MAX_ATTEMPTS } = await import('../../server/quote/dialer.js');
+const { HEALTH_QUESTIONS: HQ } = await import('../../server/quote/application.js');
+
+test('Dialer: both funnels delivered once with source, mapping, exact-body signature, bypass and idempotency; GHL/DBGA unchanged', async () => {
+  for (const [funnel, page, source] of [['free-quote', '/free-quote/', 'Website'], ['get-rates', '/get-rates/', 'Facebook']]) {
+    const base = fakeBoth();
+    const r0 = await client(DB, { ns: `dlr${++nsN}`, fetchImpl: base.fetchImpl }).call(startBody({ funnel, page }), PO);
+    const f = fakeAll();
+    const c = client({ ...DB, ...FFD }, { ns: `dlr${++nsN}`, fetchImpl: f.fetchImpl });
+    const r = await c.call({ ...startBody({ funnel, page, source: { page, utmSource: 'facebook', utmMedium: 'paid', utmCampaign: 'fe-dec', referrer: 'm.facebook.com' } }), givenName: 'Mary', lastName: 'Smith', firstName: 'Mary Smith' }, PO);
+    assert.equal(r.http, 200); assert.equal(r0.http, 200);
+    assert.deepEqual([f.ghl.calls.length, f.dbgaCalls.length], [base.ghl.calls.length, base.dbgaCalls.length], 'existing deliveries unchanged');
+    assert.equal(f.dialerCalls.length, 1);
+    const { headers, body } = f.dialerCalls[0];
+    assert.equal(headers['x-ffd-signature'], hmacOf('sha256', FFD.FFD_LEAD_INTAKE_SIGNING_SECRET).update(body).digest('hex'));
+    assert.equal(headers['x-vercel-protection-bypass'], FFD.FFD_VERCEL_BYPASS_SECRET);
+    assert.equal(headers['Content-Type'], 'application/json');
+    assert.equal(headers['Idempotency-Key'], r.body.lead);
+    const p = JSON.parse(body);
+    assert.deepEqual([p.firstName, p.lastName, p.phone, p.email, p.state, p.source, p.pageUrl], ['Mary', 'Smith', p.phone, 'pat@example.com', 'OH', source, `https://funeralfunds.com${page}`]);
+    assert.match(p.phone, /^\d{10}$/);
+    assert.deepEqual([p.utm_source, p.utm_medium, p.utm_campaign, p.campaign, p.referrer], ['facebook', 'paid', 'fe-dec', 'fe-dec', 'm.facebook.com']);
+    assert.deepEqual([p.consentSms, p.consentCalls, p.consentText.startsWith(CONSENT_TEXT), p.consentTimestamp], [false, true, true, p.submittedAt]); // V13.4: SMS only via the checkbox
+    assert.equal(p.coverageAmount, 10000); assert.equal(typeof p.monthlyPremium, 'number');
+    assert.deepEqual([p.ipAddress, p.userAgent, p.websiteLeadId, p.age, p.gender, p.tobacco12Months], [p.ipAddress, 'TestAgent/1.0', r.body.lead, 70, 'female', false]);
+    assert.match(p.ipAddress, /^10\.0\.0\./);
+    for (const k of ['dob', 'zip', 'carrier', 'coverageType', 'preference', 'health', 'leadId', 'trustedFormCertUrl', 'adSet', 'adId', 'test']) assert.ok(!(k in p), k);
+    for (const secret of [FFD.FFD_LEAD_INTAKE_SIGNING_SECRET]) assert.ok(!body.includes(secret));
+    assert.equal((await c.store.getLead(r.body.lead)).dialer.status, 'delivered');
+  }
+});
+
+test('Dialer: failures never block the visitor; re-sends reuse the same Idempotency-Key; delivered/duplicate leads are not re-sent', async () => {
+  // Dialer down: the visitor still sees rates; the failure is kept on the lead.
+  const down = fakeAll({ dialer: () => { throw new Error('reset'); } });
+  const c1 = client({ ...DB, ...FFD }, { ns: `dlr${++nsN}`, fetchImpl: down.fetchImpl });
+  const r1 = await c1.call(startBody(), PO);
+  assert.equal(r1.http, 200);
+  assert.equal((await c1.store.getLead(r1.body.lead)).dialer.status, 'failed');
+  // GoHighLevel fails (502) and the dialer answers 503: the lead is queued; the visitor's retry does not re-send
+  // (no waiting); the automatic recovery run re-sends it with the same Idempotency-Key and records the duplicate.
+  const f = fakeAll({ ghlFail: true, dialer: (n) => (n === 1 ? Response.json({ error: 'Could not store the lead' }, { status: 503 }) : Response.json({ ok: true, duplicate: true, id: 'li_x' })) });
+  const c = client({ ...DB, ...FFD }, { ns: `dlr${++nsN}`, fetchImpl: f.fetchImpl });
+  const a = await c.call(startBody(), PO);
+  assert.equal(a.http, 200, 'GoHighLevel is not required: a lead held in the dialer outbox is accepted');
+  assert.equal(f.dialerCalls.length, 1, 'queued: the visitor does not wait on the dialer');
+  const early = await runDialerRecovery({ ...DB, ...FFD }, c.store, Date.now(), f.fetchImpl);
+  assert.equal(f.dialerCalls.length, 1, 'backoff: not due yet');
+  assert.equal(early.pending, 1);
+  const rr = await runDialerRecovery({ ...DB, ...FFD }, c.store, Date.now() + 61_000, f.fetchImpl);
+  assert.equal(rr.delivered, 1);
+  assert.equal(f.dialerCalls.length, 2);
+  assert.equal(f.dialerCalls[0].headers['Idempotency-Key'], f.dialerCalls[1].headers['Idempotency-Key']);
+  assert.equal(f.dialerCalls[0].body, f.dialerCalls[1].body, 'same payload snapshot');
+  assert.equal((await c.store.outboxGet(a.body.lead)).status, 'duplicate');
+  await runDialerRecovery({ ...DB, ...FFD }, c.store, Date.now() + 999_000, f.fetchImpl);
+  assert.equal(f.dialerCalls.length, 2, 'not re-sent once accepted');
+  // 422 is recorded as rejected (no automatic re-send).
+  const rj = fakeAll({ dialer: () => Response.json({ error: 'valid 10-digit US phone required (phone)' }, { status: 422 }) });
+  const c3 = client({ ...DB, ...FFD }, { ns: `dlr${++nsN}`, fetchImpl: rj.fetchImpl });
+  const r3 = await c3.call(startBody(), PO);
+  assert.equal(r3.http, 200);
+  assert.equal((await c3.store.getLead(r3.body.lead)).dialer.status, 'rejected');
+  assert.ok((await c3.store.outboxAttentionIds()).includes(r3.body.lead), 'rejected lead kept for manual recovery');
+  await runDialerRecovery({ ...DB, ...FFD }, c3.store, Date.now() + 999_000, rj.fetchImpl);
+  assert.equal(rj.dialerCalls.length, 1, 'rejected deliveries are not retried automatically');
+});
+
+test('Dialer: previews send only synthetic TEST leads (marked test); not configured sends nothing', async () => {
+  const f = fakeAll();
+  const c = client({ ...PREVIEW, ...FFD }, { ns: `dlr${++nsN}`, fetchImpl: f.fetchImpl });
+  assert.equal((await c.call(startBody())).http, 200);
+  assert.equal(f.dialerCalls.length, 0, 'real-looking preview lead not sent');
+  const t = await c.call(startBody({ firstName: 'TEST Synthetic', funnel: 'get-rates', page: '/get-rates/' }));
+  assert.equal(t.http, 200);
+  assert.equal(f.dialerCalls.length, 1);
+  const p = JSON.parse(f.dialerCalls[0].body);
+  assert.deepEqual([p.firstName, p.lastName, p.source, p.test], ['TEST', 'Synthetic', 'Facebook', true]);
+  assert.equal(f.ghl.calls.length + f.dbgaCalls.length, 0, 'previews still send nothing to GoHighLevel/DBGA');
+  const n = fakeAll();
+  const nc = client(DB, { ns: `dlr${++nsN}`, fetchImpl: n.fetchImpl });
+  assert.equal((await nc.call(startBody(), PO)).http, 200);
+  assert.equal(n.dialerCalls.length, 0);
+});
+
+test('Dialer V11: coverage changes and 10 Easy Questions answers are queued once per event and delivered to /api/leads/update; GoHighLevel unchanged', async () => {
+  const q5 = { age: 70, gender: 'female', tobacco: true, coverage: 5000 };
+  const f = fakeAll({ dialer: () => Response.json({ ok: true, id: 'x', status: 'queued' }, { status: 202 }) });
+  const updates = [];
+  const fetchImpl = async (url, init) => (String(url) === 'https://dialer.test/api/leads/update' ? (updates.push({ headers: init.headers, body: init.body }), Response.json({ ok: true, id: 'lu', status: 'queued' }, { status: 202 })) : f.fetchImpl(url, init));
+  const env = { ...DB, ...FFD };
+  const c = client(env, { fetchImpl, ns: `dlr${++nsN}` });
+  const start = await c.call(startBody({ quote: q5, funnel: 'get-rates', page: '/get-rates/' }), PO);
+  assert.equal(start.http, 200);
+  const lead = start.body.lead;
+  const p0 = JSON.parse(f.dialerCalls[0].body);
+  assert.deepEqual([p0.source, p0.age, p0.gender, p0.tobacco12Months], ['Facebook', 70, 'female', true]);
+  const ghlBefore = f.ghl.calls.length;
+  for (const [cov, seq] of [[15000, 2], [20000, 3]]) assert.equal((await c.call({ action: 'coverage-sync', quote: { ...q5, coverage: cov }, seq }, PO)).body.synced, true);
+  assert.equal((await c.call({ action: 'coverage-sync', quote: { ...q5, coverage: 25000 }, seq: 3 }, PO)).body.skipped, 'stale');
+  const none = Object.fromEntries(HQ.map((q) => [q.id, ['none']]));
+  const answers = { heightFeet: 5, heightInches: 6, weight: 165, health: { ...none, [HQ[0].id]: [HQ[0].options[0].id] } };
+  const app = await c.call({ action: 'application', answers, quote: { ...q5, coverage: 20000 } }, PO);
+  // The test's fake GoHighLevel API does not accept the application update (502 "saved your answers"); the dialer
+  // update is queued when the answers are saved, before (and independently of) the GoHighLevel call.
+  assert.ok([200, 502].includes(app.http), JSON.stringify(app.body));
+  await c.call({ action: 'application', answers, quote: { ...q5, coverage: 20000 } }, PO); // repeated submit
+  assert.equal(updates.length, 0, 'nothing sent synchronously from the quote handler');
+  assert.ok(f.ghl.calls.length > ghlBefore, 'GoHighLevel coverage/application updates still sent');
+  const r = await runDialerRecovery(env, c.store, Date.now(), fetchImpl);
+  assert.equal(r.delivered, 3);
+  assert.deepEqual(updates.map((u) => u.headers['Idempotency-Key']), [`${lead}:coverage:2`, `${lead}:coverage:3`, `${lead}:application:${JSON.parse(updates[2].body).at}`]);
+  for (const u of updates) assert.equal(u.headers['x-ffd-signature'], hmacOf('sha256', FFD.FFD_LEAD_INTAKE_SIGNING_SECRET).update(u.body).digest('hex'));
+  assert.equal(updates[0].headers['x-vercel-protection-bypass'], FFD.FFD_VERCEL_BYPASS_SECRET);
+  const [u1, , ua] = updates.map((u) => JSON.parse(u.body));
+  assert.deepEqual([u1.websiteLeadId, u1.type, u1.coverageAmount, typeof u1.monthlyPremium, 'health' in u1], [lead, 'coverage', 15000, 'number', false]);
+  assert.equal(ua.type, 'application');
+  assert.equal(ua.health.length, HQ.length + 1);
+  assert.deepEqual(ua.health[0], { question: 'What is your height and weight?', answer: '5 ft 6 in, 165 lb' });
+  assert.deepEqual(ua.health[1], { question: HQ[0].prompt, answer: HQ[0].options[0].label });
+  assert.equal(ua.coverageAmount, 20000);
+  assert.ok(!('carrier' in ua));
+  assert.equal((await runDialerRecovery(env, c.store, Date.now() + 999_000, fetchImpl)).delivered, 0, 'each update delivered once');
+});
+
+test('Dialer V11 recovery: temporary failures back off and retry, exhausted items wait for attention, overlapping runs are refused, endpoint is authenticated', async () => {
+  let fail = true;
+  const updates = [];
+  const f = fakeAll();
+  const fetchImpl = async (url, init) => (String(url).endsWith('/update') ? (updates.push(init.headers['Idempotency-Key']), fail ? Response.json({ error: 'busy' }, { status: 429 }) : Response.json({ ok: true, id: 'lu' }, { status: 202 })) : f.fetchImpl(url, init));
+  const env = { ...DB, ...FFD };
+  const c = client(env, { fetchImpl, ns: `dlr${++nsN}` });
+  const s = await c.call(startBody({ quote: { age: 70, gender: 'female', tobacco: false, coverage: 5000 } }), PO);
+  await c.call({ action: 'coverage-sync', quote: { age: 70, gender: 'female', tobacco: false, coverage: 15000 }, seq: 2 }, PO);
+  const t0 = Date.now();
+  let r = await runDialerRecovery(env, c.store, t0, fetchImpl);
+  assert.deepEqual([r.retrying, r.pending], [1, 1], '429 retried later');
+  r = await runDialerRecovery(env, c.store, t0 + 30_000, fetchImpl);
+  assert.equal(updates.length, 1, 'backoff respected');
+  fail = false;
+  r = await runDialerRecovery(env, c.store, t0 + 61_000, fetchImpl);
+  assert.deepEqual([r.delivered, updates.length, updates[0], updates[1]], [1, 2, `${s.body.lead}:coverage:2`, `${s.body.lead}:coverage:2`]);
+  // Exhaustion: always failing → attention list after MAX_ATTEMPTS, then no more automatic sends.
+  fail = true;
+  await c.call({ action: 'coverage-sync', quote: { age: 70, gender: 'female', tobacco: false, coverage: 20000 }, seq: 3 }, PO);
+  let t = t0 + 100_000;
+  for (let i = 0; i < MAX_ATTEMPTS + 3; i++) { await runDialerRecovery(env, c.store, t, fetchImpl); t += 61 * 60_000; }
+  const id = `${s.body.lead}:coverage:3`;
+  assert.equal(updates.filter((k) => k === id).length, MAX_ATTEMPTS);
+  assert.equal((await c.store.outboxGet(id)).status, 'exhausted');
+  assert.ok((await c.store.outboxAttentionIds()).includes(id));
+  // Overlap protection.
+  assert.equal(await c.store.lockOutbox('other', 60_000), true);
+  assert.equal((await runDialerRecovery(env, c.store, t, fetchImpl)).skipped, 'another run is in progress');
+  await c.store.unlockOutbox('other');
+  // Endpoint authentication.
+  const body = JSON.stringify({ purpose: 'ffd-delivery-recovery', ts: new Date().toISOString() });
+  const sig = hmacOf('sha256', FFD.FFD_LEAD_INTAKE_SIGNING_SECRET).update(body).digest('hex');
+  const call = (b, sg) => handleDialerRecovery(new Request('https://x.test/api/dialer-recovery/', { method: 'POST', body: b, headers: { 'x-ffd-signature': sg } }), env, { stores: [c.store], fetchImpl });
+  assert.equal((await call(body, sig)).status, 200);
+  assert.equal((await call(body, '00')).status, 401);
+  const old = JSON.stringify({ purpose: 'ffd-delivery-recovery', ts: new Date(Date.now() - 10 * 60_000).toISOString() });
+  assert.equal((await call(old, hmacOf('sha256', FFD.FFD_LEAD_INTAKE_SIGNING_SECRET).update(old).digest('hex'))).status, 401, 'stale timestamp refused');
+  const res = await (await call(body, sig)).json();
+  assert.equal(res.needsAttention >= 1, true);
+  assert.ok(!JSON.stringify(res).includes(s.body.lead), 'counts only, no lead data');
+});
+
+test('Dialer V11: preview updates only for synthetic TEST leads', async () => {
+  const f = fakeAll();
+  const env = { ...PREVIEW, ...FFD };
+  const c = client(env, { ns: `dlr${++nsN}`, fetchImpl: f.fetchImpl });
+  await c.call(startBody({ quote: { age: 70, gender: 'female', tobacco: false, coverage: 5000 } }));
+  await c.call({ action: 'coverage-sync', quote: { age: 70, gender: 'female', tobacco: false, coverage: 15000 }, seq: 2 });
+  assert.equal((await c.store.outboxPendingIds()).length, 0, 'real-looking preview lead: nothing queued');
+  const t = client(env, { ns: `dlr${++nsN}`, fetchImpl: f.fetchImpl });
+  await t.call(startBody({ firstName: 'TEST Synthetic', quote: { age: 70, gender: 'female', tobacco: false, coverage: 5000 } }));
+  await t.call({ action: 'coverage-sync', quote: { age: 70, gender: 'female', tobacco: false, coverage: 15000 }, seq: 2 });
+  assert.equal((await t.store.outboxPendingIds()).length, 1);
+  assert.equal(JSON.parse(f.dialerCalls[0].body).test, true);
+});
+
+test('Dialer V12.1: each deliberate coverage selection is queued once with its own id, order and server-priced premium', async () => {
+  const q5 = { age: 70, gender: 'female', tobacco: false, coverage: 5000 };
+  const f = fakeAll({ dialer: () => Response.json({ ok: true, id: 'x', status: 'queued' }, { status: 202 }) });
+  const updates = [];
+  const fetchImpl = async (url, init) => (String(url) === 'https://dialer.test/api/leads/update' ? (updates.push({ headers: init.headers, body: init.body }), Response.json({ ok: true, id: 'lu', status: 'queued' }, { status: 202 })) : f.fetchImpl(url, init));
+  const env = { ...DB, ...FFD };
+  const c = client(env, { fetchImpl, ns: `dlr${++nsN}` });
+  const start = await c.call(startBody({ quote: q5, funnel: 'free-quote', page: '/free-quote/' }), PO);
+  assert.equal(start.http, 200);
+  const initial = JSON.parse(f.dialerCalls[0].body);
+  const base = Date.now() - 60_000;
+  const picks = [10000, 15000, 25000, 10000].map((cov, i) => ({ action: 'coverage-select', quote: { ...q5, coverage: cov }, selectionId: crypto.randomUUID(), n: i + 1, at: new Date(base + i * 1000).toISOString() }));
+  for (const p of picks) assert.equal((await c.call(p, PO)).body.queued, true);
+  assert.equal((await c.call(picks[1], PO)).body.queued, false, 'retried request adds nothing');
+  assert.equal((await c.call({ ...picks[0], selectionId: 'nope' }, PO)).http, 400);
+  const r = await runDialerRecovery(env, c.store, Date.now(), fetchImpl);
+  assert.equal(r.delivered, 4);
+  const bodies = updates.map((u) => JSON.parse(u.body));
+  assert.deepEqual(bodies.map((b) => [b.coverageAmount, b.selection.sequence, b.selection.funnel]), [[10000, 1, 'free-quote'], [15000, 2, 'free-quote'], [25000, 3, 'free-quote'], [10000, 4, 'free-quote']]);
+  assert.ok(bodies.every((b) => b.monthlyPremium > 0 && b.type === 'coverage'));
+  assert.equal(bodies[0].monthlyPremium, bodies[3].monthlyPremium, 'same coverage, same premium');
+  assert.ok(bodies[2].monthlyPremium > bodies[1].monthlyPremium && bodies[1].monthlyPremium > bodies[0].monthlyPremium);
+  if (process.env.V121_OUT) (await import('node:fs')).writeFileSync(process.env.V121_OUT, JSON.stringify({ initial, updates: [...bodies, bodies[1]], keys: updates.map((u) => u.headers['Idempotency-Key']) }));
+});
+
+test('V13.4: SMS consent comes only from the optional checkbox; unchecked leads still get rates and reach the dialer without SMS consent', async () => {
+  const f = fakeAll({ dialer: () => Response.json({ ok: true, id: 'x', status: 'queued' }, { status: 202 }) });
+  const env = { ...DB, ...FFD };
+  const off = client(env, { fetchImpl: f.fetchImpl, ns: `dlr${++nsN}` });
+  const r0 = await off.call(startBody({ funnel: 'free-quote', page: '/free-quote/' }), PO);
+  assert.equal(r0.http, 200, 'rates without SMS consent');
+  const on = client(env, { fetchImpl: f.fetchImpl, ns: `dlr${++nsN}` });
+  const r1 = await on.call({ ...startBody({ funnel: 'get-rates', page: '/get-rates/' }), smsConsent: true, smsConsentVersion: SMS_CONSENT_VERSION }, PO);
+  assert.equal(r1.http, 200);
+  const stale = client(env, { fetchImpl: f.fetchImpl, ns: `dlr${++nsN}` });
+  assert.equal((await stale.call({ ...startBody({}), smsConsent: true, smsConsentVersion: 'old' }, PO)).http, 400, 'checked box with unknown wording refused');
+  const [p0, p1] = f.dialerCalls.map((c) => JSON.parse(c.body));
+  assert.deepEqual([p0.consentSms, p0.consentCalls, p0.smsConsentTimestamp], [false, true, undefined]);
+  assert.match(p0.consentText, /SMS checkbox NOT checked/);
+  assert.deepEqual([p1.consentSms, p1.consentCalls, p1.smsConsentText, typeof p1.smsConsentTimestamp, p1.smsConsentVersion], [true, true, SMS_CONSENT_TEXT, 'string', SMS_CONSENT_VERSION]);
+  assert.ok(!/SMS text messages/.test(CONSENT_TEXT), 'button disclosure no longer covers texts');
+});
+
+test('V13.5: SMS consent comes only from the optional checkbox; checked selection, wording, version and time reach GoHighLevel and the record', async () => {
   const f = fakeBoth();
   const c = client(DB, { fetchImpl: f.fetchImpl });
   const r = await c.call({ ...startBody({ funnel: 'get-rates', page: '/get-rates/' }), smsConsent: true, smsConsentVersion: SMS_CONSENT_VERSION }, PO);

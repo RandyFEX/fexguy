@@ -39,6 +39,11 @@ const LRANGE = `return redis.call('LRANGE', KEYS[1], 0, -1)`;
 const SADD = `return redis.call('SADD', KEYS[1], ARGV[1])`;
 const SMEMBERS = `return redis.call('SMEMBERS', KEYS[1])`;
 const DEL = `return redis.call('DEL', KEYS[1])`;
+// Dialer delivery outbox (Website-to-Dialer V11): an item is created once (NX) and listed in a set.
+const OUTBOX_ADD = `local r = redis.call('SET', KEYS[1], ARGV[1], 'NX') if r then redis.call('SADD', KEYS[2], ARGV[2]) return 1 end return 0`;
+const OUTBOX_MOVE = `redis.call('SET', KEYS[1], ARGV[1]) redis.call('SREM', KEYS[2], ARGV[2]) if KEYS[3] then redis.call('SADD', KEYS[3], ARGV[2]) end return 1`;
+const SET_NX_PX = `local r = redis.call('SET', KEYS[1], ARGV[1], 'NX', 'PX', ARGV[2]) if r then return 1 else return 0 end`;
+const DEL_IF = `if redis.call('GET', KEYS[1]) == ARGV[1] then return redis.call('DEL', KEYS[1]) end return 0`;
 
 /**
  * @typedef {{ get(key: string): Promise<string | null>, eval(script: string, keys: string[], args: (string | number)[]): Promise<unknown> }} RawStore
@@ -57,6 +62,10 @@ export function quoteStore(raw, env, opts = {}) {
     session: (/** @type {string} */ sid) => `qs:${ns}:${sid}`,
     limit: (/** @type {string} */ name) => `ql:${ns}:${name}`,
     flag: (/** @type {string} */ id, /** @type {string} */ what) => `qf:${ns}:${id}:${what}`,
+    outboxItem: (/** @type {string} */ id) => `qd:${ns}:item:${id}`,
+    outboxPending: () => `qd:${ns}:pending`,
+    outboxAttention: () => `qd:${ns}:attention`,
+    outboxLock: () => `qd:${ns}:lock`,
   };
   const getJson = async (/** @type {string} */ key) => {
     const v = await raw.get(key);
@@ -84,6 +93,21 @@ export function quoteStore(raw, env, opts = {}) {
     getSession: (/** @type {string} */ sid) => getJson(k.session(sid)),
     putSession: (/** @type {string} */ sid, /** @type {any} */ s, /** @type {number} */ ttlMs) => setJson(k.session(sid), s, ttlMs),
     dropSession: (/** @type {string} */ sid) => raw.eval(DEL, [k.session(sid)], []),
+    // Dialer delivery outbox: one durable item per initial lead / update event (never expires; status kept for review).
+    /** Adds the item once; false if an item with this id already exists. @param {{ id: string }} item */
+    outboxAdd: async (item) => Number(await raw.eval(OUTBOX_ADD, [k.outboxItem(item.id), k.outboxPending()], [JSON.stringify(item), item.id])) === 1,
+    outboxGet: (/** @type {string} */ id) => getJson(k.outboxItem(id)),
+    /** Saves the item and moves it out of pending ('done') or into attention ('attention'); 'pending' keeps it listed. @param {any} item @param {'pending' | 'done' | 'attention'} to */
+    outboxSave: (item, to) => (to === 'pending'
+      ? setJson(k.outboxItem(item.id), item)
+      : raw.eval(OUTBOX_MOVE, to === 'attention' ? [k.outboxItem(item.id), k.outboxPending(), k.outboxAttention()] : [k.outboxItem(item.id), k.outboxPending()], [JSON.stringify(item), item.id])),
+    outboxPendingIds: async () => /** @type {string[]} */ ((await raw.eval(SMEMBERS, [k.outboxPending()], [])) ?? []),
+    outboxAttentionIds: async () => /** @type {string[]} */ ((await raw.eval(SMEMBERS, [k.outboxAttention()], [])) ?? []),
+    /** Manual recovery: back into pending (out of attention). @param {any} item */
+    outboxRequeue: (item) => raw.eval(OUTBOX_MOVE, [k.outboxItem(item.id), k.outboxAttention(), k.outboxPending()], [JSON.stringify(item), item.id]),
+    /** Prevents overlapping recovery runs. */
+    lockOutbox: async (/** @type {string} */ holder, /** @type {number} */ ttlMs) => Number(await raw.eval(SET_NX_PX, [k.outboxLock()], [holder, ttlMs])) === 1,
+    unlockOutbox: (/** @type {string} */ holder) => raw.eval(DEL_IF, [k.outboxLock()], [holder]),
     /** true the first time only */
     once: async (/** @type {string} */ id, /** @type {string} */ what) => Number(await raw.eval(SET_NX, [k.flag(id, what)], [new Date().toISOString()])) === 1,
   };
