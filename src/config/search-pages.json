@@ -4,11 +4,10 @@
     "/burial-insurance/state-regulated-life-insurance/",
     "/scattering-ashes-from-a-cruise-ship/",
     "/scattering-ashes-in-us-national-parks/",
-    "/scattering-ashes-on-the-appalachian-trail/"
+    "/scattering-ashes-on-the-appalachian-trail/",
+    "/funeral-cost-map/",
+    "/life-insurance-health-questions/",
+    "/reviews/"
   ],
-  "notSearchable": {
-    "/funeral-cost-map/": "interactive tool, not an article (never indexed)",
-    "/life-insurance-health-questions/": "interactive tool, not an article (never indexed)",
-    "/reviews/": "customer reviews list, not an article (never indexed)"
-  }
+  "notSearchable": {}
 }

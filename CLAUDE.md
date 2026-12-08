@@ -2422,11 +2422,11 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   retired and 404 URLs have no page, so they can't be indexed.
   Hand-built .astro pages (December 2026 search fix): each sitemap page that
   is not a content page is listed in src/config/search-pages.json, either
-  `searchable` (its article element carries data-pagefind-body: the
-  state-regulated investigation and the three ash-scattering guides) or
-  `notSearchable` with a reason (/funeral-cost-map/,
-  /life-insurance-health-questions/, /reviews/); `npm run verify` fails on an
-  unlisted one. src/scripts/search.ts treats hyphens, dashes and slashes as
+  `searchable` (its main element carries data-pagefind-body: the
+  state-regulated investigation, the three ash-scattering guides and, Randy,
+  December 2026, /funeral-cost-map/, /life-insurance-health-questions/ and
+  /reviews/) or `notSearchable` with a reason (none at present); `npm run
+  verify` fails on an unlisted one. src/scripts/search.ts treats hyphens, dashes and slashes as
   spaces and lowercases the term before searching ("state-regulated" =
   "state regulated").
 - /search/ is `noindex, follow` (production), not in the sitemap, llms.txt
