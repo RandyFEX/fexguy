@@ -1052,10 +1052,8 @@ test('Dialer: failures never block the visitor; re-sends reuse the same Idempote
   const f = fakeAll({ ghlFail: true, dialer: (n) => (n === 1 ? Response.json({ error: 'Could not store the lead' }, { status: 503 }) : Response.json({ ok: true, duplicate: true, id: 'li_x' })) });
   const c = client({ ...DB, ...FFD }, { ns: `dlr${++nsN}`, fetchImpl: f.fetchImpl });
   const a = await c.call(startBody(), PO);
-  assert.equal(a.http, 502);
-  const b = await c.call({ ...startBody(), retry: a.body.lead }, PO);
-  assert.equal(b.body.lead, a.body.lead);
-  assert.equal(f.dialerCalls.length, 1, 'queued: the visitor retry does not wait on the dialer');
+  assert.equal(a.http, 200, 'GoHighLevel is not required: a lead held in the dialer outbox is accepted');
+  assert.equal(f.dialerCalls.length, 1, 'queued: the visitor does not wait on the dialer');
   const early = await runDialerRecovery({ ...DB, ...FFD }, c.store, Date.now(), f.fetchImpl);
   assert.equal(f.dialerCalls.length, 1, 'backoff: not due yet');
   assert.equal(early.pending, 1);

@@ -281,9 +281,12 @@ export async function handleQuote(request, env, deps) {
         await deliverLeadToDbga(env, store, record, rates, iso, deps.fetchImpl).catch(() => null);
         // Funeral Funds Dialer (server/quote/dialer.js): once, same Idempotency-Key on any re-send; never blocks the visitor.
         await deliverLeadToDialer(env, store, record, displayed, iso, false, deps.fetchImpl).catch(() => null);
-        if (delivered || ghlOff) record.accepted = true;
+        // Dialer independence (December 2026): a lead the dialer accepted, or that is held in the durable dialer
+        // outbox for automatic retry, is accepted even if GoHighLevel failed, so GoHighLevel is never required.
+        const dialerHas = ['delivered', 'duplicate'].includes(record.dialer?.status) || record.dialer?.queued === true;
+        if (delivered || ghlOff || dialerHas) record.accepted = true;
         await store.putLead(leadId, record);
-        if (!delivered && !ghlOff)
+        if (!delivered && !ghlOff && !dialerHas)
           return json(502, { status: 'delivery-failed', lead: leadId, message: `We could not send your request just now. Please try again, or call ${FUNNEL_PHONE}.` });
       }
       // Previews / owner test mode: only a synthetic lead named TEST... goes to the dialer (when configured).
