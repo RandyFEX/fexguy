@@ -206,7 +206,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
               </div>
             </div>
             <!-- V13.5.2 (Telnyx campaign C171S87): optional SMS consent, unchecked by default, never required for quotes. -->
-            <label class="qf-sms" for="qf-sms-consent"><svg class="qf-sms__arrow" viewBox="0 0 24 24" width="33" height="33" aria-hidden="true" focusable="false"><path d="M2 9.5h11V4l9 8-9 8v-5.5H2z" fill="currentColor" /></svg><input type="checkbox" id="qf-sms-consent" name="smsConsent" data-qf-sms-consent /><span>{SMS_CONSENT_LABEL}</span></label>
+            <label class="qf-sms" for="qf-sms-consent"><svg class="qf-sms__arrow" viewBox="0 0 24 24" width="41.25" height="41.25" aria-hidden="true" focusable="false"><path d="M2 9.5h11V4l9 8-9 8v-5.5H2z" fill="currentColor" /></svg><input type="checkbox" id="qf-sms-consent" name="smsConsent" data-qf-sms-consent /><span>{SMS_CONSENT_LABEL}</span></label>
             <button class="btn qf-continue qf-btn-cta" type="submit" aria-describedby="qf-disclosure" data-qf-submit>SEE MY 13 QUOTES INSTANTLY</button>
             <!-- Contact form V1.2 (Randy, November 2026): directly under the button, above the consent text. -->
             <p class="qf-reassure qf-reassure--tight">No Spam Calls, No Junk Mail, Just Affordable Quotes.</p>
@@ -591,6 +591,12 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-sms:has(input:checked) .qf-sms__arrow { animation: none; }
   @keyframes qf-sms-blink { 50% { opacity: 0.25; } }
   @media (prefers-reduced-motion: reduce) { .qf-sms__arrow { animation: none; } }
+  /* V13.5.11: 26px box; exactly 12px above and below the row (the form's grid gap is offset by the margins); the
+     arrow's empty viewBox space above and below the drawn arrow (4 of 24 units each) is trimmed so it does not add space. */
+  .qf-form--contact .qf-sms { margin: calc(12px - var(--space-3)) auto; }
+  .qf-form--contact .qf-sms input { width: 26px; height: 26px; }
+  .qf-form--contact .qf-sms input::before { width: 15px; height: 15px; }
+  .qf-form--contact .qf-sms__arrow { margin-block: calc(41.25px * -4 / 24); }
   @media (forced-colors: active) { .qf-sms input { appearance: auto; -webkit-appearance: auto; } .qf-sms input::before { content: none; } }
   /* Rate text note under the phone field (Randy, November 2026): the disclosure's supporting-text style; only "an accurate quote" is highlighted. */
   .qf-field-note { margin: var(--space-1) 0 0; font-size: 0.875rem; line-height: 1.4; color: #5b6560; }
