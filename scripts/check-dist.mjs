@@ -128,9 +128,12 @@ for (const f of walk(CONTENT).filter((f) => f.endsWith('.md') && !/(^|\/)_/.test
 }
 const fm = (text, key) => text.match(new RegExp(`^${key}:\\s*"?([^"\\n]*)"?\\s*$`, 'm'))?.[1];
 // Mirrors isSearchable(): returns [searchable, reason when not].
+// Hand-built .astro pages: listed in src/config/search-pages.json (December 2026).
+const SEARCH_PAGES = JSON.parse(readFileSync(new URL('../src/config/search-pages.json', import.meta.url), 'utf8'));
 function searchPolicy(path) {
   const text = frontmatter.get(path);
-  if (text === undefined) return [false, 'not a content page'];
+  if (text === undefined && SEARCH_PAGES.searchable.includes(path)) return [true];
+  if (text === undefined) return [false, SEARCH_PAGES.notSearchable[path] ? 'not an article (search-pages.json)' : 'not a content page'];
   const flag = fm(text, 'search');
   if (flag === 'true') return [true];
   if (flag === 'false') return [false, 'search: false'];
@@ -153,6 +156,13 @@ for (const file of pages) {
   if (!marked && ok) search.problems.push(`${page} is searchable by policy but not marked for the index`);
   if (marked && (redirects.has(page) || page === '/search/'))
     search.problems.push(`${page} must never be in the search index`);
+}
+// Every sitemap page that is not a content page must be classified for search, so a new hand-built article can't be
+// left out of the index unnoticed.
+for (const loc of readFileSync(join(DIST, 'sitemap-0.xml'), 'utf8').matchAll(/<loc>[^<]*?(\/[^<]*)<\/loc>/g)) {
+  const p = new URL(loc[0].slice(5, -6)).pathname;
+  if (!frontmatter.has(p) && !SEARCH_PAGES.searchable.includes(p) && !(p in SEARCH_PAGES.notSearchable))
+    search.problems.push(`${p} is in the sitemap but not classified for search (add it to src/config/search-pages.json)`);
 }
 const entryFile = join(DIST, 'pagefind/pagefind-entry.json');
 if (!existsSync(entryFile)) search.problems.push('dist/pagefind/ is missing (run npm run build)');
