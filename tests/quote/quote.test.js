@@ -133,7 +133,7 @@ test('V3.3: SEE MY RATES saves the lead, delivers it to Agent CRM (upsert, tag, 
   assert.deepEqual(crm.calls[2].body, { tags: ['Funeral Funds - Website Quote'] });
   assert.equal((await c.store.events(start.body.lead)).find((e) => e.type === 'crm-delivered').customFields, 'accepted');
   const note = crm.calls[3].body.body;
-  for (const line of [`Lead ID: ${start.body.lead}`, 'Coverage requested: $10,000', 'Estimated monthly rate, ', 'Lead source: facebook / paid', 'UTM source: facebook', 'UTM campaign: launch', 'Full name: Mary Ann Smith', 'Consent to calls: Yes, by clicking SEE MY 13 QUOTES INSTANTLY under the disclosure', 'SMS consent checkbox: NOT checked (no text messages) [sms-checkbox-recommended-v3]', `Consent text: ${CONSENT_TEXT}`, `(${rec.consent.at}, ${CONSENT_VERSION})`, 'Phone verification: not verified (no SMS verification)'])
+  for (const line of [`Lead ID: ${start.body.lead}`, 'Coverage requested: $10,000', 'Estimated monthly rate, ', 'Lead source: facebook / paid', 'UTM source: facebook', 'UTM campaign: launch', 'Full name: Mary Ann Smith', 'Consent to calls: Yes, by clicking SEE 13 PRICES INSTANTLY under the disclosure', 'SMS consent checkbox: NOT checked (no text messages) [sms-checkbox-recommended-v3]', `Consent text: ${CONSENT_TEXT}`, `(${rec.consent.at}, ${CONSENT_VERSION})`, 'Phone verification: not verified (no SMS verification)'])
     assert.ok(note.includes(line), `note lacks ${line}:\n${note}`);
   assert.ok(!note.includes('TEST LEAD') && !note.includes('pit-test-token'));
   // The record never claims the phone was verified.
@@ -310,9 +310,9 @@ test('evidence: consent, verification, quote, source and client recorded; surviv
 });
 
 test('V3.8 consent: no checkbox; clicking SEE MY RATES under the disclosure is recorded as button submission with the exact text, version and time; no checkbox flag is required or recorded; old/unknown versions refused', async () => {
-  assert.equal(CONSENT_VERSION, 'ff-quote-consent-v9-2026-12');
+  assert.equal(CONSENT_VERSION, 'ff-quote-consent-v10-2026-12');
   assert.equal(CONSENT_METHOD, 'button-submission');
-  assert.equal(CONSENT_TEXT, 'By clicking "See My 13 Quotes Instantly," you consent to receive phone calls from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase. Privacy Policy | Terms of Use.');
+  assert.equal(CONSENT_TEXT, 'By clicking "See 13 Prices Instantly," you consent to receive phone calls from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase. Privacy Policy | Terms of Use.');
   // Accepted without any consent flag; a stray old checkbox flag changes nothing.
   for (const o of [{}, { consent: false }, { consent: true }]) {
     const c = client(PREVIEW);
