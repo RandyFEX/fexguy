@@ -1,0 +1,14 @@
+{
+  "_comment": "Site search (Pagefind) for hand-built .astro pages. Content pages follow isSearchable() automatically. Every sitemap page that is not a content page must be listed here: 'searchable' pages carry data-pagefind-body on their article element; 'notSearchable' pages are left out on purpose. npm run verify fails on an unlisted one.",
+  "searchable": [
+    "/burial-insurance/state-regulated-life-insurance/",
+    "/scattering-ashes-from-a-cruise-ship/",
+    "/scattering-ashes-in-us-national-parks/",
+    "/scattering-ashes-on-the-appalachian-trail/"
+  ],
+  "notSearchable": {
+    "/funeral-cost-map/": "interactive tool, not an article (never indexed)",
+    "/life-insurance-health-questions/": "interactive tool, not an article (never indexed)",
+    "/reviews/": "customer reviews list, not an article (never indexed)"
+  }
+}

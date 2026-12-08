@@ -2420,6 +2420,15 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   Randy's October 2026 approval); `search: false` on /lbl/, /forms/, /privacy-policy/,
   /funeral-relief-program/, /senior-benefits/, /welcome/. Redirected,
   retired and 404 URLs have no page, so they can't be indexed.
+  Hand-built .astro pages (December 2026 search fix): each sitemap page that
+  is not a content page is listed in src/config/search-pages.json, either
+  `searchable` (its article element carries data-pagefind-body: the
+  state-regulated investigation and the three ash-scattering guides) or
+  `notSearchable` with a reason (/funeral-cost-map/,
+  /life-insurance-health-questions/, /reviews/); `npm run verify` fails on an
+  unlisted one. src/scripts/search.ts treats hyphens, dashes and slashes as
+  spaces and lowercases the term before searching ("state-regulated" =
+  "state regulated").
 - /search/ is `noindex, follow` (production), not in the sitemap, llms.txt
   or the index. A plain HTML search form sits at the bottom of the normal
   footer (not on landing pages).

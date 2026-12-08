@@ -62,7 +62,10 @@ export async function initSearch(): Promise<void> {
   try {
     const pagefind = (await importByUrl(PAGEFIND_URL)) as Pagefind;
     await pagefind.options({ excerptLength: 30 });
-    ({ results } = await pagefind.search(query));
+    // Hyphens, dashes and slashes count as spaces and case is ignored, so "state-regulated", "State Regulated" and
+    // "state regulated" return the same results (the term shown to the visitor is unchanged).
+    const term = query.replace(/[-\u2010-\u2015/]+/g, ' ').replace(/\s+/g, ' ').toLowerCase().trim();
+    ({ results } = await pagefind.search(term || query));
   } catch {
     status.textContent = 'Search is not available right now. Please try again later, or browse the popular guides below.';
     return;
