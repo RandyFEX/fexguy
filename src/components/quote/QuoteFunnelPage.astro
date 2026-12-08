@@ -21,7 +21,7 @@ import ApplicationQuestions from '@/components/quote/ApplicationQuestions.astro'
 import { PAGE_PHONES } from '@/config/phones';
 import { US_STATES } from '@/lib/lead/lead-form';
 import { AGES, COVERAGE } from '../../../server/rates/pricing-categories.js';
-import { CONSENT_LINK_TEXT, CONSENT_TEXT, CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION } from '../../../server/quote/consent.js';
+import { CONSENT_DISCLOSURE, CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION } from '../../../server/quote/consent.js';
 import { QUOTE_INTRO } from '@/config/quote-intro';
 
 const ages = Array.from({ length: AGES.max - AGES.min + 1 }, (_, i) => AGES.min + i);
@@ -43,7 +43,6 @@ const PLAN_STAND_INS = ['Whole Life Plan', 'Final Expense Plan', 'Life Insurance
 // messages (the script reads it from data-funnel-phone, so it never ships in
 // the JavaScript). Build-time HTML only; every other page keeps its number.
 const phone = { ...PAGE_PHONES.ctv, href: 'tel:+18886564648' };
-const [consentBefore, consentAfter] = CONSENT_TEXT.split(CONSENT_LINK_TEXT);
 const TOTAL = 5;
 
 
@@ -113,6 +112,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
     data-apply-page={apply ? 'true' : undefined}
     data-consent-version={CONSENT_VERSION}
     data-sms-consent-version={SMS_CONSENT_VERSION}
+    data-sms-presentation={SMS_PRESENTATION_VERSION}
     data-funnel-phone={phone.display}
   >
     {apply && (
@@ -205,17 +205,13 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                 <p class="qf-error" id="qf-phone-error" hidden></p>
               </div>
             </div>
-            <!-- V13.4 (Telnyx campaign C171S87): optional SMS consent, unchecked by default, never required for rates. -->
-            <div class="qf-sms">
-              <input type="checkbox" id="qf-sms-consent" name="smsConsent" data-qf-sms-consent />
-              <label for="qf-sms-consent">{SMS_CONSENT_TEXT}</label>
-              <span class="qf-sms__links"><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a></span>
-            </div>
-            <button class="btn qf-continue qf-btn-cta" type="submit" aria-describedby="qf-disclosure" data-qf-submit>SEE MY RATES INSTANTLY</button>
+            <!-- V13.5.2 (Telnyx campaign C171S87): optional SMS consent, unchecked by default, never required for quotes. -->
+            <label class="qf-sms" for="qf-sms-consent"><svg class="qf-sms__arrow" viewBox="0 0 24 24" width="33" height="33" aria-hidden="true" focusable="false"><path d="M2 9.5h11V4l9 8-9 8v-5.5H2z" fill="currentColor" /></svg><input type="checkbox" id="qf-sms-consent" name="smsConsent" data-qf-sms-consent /><span>{SMS_CONSENT_LABEL}</span></label>
+            <button class="btn qf-continue qf-btn-cta" type="submit" aria-describedby="qf-disclosure" data-qf-submit>SEE MY 13 QUOTES INSTANTLY</button>
             <!-- Contact form V1.2 (Randy, November 2026): directly under the button, above the consent text. -->
-            <p class="qf-reassure qf-reassure--tight">No spam calls, no junk mail, just affordable rates.</p>
-            <!-- V3.8 (Randy, November 2026): no checkbox; clicking the button under this disclosure is the consent. -->
-            <p class="qf-disclosure" id="qf-disclosure" data-qf-disclosure>{consentBefore}<a href="/privacy-policy/" target="_blank" rel="noopener">{CONSENT_LINK_TEXT}<span class="visually-hidden"> (opens in a new tab)</span></a>{consentAfter}</p>
+            <p class="qf-reassure qf-reassure--tight">No Spam Calls, No Junk Mail, Just Affordable Quotes.</p>
+            <!-- V13.5.8: one consolidated disclosure: phone-call consent (clicking the button) and the optional SMS checkbox. -->
+            <p class="qf-disclosure" id="qf-disclosure" data-qf-disclosure>{CONSENT_DISCLOSURE} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
             <p class="qf-status" role="status" aria-live="polite" tabindex="-1" data-qf-contact-status></p>
           </form>
           <!-- Form order V1.0 (Randy, November 2026): the form first, then Randy's credibility section (Why Choose Funeral Funds removed). -->
@@ -579,13 +575,23 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   @media (max-width: 21.5rem) { .qf-grid > .qf-field:nth-child(n + 3) { grid-column: 1 / -1; } }
   /* V3.8: the consent disclosure directly under SEE MY RATES: smaller muted gray, still legible. */
   .qf-disclosure { margin: calc(-1 * var(--space-2)) 0 0; font-size: 0.875rem; line-height: 1.4; color: #5b6560; text-align: center; text-wrap: pretty; }
+  /* V13.5.9: 12px / 1.3, with the same space below the reassurance line as above it. */
+  .qf-form--contact .qf-disclosure { margin-top: 0; font-size: 12px; line-height: 1.3; }
   .qf-disclosure a { color: inherit; font-weight: 700; text-decoration: underline; }
-  /* V13.4: optional SMS consent checkbox (compact, same muted disclosure style). */
-  .qf-sms { display: grid; grid-template-columns: auto 1fr; gap: 0.1rem 0.5rem; align-items: start; margin: 0 0 var(--space-2); font-size: 0.8125rem; line-height: 1.35; color: #5b6560; text-align: left; }
-  .qf-sms input { width: 1.25rem; height: 1.25rem; margin: 0.1rem 0 0; accent-color: #173f35; }
-  .qf-sms label { cursor: pointer; }
-  .qf-sms__links { grid-column: 2; }
-  .qf-sms__links a { color: inherit; font-weight: 700; text-decoration: underline; }
+  /* V13.5.2: optional SMS consent checkbox, centered above the button; the whole label is clickable.
+     V13.5.4: the button's orange (--color-cta), bold, with a matching orange box and a white check when checked. */
+  .qf-sms { display: flex; justify-content: center; align-items: center; gap: 0.5rem; margin: 0 auto var(--space-2); cursor: pointer; font-size: 1rem; font-weight: 800; line-height: 1.3; color: var(--color-cta); text-align: center; }
+  .qf-sms input { flex: none; display: grid; place-content: center; width: 1.25rem; height: 1.25rem; margin: 0; appearance: none; -webkit-appearance: none; background: #fff; border: 2px solid var(--color-cta); border-radius: 0.2rem; cursor: pointer; }
+  .qf-sms input::before { content: ''; width: 0.7rem; height: 0.7rem; clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%); background: var(--color-on-cta, #fff); transform: scale(0); }
+  .qf-sms input:checked { background: var(--color-cta); }
+  .qf-sms input:checked::before { transform: scale(1); }
+  .qf-sms input:focus-visible { outline: 3px solid var(--color-cta); outline-offset: 2px; }
+  /* V13.5.9: orange arrow pointing at the checkbox; blinks gently while unchecked, steady once checked. */
+  .qf-sms__arrow { flex: none; display: block; color: var(--color-cta); animation: qf-sms-blink 1.2s ease-in-out infinite; }
+  .qf-sms:has(input:checked) .qf-sms__arrow { animation: none; }
+  @keyframes qf-sms-blink { 50% { opacity: 0.25; } }
+  @media (prefers-reduced-motion: reduce) { .qf-sms__arrow { animation: none; } }
+  @media (forced-colors: active) { .qf-sms input { appearance: auto; -webkit-appearance: auto; } .qf-sms input::before { content: none; } }
   /* Rate text note under the phone field (Randy, November 2026): the disclosure's supporting-text style; only "an accurate quote" is highlighted. */
   .qf-field-note { margin: var(--space-1) 0 0; font-size: 0.875rem; line-height: 1.4; color: #5b6560; }
   .qf-field-note__mark { padding: 0 0.15em; background: #fff59d; color: #1f2926; font-weight: 700; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
