@@ -26,6 +26,11 @@ import { funnelSource, funnelUrl } from './crm.js';
 import { HEALTH_QUESTIONS, HEIGHT_PROMPT } from './application.js';
 
 const TIMEOUT_MS = 5000;
+/** Website lead IDs permanently excluded from the dialer (historical owner test submissions, identified 2026-12-08).
+ *  Never sent, re-sent or retried, whatever the request key; the dialer enforces the same list. */
+export const EXCLUDED_LEAD_IDS = new Set(['09fd210c-952b-4f90-9ece-fbc660b3f199', '0bac45bf-2fe3-4d20-9394-fd3ae81a8be8', '0e9449ed-9832-4994-842e-272a22119f62', '17690377-cb4e-4c9a-a838-f43497e4ba37', '26133b04-d996-40e0-ae0a-5d3442e6cbe7', '2729b027-679e-487c-9090-0ae5414fd0a7', '4ea7e235-48bc-4298-849b-c7668042a138', '51be95af-8074-435b-8f08-519a62a371f4', '532079a5-6cdc-4d91-ae70-b5b6865046c3', '56fec1cd-6387-454e-b3a0-582d5ebb78e6', '599a362b-19ab-48be-aee5-f3883790c608', '634f869c-0011-4aa8-8f30-41fdc4d7dda5', '6d5b3bc2-06b0-452e-a689-b342b5ba0a9d', '6f110222-de90-478b-b1a6-d62977ff0f4f', '731cd9c3-254f-436e-9467-ccd623cb450c', '80495ba7-24fe-4ed9-b2b3-77ec5b01dbe1', '850942fa-5b70-427f-a6c9-b0a6c0c9a814', '89d4d8c7-d80d-425d-ad57-6334e0b2874e', '976350d9-0107-4ef4-af44-8ced1c217466', '9ad6ffd7-4805-4b69-80b8-5abbd1c19b82', 'a5fd43b7-620c-4b95-927f-005ffabd4015', 'ad0102f2-6085-4aa5-8bd4-92042efd33b2', 'ae68c3ae-713f-47b6-a957-72902099e0c5', 'b4b257b0-8144-48d6-a646-7e22304495d3', 'b6c118d1-64d4-45a2-9d47-23454734a1f6', 'ce8df2c8-bdc5-4e8b-9b3c-18b1b164174b', 'd0cf74bc-d16c-4bb5-bfb0-60fa8ed3ca7d', 'ddc8ca13-1c90-4c96-9fd1-af6ac63ae284', 'eac6c15e-967b-4f93-800d-033351252751', 'f7fc19bb-2c04-4b37-a0f1-372fc7ff88b7']);
+/** @param <built-in function any> payload */
+const excludedPayload = (payload) => payload?.retract !== true && EXCLUDED_LEAD_IDS.has(String(payload?.websiteLeadId ?? ''));
 /** Automatic retry schedule (minutes after each failed attempt); after MAX_ATTEMPTS the item needs attention. */
 export const BACKOFF_MIN = [1, 2, 4, 8, 15, 30, 60];
 export const MAX_ATTEMPTS = 20;
@@ -103,6 +108,7 @@ export function dialerPayload(record, displayed = null) {
  */
 export async function postToDialer(env, payload, key, fetchImpl = fetch, url = String(env.FFD_LEAD_INTAKE_URL ?? '').trim()) {
   if (!dialerConfigured(env)) return { status: 'not-configured' };
+  if (excludedPayload(payload)) return { status: 'excluded' };
   const body = JSON.stringify(payload); // serialized once: the signature covers exactly these bytes
   const signature = createHmac('sha256', String(env.FFD_LEAD_INTAKE_SIGNING_SECRET).trim()).update(body).digest('hex');
   /** @type {Record<string, string>} */
@@ -138,6 +144,7 @@ export const dialerEligible = (record, test) => !test || /^\s*test\b/i.test(Stri
 export async function deliverLeadToDialer(env, store, record, displayed, iso, test, fetchImpl = fetch) {
   if (!dialerConfigured(env)) return { status: 'not-configured' };
   if (!dialerEligible(record, test)) return { status: 'skipped-test' };
+  if (EXCLUDED_LEAD_IDS.has(String(record.leadId))) return { status: 'excluded' };
   if (record.dialer?.status === 'delivered' || record.dialer?.status === 'duplicate') return { status: 'already-delivered' };
   // V11: once queued, only the recovery run (or the manual script) sends this lead again.
   if (record.dialer?.queued) return { status: 'queued' };
@@ -206,7 +213,7 @@ export async function runDialerRecovery(env, store, now, fetchImpl = fetch, { ba
       const url = item.kind === 'update' ? dialerUpdateUrl(env) : String(env.FFD_LEAD_INTAKE_URL).trim();
       const r = await postToDialer(env, item.payload, item.key, fetchImpl, url).catch(() => ({ status: /** @type {const} */ ('failed'), error: 'error' }));
       const next = { ...item, attempts: (item.attempts ?? 0) + 1, status: r.status, http: r.http ?? null, error: r.error ?? null, lastAttemptAt: new Date(now).toISOString() };
-      if (r.status === 'delivered' || r.status === 'duplicate') { await store.outboxSave({ ...next, deliveredAt: next.lastAttemptAt }, 'done'); out.delivered++; }
+      if (r.status === 'delivered' || r.status === 'duplicate' || r.status === 'excluded') { await store.outboxSave({ ...next, deliveredAt: next.lastAttemptAt }, 'done'); out.delivered++; }
       else if (r.status === 'rejected' || next.attempts >= MAX_ATTEMPTS) { await store.outboxSave({ ...next, status: r.status === 'rejected' ? 'rejected' : 'exhausted' }, 'attention'); }
       else { await store.outboxSave({ ...next, nextAt: now + BACKOFF_MIN[Math.min(next.attempts - 1, BACKOFF_MIN.length - 1)] * 60_000 }, 'pending'); out.retrying++; }
       await store.event(item.leadId, { at: next.lastAttemptAt, type: `dialer-${item.kind}-${r.status}`, item: item.id, attempt: next.attempts, http: r.http ?? null }).catch(() => {});
