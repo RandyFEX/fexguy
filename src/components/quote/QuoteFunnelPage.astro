@@ -22,11 +22,10 @@ import { PAGE_PHONES } from '@/config/phones';
 import { US_STATES } from '@/lib/lead/lead-form';
 import { AGES, COVERAGE } from '../../../server/rates/pricing-categories.js';
 import { PROPOSAL_TEXTING } from '../../../server/quote/proposal.js';
-import { CONSENT_DISCLOSURE, CONSENT_VERSION, PROPOSAL_BUTTON, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_CONSENT_PROMPT, SMS_DISCLOSURE_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION } from '../../../server/quote/consent.js';
+import { CONSENT_DISCLOSURE, CONSENT_VERSION, PROPOSAL_BUTTON, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_DISCLOSURE_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION } from '../../../server/quote/consent.js';
 // V21.7: the label's two desktop lines (wording unchanged; split before "Funeral Funds").
 // V1.3 proposal consent: the same label in two balanced lines (break before "from Funeral Funds").
 const PROP_LABEL_LINES = [SMS_CONSENT_LABEL.slice(0, SMS_CONSENT_LABEL.indexOf(' from Funeral Funds')), SMS_CONSENT_LABEL.slice(SMS_CONSENT_LABEL.indexOf(' from Funeral Funds') + 1)];
-const SMS_LABEL_LINES = [SMS_CONSENT_LABEL.slice(0, SMS_CONSENT_LABEL.indexOf(' Funeral Funds')), SMS_CONSENT_LABEL.slice(SMS_CONSENT_LABEL.indexOf(' Funeral Funds') + 1)];
 import { QUOTE_INTRO } from '@/config/quote-intro';
 
 const ages = Array.from({ length: AGES.max - AGES.min + 1 }, (_, i) => AGES.min + i);
@@ -210,22 +209,14 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                 <p class="qf-error" id="qf-phone-error" hidden></p>
               </div>
             </div>
-            <!-- V13.5.2 (Telnyx campaign C171S87): optional SMS consent, unchecked by default, never required for quotes.
-                 V21.2: prompt line, then RECOMMENDED, arrow, checkbox and label in one row, then the SMS disclosure. -->
-            <div class="qf-sms-block">
-              <p class="qf-sms-prompt">{SMS_CONSENT_PROMPT}</p>
-              <div class="qf-sms">
-                <span class="qf-sms__rec" aria-hidden="true">RECOMMENDED</span>
-                <svg class="qf-sms__arrow" viewBox="0 0 24 24" width="41.25" height="41.25" aria-hidden="true" focusable="false"><path d="M2 9.5h11V4l9 8-9 8v-5.5H2z" fill="currentColor" /></svg>
-                <label class="qf-sms__choice" for="qf-sms-consent"><input type="checkbox" id="qf-sms-consent" name="smsConsent" aria-describedby="qf-sms-disclosure" data-qf-sms-consent /><span class="qf-sms-disclosure">{SMS_LABEL_LINES.map((l, i) => <>{i > 0 && ' '}<span class="qf-sms__line">{l}</span></>)}</span></label>
-              </div>
-              <p class="qf-sms-disclosure" id="qf-sms-disclosure">{SMS_DISCLOSURE_TEXT}</p>
-            </div>
             <button class="btn qf-continue qf-btn-cta" type="submit" aria-describedby="qf-disclosure" data-qf-submit>SEE 13 PRICES INSTANTLY</button>
             <!-- Contact form V1.2 (Randy, November 2026): directly under the button, above the consent text. -->
             <p class="qf-reassure qf-reassure--tight">No Spam Calls, No Junk Mail, Just Affordable Prices.</p>
             <!-- V13.5.8: one consolidated disclosure: phone-call consent (clicking the button) and the optional SMS checkbox. -->
             <p class="qf-disclosure" id="qf-disclosure" data-qf-disclosure>{CONSENT_DISCLOSURE} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+            <!-- V13.5.2 (Telnyx campaign C171S87): optional SMS consent, unchecked by default, never required for quotes.
+                 Final Quote Form Layout V1.3: one continuous paragraph (box, label, disclosure) under the links. -->
+            <p class="qf-sms-disclosure qf-sms-para"><label class="qf-sms__choice" for="qf-sms-consent"><input type="checkbox" id="qf-sms-consent" name="smsConsent" aria-describedby="qf-sms-disclosure" data-qf-sms-consent /> {SMS_CONSENT_LABEL}</label> <span id="qf-sms-disclosure">{SMS_DISCLOSURE_TEXT}</span></p>
             <p class="qf-status" role="status" aria-live="polite" tabindex="-1" data-qf-contact-status></p>
           </form>
           <!-- Form order V1.0 (Randy, November 2026): the form first, then Randy's credibility section (Why Choose Funeral Funds removed). -->
@@ -622,32 +613,13 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-disclosure a { color: inherit; font-weight: 700; text-decoration: underline; }
   /* V13.5.2: optional SMS consent checkbox, centered above the button; the whole label is clickable.
      V13.5.4: the button's orange (--color-cta), bold, with a matching orange box and a white check when checked. */
-  /* V21.2: prompt line (centered bold orange), then one row: RECOMMENDED, the blinking arrow, the oversized orange
-     checkbox and its black label; the SMS disclosure in smaller text under the row. */
-  .qf-sms-block { display: grid; gap: 4px; margin: calc(12px - var(--space-3)) 0; }
-  .qf-sms-prompt { margin: 0; font-size: 1rem; /* V21.5: one line from 48rem */ font-weight: 800; line-height: 1.3; color: var(--color-cta); text-align: center; text-wrap: balance; }
-  .qf-sms { display: flex; justify-content: center; align-items: center; gap: 4px; }
-  .qf-sms__rec { flex: none; font-size: 0.9375rem; font-weight: 800; letter-spacing: 0.02em; color: var(--color-cta); }
-  .qf-sms__choice { display: flex; align-items: center; gap: 0.5rem; min-width: 0; cursor: pointer; }
-  /* V21.5: the label reuses the disclosure's own style (.qf-sms-disclosure), left-aligned beside the box. */
-  .qf-sms__choice .qf-sms-disclosure { text-align: left; }
-  /* V21.7: two balanced lines at the desktop form width, so the whole row centers as one group. */
-  @media (min-width: 48rem) { .qf-sms__line { display: block; white-space: nowrap; } }
-  .qf-sms input { flex: none; display: grid; place-content: center; width: 30px; height: 30px; margin: 0; appearance: none; -webkit-appearance: none; background: #fff; border: 3px solid var(--color-cta); border-radius: 0.25rem; cursor: pointer; }
-  .qf-sms input::before { content: ''; width: 17px; height: 17px; clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%); background: var(--color-on-cta, #fff); transform: scale(0); }
-  .qf-sms input:checked { background: var(--color-cta); }
-  .qf-sms input:checked::before { transform: scale(1); }
-  .qf-sms input:focus-visible { outline: 3px solid var(--color-cta); outline-offset: 2px; }
-  /* V13.5.9: orange arrow pointing at the checkbox; blinks gently while unchecked, steady once checked. */
-  .qf-sms__arrow { flex: none; display: block; margin-block: calc(41.25px * -4 / 24); color: var(--color-cta); animation: qf-sms-blink 1.2s ease-in-out infinite; }
-  .qf-sms:has(input:checked) .qf-sms__arrow { animation: none; }
-  @keyframes qf-sms-blink { 50% { opacity: 0.25; } }
-  @media (prefers-reduced-motion: reduce) { .qf-sms__arrow { animation: none; } }
-  @media (min-width: 48rem) { .qf-sms-prompt { white-space: nowrap; } }
   .qf-sms-disclosure { margin: 0; font-size: 12px; line-height: 1.35; color: #5b6560; text-align: center; text-wrap: pretty; }
-  /* Phones: the arrow shrinks so RECOMMENDED, arrow, box and label fit one row. */
-  @media (max-width: 30rem) { .qf-sms { gap: 0.25rem; } .qf-sms__rec { font-size: 0.75rem; letter-spacing: 0; } .qf-sms__arrow { width: 26px; height: 26px; margin-block: -4px; } .qf-sms__choice { gap: 0.375rem; } .qf-sms input { width: 28px; height: 28px; } }
-  @media (forced-colors: active) { .qf-sms input { appearance: auto; -webkit-appearance: auto; } .qf-sms input::before { content: none; } }
+  /* Final Quote Form Layout V1.3: the consent sentence and the disclosure as ONE paragraph in the disclosure's own
+     style; a small neutral gray box inline at its start; the whole sentence is the clickable label. */
+  .qf-sms-para { margin: 6px 0 0; }
+  .qf-sms__choice { cursor: pointer; }
+  .qf-sms__choice input { width: 14px; height: 14px; margin: 0 2px 0 0; vertical-align: -2px; accent-color: #5b6560; cursor: pointer; }
+  .qf-sms__choice input:focus-visible { outline: 2px solid #5b6560; outline-offset: 2px; }
   /* Rate text note under the phone field (Randy, November 2026): the disclosure's supporting-text style; only "an accurate quote" is highlighted. */
   .qf-field-note { margin: var(--space-1) 0 0; font-size: 0.875rem; line-height: 1.4; color: #5b6560; }
   .qf-field-note__mark { padding: 0 0.15em; background: #fff59d; color: #1f2926; font-weight: 700; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
