@@ -38,6 +38,12 @@ export const CONSENT_VERSION = 'ff-quote-consent-v10-2026-12';
 export const CONSENT_DISCLOSURE =
   'By clicking "See 13 Prices Instantly," you consent to receive phone calls from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.';
 export const CONSENT_TEXT = `${CONSENT_DISCLOSURE} Privacy Policy | Terms of Use.`;
+// Standalone Health Questionnaire V1.0 (/apply/, December 2026): the same telephone consent, naming that page's
+// button (Submit My Answers); recorded under its own version with the questionnaire.
+export const QUESTIONNAIRE_CONSENT_VERSION = 'ff-questionnaire-consent-v1-2026-12';
+export const QUESTIONNAIRE_CONSENT_DISCLOSURE =
+  'By clicking "Submit My Answers," you consent to receive phone calls from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase.';
+export const QUESTIONNAIRE_CONSENT_TEXT = `${QUESTIONNAIRE_CONSENT_DISCLOSURE} Privacy Policy | Terms of Use.`;
 const CONSENT_V9 =
   'By clicking "See My 13 Quotes Instantly," you consent to receive phone calls from Funeral Funds at the number provided about your insurance request. Consent is not a condition of purchase. Privacy Policy | Terms of Use.';
 const CONSENT_V8 =

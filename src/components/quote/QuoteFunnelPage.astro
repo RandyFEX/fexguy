@@ -122,7 +122,8 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
     {apply && (
       <script is:inline>
         // V1.5: arriving from a card's APPLY NOW, the questions show at once (no quote question first).
-        try { if (sessionStorage.getItem('ff:apply-quote')) document.currentScript.parentElement.setAttribute('data-apply-handoff', ''); } catch (e) {}
+        // V1.7: /apply/ always opens the questionnaire itself (with or without a quote).
+        document.currentScript.parentElement.setAttribute('data-apply-handoff', '');
       </script>
     )}
     <h1 class="visually-hidden">Request Life Insurance Quote</h1>
@@ -416,7 +417,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
           <p class="qf-status" role="status" aria-live="polite" tabindex="-1" data-qf-intake-status></p>
         </section>
 
-        <ApplicationQuestions />
+        <ApplicationQuestions standalone={apply} />
 
       </div>
 

@@ -5,6 +5,14 @@
 // QuoteFunnelPage.astro as step 9). Wording comes only from
 // server/quote/application.js. Behavior: src/scripts/quote-application.ts.
 import { HEALTH_QUESTIONS, HEIGHT_PROMPT, LIMITS, NONE } from '../../../server/quote/application.js';
+import { QUESTIONNAIRE_CONSENT_DISCLOSURE, QUESTIONNAIRE_CONSENT_VERSION } from '../../../server/quote/consent.js';
+import { US_STATES } from '@/lib/lead/lead-form';
+
+// Dual-Entry Health Questionnaire V1.7 (/apply/ only, `standalone`): editable details above the same questions,
+// prefilled from the visitor's quote session or blank for a direct visit; the call consent under the button is shown
+// only without a quote session (src/scripts/quote-application.ts).
+interface Props { standalone?: boolean }
+const { standalone = false } = Astro.props;
 
 // V2.4 (Randy, November 2026): each question's header shows "N. " and the question with
 // the first letter of every word capitalized (display only; the wording is unchanged).
@@ -17,7 +25,22 @@ const inches = Array.from({ length: LIMITS.inches.max + 1 }, (_, i) => i);
   <button class="qa-back" type="button" data-qa-back>&lsaquo; Back to my rates</button>
   <h2 class="qf-q" id="qa-title" tabindex="-1">10 Easy Questions</h2>
   <!-- V1.9: the visitor's information carried over from the quote (read-only; filled by quote-funnel.ts). -->
-  <dl class="qa-summary" aria-label="Your information" data-qa-summary>
+  {standalone && (
+    <fieldset class="qa-q qa-info" data-qa-info data-consent-version={QUESTIONNAIRE_CONSENT_VERSION}>
+      <legend class="qa-head"><span class="qa-prompt">Your Information</span></legend>
+      <div class="qa-hw">
+        <label class="qa-field"><span>First Name</span><input class="qa-input" type="text" autocomplete="given-name" maxlength="30" data-qa-c="firstName" /></label>
+        <label class="qa-field"><span>Last Name</span><input class="qa-input" type="text" autocomplete="family-name" maxlength="30" data-qa-c="lastName" /></label>
+        <label class="qa-field"><span>Age</span><input class="qa-input" type="text" inputmode="numeric" maxlength="3" autocomplete="off" data-qa-c="age" /></label>
+        <label class="qa-field"><span>Gender</span><select class="qa-input" data-qa-c="gender"><option value="">Choose</option><option value="male">Male</option><option value="female">Female</option></select></label>
+        <label class="qa-field"><span>State</span><select class="qa-input" data-qa-c="state"><option value="">Choose</option>{US_STATES.map((st) => <option>{st}</option>)}</select></label>
+        <label class="qa-field"><span>Tobacco Use</span><select class="qa-input" data-qa-c="tobacco"><option value="">Choose</option><option value="false">No</option><option value="true">Yes</option></select></label>
+        <label class="qa-field"><span>Email Address</span><input class="qa-input" type="email" autocomplete="email" maxlength="254" data-qa-c="email" /></label>
+        <label class="qa-field"><span>Mobile Number</span><input class="qa-input" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="14" data-qa-c="phone" /></label>
+      </div>
+    </fieldset>
+  )}
+  <dl class="qa-summary" aria-label="Your information" data-qa-summary hidden={standalone}>
     <div class="qa-summary__wide"><dt>Name</dt><dd data-qa-sum="name"></dd></div>
     <div class="qa-summary__wide"><dt>Phone</dt><dd data-qa-sum="phone"></dd></div>
     <div><dt>Gender</dt><dd data-qa-sum="gender"></dd></div>
@@ -74,6 +97,7 @@ const inches = Array.from({ length: LIMITS.inches.max + 1 }, (_, i) => i);
        same live count, always shown (the top one announces changes). -->
   <div class="qa-done" data-qa-done hidden>
     <button class="btn qf-btn-cta qa-submit" type="button" data-qa-submit>SUBMIT MY ANSWERS</button>
+    {standalone && <p class="qa-consent" data-qa-consent hidden>{QUESTIONNAIRE_CONSENT_DISCLOSURE} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>}
     <p class="qa-status" role="status" aria-live="polite" data-qa-status></p>
     <p class="qa-done__title">Congratulations!</p>
   </div>
@@ -138,6 +162,11 @@ const inches = Array.from({ length: LIMITS.inches.max + 1 }, (_, i) => i);
   .qa-submit { width: 100%; max-width: 24rem; min-height: 3.5rem; font-size: 1.25rem; font-weight: 800; background: var(--color-cta); border-color: var(--color-cta); color: var(--color-on-cta); cursor: pointer; }
   .qa-submit:hover:not(:disabled) { background: var(--color-cta); color: var(--color-on-cta); filter: brightness(0.9); }
   .qa-submit:disabled { background: var(--color-cta); color: var(--color-on-cta); opacity: 0.6; cursor: not-allowed; filter: none; }
+  .qa-summary[hidden], .qa-consent[hidden] { display: none; }
+  .qa-info .qa-hw { grid-template-columns: 1fr 1fr; }
+  .qa-info .qa-field:last-child { grid-column: auto; }
+  @media (max-width: 30rem) { .qa-info .qa-hw { grid-template-columns: 1fr; } }
+  .qa-consent { margin: var(--space-2) auto 0; max-width: 32rem; font-size: 0.8125rem; line-height: 1.4; color: var(--color-text-muted); }
   .qa-status { margin: var(--space-3) 0 0; font-weight: 600; }
   .qa-status:empty { display: none; }
   .qa-success :global(.qa-preview) { margin: var(--space-3) 0; padding: var(--space-3); text-align: left; white-space: pre-wrap; font-size: 0.9375rem; background: #f4f6f5; border: 1px solid #c9d3cf; border-radius: 0.5rem; }

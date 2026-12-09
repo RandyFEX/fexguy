@@ -20,7 +20,7 @@
 // it is. Personal data never goes into logs, URLs or analytics.
 
 import { createHmac, randomUUID } from 'node:crypto';
-import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSIONS, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS } from './consent.js';
+import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSIONS, QUESTIONNAIRE_CONSENT_TEXT, QUESTIONNAIRE_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS } from './consent.js';
 import { firstNameOf, isValidName } from './name.js';
 import { toE164US } from './phone.js';
 import { APPLICATION_TAG, COVERAGE_FIELD_KEY, FUNNEL_URL_FIELD_KEY, PREMIUM_FIELD_KEY, RATE_FIELD_COVERAGE, crmContact, crmSource, displayedCoverage, funnelSource, funnelUrl, sendApplicationToCrm, sendCoverageToCrm, sendLeadToCrm } from './crm.js';
@@ -31,7 +31,7 @@ import { intakePlan, outcomeOf, publicQuestion } from './intake.js';
 import { TEST_SESSION_ENDED, ownerTestState } from './owner-test.js';
 import { TOKEN_TTL_MS, newToken, quoteLines, vcardNote } from './vcard.js';
 import { applicationLines, parseApplication } from './application.js';
-import { commentRates, commentsSummary } from './comments.js';
+import { STATE_ABBR, commentRates, commentsSummary } from './comments.js';
 import { deliverLeadToDbga } from './dbga.js';
 import { PROPOSAL_TEXTING, proposalApplicant, proposalOffered, renderProposal } from './proposal.js';
 import { applicationHealth, deliverLeadToDialer, dialerConfigured, dialerEligible, queueDialerUpdate } from './dialer.js';
@@ -111,6 +111,25 @@ function parseSource(src) {
  * @typedef {{ store: QuoteStore | null, testStore?: QuoteStore | null, raw?: { get(key: string): Promise<string | null> } | null, getEngine?: () => Promise<{ engine: any } | null>, fetchImpl?: typeof fetch, now?: () => number }} Deps
  * @param {Request} request @param {Record<string, string | undefined>} env @param {Deps} deps
  */
+/** Dual-Entry Health Questionnaire V1.7: the details entered on /apply/ (validated as on the quote form). */
+function parseQContact(raw) {
+  const c = raw && typeof raw === 'object' ? raw : {};
+      const givenName = clean(c.firstName, 30).replace(/\s+/g, ' ');
+      const lastName = clean(c.lastName, 30).replace(/\s+/g, ' ');
+      if (!isValidName(givenName) || !isValidName(lastName)) return { error: json(400, { status: 'bad-request', field: 'name', message: 'Please enter your first and last name.' }) };
+      const age = Number.isInteger(c.age) && c.age >= 18 && c.age <= 100 ? c.age : null;
+      if (!age) return { error: json(400, { status: 'bad-request', field: 'age', message: 'Please enter your age.' }) };
+      if (c.gender !== 'male' && c.gender !== 'female') return { error: json(400, { status: 'bad-request', field: 'gender', message: 'Please choose your gender.' }) };
+      const state = typeof c.state === 'string' && US_STATES.includes(c.state) ? c.state : null;
+      if (!state) return { error: json(400, { status: 'bad-request', field: 'state', message: 'Please choose your state.' }) };
+      const email = typeof c.email === 'string' ? c.email.trim().toLowerCase() : '';
+      if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return { error: json(400, { status: 'bad-request', field: 'email', message: 'Please enter a valid email address.' }) };
+      const phone = toE164US(c.phone);
+      if (!phone) return { error: json(400, { status: 'bad-request', field: 'phone', message: 'Please enter a valid 10-digit US mobile number.' }) };
+      if (typeof c.tobacco !== 'boolean') return { error: json(400, { status: 'bad-request', field: 'tobacco', message: 'Please answer the tobacco question.' }) };
+  return { givenName, lastName, age, gender: c.gender, state, email, phone, tobacco: c.tobacco };
+}
+
 export async function handleQuote(request, env, deps) {
   if (request.method !== 'POST') return json(405, { status: 'method-not-allowed' }, { Allow: 'POST' });
   if (!allowedOrigin(request.headers.get('origin'), env)) return json(403, { status: 'forbidden' });
@@ -512,6 +531,9 @@ export async function handleQuote(request, env, deps) {
       const answers = parseApplication(body.answers);
       const quote = parsePricingInput(body.quote);
       if (!answers || !quote) return bad();
+      // V1.7 (/apply/ with a quote session): the details shown for review, corrections included (noted in the dialer).
+      const qc = body.contact === undefined ? null : parseQContact(body.contact);
+      if (qc && 'error' in qc) return qc.error;
       if (await store.limit([{ key: `app:h:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 10, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
       const record = await store.getLead(v.leadId);
       if (!record) return json(401, { status: 'verify-required' });
@@ -529,7 +551,7 @@ export async function handleQuote(request, env, deps) {
         await store.event(v.leadId, { at: iso, type: 'application-submitted' });
         // Funeral Funds Dialer (V11): queued once per application submission (event = its timestamp); sent by the recovery run.
         const shown = displayedCoverage(quote, categories);
-        await queueDialerUpdate(env, store, record, test, { type: 'application', event: iso, at: iso, health: applicationHealth(answers), ...(shown ? { coverageAmount: shown.coverage, monthlyPremium: Number(shown.monthlyPremium) } : {}) }).catch(() => false);
+        await queueDialerUpdate(env, store, record, test, { type: 'application', event: iso, at: iso, health: applicationHealth(answers), ...(shown ? { coverageAmount: shown.coverage, monthlyPremium: Number(shown.monthlyPremium) } : {}), ...(qc ? { contact: { firstName: qc.givenName, lastName: qc.lastName, age: qc.age, gender: qc.gender, state: STATE_ABBR[qc.state] ?? qc.state, email: qc.email, phone: qc.phone, tobacco: qc.tobacco } } : {}) }).catch(() => false);
       }
       if (!live) return json(200, { status: 'ok', saved: true, testMode: true, crmPreview: crmPreview() });
       const app = record.application;
@@ -672,6 +694,61 @@ export async function handleQuote(request, env, deps) {
 
     // Start New Quote: end this visit's verified session. The lead's
     // evidence and events are kept; only the session record is removed.
+    // Standalone Health Questionnaire V1.0 (Randy, December 2026; /apply/, src/components/quote/ApplicationQuestions.astro
+    // with `standalone`). No quote session needed. `questionnaire-info`: the details of this visit's verified quote
+    // session, to prefill the form (nothing without one). `questionnaire`: the prospect's details, the answers and the
+    // consent shown, saved as its own record (never a new quote lead: no Agent CRM, no conversion) and queued once for
+    // the dialer, which attaches it to the matching contact (phone or email) or creates one contact.
+    case 'questionnaire-info': {
+      const v = await verifiedLead(request, env, store, now).catch(() => null);
+      const r = v ? await store.getLead(v.leadId) : null;
+      if (!r) return json(200, { status: 'ok', prefill: null });
+      const [first0, ...rest0] = String(r.firstName ?? '').trim().split(/\s+/);
+      const q = r.application?.quote ?? r.quoteAtSubmission ?? {};
+      const d = String(r.phone ?? '').replace(/\D/g, '').slice(-10);
+      return json(200, { status: 'ok', prefill: {
+        firstName: r.givenName || first0 || '', lastName: r.givenName ? r.lastName ?? '' : rest0.join(' '), email: r.email ?? '', state: r.state ?? '',
+        phone: d.length === 10 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : '',
+        age: Number.isInteger(q.age) ? q.age : null, gender: q.gender === 'male' || q.gender === 'female' ? q.gender : '', tobacco: typeof q.tobacco === 'boolean' ? q.tobacco : null,
+      } });
+    }
+
+    case 'questionnaire': {
+      const pc = parseQContact(body.contact);
+      if ('error' in pc) return pc.error;
+      const { givenName, lastName, age, state, email, phone } = pc;
+      const c = body.contact;
+      const answers = parseApplication(body.answers);
+      if (!answers) return bad();
+      if (body.consentVersion !== QUESTIONNAIRE_CONSENT_VERSION) return bad('Please reload the page and try again.');
+      const smsGiven = body.smsConsent === true;
+      if (smsGiven && body.smsConsentVersion !== SMS_CONSENT_VERSION) return bad('Please reload the page and try again.');
+      const phoneHash = hash(`phone:${phone}`);
+      const over = test ? 0 : await store.limit([
+        { key: `hq:ip:h:${ipHash}:${Math.floor(now / HOUR)}`, limit: SUBMIT_LIMITS.ipHour, windowMs: HOUR },
+        { key: `hq:ip:d:${ipHash}:${Math.floor(now / DAY)}`, limit: SUBMIT_LIMITS.ipDay, windowMs: DAY },
+        { key: `hq:ph:d:${phoneHash}:${Math.floor(now / DAY)}`, limit: SUBMIT_LIMITS.phoneDay, windowMs: DAY },
+      ]);
+      if (over) return json(429, { status: 'rate-limited', message: `Too many submissions. Please try again later or call ${FUNNEL_PHONE}.` }, { 'Retry-After': '3600' });
+      const leadId = `hq-${randomUUID()}`;
+      const client = { ip: clientIp(request), userAgent: clean(request.headers.get('user-agent'), 400) };
+      const record = {
+        leadId, kind: 'questionnaire', mode: test ? 'test' : 'direct', ...(ownerTest ? { ownerTest: true } : {}),
+        firstName: `${givenName} ${lastName}`, givenName, lastName, phone, email, state, age, gender: c.gender, tobacco: c.tobacco, submittedAt: iso,
+        consent: {
+          given: true, method: CONSENT_METHOD, action: 'clicked SUBMIT MY ANSWERS (disclosure shown under the button)', at: iso, version: QUESTIONNAIRE_CONSENT_VERSION, text: QUESTIONNAIRE_CONSENT_TEXT,
+          sms: { given: smsGiven, method: 'checkbox', at: smsGiven ? iso : null, version: SMS_CONSENT_VERSION, text: SMS_CONSENT_TEXT, presentation: SMS_PRESENTATION_VERSION },
+        },
+        answers, answerLines: applicationLines(answers), client,
+      };
+      await store.putLead(leadId, record);
+      await store.event(leadId, { at: iso, type: 'questionnaire-submitted' });
+      const contact = { firstName: givenName, lastName, age, gender: c.gender, state: STATE_ABBR[state] ?? state, email, phone, tobacco: c.tobacco };
+      const consent = { calls: true, sms: smsGiven, text: QUESTIONNAIRE_CONSENT_TEXT, smsText: smsGiven ? SMS_CONSENT_TEXT : undefined, version: QUESTIONNAIRE_CONSENT_VERSION, at: iso, ip: client.ip !== 'unknown' ? client.ip : undefined, userAgent: client.userAgent || undefined };
+      const queued = await queueDialerUpdate(env, store, record, test, { type: 'application', event: iso, at: iso, health: applicationHealth(answers), contact, consent, pageUrl: 'https://funeralfunds.com/apply/' }).catch(() => false);
+      return json(200, { status: 'ok', saved: true, testMode: test, queued });
+    }
+
     case 'end-session': {
       const claims = unsign(key, readCookie(request), now);
       // v1.3: a tab names the lead it shows. When the shared cookie now holds

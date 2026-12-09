@@ -192,6 +192,9 @@ export async function queueDialerUpdate(env, store, record, test, u) {
   if (u.phone) payload.phone = u.phone;
   if (u.consent) payload.consent = u.consent;
   if (u.applicant) payload.applicant = u.applicant;
+  // Standalone Health Questionnaire V1.0: the prospect's own details (the dialer matches them by phone and email).
+  if (u.contact) payload.contact = u.contact;
+  if (u.pageUrl) payload.pageUrl = u.pageUrl;
   const added = await store.outboxAdd({ id, kind: 'update', leadId: record.leadId, key: id, payload, createdAt: u.at, attempts: 0, status: 'pending', nextAt: 0 });
   if (added) await store.event(record.leadId, { at: u.at, type: 'dialer-update-queued', update: u.type, event: String(u.event) }).catch(() => {});
   return added;

@@ -17,9 +17,9 @@ export const REDIRECT_MS = 5000;
 
 type Api = (body: Record<string, unknown>) => Promise<{ http: number; body: Record<string, any> }>;
 
-export function createApplication(root: HTMLElement, opts: { api: Api; quote: () => unknown; resume: () => Promise<boolean>; phone: string; back: () => void }) {
+export function createApplication(root: HTMLElement, opts: { api: Api; session?: () => boolean; quote: () => unknown; resume: () => Promise<boolean>; phone: string; back: () => void }) {
   const found = root.querySelector<HTMLElement>('[data-qa]');
-  if (!found) return { reset() {} };
+  if (!found) return { reset() {}, prefill(_p: Record<string, unknown>) {}, setSession(_s: boolean) {} };
   const box: HTMLElement = found;
   const $ = <T extends Element = HTMLElement>(s: string) => box.querySelector<T>(s)!;
   const feet = $<HTMLSelectElement>('[data-qa-feet]');
@@ -32,6 +32,15 @@ export function createApplication(root: HTMLElement, opts: { api: Api; quote: ()
   const done = $('[data-qa-done]');
   const submit = $<HTMLButtonElement>('[data-qa-submit]');
   const status = $('[data-qa-status]');
+  // Dual-Entry Health Questionnaire V1.7 (/apply/): the editable details and the call notice (standalone only).
+  const info = box.querySelector<HTMLElement>('[data-qa-info]');
+  const consent = box.querySelector<HTMLElement>('[data-qa-consent]');
+  const field = (k: string) => info?.querySelector<HTMLInputElement | HTMLSelectElement>(`[data-qa-c="${k}"]`) ?? null;
+  const contact = () => {
+    const v = (k: string) => field(k)?.value.trim() ?? '';
+    const t = v('tobacco');
+    return { firstName: v('firstName'), lastName: v('lastName'), age: /^\d{2,3}$/.test(v('age')) ? Number(v('age')) : null, gender: v('gender'), state: v('state'), email: v('email'), phone: v('phone'), tobacco: t === '' ? null : t === 'true' };
+  };
 
   const weightValue = () => {
     const n = Number(weight.value.trim());
@@ -82,8 +91,28 @@ export function createApplication(root: HTMLElement, opts: { api: Api; quote: ()
     };
     submit.disabled = true;
     status.textContent = 'Sending your answers…';
-    let r = await opts.api({ action: 'application', answers, quote: opts.quote() });
-    if (r.http === 401 && (await opts.resume())) r = await opts.api({ action: 'application', answers, quote: opts.quote() });
+    let r: Awaited<ReturnType<Api>>;
+    if (info) {
+      // V1.7: with a quote session, the existing lead (corrections noted); otherwise one standalone submission.
+      const c = contact();
+      const q = opts.quote() as Record<string, unknown> | null;
+      const quote = q ? { ...q, ...(c.age ? { age: c.age } : {}), ...(c.gender ? { gender: c.gender } : {}), ...(c.tobacco !== null ? { tobacco: c.tobacco } : {}) } : null;
+      r = opts.session?.() && quote ? await opts.api({ action: 'application', answers, quote, contact: c }) : { http: 401, body: {} };
+      if (r.http === 401 && opts.session?.() && quote && (await opts.resume())) r = await opts.api({ action: 'application', answers, quote, contact: c });
+      if (r.http === 401) {
+        if (opts.session?.()) {
+          // The quote session ended: the call notice must be shown before a standalone submission.
+          setSession(false);
+          submit.disabled = false;
+          status.textContent = 'Please review the notice below, then tap SUBMIT MY ANSWERS again.';
+          return;
+        }
+        r = await opts.api({ action: 'questionnaire', answers, contact: c, consentVersion: info.dataset.consentVersion, smsConsent: false });
+      }
+    } else {
+      r = await opts.api({ action: 'application', answers, quote: opts.quote() });
+      if (r.http === 401 && (await opts.resume())) r = await opts.api({ action: 'application', answers, quote: opts.quote() });
+    }
     if (r.http === 200 && r.body.status === 'ok' && r.body.saved === true) {
       try {
         sessionStorage.setItem(APPLICATION_FLAG, String(Date.now()));
@@ -111,8 +140,25 @@ export function createApplication(root: HTMLElement, opts: { api: Api; quote: ()
     status.textContent = typeof r.body.message === 'string' ? r.body.message : `Sorry, your answers couldn't be sent just now. Please try again, or call ${opts.phone}.`;
   });
 
+  function setSession(on: boolean) {
+    if (consent) consent.hidden = on;
+    if (info) $('[data-qa-back]').hidden = !on;
+  }
+  if (info) setSession(false);
+
   update();
   return {
+    /** V1.7: fill empty details only (never what the visitor already typed). */
+    prefill(p: Record<string, unknown>) {
+      if (!info || !p) return;
+      const put = (k: string, v: unknown) => {
+        const el = field(k);
+        if (el && el.value === '' && v !== undefined && v !== null && v !== '') el.value = String(v);
+      };
+      for (const k of ['firstName', 'lastName', 'email', 'phone', 'state', 'age', 'gender']) put(k, p[k]);
+      if (typeof p.tobacco === 'boolean') put('tobacco', String(p.tobacco));
+    },
+    setSession,
     /** A new quote: clear every answer. */
     reset() {
       for (const i of box.querySelectorAll<HTMLInputElement>('input[type="checkbox"]')) i.checked = false;

@@ -463,10 +463,14 @@ if (root) {
     put('coverage', 'premium' in q && q.premium ? `$${q.premium}/mo` : q.coverage ? money(q.coverage) : '');
   }
   fillAppSummary(applyQuote);
-  if (applyPage && applyQuote) show(9, false);
+  // Dual-Entry Health Questionnaire V1.7: /apply/ always opens the questionnaire (never the quote form); the details are
+  // prefilled from the quote session (questionnaire-info) or left blank for a direct visit.
+  if (applyPage) show(9, false);
   delete root.dataset.applyHandoff;
-  createApplication(root, {
+  let applySession = false;
+  const app = createApplication(root, {
     api,
+    session: () => applySession,
     quote: () => shown?.quote ?? applyQuote,
     resume: () => resumeSession(),
     phone: funnelPhone,
@@ -992,7 +996,7 @@ if (root) {
   // v5.8: the visit's entry; a Male or Female choice made in an article's
   // sidebar is applied here, so the visitor starts at the age question (Back
   // still returns to the choice).
-  if (!(applyPage && applyQuote)) track('quote_funnel_entry');
+  if (!applyPage) track('quote_funnel_entry');
   if (arrival?.fromSidebar) track('quote_sidebar_select');
   const preselect = arrival?.preselect ?? null;
   if (preselect) {
@@ -1028,6 +1032,10 @@ if (root) {
       visitorName = String(body.firstName ?? '');
       if (typeof body.lead === 'string') leadId = body.lead;
       if (applyPage) {
+        applySession = true;
+        app.setSession(true);
+        app.prefill(applyQuote ?? (body.quote as Record<string, unknown>));
+        api({ action: 'questionnaire-info' }).then((r) => { if (r.body?.prefill) app.prefill(r.body.prefill); }).catch(() => {});
         applyQuote ??= quoteReady() ?? (body.quote as PriceQuote);
         if (body.contact) who = { name: String(body.contact.name ?? ''), phone: String(body.contact.phone ?? ''), state: String(body.contact.state ?? '') };
         fillAppSummary(applyQuote);
@@ -1040,13 +1048,11 @@ if (root) {
     }
     // Only if the visitor hasn't already answered (an answer given while this
     // check was loading must not send them back to the first question).
-    if (applyPage && applyQuote) {
-      if (http === 0 || http >= 500) return; // still unreachable: stay on the questions (submit retries)
-      applyQuote = null;
-      try {
-        sessionStorage.removeItem(APPLY_QUOTE_KEY);
-      } catch {}
-      return show(1, false);
+    // V1.7: no quote session: the same questionnaire, standalone (blank details, the call notice under the button).
+    if (applyPage) {
+      app.setSession(false);
+      if (applyQuote) app.prefill(applyQuote);
+      return;
     }
     if (!preselect && current === 1) show(1, false);
   })();
