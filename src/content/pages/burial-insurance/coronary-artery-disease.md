@@ -86,7 +86,7 @@ sidebar: true
 
 <p>When multiple health conditions occur simultaneously, the combined effect increases the total insurance risk beyond what a single <a href="https://www.mayoclinic.org/diseases-conditions/coronary-artery-disease/diagnosis-treatment/drc-20350619" target="_blank" rel="noreferrer noopener nofollow">diagnosis</a> would represent. Because heart disease is frequently accompanied by diabetes, high blood pressure, or obesity, underwriters evaluate these “comorbidities” together to determine if the overall health profile is stable or deteriorating. These conditions work together to damage your blood vessels even faster. Insurers are more cautious when you have both heart disease and kidney issues because these organs depend on each other to stay healthy.</p>
 
-<p>In my experience, controlled Coronary Artery Disease qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with secondary health issues.</p>
+<p>In my experience, controlled Coronary Artery Disease qualifies people for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Other common health issues with coronary artery disease</h2>
 
@@ -186,7 +186,7 @@ sidebar: true
 
 <h3>Robert’s story</h3>
 
-<p>Robert had a heart stent put in nearly 3 years ago and has remained healthy ever since. He was worried that his surgery history would force him into a waiting-period plan. I helped him apply with Family Benefit Life because they are very friendly to patients with stable <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">heart conditions</a>. He qualified for a $15,000 first-day coverage plan with instant approval. This policy saved him money compared to the high-priced plans he saw on TV. Now his family has the money they need to pay off his final bills without any waiting period.</p>
+<p>Robert had a heart stent put in nearly 3 years ago and has remained healthy ever since. He was worried that his surgery history would force him into a waiting-period plan. I helped him apply with Family Benefit Life because they are very friendly to patients with stable heart conditions. He qualified for a $15,000 first-day coverage plan with instant approval. This policy saved him money compared to the high-priced plans he saw on TV. Now his family has the money they need to pay off his final bills without any waiting period.</p>
 
 <h3>Linda’s story</h3>
 

@@ -71,7 +71,7 @@ sidebar: true
 
 <h2>Seizures &amp; epilepsy with comorbidities</h2>
 
-<p>Insurers classify your risk level for epilepsy based on the frequency and type of episodes recorded in your medical history. This brain disorder involves sudden bursts of electrical activity that cause recurring seizures, which underwriters evaluate to determine your overall medical stability. If epilepsy is paired with heart disease or a history of <a href="/burial-insurance/stroke-tia/" target="_blank" rel="noreferrer noopener">strokes</a>, your options naturally narrow because underwriters must account for the “epileptic heart” phenomenon, where chronic seizures and specific medications can further strain the cardiovascular system. Additionally, sometimes a seizure causes a senior to fall and suffer a permanent brain injury or paralysis.</p>
+<p>Insurers classify your risk level for epilepsy based on the frequency and type of episodes recorded in your medical history. This brain disorder involves sudden bursts of electrical activity that cause recurring seizures, which underwriters evaluate to determine your overall medical stability. If epilepsy is paired with heart disease or a history of strokes, your options naturally narrow because underwriters must account for the “epileptic heart” phenomenon, where chronic seizures and specific medications can further strain the cardiovascular system. Additionally, sometimes a seizure causes a senior to fall and suffer a permanent brain injury or paralysis.</p>
 
 <p>If you have reached the point where you need help dressing or bathing, a guaranteed issue plan is the only way to protect your family. I want to help you lock in a policy now before a secondary health issue makes it impossible to get low rates.</p>
 
@@ -87,7 +87,7 @@ sidebar: true
 <li><strong>Loss of consciousness</strong>: Sudden blackouts increase safety risks at work, while driving, or during daily activities.</li>
 <li><strong>Medication side effects</strong>: Anti-seizure drugs can cause fatigue, dizziness, coordination problems, and mood changes.</li>
 <li><strong>Sleep disruption</strong>: Nocturnal seizures and medication effects interfere with restorative sleep and recovery.</li>
-<li><strong>Mental health conditions</strong>: Depression and anxiety are more common due to <a href="/burial-insurance/neurological-disorders/" target="_blank" rel="noreferrer noopener">neurological</a> changes and lifestyle restrictions.</li>
+<li><strong>Mental health conditions</strong>: Depression and anxiety are more common due to neurological changes and lifestyle restrictions.</li>
 <li><strong>Work and activity limitations</strong>: Seizure risk restricts certain jobs, machinery use, and independent activities.</li>
 <li><strong>Driving restrictions</strong>: Seizure history often limits or suspends driving privileges, affecting independence and employment.</li>
 <li><strong>Increased injury risk over time</strong>: Recurrent seizures raise the cumulative risk of physical and neurological harm.</li>
@@ -250,7 +250,7 @@ sidebar: true
 
 <h3>Can you get burial insurance if you have epilepsy or seizures?</h3>
 
-<p>Most insurance companies approve permanent <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">life insurance</a> policies for applicants with epilepsy because they do not view seizure disorders as a reason for a denial. Many families mistakenly believe that a history of seizures makes them uninsurable for the rest of their lives. Honestly, it just does not make sense to worry about it when most final expense companies accept epilepsy as long as a brain tumor did not cause the condition. You can qualify for a policy that gives your family the cash they need for a funeral or cremation in just a few minutes. This protection makes sure you don’t leave your kids with a $15,000 bill just because your brain misfires once in a while.</p>
+<p>Most insurance companies approve permanent life insurance policies for applicants with epilepsy because they do not view seizure disorders as a reason for a denial. Many families mistakenly believe that a history of seizures makes them uninsurable for the rest of their lives. Honestly, it just does not make sense to worry about it when most final expense companies accept epilepsy as long as a brain tumor did not cause the condition. You can qualify for a policy that gives your family the cash they need for a funeral or cremation in just a few minutes. This protection makes sure you don’t leave your kids with a $15,000 bill just because your brain misfires once in a while.</p>
 
 <h3>Is day one burial insurance coverage available for people with epilepsy?</h3>
 

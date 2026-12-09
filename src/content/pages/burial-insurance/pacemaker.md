@@ -33,7 +33,7 @@ sidebar: true
 
 <h2>Pacemaker medical definition &amp; health risks</h2>
 
-<p>Insurance companies view a pacemaker as a helpful safety net rather than a major health crisis, because the <a href="https://www.mayoclinic.org/tests-procedures/pacemaker/about/pac-20384689" target="_blank" rel="noreferrer noopener nofollow">device</a> effectively manages your heart rhythm. Underwriters focus on the original reason you needed the device and how long it has been since your surgery to decide your rate. While the device manages your rhythm, it also signals to the insurance company that you have an underlying <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">heart condition</a>. Poor control of this condition can lead to fainting or heart failure, which increases the risk of a claim.</p>
+<p>Insurance companies view a pacemaker as a helpful safety net rather than a major health crisis, because the <a href="https://www.mayoclinic.org/tests-procedures/pacemaker/about/pac-20384689" target="_blank" rel="noreferrer noopener nofollow">device</a> effectively manages your heart rhythm. Underwriters focus on the original reason you needed the device and how long it has been since your surgery to decide your rate. While the device manages your rhythm, it also signals to the insurance company that you have an underlying heart condition. Poor control of this condition can lead to fainting or heart failure, which increases the risk of a claim.</p>
 
 <h3>Life insurance companies ask these pacemaker questions</h3>
 
@@ -90,7 +90,7 @@ sidebar: true
 
 <p>Multiple health problems at the same time change your total insurance risk because a pacemaker often exists alongside other conditions like diabetes, COPD, <a href="/burial-insurance/angina/" target="_blank" rel="noreferrer noopener">Angina</a>, or <a href="/burial-insurance/afib/" target="_blank" rel="noreferrer noopener">AFib</a>. Having several medical issues at once causes the insurance company to look closer at your file to see how those grouped conditions affect your overall life expectancy. These comorbidities are often progressive, meaning they can lead to more heart damage as you age. It is vital to get your insurance now while you are stable because a future negative medical outcome could limit your choices to more expensive plans.</p>
 
-<p>A steady pacemaker history can qualify people for immediate burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>, depending on their secondary health issues.</p>
+<p>A steady pacemaker history can qualify people for immediate burial insurance coverage, depending on their secondary health issues.</p>
 
 <h2>Other common health issues with pacemakers</h2>
 

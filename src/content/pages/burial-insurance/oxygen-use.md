@@ -23,7 +23,7 @@ sidebar: true
 
 <ul>
 <li><strong>Temporary vs. Chronic Use:</strong> The context of your oxygen use is everything. If you used supplemental oxygen temporarily for a bout of pneumonia or a recent surgery, you can often qualify for first-day coverage once you’ve been off the tank for a specific period.</li>
-<li><strong>The Two-Year Waiting Period Standard:</strong> For chronic conditions like <a href="/burial-insurance/copd/" target="_blank" rel="noreferrer noopener">COPD</a> or <a href="/burial-insurance/emphysema/" target="_blank" rel="noreferrer noopener">Emphysema</a> that require daily oxygen, most carriers mandate a 24-month waiting period. During this time, if death occurs from natural causes, the company typically refunds 110% of the premiums paid.</li>
+<li><strong>The Two-Year Waiting Period Standard:</strong> For chronic conditions like COPD or <a href="/burial-insurance/emphysema/" target="_blank" rel="noreferrer noopener">Emphysema</a> that require daily oxygen, most carriers mandate a 24-month waiting period. During this time, if death occurs from natural causes, the company typically refunds 110% of the premiums paid.</li>
 <li><strong>Oxygen for Sleep Apnea is Different:</strong> If your oxygen use is strictly limited to nighttime use for Sleep Apnea, you may still qualify for immediate, first-day coverage with specialized carriers. It is vital to clarify this distinction to avoid unnecessary waiting periods.</li>
 <li><strong>Tobacco Use Impacts Eligibility:</strong> Smoking while using oxygen puts you in the highest possible risk tier. However, certain carriers specialize in “smoker-friendly” rates, helping you secure a permanent policy without the massive price hikes found with standard companies.</li>
 <li><strong>Guaranteed Approval Without Medical Exams:</strong> For daily oxygen users, the “Simplified Issue” process is a game-changer. You don’t have to provide lung function tests or physician notes; as long as you meet the age requirements, your approval is guaranteed, allowing you to lock in your rate immediately.</li>
@@ -280,7 +280,7 @@ sidebar: true
 
 <h3>What happens if I stop using oxygen after my burial insurance policy starts?</h3>
 
-<p>Improving your respiratory health allows you to apply for new, <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">lower-priced policies</a> once you have remained oxygen-free for at least 2 years. If your lungs get stronger and you ditch the tank, do not just keep paying that high premium forever. After you have been oxygen-free for 24 months, a new search of the market can save you a ton of money. Your old policy stays active until you secure a better deal, so you never lose your protection while you shop for a better rate. This ensures you always have the best price available for your current health status.</p>
+<p>Improving your respiratory health allows you to apply for new, lower-priced policies once you have remained oxygen-free for at least 2 years. If your lungs get stronger and you ditch the tank, do not just keep paying that high premium forever. After you have been oxygen-free for 24 months, a new search of the market can save you a ton of money. Your old policy stays active until you secure a better deal, so you never lose your protection while you shop for a better rate. This ensures you always have the best price available for your current health status.</p>
 
 <h3>Is oxygen used for sleep apnea treated the same as COPD in burial insurance?</h3>
 

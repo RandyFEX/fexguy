@@ -188,9 +188,9 @@ resident status or green card and residing in the U.S can apply for this plan.</
 
 <p><strong>6.</strong> Within the past two years, have you been diagnosed with, consulted a member of the medical profession, or been treated for:</p>
 
-<p><strong>a)</strong> heart attack, stroke, chest pain, coronary artery disorder, Transient Ischemic Attack (<a href="/burial-insurance/stroke-tia/" target="_blank" rel="noreferrer noopener">TIA</a>), or any other disorder of the heart, blood vessels, or peripheral vascular system?  (Yes – No) </p>
+<p><strong>a)</strong> heart attack, stroke, chest pain, coronary artery disorder, Transient Ischemic Attack (TIA), or any other disorder of the heart, blood vessels, or peripheral vascular system?  (Yes – No) </p>
 
-<p><strong>b)</strong> Chronic Obstructive Pulmonary Disease (<a href="/burial-insurance/copd/" target="_blank" rel="noreferrer noopener">COPD</a>), emphysema, or any other respiratory disorder other than asthma?  (Yes – No) </p>
+<p><strong>b)</strong> Chronic Obstructive Pulmonary Disease (COPD), emphysema, or any other respiratory disorder other than asthma?  (Yes – No) </p>
 
 <p><strong>c)</strong> kidney disorder, liver disorder, any organ transplant, or diabetic complications (amputation, coma, or blindness)? (Yes – No)</p>
 

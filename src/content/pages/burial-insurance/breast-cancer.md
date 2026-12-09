@@ -26,7 +26,7 @@ sidebar: true
 <li><strong>Last treatment dates determine eligibility:</strong> Carriers calculate your waiting period from the day you finished chemo, radiation, or surgery, rather than from the day your doctor first identified the tumor.</li>
 <li><strong>Early stage detection improves options:</strong> Catching cancer at Stage 0 or Stage 1 leads to faster approvals and lower monthly costs for most applicants.</li>
 <li><strong>Surgical removal provides the cleanest path:</strong> Removing the breast or the tumor often allows underwriters to label you as cured once you recover from the procedure.</li>
-<li><strong>Immediate coverage requires a two-year window:</strong> most insurance companies require you to be cancer-free for at least 24 months before offering <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a>.</li>
+<li><strong>Immediate coverage requires a two-year window:</strong> most insurance companies require you to be cancer-free for at least 24 months before offering first-day coverage.</li>
 </ul>
 
 <p>I am always searching for new insurance companies that offer affordable protection for <a href="https://en.wikipedia.org/wiki/Breast_cancer" target="_blank" rel="noreferrer noopener">breast cancer</a> survivors. As a result, most people I help will have no trouble qualifying for and affording an instant-approval policy.</p>
@@ -35,7 +35,7 @@ sidebar: true
 
 <h2>Breast cancer medical definition &amp; health risks</h2>
 
-<p>Underwriters determine your final expense insurance eligibility by calculating the exact number of months that have passed since your last active cancer treatment. Breast cancer occurs when abnormal cells grow in breast tissue and form a mass. This condition can spread to lymph nodes or other organs if it is not caught early. Poor control of the <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> or failing to finish treatments like radiation can lead to the disease returning and shortening your life span.</p>
+<p>Underwriters determine your final expense insurance eligibility by calculating the exact number of months that have passed since your last active cancer treatment. Breast cancer occurs when abnormal cells grow in breast tissue and form a mass. This condition can spread to lymph nodes or other organs if it is not caught early. Poor control of the cancer or failing to finish treatments like radiation can lead to the disease returning and shortening your life span.</p>
 
 <h3>Life insurance companies ask these breast cancer questions</h3>
 

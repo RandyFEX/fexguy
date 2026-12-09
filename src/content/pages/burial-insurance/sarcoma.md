@@ -63,7 +63,7 @@ sidebar: true
 
 <p>The correct use of medications over time should reduce your mortality risk, allowing the insurance companies to offer you better coverage options.</p>
 
-<p>Why it Matters: Your tumor grade and staging indicate to the insurance company how likely the <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> is to recur, which determines your risk class and premium.</p>
+<p>Why it Matters: Your tumor grade and staging indicate to the insurance company how likely the cancer is to recur, which determines your risk class and premium.</p>
 
 <h3>Sarcoma burial insurance prescription medication classes</h3>
 
@@ -76,7 +76,7 @@ sidebar: true
 
 <h2>Sarcoma burial insurance with comorbidities</h2>
 
-<p>The presence of multiple health issues at the same time increases the total insurance risk because they can make recovering from cancer treatment much harder. If you have sarcoma along with heart disease or COPD, the insurance company will view the cancer as the topmost concern. However, because some chemo drugs can weaken the heart, having a history of heart failure can make it more difficult to find a <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a> plan. If your health history is complex, a guaranteed-issue plan is often the most reliable way to secure coverage.</p>
+<p>The presence of multiple health issues at the same time increases the total insurance risk because they can make recovering from cancer treatment much harder. If you have sarcoma along with heart disease or COPD, the insurance company will view the cancer as the topmost concern. However, because some chemo drugs can weaken the heart, having a history of heart failure can make it more difficult to find a first-day coverage plan. If your health history is complex, a guaranteed-issue plan is often the most reliable way to secure coverage.</p>
 
 <p>A past sarcoma diagnosis doesn’t mean you can’t get quality burial insurance right now, even with secondary health issues.</p>
 

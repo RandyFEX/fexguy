@@ -27,7 +27,7 @@ sidebar: true
 <li><strong>Organ Health Impacts Pricing:</strong> While a history of use is manageable, physical complications like cirrhosis or kidney damage may shift you toward a guaranteed issue plan. Locking in a rate before health issues worsen ensures your family isn’t left with a massive funeral bill.</li>
 </ul>
 
-<p>I have seen many carriers expand their <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">immediate-coverage</a> options for people who have their substance history under control. Most people will find they can qualify for an affordable and instant-approval policy if they have remained stable for a few years.</p>
+<p>I have seen many carriers expand their immediate-coverage options for people who have their substance history under control. Most people will find they can qualify for an affordable and instant-approval policy if they have remained stable for a few years.</p>
 
 <figure><img fetchpriority="high" decoding="async" loading="eager" width="1024" height="536" src="/wp-content/uploads/2026/01/Alcohol-Or-Drug-Abuse-Burial-Insurance-Image-1024x536.png" alt=""></figure>
 
@@ -73,7 +73,7 @@ sidebar: true
 <li><strong>Liver disease</strong>: Chronic use damages liver cells, leading to fatty liver, hepatitis, cirrhosis, and liver failure.</li>
 <li><strong>Cardiovascular problems</strong>: Substance use increases risk of high blood pressure, heart rhythm disorders, and heart attacks.</li>
 <li><strong>Cognitive impairment</strong>: Memory loss, poor concentration, and slowed thinking interfere with daily functioning.</li>
-<li><strong><a href="/burial-insurance/mental-health-conditions/" target="_blank" rel="noreferrer noopener">Mental health disorders</a></strong>: <a href="/burial-insurance/depression/" target="_blank" rel="noreferrer noopener">Depression</a>, anxiety, and mood instability frequently coexist and worsen outcomes.</li>
+<li><strong>Mental health disorders</strong>: <a href="/burial-insurance/depression/" target="_blank" rel="noreferrer noopener">Depression</a>, anxiety, and mood instability frequently coexist and worsen outcomes.</li>
 <li><strong>Increased injury risk</strong>: Impaired coordination and judgment raise the likelihood of accidents and trauma.</li>
 <li><strong>Withdrawal complications</strong>: Sudden cessation can cause seizures, hallucinations, or life-threatening reactions.</li>
 <li><strong>Immune system suppression</strong>: Reduced immune response increases infection frequency and severity.</li>

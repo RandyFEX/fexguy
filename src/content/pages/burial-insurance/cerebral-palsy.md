@@ -23,7 +23,7 @@ sidebar: true
 
 <ul>
 <li><strong>Mobility tools</strong> like canes or wheelchairs serve as the primary factor underwriters use to determine your qualification status for first-day coverage.</li>
-<li><strong>Picking carriers</strong> with inconsistent underwriting practices often results in unnecessary flags for <a href="/burial-insurance/neurological-disorders/" target="_blank" rel="noreferrer noopener">neurological conditions</a>, even when you handle daily tasks alone.</li>
+<li><strong>Picking carriers</strong> with inconsistent underwriting practices often results in unnecessary flags for neurological conditions, even when you handle daily tasks alone.</li>
 <li><strong>Guarantee Trust Life</strong> approves early to mid-stage cases at high rates, provided you do not require assistance with eating or bathing.</li>
 <li><strong>Gerber Life</strong> offers a guaranteed safety net for those who have progressed to needing significant help with daily living activities.</li>
 <li><strong>Early approval</strong> remains essential because this condition moves slowly, and your plan options shrink as physical mobility decreases over time.</li>
@@ -80,7 +80,7 @@ sidebar: true
 
 <p>If you have multiple health struggles, I can still find the specific carriers that won’t punish you with high rates for things you cannot control.</p>
 
-<p>Controlled Cerebral Palsy qualifies most people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>, even with secondary health issues.</p>
+<p>Controlled Cerebral Palsy qualifies most people for immediate level burial insurance coverage, even with secondary health issues.</p>
 
 <h2>Other health issues with cerebral palsy</h2>
 

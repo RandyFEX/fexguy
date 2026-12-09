@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 17, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Most families don’t know what to do and make rushed decisions<br>• Funeral costs add up fast if you don’t compare options<br>• Missing paperwork can delay everything from burial to benefits<br>• Not having a plan creates stress, confusion, and family conflict<br>• Many people underestimate how much work happens after death<br>• Waiting too long to act can cause legal and financial problems</p>
 
@@ -140,13 +140,13 @@ sidebar: true
 
 <p><br><strong>#4: Let people know about the service</strong></p>
 
-<p>If the date and time for the funeral and <a rel="noreferrer noopener" href="/finding-affordable-burial-insurance/" target="_blank">burial</a> are set, let your friends and relatives know about it. Give them the address to send flowers, sympathy cards, or donations.</p>
+<p>If the date and time for the funeral and burial are set, let your friends and relatives know about it. Give them the address to send flowers, sympathy cards, or donations.</p>
 
 <p><br><strong>#5: Organize the funeral or wake</strong></p>
 
 <p>Organize the wake according to your tradition. The wake can be held at the <a href="/burial-insurance/funeral-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">funeral</a> home, church, banquet hall, or relatives’ house. Enlist the help of your relatives and friends to plan.</p>
 
-<p>If your loved one was in the military, contact the Veterans Administration. They may have burial benefits or conduct funeral services.&#160; Ask if you can get assistance with the funeral, burial plot, or other benefits. Call Veterans Affairs at 1-800-827-1000 to inquire about<a href="/burial-insurance/veterans/" target="_blank" rel="noreferrer noopener"> veteran’s</a> survivor benefits.</p>
+<p>If your loved one was in the military, contact the Veterans Administration. They may have burial benefits or conduct funeral services.&#160; Ask if you can get assistance with the funeral, burial plot, or other benefits. Call Veterans Affairs at 1-800-827-1000 to inquire about veteran’s survivor benefits.</p>
 
 <p><br><strong>#6: Determine if you need help or financial assistance for the funeral and burial</strong>.</p>
 
@@ -397,21 +397,21 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/finding-affordable-burial-insurance/">
+<div>
 <h3 class="as-h5">Key to finding affordable burial insurance</h3>
-</a>  <a href="/life-insurance-for-hiv-positive/">
+  <a href="/life-insurance-for-hiv-positive/">
 <h3 class="as-h5">Life insurance for HIV positive [use caution]</h3>
-</a>  <a href="/how-much-does-final-expense-insurance-cost/">
+</a>  
 <h3 class="as-h5">How much does final expense insurance cost?</h3>
-</a>  <a href="/funeral-plan-insurance-policies/">
+  <a href="/funeral-plan-insurance-policies/">
 <h3 class="as-h5">Funeral plan insurance policies</h3>
-</a>  <a href="/final-expense-life-insurance-complete-guide/">
+</a>  
 <h3 class="as-h5">Final expense whole life insurance complete guide</h3>
-</a></div>
+</div>
 
 <h2 class="as-h5">3 comments</h2>
 

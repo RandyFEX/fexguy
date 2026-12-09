@@ -84,9 +84,9 @@ sidebar: true
 
 <h2>Heart infection endocarditis with comorbidities</h2>
 
-<p>Multiple <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">health issues</a> occurring at the same time increase the total risk for the life insurance company. Endocarditis often affects people who already have heart valve disease or other chronic health problems. Insurers watch for diabetes or kidney disease because these issues make it much harder for your body to fight off a second infection. Having a history of a stroke or a pacemaker also makes the insurance company view you as a higher risk.</p>
+<p>Multiple health issues occurring at the same time increase the total risk for the life insurance company. Endocarditis often affects people who already have heart valve disease or other chronic health problems. Insurers watch for diabetes or kidney disease because these issues make it much harder for your body to fight off a second infection. Having a history of a stroke or a pacemaker also makes the insurance company view you as a higher risk.</p>
 
-<p>In my experience, controlled heart infection endocarditis qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with secondary health issues.</p>
+<p>In my experience, controlled heart infection endocarditis qualifies people for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Other common health issues with endocarditis heart infection</h2>
 

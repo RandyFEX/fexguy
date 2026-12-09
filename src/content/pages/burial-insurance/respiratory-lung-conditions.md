@@ -42,7 +42,7 @@ sidebar: true
 <ul>
 <li><a href="/burial-insurance/asthma/" target="_blank" rel="noreferrer noopener">Asthma</a></li>
 <li><a href="/burial-insurance/chronic-bronchitis/" target="_blank" rel="noreferrer noopener">Chronic bronchitis</a></li>
-<li><a href="/burial-insurance/copd/" target="_blank" rel="noreferrer noopener">COPD</a></li>
+<li>COPD</li>
 <li><a href="/burial-insurance/emphysema/" target="_blank" rel="noreferrer noopener">Emphysema</a></li>
 <li><a href="/burial-insurance/oxygen-use/" target="_blank" rel="noreferrer noopener">Oxygen use</a></li>
 <li><a href="/burial-insurance/sleep-apnea/" target="_blank" rel="noreferrer noopener">Sleep apnea</a></li>
@@ -267,7 +267,7 @@ sidebar: true
 
 <h3>Can you get burial insurance if you have COPD?</h3>
 
-<p>People with COPD can almost always get <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">life insurance</a>, but the cost and plan type depend on the severity of the diagnosis. If you have mild COPD and do not smoke or use oxygen, you can frequently qualify for “Standard” or “Preferred” rates with immediate coverage. If your COPD is severe or</p>
+<p>People with COPD can almost always get life insurance, but the cost and plan type depend on the severity of the diagnosis. If you have mild COPD and do not smoke or use oxygen, you can frequently qualify for “Standard” or “Preferred” rates with immediate coverage. If your COPD is severe or</p>
 
 <h3>Is sarcoidosis considered a high-risk condition for burial insurance?</h3>
 

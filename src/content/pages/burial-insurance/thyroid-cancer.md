@@ -75,7 +75,7 @@ sidebar: true
 
 <h2>Thyroid cancer burial insurance with comorbidities</h2>
 
-<p>Multiple health issues occurring simultaneously increase the total risk because the combination of several chronic diseases creates a much higher chance of medical complications. Thyroid cancer is often accompanied by other issues like high blood pressure, diabetes, or AFib, which underwriters must look at as a total package. While a thyroid condition might restrict you today, other issues like congestive heart failure or COPD might become the main factor that slows down your approval once the <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> is cured.</p>
+<p>Multiple health issues occurring simultaneously increase the total risk because the combination of several chronic diseases creates a much higher chance of medical complications. Thyroid cancer is often accompanied by other issues like high blood pressure, diabetes, or AFib, which underwriters must look at as a total package. While a thyroid condition might restrict you today, other issues like congestive heart failure or COPD might become the main factor that slows down your approval once the cancer is cured.</p>
 
 <p>Getting coverage now is the smartest move because you protect your family while you are still eligible for a plan. A past thyroid cancer diagnosis doesn’t mean you can’t get quality burial insurance right now, even with secondary health issues.</p>
 
@@ -140,7 +140,7 @@ sidebar: true
 
 <p>Insurance companies use your prescription drug records to verify your medical stability by tracking exactly when you last filled a thyroid cancer medication.</p>
 
-<p>Consistent use of medication to manage your hormone levels demonstrates to the insurance company that you are a responsible applicant. One insider tip is to wait until you have a clean bill of health from any pending neck scans before applying for a <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a> plan. Underwriters view a history of regular endocrinology checkups as a sign that your cancer is being monitored correctly and remains in remission.</p>
+<p>Consistent use of medication to manage your hormone levels demonstrates to the insurance company that you are a responsible applicant. One insider tip is to wait until you have a clean bill of health from any pending neck scans before applying for a first-day coverage plan. Underwriters view a history of regular endocrinology checkups as a sign that your cancer is being monitored correctly and remains in remission.</p>
 
 <p>Your prescription history is how the insurance carriers verify medical stability by checking if you take simple hormone replacements or aggressive cancer fighters.</p>
 

@@ -84,9 +84,9 @@ sidebar: true
 
 <h2>Congestive heart failure with comorbidities</h2>
 
-<p>Multiple health problems at the same time change your total insurance risk because a weak heart often happens alongside other serious problems like diabetes, kidney disease, or past strokes. Having several medical issues at once makes the insurance company look much closer at your file to see how those grouped conditions affect your life. Insurers look at your whole health picture because having multiple issues makes it harder for your body to stay stable. Getting coverage now is important because new <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">health issues</a> can pop up and make it harder to qualify for the best plans later.</p>
+<p>Multiple health problems at the same time change your total insurance risk because a weak heart often happens alongside other serious problems like diabetes, kidney disease, or past strokes. Having several medical issues at once makes the insurance company look much closer at your file to see how those grouped conditions affect your life. Insurers look at your whole health picture because having multiple issues makes it harder for your body to stay stable. Getting coverage now is important because new health issues can pop up and make it harder to qualify for the best plans later.</p>
 
-<p>Controlled Congestive Heart Failure may qualify people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> in certain states, if CHF is their only significant health issue.</p>
+<p>Controlled Congestive Heart Failure may qualify people for immediate level burial insurance coverage in certain states, if CHF is their only significant health issue.</p>
 
 <h2>Other common health issues with congestive heart failure</h2>
 

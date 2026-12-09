@@ -27,7 +27,7 @@ sidebar: true
 <li><strong>Carrier selection:</strong> Finding the right provider is the secret to securing day-one protection. One insurance company may offer first-day coverage if your stent implant was within the last 24 months. Family Benefit Life, Trinity Life, and Aflac are the best choices after 24 months from your stent surgery date.</li>
 </ul>
 
-<p>Stents are a big deal to many insurance companies, but I’m always on the lookout for companies that offer <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">1st-day coverage</a> in the months after a stent implant.</p>
+<p>Stents are a big deal to many insurance companies, but I’m always on the lookout for companies that offer 1st-day coverage in the months after a stent implant.</p>
 
 <figure><img fetchpriority="high" decoding="async" loading="eager" width="1024" height="536" src="/wp-content/uploads/2026/01/Stent-Burial-Insurance-Image-1-1024x536.png" alt=""></figure>
 

@@ -41,7 +41,7 @@ sidebar: true
 
 <h3>Life insurance companies ask these bladder cancer questions</h3>
 
-<p>Different life insurance companies ask different questions to decide which bladder <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> applicants they may approve.</p>
+<p>Different life insurance companies ask different questions to decide which bladder cancer applicants they may approve.</p>
 
 <ul>
 <li><strong>Aetna Decline</strong>: Within the past 2 years, have you been diagnosed with, received, or been advised to receive chemotherapy or radiation for any form of cancer, excluding basal cell or squamous cell skin cancer?</li>
@@ -65,7 +65,7 @@ sidebar: true
 <li><strong>Surgical Details:</strong> Carriers want to know if you had a simple tumor scraping or a full bladder removal surgery.</li>
 </ul>
 
-<p>The correct use of medications over time should reduce your mortality risk, allowing the insurance companies to offer you better <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">coverage options</a>.</p>
+<p>The correct use of medications over time should reduce your mortality risk, allowing the insurance companies to offer you better coverage options.</p>
 
 <p>Why it Matters: Your tumor grade and cancer stage determine your risk class and whether you pay a higher or lower premium for your coverage.</p>
 

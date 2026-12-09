@@ -56,7 +56,7 @@ sidebar: true
 
 <h2 id="colonial-penn-two-year-wait"><strong>Colonial Penn Two Year Wait </strong></h2>
 
-<p><a href="/colonial-penn-burial-insurance-review/" target="_blank" rel="noreferrer noopener">Colonial Penn</a> sells a no-exam whole life policy to people ages 50 to 85 in most states that’s built mainly for funeral costs, not full early protection. Eligibility ages vary by state.</p>
+<p>Colonial Penn sells a no-exam whole life policy to people ages 50 to 85 in most states that’s built mainly for funeral costs, not full early protection. Eligibility ages vary by state.</p>
 
 <p><strong>States available</strong>: All except New York<br></p>
 
@@ -339,17 +339,17 @@ best value. Who do we recommend instead?</p>
 
 <picture><img decoding="async" loading="lazy" width="300" height="65" src="/images/logo/funeral-funds-logo-400.webp" srcset="/images/logo/funeral-funds-logo-400.webp 400w, /images/logo/funeral-funds-logo-800.webp 800w" sizes="300px" alt="Funeral Funds"></picture>
 
-<p>Randy VanderVaate created Funeral Funds brand to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created Funeral Funds brand to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep Reading</h2>
 
-<div><a href="/aarp-life-insurance-review/">
+<div>
 <h3 class="as-h5">AARP Life Insurance Review: Is It Worth It?</h3>
-</a>  <a href="/lincoln-heritage-funeral-advantage-review/">
+  
 <h3 class="as-h5">Lincoln Heritage Funeral Advantage Review: Worst Insurance EVER?</h3>
-</a>  <a href="/trustage-life-insurance-review/">
+  
 <h3 class="as-h5">TruStage Burial Insurance Review: Pros &amp; Cons</h3>
-</a>  <a href="/trustage-price-increase/">
+  <a href="/trustage-price-increase/">
 <h3 class="as-h5">TruStage Price Increase</h3>
 </a>  <a href="/lumico-burial-insurance-review/">
 <h3 class="as-h5">Lumico Burial Insurance Review: Pros &amp; Cons</h3>

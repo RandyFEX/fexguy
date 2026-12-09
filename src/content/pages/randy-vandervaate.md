@@ -13,7 +13,7 @@ source: "live"
 
 <p>Randy is President and Owner of Funeral Funds and has been a licensed insurance agent since 2015.</p>
 
-<p>He is <a href="/licenses/" target="_blank" rel="noreferrer noopener">licensed in most states</a> and has access to the best <a href="/about/" target="_blank" rel="noreferrer noopener">A-rated insurance companies</a> that offer burial, cremation, funeral, and final expense life insurance.</p>
+<p>He is licensed in most states and has access to the best A-rated insurance companies that offer burial, cremation, funeral, and final expense life insurance.</p>
 
 <p>Under Randy’s leadership, <a href="/" target="_blank">Funeral Funds</a> has become a top-rated and nationally respected final expense life insurance agency.</p>
 
@@ -139,6 +139,6 @@ source: "live"
 <li><strong>20 Experts Describe Their Ideal Social Media Tool Features</strong> (<a href="https://www.oddpad.com/20-experts-describe-their-ideal-social-media-tool-features/" target="_blank" rel="noreferrer noopener nofollow">ODDPAD.COM</a>)</li>
 </ul>
 
-<p><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> · <a href="/contact/" target="_blank" rel="noopener">Contact</a></p>
+<p><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> · Contact</p>
 
 <p><a href="tel:8888629456" id="callnowbutton">GET RATES NOW (888) 862-9456</a></p>

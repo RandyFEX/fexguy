@@ -35,7 +35,7 @@ sidebar: true
 
 <h2>Brain cancer burial insurance medical definition &amp; health risks</h2>
 
-<p>Insurance underwriters evaluate brain cancer risk levels by looking at the specific tumor grade and the total time passed since your final treatment ended. Brain cancer involves a malignant growth of abnormal cells in the brain tissue that can impair physical and mental functions. Poor control of this condition can lead to permanent neurological damage or the spread of <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> to other parts of the body, which increases the likelihood of a life insurance claim.</p>
+<p>Insurance underwriters evaluate brain cancer risk levels by looking at the specific tumor grade and the total time passed since your final treatment ended. Brain cancer involves a malignant growth of abnormal cells in the brain tissue that can impair physical and mental functions. Poor control of this condition can lead to permanent neurological damage or the spread of cancer to other parts of the body, which increases the likelihood of a life insurance claim.</p>
 
 <h3>Life insurance companies ask these brain cancer questions</h3>
 
@@ -264,7 +264,7 @@ sidebar: true
 
 <h3>How do anti-seizure medications impact brain cancer insurance underwriting?</h3>
 
-<p>Insurance companies monitor your use of anti-seizure drugs like Keppra or Dilantin to determine the neurological stability of your recovery. If you are taking these medications solely to prevent seizures related to a past tumor surgery, some companies will still offer you competitive rates. However, frequent “breakthrough” seizures or high dosages can signal to an insurer that the brain tissue remains unstable, which will result in a “Guaranteed Issue” benefit rather than <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">immediate coverage.</a></p>
+<p>Insurance companies monitor your use of anti-seizure drugs like Keppra or Dilantin to determine the neurological stability of your recovery. If you are taking these medications solely to prevent seizures related to a past tumor surgery, some companies will still offer you competitive rates. However, frequent “breakthrough” seizures or high dosages can signal to an insurer that the brain tissue remains unstable, which will result in a “Guaranteed Issue” benefit rather than immediate coverage.</p>
 
 <h3>Does a history of brain radiation increase burial insurance premiums?</h3>
 

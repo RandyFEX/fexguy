@@ -92,7 +92,7 @@ sidebar: true
 
 <p>A.M. Best letter grades act as a report card that proves an insurance company is financially strong enough to pay your family’s death claim. Looking at these scores alongside BBB ratings provides a comprehensive view of both the company’s financial position and its customer treatment. Insurers consider your overall health picture because high blood pressure or smoking increases the risk of rupture. Securing coverage while you are stable is the best move, as you never know when a secondary health issue might arise.</p>
 
-<p>Controlled Aneurysm qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with secondary <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">health issues</a>.</p>
+<p>Controlled Aneurysm qualifies people for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Other common health issues with an aneurysm</h2>
 

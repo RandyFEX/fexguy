@@ -22,7 +22,7 @@ sidebar: true
 
 <p><strong>Read My IUL For Police Officers or Firefighters Book</strong></p>
 
-<figure><a href="/iul-book/" target="_blank" rel=" noreferrer noopener"><img fetchpriority="high" decoding="async" loading="eager" width="512" height="768" src="/wp-content/uploads/2026/04/IUL-PLAYBOOK-FREE-IUL-BOOK-PDF-512-X-768.png" alt="IUL Playbook"></a></figure>
+<figure><img fetchpriority="high" decoding="async" loading="eager" width="512" height="768" src="/wp-content/uploads/2026/04/IUL-PLAYBOOK-FREE-IUL-BOOK-PDF-512-X-768.png" alt="IUL Playbook"></figure>
 
 <hr>
 
@@ -451,7 +451,7 @@ The missed premium wake-up call
 
 <p><strong>What is the best life insurance for police officers?</strong></p>
 
-<p>Most police officers get better value from whole life or level term insurance than from an Indexed Universal Life plan.<br>Whole life insurance offers lifetime protection, fixed premiums, and guaranteed cash value growth, all without market risk. Term life provides higher coverage for income replacement during your working years. Both options are clear, affordable, and built for stability, unlike IULs that depend on caps, fees, and market performance. The <a href="/licenses/" target="_blank" rel="noreferrer noopener">Funeral Funds</a> helps police officers find first-day coverage with no waiting period and no gimmicks.</p>
+<p>Most police officers get better value from whole life or level term insurance than from an Indexed Universal Life plan.<br>Whole life insurance offers lifetime protection, fixed premiums, and guaranteed cash value growth, all without market risk. Term life provides higher coverage for income replacement during your working years. Both options are clear, affordable, and built for stability, unlike IULs that depend on caps, fees, and market performance. The Funeral Funds helps police officers find first-day coverage with no waiting period and no gimmicks.</p>
 
 <p><strong>What are the best IUL options for police officers?</strong></p>
 

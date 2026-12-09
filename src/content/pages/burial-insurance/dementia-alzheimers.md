@@ -33,7 +33,7 @@ sidebar: true
 
 <h2>Dementia and Alzheimer’s medical definition &amp; health risks</h2>
 
-<p>Underwriters classify the risk level of <a href="https://en.wikipedia.org/wiki/Dementia" target="_blank" rel="noreferrer noopener">Dementia</a> and Alzheimer’s as a permanent and progressive mortality risk due to the irreversible nature of cognitive decline. Dementia and Alzheimer’s are <a href="/burial-insurance/neurological-disorders/" target="_blank" rel="noreferrer noopener">brain disorders</a> that cause persistent memory loss and confusion, and insurers typically view these diagnoses as high-risk because they eventually impact an individual’s ability to perform daily living activities. These conditions are progressive and only get worse over time.</p>
+<p>Underwriters classify the risk level of <a href="https://en.wikipedia.org/wiki/Dementia" target="_blank" rel="noreferrer noopener">Dementia</a> and Alzheimer’s as a permanent and progressive mortality risk due to the irreversible nature of cognitive decline. Dementia and Alzheimer’s are brain disorders that cause persistent memory loss and confusion, and insurers typically view these diagnoses as high-risk because they eventually impact an individual’s ability to perform daily living activities. These conditions are progressive and only get worse over time.</p>
 
 <p>Because these diseases eventually destroy physical safety and the ability to function, insurance companies require a two-year waiting period to manage the long-term health outlook. Honestly, waiting to get a policy after a diagnosis is a gamble you won’t win because the disease never reverses its course.</p>
 
@@ -59,7 +59,7 @@ sidebar: true
 <li><strong>Common Medications:</strong> Medication stability reduces perceived mortality risk for the insurance company.</li>
 </ul>
 
-<p>Medication stability over time reduces the insurance company’s perceived mortality risk, often allowing you to qualify for better <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>.</p>
+<p>Medication stability over time reduces the insurance company’s perceived mortality risk, often allowing you to qualify for better insurance coverage.</p>
 
 <ul>
 <li><strong>Why it Matters:</strong> The presence of memory drugs determines your risk class instantly. Since these drugs treat a condition that does not improve, I recommend you use a plan that accepts everyone regardless of health.</li>
@@ -75,7 +75,7 @@ sidebar: true
 
 <h2>Dementia &amp; Alzheimer’s with comorbidities</h2>
 
-<p>Insurers evaluate multifaceted health profiles to determine how the interaction between dementia and other chronic conditions increases your overall insurance risk. Because dementia often appears alongside heart disease or past <a href="/burial-insurance/stroke-tia/" target="_blank" rel="noreferrer noopener">strokes</a>, underwriters carefully review these overlapping conditions to assess your total health stability and long-term mortality risk. While physical issues like diabetes matter, the cognitive decline is the primary factor that pushes you toward a guaranteed-issue plan.</p>
+<p>Insurers evaluate multifaceted health profiles to determine how the interaction between dementia and other chronic conditions increases your overall insurance risk. Because dementia often appears alongside heart disease or past strokes, underwriters carefully review these overlapping conditions to assess your total health stability and long-term mortality risk. While physical issues like diabetes matter, the cognitive decline is the primary factor that pushes you toward a guaranteed-issue plan.</p>
 
 <p>It is like trying to fix a leaky faucet while the house is on fire: the memory loss is the fire that underwriters fear most. You must get covered while you can still make legal decisions.</p>
 

@@ -57,7 +57,7 @@ sidebar: true
 <p>Insurance companies evaluate neurological stability to determine policy eligibility.</p>
 
 <ul>
-<li><strong>Testing &amp; Test Results</strong>: Underwriters check for recent flare-ups and any pending procedures or <a href="/burial-insurance/neurological-disorders/" target="_blank" rel="noreferrer noopener">neurological</a> tests that do not have final results yet. They categorize “controlled” as having no new lesions on scans for 12 months, while “uncontrolled” means you have active symptoms or new medical findings.</li>
+<li><strong>Testing &amp; Test Results</strong>: Underwriters check for recent flare-ups and any pending procedures or neurological tests that do not have final results yet. They categorize “controlled” as having no new lesions on scans for 12 months, while “uncontrolled” means you have active symptoms or new medical findings.</li>
 </ul>
 
 <p>Medication stability over time reduces the insurance company’s perceived mortality risk, often allowing you to qualify for better coverage.</p>
@@ -82,7 +82,7 @@ sidebar: true
 
 <p>Getting this insurance now is the only way to avoid higher costs later. As your body wears down, the price of a policy only goes up. You are essentially buying peace of mind for your kids so they aren’t passing the hat when you pass away.</p>
 
-<p>Controlled Multiple Sclerosis qualifies most people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>, even with secondary health issues.</p>
+<p>Controlled Multiple Sclerosis qualifies most people for immediate level burial insurance coverage, even with secondary health issues.</p>
 
 <h2>Other common health issues with multiple sclerosis (MS)</h2>
 

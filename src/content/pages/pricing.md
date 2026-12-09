@@ -237,6 +237,6 @@ FEMALE</th>
 </tbody>
 </table>
 
-<p><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> · <a href="/contact/" target="_blank" rel="noopener">Contact</a></p>
+<p><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> · Contact</p>
 
 <p><a href="tel:8888629456" id="callnowbutton">GET RATES NOW (888) 862-9456</a></p>

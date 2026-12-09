@@ -33,7 +33,7 @@ sidebar: true
 
 <h2>PTSD medical definition &amp; health risks</h2>
 
-<p>Insurers use recent medical history and treatment stability to classify the risk level associated with PTSD. Because PTSD is a <a href="/burial-insurance/mental-health-conditions/" target="_blank" rel="noreferrer noopener">mental health condition</a> that stems from past trauma, it can put a persistent strain on the heart and nervous system through the continuous release of stress hormones, which underwriters assess for long-term cardiovascular impact. If you do not keep the <a href="https://www.mentalhealth.org/what-to-look-for/anxiety-disorders/ptsd" target="_blank" rel="noreferrer noopener nofollow">symptoms</a> under control, they can lead to debilitating anxiety or chronic sleep issues.</p>
+<p>Insurers use recent medical history and treatment stability to classify the risk level associated with PTSD. Because PTSD is a mental health condition that stems from past trauma, it can put a persistent strain on the heart and nervous system through the continuous release of stress hormones, which underwriters assess for long-term cardiovascular impact. If you do not keep the <a href="https://www.mentalhealth.org/what-to-look-for/anxiety-disorders/ptsd" target="_blank" rel="noreferrer noopener nofollow">symptoms</a> under control, they can lead to debilitating anxiety or chronic sleep issues.</p>
 
 <p>Underwriters look for stability because they want to know you can live your life without a constant threat of a medical crisis.</p>
 
@@ -85,7 +85,7 @@ sidebar: true
 
 <p>Insurers evaluate your entire health profile to determine how multiple conditions simultaneously increase your total insurance risk. Because PTSD rarely occurs in isolation and is often paired with high blood pressure, sleep apnea, or heart disease, underwriters must assess how these interconnected health issues impact your long-term stability. Insurers get worried when these stack up because the stress from PTSD can make a physical heart condition much worse.</p>
 
-<p>If you are juggling multiple health issues, you need to lock in a policy now before another diagnosis closes the door on first-day coverage. In my experience, controlled PTSD qualifies seniors for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>, even with secondary health issues.</p>
+<p>If you are juggling multiple health issues, you need to lock in a policy now before another diagnosis closes the door on first-day coverage. In my experience, controlled PTSD qualifies seniors for immediate level burial insurance coverage, even with secondary health issues.</p>
 
 <h2>Other common health issues with PTSD</h2>
 

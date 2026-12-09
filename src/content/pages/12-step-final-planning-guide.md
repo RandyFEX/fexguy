@@ -87,7 +87,7 @@ search: true
 <li>Cremation is not widely available.</li>
 </ul>
 
-<div class="button-link"><a href="/burial-vs-cremation/" target="_blank" rel="noreferrer noopener">READ THE FULL WEEK 2 ARTICLE</a></div>
+<div class="button-link">READ THE FULL WEEK 2 ARTICLE</div>
 
 <h2 id="Week-3-–-Choosing-A-Casket-Or-Urn" class="as-h3"><strong><strong>STEP </strong>3: CHOOSING A CASKET OR URN</strong></h2>
 
@@ -534,6 +534,6 @@ search: true
 <p><strong>Proverbs 18:</strong>10: The name of the Lord is a strong tower; the righteous run into it and are safe.</p>
 
 
-<p><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> · <a href="/contact/" target="_blank" rel="noopener">Contact</a></p>
+<p><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> · Contact</p>
 
 <p><a href="tel:8888629456" id="callnowbutton">GET RATES NOW (888) 862-9456</a></p>

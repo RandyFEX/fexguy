@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 20, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Life Insurance Savings Group is not an actual insurance company<br>• You’ll be connected to agents who may push higher-priced policies<br>• Their ads make coverage sound cheaper and easier than it is<br>• You’re not comparing all companies, just their limited network<br>• Health issues can still raise rates far above what’s advertised<br>• Not shopping independently can cost you thousands over time</p>
 
@@ -136,7 +136,7 @@ sidebar: true
 
 <p><strong>DISCLAIMER:<br>*AIG Companies policies issued by American General Life Insurance Company (AGL), Houston, TX. These are not preneed insurance contracts or agreements. Benefits are payable to the beneficiary or beneficiaries as directed by the owner of policy. Issuing company AGL is responsible for financial obligations of insurance products and is a member of American International Group, Inc. (AIG), Forms and plan provisions may vary by state. Plan not available in all states. Suicide and other limits may apply. Rates effective as of 1/20/21. **Sourced from: https://www.consumer.ftc.gov/articles/0301-funeral-cost-and-pricing-checklist#Calculating. SelectQuote Insurance Services, SelectQuote Insurance Agency. @2022 SelectQuote Insurance Services. All rights reserved.</strong></p>
 
-<p>This disclaimer clearly states that the <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">guaranteed issue</a> policies sold through this commercial are from AIG.</p>
+<p>This disclaimer clearly states that the guaranteed issue policies sold through this commercial are from AIG.</p>
 
 <p>The danger is that you will not be able to compare rates and policies from other companies to get the best deal possible. You will also be stuck with a policy that has a two-year waiting period before your beneficiaries can collect the full death benefit. And, if you die of natural causes within those first two years, your beneficiaries will only receive your premiums back plus an additional amount set by the contract.</p>
 
@@ -154,17 +154,17 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/aarp-life-insurance-review/">
+<div>
 <h3 class="as-h5">AARP life insurance review: is it worth it?</h3>
-</a>  <a href="/lincoln-heritage-funeral-advantage-review/">
+  
 <h3 class="as-h5">Lincoln Heritage Funeral Advantage review: worst insurance ever?</h3>
-</a>  <a href="/trustage-life-insurance-review/">
+  
 <h3 class="as-h5">TruStage burial insurance review: pros &amp; cons</h3>
-</a>  <a href="/trustage-price-increase/">
+  <a href="/trustage-price-increase/">
 <h3 class="as-h5">TruStage price increase</h3>
 </a>  <a href="/lumico-burial-insurance-review/">
 <h3 class="as-h5">Lumico burial insurance review: pros &amp; cons</h3>

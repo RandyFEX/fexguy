@@ -93,7 +93,7 @@ sidebar: true
 <p><strong>Final expense insurance can provide funds that will help pay for:</strong></p>
 
 <ul>
-<li><a href="/how-much-does-a-funeral-cost/" target="_blank" rel="noreferrer noopener">Funeral costs</a></li>
+<li>Funeral costs</li>
 <li>Burial cost</li>
 <li>Medical bills not covered by Medicare or Medicaid (up to $50,000)</li>
 <li>Debts</li>

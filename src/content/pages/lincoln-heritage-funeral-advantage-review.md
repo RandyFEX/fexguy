@@ -259,7 +259,7 @@ Shop elsewhere first if you:
 
 The best alternatives are simplified issue whole life policies from highly rated companies that offer immediate first-day protection. These carriers use short health questionnaires to decide eligibility but don't require medical exams.
 
-Competitors like [Aetna](/aetna-burial-insurance-review/), [Trinity Life](/trinity-life-insurance-review/) and [Family Benefit Life](/family-benefit-life-burial-insurance-review/) routinely approve applicants for first-day coverage, and [Aflac](/aflac-burial-insurance-review/) and Mutual of Omaha are worth comparing too. Every insurer has its own health rules, so one of these companies can approve first-day coverage for someone Lincoln Heritage would place on its modified plan. Some competitors also offer graded or modified plans, so always ask which plan you qualify for before you buy. Which company is best depends on your age, health and state.
+Competitors like Aetna, Trinity Life and Family Benefit Life routinely approve applicants for first-day coverage, and Aflac and Mutual of Omaha are worth comparing too. Every insurer has its own health rules, so one of these companies can approve first-day coverage for someone Lincoln Heritage would place on its modified plan. Some competitors also offer graded or modified plans, so always ask which plan you qualify for before you buy. Which company is best depends on your age, health and state.
 
 ## What this means for you
 

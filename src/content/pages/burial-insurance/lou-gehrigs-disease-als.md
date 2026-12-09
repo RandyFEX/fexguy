@@ -76,9 +76,9 @@ sidebar: true
 
 <p>Insurers evaluate how overlapping health profiles influence the total insurance risk for every applicant. If ALS is paired with heart disease or diabetes, the underwriting method can become much more restrictive due to the heightened medical complexity. Guarantee Trust Life remains a strong option for a graded plan in these cases.</p>
 
-<p>If your condition has worsened significantly, Gerber Life will still accept your application regardless of your other <a href="/burial-insurance/neurological-disorders/" target="_blank" rel="noreferrer noopener">health problems</a>. You need to get this insurance now because additional health issues often arise as the disease progresses.</p>
+<p>If your condition has worsened significantly, Gerber Life will still accept your application regardless of your other health problems. You need to get this insurance now because additional health issues often arise as the disease progresses.</p>
 
-<p>A very limited first-day exception for ALS (Lou Gehrig’s Disease) may exist through certain companies in some states for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>, depending on your other health issues.</p>
+<p>A very limited first-day exception for ALS (Lou Gehrig’s Disease) may exist through certain companies in some states for immediate level burial insurance coverage, depending on your other health issues.</p>
 
 <h2>Other common health issues with Lou Gehrig’s disease (ALS)</h2>
 

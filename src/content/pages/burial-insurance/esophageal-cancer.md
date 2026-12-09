@@ -63,7 +63,7 @@ sidebar: true
 
 <p>The correct use of medications over time should reduce your mortality risk, allowing the insurance companies to offer you better coverage options.</p>
 
-<p>Why it Matters: Your specific <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> stage and the time since your last treatment determine your policy’s risk class and monthly premium.</p>
+<p>Why it Matters: Your specific cancer stage and the time since your last treatment determine your policy’s risk class and monthly premium.</p>
 
 <h3>Esophageal cancer burial insurance prescription medication classes</h3>
 
@@ -175,7 +175,7 @@ sidebar: true
 
 <h3>James’s story</h3>
 
-<p>James beat esophageal cancer three years ago after a long battle with radiation and surgery. He thought no one would ever give him <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a> because his survival was once in doubt. Since he had been treatment-free for over 2 years, I helped him find a plan with Family Benefit Life. He obtained a $15,000 policy that pays in full from the first day. This coverage allowed him to protect his wife from funeral costs while saving him 30% compared to higher-risk plans.</p>
+<p>James beat esophageal cancer three years ago after a long battle with radiation and surgery. He thought no one would ever give him first-day coverage because his survival was once in doubt. Since he had been treatment-free for over 2 years, I helped him find a plan with Family Benefit Life. He obtained a $15,000 policy that pays in full from the first day. This coverage allowed him to protect his wife from funeral costs while saving him 30% compared to higher-risk plans.</p>
 
 <h3>Martha’s story</h3>
 

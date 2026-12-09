@@ -27,7 +27,7 @@ sidebar: true
 <li><strong>Solutions for Every Outcome:</strong> If a stroke has caused lasting physical challenges that require help with daily activities<strong>,</strong> a Guaranteed Issue plan ensures your family is protected regardless of your medical history.</li>
 </ul>
 
-<p>I have helped countless families navigate the confusing world of final expense insurance after a brain health scare. Many carriers now offer <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">immediate-coverage</a> options for people who manage their condition with the right medication. Most people will have no trouble qualifying for an affordable policy that starts protecting their family on day one.</p>
+<p>I have helped countless families navigate the confusing world of final expense insurance after a brain health scare. Many carriers now offer immediate-coverage options for people who manage their condition with the right medication. Most people will have no trouble qualifying for an affordable policy that starts protecting their family on day one.</p>
 
 <figure><img fetchpriority="high" decoding="async" loading="eager" width="1024" height="536" src="/wp-content/uploads/2026/01/Stroke-TIA-Burial-Insurance-Image-1024x536.png" alt=""></figure>
 
@@ -261,7 +261,7 @@ sidebar: true
 
 <h3>How do burial insurance companies distinguish between a TIA and a major stroke?</h3>
 
-<p>Insurance underwriters perform a quick background check on your prescriptions to determine if you suffered permanent <a href="/burial-insurance/neurological-disorders/" target="_blank" rel="noreferrer noopener">neurological</a> damage or a minor event. A TIA acts like a warning shot that misses the target without leaving you in a wheelchair or requiring constant care. Since these events resolve quickly, underwriters treat you with more respect and offer lower rates than they give to major stroke victims. This distinction saves you or your family money on premiums and leaves more cash behind for your kids.</p>
+<p>Insurance underwriters perform a quick background check on your prescriptions to determine if you suffered permanent neurological damage or a minor event. A TIA acts like a warning shot that misses the target without leaving you in a wheelchair or requiring constant care. Since these events resolve quickly, underwriters treat you with more respect and offer lower rates than they give to major stroke victims. This distinction saves you or your family money on premiums and leaves more cash behind for your kids.</p>
 
 <h3>Will blood thinners for TIA affect my burial insurance eligibility?</h3>
 

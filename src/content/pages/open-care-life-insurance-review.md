@@ -422,7 +422,7 @@ The “State-Regulated” mailer
 
 <p>The best alternatives to Open Care are top-rated insurers that issue simplified-issue whole life coverage. These companies ask a few health questions, but the reward is immediate protection and lower premiums.</p>
 
-<p>I, the <a href="/licenses/" target="_blank" rel="noreferrer noopener">Final Expenses Guy</a>, work with some of the highest-rated and strongest insurance companies in the United States, with an A or better rating from <a href="https://en.wikipedia.org/wiki/AM_Best" target="_blank" rel="noreferrer noopener">A.M. Best</a>.</p>
+<p>I, the Final Expenses Guy, work with some of the highest-rated and strongest insurance companies in the United States, with an A or better rating from <a href="https://en.wikipedia.org/wiki/AM_Best" target="_blank" rel="noreferrer noopener">A.M. Best</a>.</p>
 
 <p><strong>This means </strong>they are financially secure and have a long history of promptly paying claims. They also specialize in smaller policies built for final expenses, funeral costs, and family protection.</p>
 

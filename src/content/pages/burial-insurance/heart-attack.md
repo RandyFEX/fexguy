@@ -78,7 +78,7 @@ sidebar: true
 
 <h3>Heart attack prescription medication classes</h3>
 
-<p>Your daily medications verify that your <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">heart condition</a> is medically managed and stable.</p>
+<p>Your daily medications verify that your heart condition is medically managed and stable.</p>
 
 <ul>
 <li><strong>Antiplatelets</strong>: Plavix or Brilinta are used to keep blood flowing smoothly through stents or repaired arteries.</li>
@@ -90,7 +90,7 @@ sidebar: true
 
 <p>Multiple health problems change your total insurance risk because heart attacks often happen alongside other problems like diabetes or irregular heartbeats. Having multiple medical issues at once makes the insurance company look closer at your file to see how those grouped conditions affect your life. If you have multiple health issues, it is even more important to lock in coverage now while you are stable, rather than waiting for a secondary condition to worsen and raise your rates.</p>
 
-<p>Controlled Heart Attack history qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>, even with secondary health issues.</p>
+<p>Controlled Heart Attack history qualifies people for immediate level burial insurance coverage, even with secondary health issues.</p>
 
 <h2>Other common health issues with heart attack</h2>
 

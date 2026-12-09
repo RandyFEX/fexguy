@@ -100,7 +100,7 @@ sidebar: true
 
 <p><br><strong>SIMPLIFIED ISSUE WITH LEVEL DEATH BENEFIT</strong></p>
 
-<p>Simplified issue whole life insurance is a burial insurance policy you can buy from age 50-to 85. The monthly premium is guaranteed to never increase through the policy’s life. You will be covered immediately from day one and will not have a <a href="/burial-insurance/life-insurance-with-no-waiting-period/" target="_blank" rel="noreferrer noopener">waiting period</a>.</p>
+<p>Simplified issue whole life insurance is a burial insurance policy you can buy from age 50-to 85. The monthly premium is guaranteed to never increase through the policy’s life. You will be covered immediately from day one and will not have a waiting period.</p>
 
 <p>This policy provides a 100% death benefit when the policy is issued.&#160; If you cross the street, get hit by a bus, and die the next day after your policy is approved, your beneficiaries will receive the full death benefit.</p>
 

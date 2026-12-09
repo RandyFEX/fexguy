@@ -28,7 +28,7 @@ sidebar: true
 <li><strong>Amputations change everything</strong> and usually require a shift to a specialized provider like Gerber Life to ensure your family is protected.</li>
 </ul>
 
-<p>Some carriers have expanded <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">immediate-coverage options</a> for seniors with controlled diabetic neuropathy. Most seniors will have no trouble qualifying for and affording an instant-approval policy.</p>
+<p>Some carriers have expanded immediate-coverage options for seniors with controlled diabetic neuropathy. Most seniors will have no trouble qualifying for and affording an instant-approval policy.</p>
 
 <figure><img fetchpriority="high" decoding="async" loading="eager" width="1024" height="536" src="/wp-content/uploads/2026/01/Diabetic-Neuropathy-Burial-Insurance-Image-1024x536.png" alt=""></figure>
 
@@ -81,7 +81,7 @@ sidebar: true
 
 <h2><strong>Diabetic neuropathy with comorbidities</strong></h2>
 
-<p>Compound health profiles influence total insurance risk by showing how <a href="/burial-insurance/diabetes/" target="_blank" rel="noreferrer noopener">diabetes</a> affects other major organs, such as the heart and kidneys. Insurers look at “comorbidity issues” such as congestive heart failure, COPD, or high blood pressure when you have nerve damage. If you have had a recent hospitalization within the last two weeks, insurers will likely be wary of offering coverage immediately. Having multiple health issues means you need to act now before your health changes even more.</p>
+<p>Compound health profiles influence total insurance risk by showing how diabetes affects other major organs, such as the heart and kidneys. Insurers look at “comorbidity issues” such as congestive heart failure, COPD, or high blood pressure when you have nerve damage. If you have had a recent hospitalization within the last two weeks, insurers will likely be wary of offering coverage immediately. Having multiple health issues means you need to act now before your health changes even more.</p>
 
 <p>Controlled diabetic neuropathy can qualify seniors for immediate level burial insurance coverage with certain companies in some states, depending on any secondary health issues.</p>
 

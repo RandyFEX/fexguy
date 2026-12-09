@@ -187,7 +187,7 @@ sidebar: true
 
 <p>Having burial insurance gives flexibility to your loved ones since a particular funeral home does not hold the funds. Your family won’t be locked into your funeral choices a decade ago. They can decide where and how to organize your funeral according to your wishes.</p>
 
-<p>Burial insurance is easy to get.&#160;You can purchase the policy online or on the phone without being subject to a <a href="/burial-insurance/life-insurance-no-exam/" target="_blank" rel="noreferrer noopener">medical exam</a> or health questions.</p>
+<p>Burial insurance is easy to get.&#160;You can purchase the policy online or on the phone without being subject to a medical exam or health questions.</p>
 
 <p><strong>You can still qualify for burial insurance if you need coverage but have some medical issues.</strong></p>
 

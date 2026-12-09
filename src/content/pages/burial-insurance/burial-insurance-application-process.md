@@ -84,7 +84,7 @@ sidebar: true
 
 <p><strong>Types of Final Expense Insurance</strong></p>
 
-<p><strong>Simplified Issue</strong>: this type of policy is a simplified version of regular insurance. It does not require a <a rel="noreferrer noopener" href="/burial-insurance/life-insurance-no-exam/" target="_blank">medical exam</a>, but some health questions will be asked on the application. This final expense life insurance no exam has immediate coverage starting on the first day.</p>
+<p><strong>Simplified Issue</strong>: this type of policy is a simplified version of regular insurance. It does not require a medical exam, but some health questions will be asked on the application. This final expense life insurance no exam has immediate coverage starting on the first day.</p>
 
 <p>If you answer NO to the health questions, your coverage will be approved. Part of the underwriting process is a background check on medical history, prescription medication, and motor vehicle records.</p>
 
@@ -92,7 +92,7 @@ sidebar: true
 
 <p>As long as the policy is available in your state and you fall in the age bracket, the company is guaranteed to offer you a policy.</p>
 
-<p>If you have a pre-existing health condition that makes it impossible to qualify for traditional life insurance, you should consider a <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">guaranteed issue</a> policy. GI policy comes with a graded death benefit or a two-year waiting period.</p>
+<p>If you have a pre-existing health condition that makes it impossible to qualify for traditional life insurance, you should consider a guaranteed issue policy. GI policy comes with a graded death benefit or a two-year waiting period.</p>
 
 <p><strong>Features of Final Expense Insurance</strong>:</p>
 

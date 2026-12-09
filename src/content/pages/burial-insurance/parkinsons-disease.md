@@ -26,7 +26,7 @@ sidebar: true
 <li><strong>Mobility Defines Your Options:</strong> The transition from walking independently to using a cane or walker is a major turning point for underwriters. Applying while you are still fully mobile is the best way to avoid graded or modified plans.</li>
 <li><strong>ADLs are the Ultimate Red Flag:</strong> Needing help with activities of daily living (bathing, dressing, or eating) will move you into a guaranteed issue category. I recommend locking in a plan before these physical limitations develop to save on premiums.</li>
 <li><strong>Sinemet and Standard Meds Help:</strong> Consistently taking common Parkinson’s medications like Sinemet is considered a positive. It proves you are under a doctor’s care and managing your symptoms, which helps stabilize your insurance profile.</li>
-<li><strong>Cognitive Health Matters:</strong> If the condition has progressed to include memory issues or <a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">dementia</a>, traditional plans will likely decline the application. In these cases, a guaranteed issue policy is the most reliable way to ensure your family is protected.</li>
+<li><strong>Cognitive Health Matters:</strong> If the condition has progressed to include memory issues or dementia, traditional plans will likely decline the application. In these cases, a guaranteed issue policy is the most reliable way to ensure your family is protected.</li>
 </ul>
 
 <p>Some insurance carriers have expanded immediate coverage options for people with controlled <a href="https://en.wikipedia.org/wiki/Parkinson%27s_disease" target="_blank" rel="noreferrer noopener">Parkinson’s Disease</a>. Most people will have no trouble qualifying for and affording an instant-approval policy if they apply before <a href="https://www.mayoclinic.org/diseases-conditions/parkinsons-disease/symptoms-causes/syc-20376055" target="_blank" rel="noreferrer noopener nofollow">symptoms</a> require significant assistance with daily routines.</p>
@@ -68,7 +68,7 @@ sidebar: true
 
 <h3>Parkinson’s disease prescription medication classes</h3>
 
-<p>Specific drug categories indicate the severity of <a href="/burial-insurance/neurological-disorders/" target="_blank" rel="noreferrer noopener">neurological impairment</a> to the life insurance underwriter.</p>
+<p>Specific drug categories indicate the severity of neurological impairment to the life insurance underwriter.</p>
 
 <ul>
 <li><strong>Dopamine Promoters:</strong> Sinemet remains the gold standard for symptom management and is easily recognized by every insurance carrier.</li>
@@ -78,9 +78,9 @@ sidebar: true
 
 <h2>Parkinson’s disease with comorbidities</h2>
 
-<p>Insurers evaluate compound health profiles to determine each applicant’s total insurance risk. If you have a primary condition alongside a past <a href="/burial-insurance/stroke-tia/" target="_blank" rel="noreferrer noopener">stroke</a>, heart disease, or kidney issues, the underwriter will prioritize the most severe mortality threat when calculating your premium. Carriers specifically watch for Parkinson’s-related complications like dementia or recurrent pneumonia.</p>
+<p>Insurers evaluate compound health profiles to determine each applicant’s total insurance risk. If you have a primary condition alongside a past stroke, heart disease, or kidney issues, the underwriter will prioritize the most severe mortality threat when calculating your premium. Carriers specifically watch for Parkinson’s-related complications like dementia or recurrent pneumonia.</p>
 
-<p>These secondary issues make it harder to find a level plan, so you must secure coverage before your health profile becomes too complex. Controlled Parkinson’s Disease qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with secondary health issues.</p>
+<p>These secondary issues make it harder to find a level plan, so you must secure coverage before your health profile becomes too complex. Controlled Parkinson’s Disease qualifies people for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Other common health issues with Parkinson’s</h2>
 

@@ -16,13 +16,13 @@ source: "live"
 
 <p>My business began under the Funeral Funds of America name and operated as Final Expense Guy from 2025 until 2026.</p>
 
-<p>I’m a national independent life insurance agent <a href="/licenses/" target="_blank" rel="noreferrer noopener">licensed in most states</a> with my main office located in the Dallas, TX area.</p>
+<p>I’m a national independent life insurance agent licensed in most states with my main office located in the Dallas, TX area.</p>
 
 <p>I’ve been a licensed agent for over a decade and I’ve helped or quoted well over 10,000 insurance shoppers regardless of age or health.</p>
 
 <p>I work with strategic A+ rated insurance companies to get my clients the best and lowest cost term and whole life insurance coverage.</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">MY LICENSE NUMBERS</a><br><a href="/randy-vandervaate/" target="_blank" rel="noreferrer noopener">MY MEDIA, FEATURED PUBLICATIONS &amp; ARTICLES</a></p>
+<p>MY LICENSE NUMBERS<br>MY MEDIA, FEATURED PUBLICATIONS &amp; ARTICLES</p>
 
 <figure class="randy-portrait"><img fetchpriority="high" decoding="async" loading="eager" width="500" height="500" src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png" alt=""></figure>
 

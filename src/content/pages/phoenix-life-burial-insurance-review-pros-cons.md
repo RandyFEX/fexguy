@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 17, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Phoenix Life offers first-day coverage but usually costs more than competitors<br>• Lower financial ratings mean it’s not as strong as top insurers<br>• Health issues can disqualify you from their best plans quickly<br>• Coverage shrinks with age, limiting what older applicants can qualify for<br>• Many people overpay when better companies offer similar or lower rates<br>• It works best only for specific health conditions that other companies reject</p>
 
@@ -166,7 +166,7 @@ sidebar: true
 
 <p>If any of the following answers YES, the application should not be completed or submitted.</p>
 
-<p><strong>1.</strong> Are you currently hospitalized, or do you require the assistance of another person in performing any of the following <a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">activities of daily living</a>: bathing, dressing, toileting, eating, walking, or continence? (Yes – No)</p>
+<p><strong>1.</strong> Are you currently hospitalized, or do you require the assistance of another person in performing any of the following activities of daily living: bathing, dressing, toileting, eating, walking, or continence? (Yes – No)</p>
 
 <p><strong>2.</strong> In the past 12 months, have you been confined to a nursing facility or received hospice care, or have you used <a href="/burial-insurance/oxygen-use/" target="_blank" rel="noreferrer noopener">oxygen</a> equipment to assist in breathing?  (Yes – No) </p>
 
@@ -477,17 +477,17 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/aarp-life-insurance-review/">
+<div>
 <h3 class="as-h5">AARP life insurance review: is it worth it?</h3>
-</a>  <a href="/lincoln-heritage-funeral-advantage-review/">
+  
 <h3 class="as-h5">Lincoln Heritage Funeral Advantage review: worst insurance ever?</h3>
-</a>  <a href="/trustage-life-insurance-review/">
+  
 <h3 class="as-h5">TruStage burial insurance review: pros &amp; cons</h3>
-</a>  <a href="/trustage-price-increase/">
+  <a href="/trustage-price-increase/">
 <h3 class="as-h5">TruStage price increase</h3>
 </a>  <a href="/lumico-burial-insurance-review/">
 <h3 class="as-h5">Lumico burial insurance review: pros &amp; cons</h3>

@@ -405,7 +405,7 @@ sidebar: true
 
 <p>Funeral Funds as an approved agency to sell their life insurance products. GTL does not have any agents that work within the company to help you buy their insurance products.</p>
 
-<p>Working with an independent agency like Funeral Funds allows us to shop many <a href="/a-z-companies/" target="_blank" rel="noreferrer noopener">other life insurance companies</a> to see who will give you the best pricing and 1st-day coverage or benefits.</p>
+<p>Working with an independent agency like Funeral Funds allows us to shop many other life insurance companies to see who will give you the best pricing and 1st-day coverage or benefits.</p>
 
 <h3 id="h-are-any-health-conditions-not-accepted-by-guarantee-trust-life">Are any health conditions not accepted by Guarantee Trust Life?</h3>
 

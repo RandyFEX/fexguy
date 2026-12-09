@@ -35,7 +35,7 @@ sidebar: true
 
 <p>Underwriters determine your final expense insurance eligibility by reviewing the exact number of months that have passed since your last active <a href="https://www.mayoclinic.org/diseases-conditions/colon-cancer/diagnosis-treatment/drc-20353674" target="_blank" rel="noreferrer noopener nofollow">cancer treatment</a> to confirm long-term stability. Colorectal cancer is a disease where abnormal cells in your colon or rectum grow and spread without control, and this unpredictable growth pattern increases the statistical risk of a death claim for the insurance company.</p>
 
-<p>Poor control of this condition can lead to the <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> spreading to other organs, like the liver or <a href="/burial-insurance/lung-cancer/" target="_blank" rel="noreferrer noopener">lungs</a>. This spread makes it much harder to find <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">low-cost insurance</a> because the health risk becomes too high for standard plans.</p>
+<p>Poor control of this condition can lead to the cancer spreading to other organs, like the liver or <a href="/burial-insurance/lung-cancer/" target="_blank" rel="noreferrer noopener">lungs</a>. This spread makes it much harder to find low-cost insurance because the health risk becomes too high for standard plans.</p>
 
 <h3>Life insurance companies ask these colorectal cancer questions</h3>
 

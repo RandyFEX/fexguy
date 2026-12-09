@@ -150,7 +150,7 @@ then sign up for whole body donation.</p>
 
 <p><strong>It’s possible that the body donation program may decline to accept your body donation; therefore, you need to be prepared and have a backup plan.</strong></p>
 
-<p>You need to have something to cover the cost of your funeral and other final expenses. Having <a href="/the-importance-of-burial-insurance/" target="_blank" rel="noreferrer noopener">burial insurance</a>, <a href="/final-expense-life-insurance-complete-guide/" target="_blank" rel="noreferrer noopener">final expense</a> insurance, or funeral insurance to cover the cost of your end-of-life expenses will lift the financial burden on your family.</p>
+<p>You need to have something to cover the cost of your funeral and other final expenses. Having <a href="/the-importance-of-burial-insurance/" target="_blank" rel="noreferrer noopener">burial insurance</a>, final expense insurance, or funeral insurance to cover the cost of your end-of-life expenses will lift the financial burden on your family.</p>
 
 <h2 id="donating-your-body-to-science"><br><strong>Donating your body to science: frequently asked questions </strong></h2>
 

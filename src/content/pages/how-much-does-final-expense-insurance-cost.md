@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 20, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Sample rates on our site for $10,000 of coverage run from about $22 to $146 a month, depending on age and sex<br>• Age and health are the biggest factors driving your monthly cost<br>• Guaranteed issue plans cost more and give you less value<br>• Smokers and serious health issues can double your premium<br>• Waiting to buy almost always means higher prices later<br>• Not comparing companies can cost you hundreds or thousands extra</p>
 
@@ -57,7 +57,7 @@ sidebar: true
 
 <h2 id="what-is-final-expense-insurance"><strong>What is final expense insurance?</strong></h2>
 
-<p><a rel="noreferrer noopener" href="/final-expense-life-insurance-complete-guide/" target="_blank">Final expense insurance</a> is also called funeral insurance, cremation, or burial insurance.</p>
+<p>Final expense insurance is also called funeral insurance, cremation, or burial insurance.</p>
 
 <p>What is final expense insurance? Final expense insurance is a form of whole life insurance that provides funds for burial, funeral, and other end-of-life expenses. Burial insurance is different from prepaid burial plans. The funeral home is the beneficiary of preneed funeral insurance. While you can designate a beneficiary if you purchase burial insurance.</p>
 
@@ -93,11 +93,11 @@ sidebar: true
 
 <p><strong>Guaranteed Issue Final Expense Insurance</strong>: is also called final expense insurance no exam, no questions asked. Your approval is guaranteed regardless of your medical condition. This is the best option for people with significant health problems who cannot qualify for traditional life insurance. </p>
 
-<p>Here are our <a rel="noreferrer noopener" href="/burial-insurance/top-10-final-expense-life-insurance-companies/" target="_blank">Top 10 Final Expense insurance companies</a>.</p>
+<p>Here are our Top 10 Final Expense insurance companies.</p>
 
 <p><br><strong>ADVANTAGES OF GUARANTEED COVERAGE BURIAL INSURANCE</strong></p>
 
-<p><strong>Guaranteed acceptance</strong> <strong>life insurance</strong>: every applicant will be approved regardless of any medical condition. <a rel="noreferrer noopener" href="/finding-affordable-burial-insurance/" target="_blank">Burial insurance</a> is particularly beneficial to people with:</p>
+<p><strong>Guaranteed acceptance</strong> <strong>life insurance</strong>: every applicant will be approved regardless of any medical condition. Burial insurance is particularly beneficial to people with:</p>
 
 <ul>
 <li>Alzheimer’s disease</li>
@@ -230,12 +230,12 @@ sidebar: true
 <p><strong>What these samples do and don’t tell you:</strong></p>
 
 <ul>
-<li><strong>Source and date</strong>: Copied from the pricing tables on our <a href="/family-benefit-life-burial-insurance-review/" target="_blank" rel="noreferrer noopener">Family Benefit Life</a>, <a href="/aetna-burial-insurance-review/" target="_blank" rel="noreferrer noopener">Aetna</a>, and <a href="/guarantee-trust-life-insurance-review/" target="_blank" rel="noreferrer noopener">Guarantee Trust Life</a> reviews (pages last updated May and June 2026). Those pages don’t say when the rates were quoted, and they are for illustration only and subject to change.</li>
+<li><strong>Source and date</strong>: Copied from the pricing tables on our Family Benefit Life, Aetna, and Guarantee Trust Life reviews (pages last updated May and June 2026). Those pages don’t say when the rates were quoted, and they are for illustration only and subject to change.</li>
 <li><strong>Billing period</strong>: The source tables don’t label it; we show them as monthly premiums, consistent with the monthly figures quoted elsewhere on this site.</li>
 <li><strong>Plan type</strong>: The Family Benefit Life and Aetna pages don’t say which plan or rate class their samples are for. The Guarantee Trust Life samples are for its graded Heritage Plan, the plan that review covers.</li>
 <li><strong>Tobacco</strong>: Not stated for Family Benefit Life or Aetna. Our Guarantee Trust Life review notes that it charges smokers non-smoker rates.</li>
 <li><strong>State</strong>: Not stated. Rates and plan availability vary by state.</li>
-<li><strong>Trinity Life</strong>: The sample rates on our <a href="/trinity-life-insurance-review/" target="_blank" rel="noreferrer noopener">Trinity Life review</a> match Family Benefit Life’s at ages 50, 60, 70, and 80, so they aren’t repeated here.</li>
+<li><strong>Trinity Life</strong>: The sample rates on our Trinity Life review match Family Benefit Life’s at ages 50, 60, 70, and 80, so they aren’t repeated here.</li>
 <li><strong>Guaranteed issue</strong>: None of these samples are for a guaranteed issue plan with a two-year waiting period.</li>
 </ul>
 
@@ -279,7 +279,7 @@ sidebar: true
 
 <p>Like any other company, life insurance companies are in business to make money. For this reason, they want to insure people are going to pay their premiums for a long time. Since smoking increases your chances of dying from various diseases, you are considered at a higher risk to insure than someone who does not smoke.</p>
 
-<p>The increased risk of <a href="/what-to-do-when-a-loved-one-dies/" target="_blank" rel="noreferrer noopener">dying</a> makes it more expensive for tobacco users to purchase life insurance.</p>
+<p>The increased risk of dying makes it more expensive for tobacco users to purchase life insurance.</p>
 
 <p><strong>Policy type and amount of Coverage</strong></p>
 
@@ -291,7 +291,7 @@ sidebar: true
 
 <h2 id="how-much-final-expense-insurance-do-i-need"><br><strong>How much final expense insurance do I need?</strong></h2>
 
-<p>The amount of final expense <a rel="noreferrer noopener" href="/how-much-burial-insurance-do-i-need/" target="_blank">insurance we need</a> depends upon our final wishes. Use these questions to help you compute how much life insurance you need:</p>
+<p>The amount of final expense insurance we need depends upon our final wishes. Use these questions to help you compute how much life insurance you need:</p>
 
 <ol>
 <li>Do you want burial or cremation?</li>
@@ -328,7 +328,7 @@ sidebar: true
 
 <p><br><strong>THROUGH THE MAIL</strong></p>
 
-<p>Another way of applying is through an <a rel="noreferrer noopener" href="/burial-insurance/burial-insurance-application-process/" target="_blank">application</a> letter you receive through the mail. This is an easy way of getting your burial insurance policy, <strong>BUT</strong> be cautious because final expense insurance purchased this way not be the best plan for you and your family.</p>
+<p>Another way of applying is through an application letter you receive through the mail. This is an easy way of getting your burial insurance policy, <strong>BUT</strong> be cautious because final expense insurance purchased this way not be the best plan for you and your family.</p>
 
 <p>Mail-order life insurance policy doesn’t require a medical exam or health questions. They usually offer guaranteed issue life insurance policies which are capped at $10,000-$15,000. These policies are useful if you have severe and life-threatening pre-existing medical conditions. If you’re in fair to good health, you will pay much more for these policies than if you were to answer a few health questions.</p>
 
@@ -482,7 +482,7 @@ sidebar: true
 
 <p><br><strong>What are some of the top-rated senior final expense life insurance companies?</strong></p>
 
-<p>Some of the top-rated final expense life insurance companies for seniors include Trinity Life Insurance, Family Benefit Life, Guarantee Trust Life, Royal Neighbors (check out our <a href="/burial-insurance/top-10-final-expense-life-insurance-companies/" target="_blank" rel="noreferrer noopener">top 10 final expense companies</a>.) </p>
+<p>Some of the top-rated final expense life insurance companies for seniors include Trinity Life Insurance, Family Benefit Life, Guarantee Trust Life, Royal Neighbors (check out our top 10 final expense companies.) </p>
 
 <p><br><strong>How does final expense insurance work?</strong></p>
 
@@ -512,18 +512,18 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/finding-affordable-burial-insurance/">
+<div>
 <h3 class="as-h5">Key to finding affordable burial insurance</h3>
-</a>  <a href="/life-insurance-for-hiv-positive/">
+  <a href="/life-insurance-for-hiv-positive/">
 <h3 class="as-h5">Life insurance for HIV positive [use caution]</h3>
 </a>  <a href="/funeral-plan-insurance-policies/">
 <h3 class="as-h5">Funeral plan insurance policies</h3>
-</a>  <a href="/final-expense-life-insurance-complete-guide/">
+</a>  
 <h3 class="as-h5">Final expense whole life insurance complete guide</h3>
-</a>  <a href="/what-to-do-when-a-loved-one-dies/">
+  
 <h3 class="as-h5">What to do when a loved one dies</h3>
-</a></div>
+</div>

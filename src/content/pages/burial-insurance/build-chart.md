@@ -49,7 +49,7 @@ sidebar: true
 
 <p>Insurers use these tables and ratings as a guideline, not a punishment.</p>
 
-<p>The key is to let the <a href="/licenses/" target="_blank" rel="noreferrer noopener">Funeral Funds</a> match your current build to a company whose chart fits your frame rather than trying to fit yourself into one company’s chart.</p>
+<p>The key is to let the Funeral Funds match your current build to a company whose chart fits your frame rather than trying to fit yourself into one company’s chart.</p>
 
 <hr>
 

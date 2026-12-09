@@ -73,7 +73,7 @@ sidebar: true
 
 <p>Mixed medical histories raise your total insurance risk by showing how Huntington’s Disease, paired with heart or blood sugar issues, complicates your overall health. When you manage brain-related decline along with diabetes or heart disease, underwriters look much closer because these grouped health problems increase the chance of sudden physical setbacks. They look for “red flags” like a history of depression or suicidal thoughts, which are common with brain-related conditions. Choking risks or frequent lung infections also increase the insurance risk.</p>
 
-<p>Controlled Huntington’s Disease may qualify some seniors for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> with a small number of companies, depending on their state and secondary health issues.</p>
+<p>Controlled Huntington’s Disease may qualify some seniors for immediate level burial insurance coverage with a small number of companies, depending on their state and secondary health issues.</p>
 
 <h2>Other common health issues with Huntington’s disease</h2>
 
@@ -243,7 +243,7 @@ sidebar: true
 
 <h3>Can you get burial insurance if you have Huntington’s disease?</h3>
 
-<p>Insurance companies approve permanent burial insurance for applicants with Huntington’s Disease because specialized final expense carriers offer guaranteed-issue plans that bypass medical history entirely. Traditional term life insurance will almost certainly decline your application once they see a <a href="/burial-insurance/neurological-disorders/" target="_blank" rel="noreferrer noopener">neurological condition</a> on your record. Honestly, it just does not make sense to waste your time with big-name companies that want you to be perfect. Guaranteed-issue policies do not ask a single health question or require a medical exam. Your approval is 100% certain as long as you meet the age requirements for the state-regulated policies in your area. This ensures you can protect your family without jumping through corporate hoops.</p>
+<p>Insurance companies approve permanent burial insurance for applicants with Huntington’s Disease because specialized final expense carriers offer guaranteed-issue plans that bypass medical history entirely. Traditional term life insurance will almost certainly decline your application once they see a neurological condition on your record. Honestly, it just does not make sense to waste your time with big-name companies that want you to be perfect. Guaranteed-issue policies do not ask a single health question or require a medical exam. Your approval is 100% certain as long as you meet the age requirements for the state-regulated policies in your area. This ensures you can protect your family without jumping through corporate hoops.</p>
 
 <h3>Is day one burial insurance coverage available for Huntington’s disease?</h3>
 

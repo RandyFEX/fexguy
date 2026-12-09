@@ -83,11 +83,11 @@ sidebar: true
 
 <h2>Schizophrenia with comorbidities</h2>
 
-<p>Insurers evaluate compound health profiles to determine how interactions between severe <a href="/burial-insurance/mental-health-conditions/" target="_blank" rel="noreferrer noopener">mental health conditions</a> and physical ailments increase overall mortality risk. Because schizophrenia is often managed alongside conditions like heart disease, diabetes, or circulation problems, underwriters look for stability in both areas to ensure that one condition does not negatively impact the management of the other. Insurers worry about these combinations because mental health challenges can sometimes make it harder to follow a strict treatment plan for physical ailments.</p>
+<p>Insurers evaluate compound health profiles to determine how interactions between severe mental health conditions and physical ailments increase overall mortality risk. Because schizophrenia is often managed alongside conditions like heart disease, diabetes, or circulation problems, underwriters look for stability in both areas to ensure that one condition does not negatively impact the management of the other. Insurers worry about these combinations because mental health challenges can sometimes make it harder to follow a strict treatment plan for physical ailments.</p>
 
 <p>If you have schizophrenia and congestive heart failure, you are essentially facing a “double risk” in the eyes of an underwriter. You need to act now and get this insurance before your health profile becomes too complicated for first-day coverage.</p>
 
-<p>Controlled schizophrenia will qualify for 1st-day coverage, burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>, even with secondary health issues.</p>
+<p>Controlled schizophrenia will qualify for 1st-day coverage, burial insurance coverage, even with secondary health issues.</p>
 
 <h2>Other common health issues with schizophrenia</h2>
 

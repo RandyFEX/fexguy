@@ -35,7 +35,7 @@ sidebar: true
 
 <p>Underwriters categorize prostate cancer risk by looking at the time passed since your last treatment date.</p>
 
-<p><a href="https://en.wikipedia.org/wiki/Prostate_cancer" target="_blank" rel="noreferrer noopener">Prostate cancer</a> occurs when cells in the prostate gland grow out of control and form a tumor. While many cases grow very slowly, untreated <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> can spread to the bones or other organs. Poor control of this condition increases the chance of the cancer returning or causing other major organ failure.</p>
+<p><a href="https://en.wikipedia.org/wiki/Prostate_cancer" target="_blank" rel="noreferrer noopener">Prostate cancer</a> occurs when cells in the prostate gland grow out of control and form a tumor. While many cases grow very slowly, untreated cancer can spread to the bones or other organs. Poor control of this condition increases the chance of the cancer returning or causing other major organ failure.</p>
 
 <h3>Life insurance companies ask these prostate cancer questions</h3>
 
@@ -192,7 +192,7 @@ sidebar: true
 
 <h3>Can prostate cancer survivors get first-day coverage burial insurance?</h3>
 
-<p>Prostate cancer survivors qualify for <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a> if they have been cancer-free for a specific period. Most simplified-issue insurers allow immediate payouts once you have reached the two-year milestone following surgery or radiation therapy. For very early-stage survivors, some specialized carriers may even offer immediate coverage sooner.</p>
+<p>Prostate cancer survivors qualify for first-day coverage if they have been cancer-free for a specific period. Most simplified-issue insurers allow immediate payouts once you have reached the two-year milestone following surgery or radiation therapy. For very early-stage survivors, some specialized carriers may even offer immediate coverage sooner.</p>
 
 <h3>Is there a waiting period for burial insurance with active prostate cancer?</h3>
 

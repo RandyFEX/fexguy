@@ -88,7 +88,7 @@ sidebar: true
 
 <p>Bipolar disorder frequently appears alongside secondary conditions such as heart disease or diabetes in burial insurance applicants. Insurers get nervous about this combo because a mood crisis can make a person forget their heart meds. It is like trying to drive a car with a flat tire and a broken steering wheel; both need to be fixed for the car to move safely. I recommend you lock in your coverage now before a physical ailment makes the mental health diagnosis even harder to insure.</p>
 
-<p>Controlled bipolar disorder qualifies seniors for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>, even with secondary health issues.</p>
+<p>Controlled bipolar disorder qualifies seniors for immediate level burial insurance coverage, even with secondary health issues.</p>
 
 <h2>Other common health issues with bipolar disorder</h2>
 
@@ -257,7 +257,7 @@ sidebar: true
 
 <h3>Can you get burial insurance with bipolar disorder?</h3>
 
-<p>Insurance companies approve permanent burial insurance for applicants with bipolar disorder because most final expense carriers accept this diagnosis as a manageable health condition. I have seen people avoid applying because they think their <a href="/burial-insurance/mental-health-conditions/" target="_blank" rel="noreferrer noopener">mental health</a> history acts as a total deal-breaker. Honestly, it just does not make sense to worry about it when most carriers do not even put bipolar disorder on their health checklist anymore. As long as you can still handle your own cooking and bathing, some companies will typically approve your application for 1st-day coverage.</p>
+<p>Insurance companies approve permanent burial insurance for applicants with bipolar disorder because most final expense carriers accept this diagnosis as a manageable health condition. I have seen people avoid applying because they think their mental health history acts as a total deal-breaker. Honestly, it just does not make sense to worry about it when most carriers do not even put bipolar disorder on their health checklist anymore. As long as you can still handle your own cooking and bathing, some companies will typically approve your application for 1st-day coverage.</p>
 
 <h3>Does bipolar disorder disqualify you from day one burial insurance coverage?</h3>
 

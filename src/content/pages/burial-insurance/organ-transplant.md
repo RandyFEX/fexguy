@@ -84,7 +84,7 @@ sidebar: true
 
 <h2>Organ transplant with comorbidities</h2>
 
-<p>When multiple health issues occur simultaneously, the combined risk profile increases because the presence of other chronic conditions can complicate the recovery from an organ transplant. Insurance companies view the intersection of a transplant with diabetes, <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">heart disease</a>, or kidney issues as a significantly higher risk due to the increased probability of secondary medical complications. These secondary problems often occur because the anti-rejection drugs are very hard on the rest of your body. Managing these issues is vital because a single complication can lead to a hospital stay or organ failure.</p>
+<p>When multiple health issues occur simultaneously, the combined risk profile increases because the presence of other chronic conditions can complicate the recovery from an organ transplant. Insurance companies view the intersection of a transplant with diabetes, heart disease, or kidney issues as a significantly higher risk due to the increased probability of secondary medical complications. These secondary problems often occur because the anti-rejection drugs are very hard on the rest of your body. Managing these issues is vital because a single complication can lead to a hospital stay or organ failure.</p>
 
 <p>In my experience, a controlled organ transplant qualifies people for guaranteed issue life insurance only, even with secondary health issues.</p>
 
@@ -281,7 +281,7 @@ sidebar: true
 
 <h3>Can someone on a transplant waiting list get burial insurance?</h3>
 
-<p>Applicants currently on a transplant waiting list can secure a guaranteed issue plan to ensure they have a death benefit in place during the wait. Because most insurers consider a pending surgery an unstable medical event, no standard carrier will offer you i<a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">mmediate coverage</a> while you are on the list. By starting a guaranteed issue policy now, you can begin working through that two-year waiting period immediately. This is a smart move because it means you might be fully covered by the time you actually receive your new organ. Do not pay a convenience tax by waiting until after the surgery; get the clock ticking today.</p>
+<p>Applicants currently on a transplant waiting list can secure a guaranteed issue plan to ensure they have a death benefit in place during the wait. Because most insurers consider a pending surgery an unstable medical event, no standard carrier will offer you immediate coverage while you are on the list. By starting a guaranteed issue policy now, you can begin working through that two-year waiting period immediately. This is a smart move because it means you might be fully covered by the time you actually receive your new organ. Do not pay a convenience tax by waiting until after the surgery; get the clock ticking today.</p>
 
 <h3>Why is burial insurance considered worth buying for transplant recipients?</h3>
 

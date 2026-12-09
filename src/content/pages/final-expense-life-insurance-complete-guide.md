@@ -14,11 +14,11 @@ sidebar: true
 
 <p>last updated on April 23, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Final expense policies are easier to get but offer smaller payouts<br>• Some plans delay full benefits with 2-year waiting periods<br>• Applying with the wrong company can limit your coverage options<br>• Costs per dollar of coverage are higher than those of term life insurance<br>• Many people don’t realize coverage may not pay immediately</p>
 
@@ -32,7 +32,7 @@ sidebar: true
 
 <h2><strong>What final expense insurance costs and why prices vary</strong></h2>
 
-<p><a href="/how-much-does-final-expense-insurance-cost/" target="_blank" rel="noreferrer noopener">Final expense insurance costs</a> depend on age, health, tobacco use, gender, and how each insurance company prices risk.</p>
+<p>Final expense insurance costs depend on age, health, tobacco use, gender, and how each insurance company prices risk.</p>
 
 <p>Younger applicants pay less because the insurer's risk is lower, and the cost rises steadily each year someone waits to apply, which is why early planning always leads to stronger pricing.</p>
 
@@ -68,7 +68,7 @@ sidebar: true
 
 <p>People with certain recent surgeries, cancer treatments, heart events, or uncontrolled conditions may only qualify for a guaranteed-issue or modified plan. It is not ideal, but it is better than having no coverage at all, especially when the alternative is leaving families without any resources.</p>
 
-<p>Our goal at the <a href="/licenses/" target="_blank" rel="noreferrer noopener">Funeral Funds</a> is to always qualify our clients for first-day coverage.</p>
+<p>Our goal at the Funeral Funds is to always qualify our clients for first-day coverage.</p>
 
 <p>Getting placed in the correct policy depends on finding the company whose underwriting guidelines best match your health history. The wrong company can impose an unnecessary waiting period, while the right one may offer full benefits immediately.</p>
 
@@ -115,7 +115,7 @@ The postcard that promised “Immediate Protection”
 
 <p>The right coverage amount comes from adding up funeral services, cemetery costs, and common extra expenses families forget.</p>
 
-<p>The National Funeral Directors Association reports that the <a href="/how-much-does-a-funeral-cost/" target="_blank" rel="noreferrer noopener">median cost of a funeral</a> with burial is $8,300, and the median cost of a funeral with cremation is $6,280.</p>
+<p>The National Funeral Directors Association reports that the median cost of a funeral with burial is $8,300, and the median cost of a funeral with cremation is $6,280.</p>
 
 <p>Burial requires cemetery charges, which are often billed separately.</p>
 
@@ -648,4 +648,4 @@ The accidental rider confusion
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>

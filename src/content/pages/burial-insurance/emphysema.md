@@ -81,7 +81,7 @@ sidebar: true
 
 <p>Having multiple health issues at once changes your total insurance risk because it shows how conditions like lung disease can strain your heart and other organs. If you have Emphysema along with congestive heart failure or kidney disease, the insurance company sees a much higher risk due to the way these conditions often worsen one another. This is because your heart has to work much harder to pump blood when your lungs are not working well.</p>
 
-<p>Having more than one condition might mean we have to pivot to a backup company to make sure you still get the best possible protection. Controlled Emphysema often allows people to qualify for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with secondary health issues.</p>
+<p>Having more than one condition might mean we have to pivot to a backup company to make sure you still get the best possible protection. Controlled Emphysema often allows people to qualify for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Other common health issues with emphysema</h2>
 
@@ -277,7 +277,7 @@ sidebar: true
 
 <h3>Can I get immediate coverage burial insurance if I use oxygen for COPD?</h3>
 
-<p>Supplemental oxygen use may trigger a mandatory two-year waiting period for most carriers, as oxygen is typically associated with late-stage respiratory conditions such as <a href="/burial-insurance/copd/" target="_blank" rel="noreferrer noopener">COPD</a>. If you use oxygen, you may need a “Guaranteed Issue” policy. These plans do not ask about oxygen use and guarantee your approval, but the full death benefit for natural causes is not payable until the policy has been active for 24 months. If you pass away from health issues during that time, the company refunds your premiums plus interest. This ensures your family at least gets back what you put in while you wait for the full coverage to kick in.</p>
+<p>Supplemental oxygen use may trigger a mandatory two-year waiting period for most carriers, as oxygen is typically associated with late-stage respiratory conditions such as COPD. If you use oxygen, you may need a “Guaranteed Issue” policy. These plans do not ask about oxygen use and guarantee your approval, but the full death benefit for natural causes is not payable until the policy has been active for 24 months. If you pass away from health issues during that time, the company refunds your premiums plus interest. This ensures your family at least gets back what you put in while you wait for the full coverage to kick in.</p>
 
 <h3>How do burial insurance companies verify if I have emphysema?</h3>
 

@@ -209,7 +209,7 @@ I reviewed her Senior Life Insurance contract and explained how guaranteed issue
 
 <p>Instead, it behaves like a consumer discount club. Many people find it useful; however, others were surprised to see they are paying for something extra that wasn’t actually part of their coverage.</p>
 
-<p>This confusion is part of the reason we encourage a policy review with the <a href="/licenses/" target="_blank" rel="noreferrer noopener">Funeral Funds</a>, given the differences between an actual life insurance policy and any value-added services sold as a membership service alongside the actual life insurance policy.</p>
+<p>This confusion is part of the reason we encourage a policy review with the Funeral Funds, given the differences between an actual life insurance policy and any value-added services sold as a membership service alongside the actual life insurance policy.</p>
 
 <h3>
 🔍

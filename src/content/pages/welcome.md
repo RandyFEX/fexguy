@@ -31,7 +31,7 @@ search: false
 
 <p><strong>My direct phone number is 888-862-9456.</strong></p>
 
-<p><strong><a href="/about/" target="_blank" rel="noreferrer noopener">CLICK HERE TO GO TO MY ABOUT PAGE</a></strong><br><strong><a href="/licenses/" target="_blank" rel="noreferrer noopener">CLICK HERE FOR MY LICENSES PAGE</a></strong></p>
+<p><strong>CLICK HERE TO GO TO MY ABOUT PAGE</strong><br><strong>CLICK HERE FOR MY LICENSES PAGE</strong></p>
 
 <figure><img fetchpriority="high" decoding="async" loading="eager" width="749" height="1024" src="/wp-content/uploads/2026/04/FEX-GUY-TERM-WHOLE-LIFE-749x1024.png" alt=""></figure>
 

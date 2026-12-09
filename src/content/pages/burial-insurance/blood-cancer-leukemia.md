@@ -137,7 +137,7 @@ sidebar: true
 
 <p>Insurance companies use your prescription drug records to verify your medical stability by tracking exactly when you last filled a leukemia-related medication.</p>
 
-<p>Managing your leukemia through consistent follow-up visits and drug compliance is a positive sign to underwriters. One insider tip is to be honest about your <a href="https://www.mayoclinic.org/diseases-conditions/leukemia/symptoms-causes/syc-20374373" target="_blank" rel="noreferrer noopener nofollow">diagnosis</a> and last treatment date to prevent your application from being flagged by the Medical Information Bureau. If you are currently healthy but previously had leukemia, showing a clear medical record is the best way to get <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a>.</p>
+<p>Managing your leukemia through consistent follow-up visits and drug compliance is a positive sign to underwriters. One insider tip is to be honest about your <a href="https://www.mayoclinic.org/diseases-conditions/leukemia/symptoms-causes/syc-20374373" target="_blank" rel="noreferrer noopener nofollow">diagnosis</a> and last treatment date to prevent your application from being flagged by the Medical Information Bureau. If you are currently healthy but previously had leukemia, showing a clear medical record is the best way to get first-day coverage.</p>
 
 <p>Your prescription history is how insurance carriers verify medical stability by identifying drugs used for active chemotherapy versus maintenance therapy.</p>
 
@@ -180,7 +180,7 @@ sidebar: true
 
 <h3>Linda’s story</h3>
 
-<p>Linda is currently in remission for CLL and takes a daily pill to keep her white blood cell counts stable. Because she is still technically considered to have <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> by most carriers, a traditional plan was not an option yet. I placed her with Gerber Life on a guaranteed-issue policy so she could have protection immediately. This plan covers her cremation costs and will pay the full benefit after she reaches the two-year mark. She feels better knowing that, if anything happens before then, her family will receive every penny back, plus 10% interest.</p>
+<p>Linda is currently in remission for CLL and takes a daily pill to keep her white blood cell counts stable. Because she is still technically considered to have cancer by most carriers, a traditional plan was not an option yet. I placed her with Gerber Life on a guaranteed-issue policy so she could have protection immediately. This plan covers her cremation costs and will pay the full benefit after she reaches the two-year mark. She feels better knowing that, if anything happens before then, her family will receive every penny back, plus 10% interest.</p>
 
 <h2>Leukemia financial ratings &amp; stability </h2>
 

@@ -40,7 +40,7 @@ sidebar: true
 <p>Different life insurance companies ask different questions to decide which pancreatic cancer applicants they may approve.</p>
 
 <ul>
-<li><strong>Aetna Decline</strong>: Within the past 2 years, have you been diagnosed with, received, or been advised to receive chemotherapy or radiation for any form of <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a>, excluding basal cell or squamous cell skin cancer?</li>
+<li><strong>Aetna Decline</strong>: Within the past 2 years, have you been diagnosed with, received, or been advised to receive chemotherapy or radiation for any form of cancer, excluding basal cell or squamous cell skin cancer?</li>
 <li><strong>Aetna Decline</strong>: Have you ever been diagnosed with more than one occurrence of the same or a different type of cancer?</li>
 <li><strong>Aflac&#160;Decline</strong>: Within the past 2 years, have you been diagnosed with, received, or been advised to receive chemotherapy or radiation for any form of cancer, excluding basal cell or squamous cell skin cancer?</li>
 <li><strong>Aflac&#160;Decline&#160;</strong>: Have you ever been diagnosed with more than one occurrence of the same or a different type of cancer?</li>
@@ -75,7 +75,7 @@ sidebar: true
 
 <h2>Pancreatic cancer burial insurance with comorbidities</h2>
 
-<p>Multiple health issues occurring at the same time increase the total risk because the combination of several chronic diseases makes it much harder for your body to recover from complications. Pancreatic cancer often comes with secondary issues like new-onset diabetes or respiratory problems that can further restrict your plan choices. Even after you beat the cancer, a condition like congestive heart failure or COPD might be the factor that slows down your approval for <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a>.</p>
+<p>Multiple health issues occurring at the same time increase the total risk because the combination of several chronic diseases makes it much harder for your body to recover from complications. Pancreatic cancer often comes with secondary issues like new-onset diabetes or respiratory problems that can further restrict your plan choices. Even after you beat the cancer, a condition like congestive heart failure or COPD might be the factor that slows down your approval for first-day coverage.</p>
 
 <p>Insurance companies look at the totality of your health, so securing a plan now protects your family regardless of future medical changes. A past pancreatic cancer diagnosis doesn’t mean you can’t get quality burial insurance right now, even with secondary health issues.</p>
 

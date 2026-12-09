@@ -241,7 +241,7 @@ verifications</li>
 
 <p><strong>Part 1</strong></p>
 
-<p><strong>1.</strong> Have you been medically diagnosed as having <a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">Alzheimer’s</a> or any other form of dementia, or have you been told that you have a life expectancy of 12 months or less? (Yes – No)</p>
+<p><strong>1.</strong> Have you been medically diagnosed as having Alzheimer’s or any other form of dementia, or have you been told that you have a life expectancy of 12 months or less? (Yes – No)</p>
 
 <p><strong>2.</strong> Have you been diagnosed by or received treatment from a member of the medical profession as having <a href="/burial-insurance/aids-hiv/" target="_blank" rel="noreferrer noopener">AIDS</a> (Acquired Immune Deficiency Syndrome) or any other disorder of the immune system, including systemic Lupus, or have you tested positive for exposure to HIV infection? (Yes – No)</p>
 
@@ -260,7 +260,7 @@ then you are not eligible for any coverage.)</p>
 
 <p><strong>2. </strong>Uncontrolled high blood pressure, uncontrolled diabetes or blood sugars, diabetic coma, or any diabetes requiring the <a href="/burial-insurance/insulin-diabetics/" target="_blank" rel="noreferrer noopener">use of insulin</a>? (Yes – No)</p>
 
-<p><strong>3.</strong> Internal cancer, melanoma, <a rel="noreferrer noopener" href="/burial-insurance/leukemia/" target="_blank">leukemia</a>, sickle cell anemia, kidney disease, liver disease, cirrhosis, chronic lung disease, chronic obstructive pulmonary disease (<a href="/burial-insurance/copd/" target="_blank" rel="noreferrer noopener">COPD</a>), or emphysema? (Yes – No)</p>
+<p><strong>3.</strong> Internal cancer, melanoma, <a rel="noreferrer noopener" href="/burial-insurance/leukemia/" target="_blank">leukemia</a>, sickle cell anemia, kidney disease, liver disease, cirrhosis, chronic lung disease, chronic obstructive pulmonary disease (COPD), or emphysema? (Yes – No)</p>
 
 <p><strong>4. </strong>Alcoholism or drug abuse?  (Yes – No) </p>
 

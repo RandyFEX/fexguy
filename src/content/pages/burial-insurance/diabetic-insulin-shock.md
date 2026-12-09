@@ -80,7 +80,7 @@ sidebar: true
 
 <h2><strong>Diabetic insulin shock with comorbidities</strong></h2>
 
-<p>Having several health issues at once changes how insurance companies look at your total risk and survival. If you have insulin shock along with heart failure, kidney disease, or <a href="/burial-insurance/diabetic-nephropathy/" target="_blank" rel="noreferrer noopener">diabetic nephropathy</a>, the insurance company sees a much higher risk. These secondary issues often happen because <a href="/burial-insurance/diabetes/" target="_blank" rel="noreferrer noopener">diabetes</a> puts a lot of stress on your organs over time.</p>
+<p>Having several health issues at once changes how insurance companies look at your total risk and survival. If you have insulin shock along with heart failure, kidney disease, or <a href="/burial-insurance/diabetic-nephropathy/" target="_blank" rel="noreferrer noopener">diabetic nephropathy</a>, the insurance company sees a much higher risk. These secondary issues often happen because diabetes puts a lot of stress on your organs over time.</p>
 
 <p>It is vital to get your policy in place now because these combined health issues can limit your company choices later. Controlled diabetic insulin shock qualifies seniors for immediate level burial insurance coverage even with secondary health issues.</p>
 
@@ -289,7 +289,7 @@ sidebar: true
 
 <h3>What is the burial insurance benefit for insulin-dependent seniors?</h3>
 
-<p>This <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">whole life insurance</a> policy pays a cash benefit directly to your family to cover funeral costs and any remaining medical debts left over from diabetic complications. These policies act as the primary tool that diabetics use to supplement the tiny death benefits the government provides. Your family receives the cash within days so they can pay the funeral director without using a credit card. Every dollar this policy provides is a dollar your spouse does not have to beg for from friends or relatives.</p>
+<p>This whole life insurance policy pays a cash benefit directly to your family to cover funeral costs and any remaining medical debts left over from diabetic complications. These policies act as the primary tool that diabetics use to supplement the tiny death benefits the government provides. Your family receives the cash within days so they can pay the funeral director without using a credit card. Every dollar this policy provides is a dollar your spouse does not have to beg for from friends or relatives.</p>
 
 <h3>Is there a look-back period for insulin shock on burial insurance applications?</h3>
 

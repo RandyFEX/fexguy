@@ -93,7 +93,7 @@ sidebar: true
 
 <p>If you are using a wheelchair at home, some companies may still offer you first-day coverage, while others ask about wheelchair or scooter use and may decline. If no company with health questions will accept you, your best life insurance option is guaranteed issue burial insurance.</p>
 
-<p><br><strong><a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">ACTIVITIES OF DAILY LIVING</a></strong></p>
+<p><br><strong>ACTIVITIES OF DAILY LIVING</strong></p>
 
 <p>If you’re a wheelchair user, we need to know if you can do daily living activities independently, needing help from other people will affect your ability to qualify for the best-priced burial insurance plan.</p>
 

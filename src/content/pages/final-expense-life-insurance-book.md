@@ -225,7 +225,7 @@ source: "live"
 <li>Heart Issues: AFIB, HBP, etc.</li>
 <li>Kidney or Liver issues</li>
 <li>Mood disorders: bipolar, schizophrenia, depression, etc</li>
-<li>See a complete list here&gt;&gt;&gt; <a href="/a-z-health/" target="_blank" rel="noreferrer noopener">A to Z Health Conditions Accepted</a></li>
+<li>See a complete list here&gt;&gt;&gt; A to Z Health Conditions Accepted</li>
 </ul>
 
 <p><strong>Guaranteed issue</strong> policies ask no health questions, don’t check your background, and approve everyone who qualifies, but as discussed in the last chapter, they have a MANDATORY 2-YEAR waiting period and cost significantly more per thousand dollars of coverage.</p>

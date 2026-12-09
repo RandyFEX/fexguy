@@ -199,7 +199,7 @@ With American Amicable's final expense policies, only the Immediate Benefit plan
 
 An accidental death pays the full $10,000 on every plan from day one.
 
-If you want true first-day coverage, you have to qualify for the Immediate Benefit plan, which means answering "no" to all of the health questions. For families counting on coverage to pay for a funeral, a waiting period can be devastating. Our guide to [burial insurance with first-day coverage](/burial-insurance/with-first-day-coverage/) explains how to find it.
+If you want true first-day coverage, you have to qualify for the Immediate Benefit plan, which means answering "no" to all of the health questions. For families counting on coverage to pay for a funeral, a waiting period can be devastating. Our guide to burial insurance with first-day coverage explains how to find it.
 
 The term policies don't have graded or waiting-period versions, but some of their riders have their own waiting periods:
 
@@ -348,7 +348,7 @@ I haven't found American Amicable to be less expensive than the other carriers I
 
 I'm especially critical of those two plans. In my opinion, the Return of Premium version is a terrible plan. If you have to accept a reduced death benefit for the first few years anyway, there's little reason to pay substantially more for it. When someone qualifies only for one of those plans, I generally find better value with other insurers.
 
-For example, someone considering American Amicable's Return of Premium plan may be better served by [Gerber Life's](/gerber-life-insurance-review/) guaranteed issue whole life policy, depending on their age, health, coverage needs and actual quotes. Gerber's policy asks no health questions and has a two-year waiting period, but it's only available to ages 50 to 80, with coverage from $5,000 to $25,000.
+For example, someone considering American Amicable's Return of Premium plan may be better served by Gerber Life's guaranteed issue whole life policy, depending on their age, health, coverage needs and actual quotes. Gerber's policy asks no health questions and has a two-year waiting period, but it's only available to ages 50 to 80, with coverage from $5,000 to $25,000.
 
 If you qualify for first-day coverage elsewhere, paying extra for the same benefit doesn't make sense. Most families would rather put those extra dollars toward groceries or bills.
 
@@ -381,13 +381,13 @@ American Amicable serves a purpose, but it's not the most consumer-friendly opti
 
 If your goal is real first-day coverage, there are better choices than American Amicable. In my experience, these companies approve more applicants for immediate benefits and often offer the same protection at a lower cost.
 
-**[Aetna](/aetna-burial-insurance-review/)** has one of the most flexible final expense programs in the market. Its underwriting accepts many common health issues, such as controlled diabetes, mild COPD or high blood pressure. Its Level Benefit plan gives most seniors a fair chance at first-day coverage, and approval is fast, often completed within minutes.
+**Aetna** has one of the most flexible final expense programs in the market. Its underwriting accepts many common health issues, such as controlled diabetes, mild COPD or high blood pressure. Its Level Benefit plan gives most seniors a fair chance at first-day coverage, and approval is fast, often completed within minutes.
 
-**[Family Benefit Life](/family-benefit-life-burial-insurance-review/)** specializes in simple whole life insurance with straightforward underwriting. Its final expense plan is known for its leniency toward conditions such as high cholesterol or past minor surgeries. In my experience, the company is small but highly responsive, claims are handled quickly, and its rates are among the most competitive for seniors between 55 and 75.
+**Family Benefit Life** specializes in simple whole life insurance with straightforward underwriting. Its final expense plan is known for its leniency toward conditions such as high cholesterol or past minor surgeries. In my experience, the company is small but highly responsive, claims are handled quickly, and its rates are among the most competitive for seniors between 55 and 75.
 
-**[Trinity Life Insurance Company](/trinity-life-insurance-review/)** offers full first-day coverage for most applicants in fair health. In my experience, Trinity is more forgiving with applicants who use insulin or have moderate heart conditions, situations where American Amicable would likely apply a waiting period. It also offers flexible payment options and quick e-applications through licensed brokers.
+**Trinity Life Insurance Company** offers full first-day coverage for most applicants in fair health. In my experience, Trinity is more forgiving with applicants who use insulin or have moderate heart conditions, situations where American Amicable would likely apply a waiting period. It also offers flexible payment options and quick e-applications through licensed brokers.
 
-**[CICA Life Insurance Company](/cica-life-burial-insurance-review/)** is another final expense company worth comparing. Its underwriting and pricing differ from American Amicable's, so it's worth getting a CICA quote alongside the others before you decide.
+**CICA Life Insurance Company** is another final expense company worth comparing. Its underwriting and pricing differ from American Amicable's, so it's worth getting a CICA quote alongside the others before you decide.
 
 Each of these companies is transparent about its health questions and pays full benefits immediately for the majority of qualified applicants.
 

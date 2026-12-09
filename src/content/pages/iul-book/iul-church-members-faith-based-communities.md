@@ -32,7 +32,7 @@ The faith-based version adds religious language, such as stewardship, getting ou
 
 You might hear this pitch at church, at a faith-based event or through a Christian money program. This isn't about anyone's faith, and it isn't a warning about churches. The question here is simple: does the policy do what the pitch says it does?
 
-The idea comes from a strategy called Infinite Banking. It was built around dividend-paying whole life insurance, not IUL. Chapter 6 of my [IUL Playbook](/iul-book/) explains why it doesn't carry over well to IUL.
+The idea comes from a strategy called Infinite Banking. It was built around dividend-paying whole life insurance, not IUL. Chapter 6 of my IUL Playbook explains why it doesn't carry over well to IUL.
 
 ## Three things to keep separate
 
@@ -141,9 +141,9 @@ An IUL can be appropriate in some situations. But it's more complex than term li
 
 Start with what you need the insurance to do:
 
-- **Protect your family while you're working, or cover a mortgage.** Term life insurance covers a set number of years and is often the lowest-cost way to get a large death benefit. See my [term life insurance guide](/term-life-insurance-guide-everyone/).
+- **Protect your family while you're working, or cover a mortgage.** Term life insurance covers a set number of years and is often the lowest-cost way to get a large death benefit. See my term life insurance guide.
 - **Lifelong coverage with set premiums.** Traditional whole life has level premiums and guaranteed cash value.
-- **Paying for a funeral and final bills.** Final expense insurance is a smaller whole life policy built for that job. See my [final expense insurance guide](/final-expense-life-insurance-complete-guide/).
+- **Paying for a funeral and final bills.** Final expense insurance is a smaller whole life policy built for that job. See my final expense insurance guide.
 - **Saving for retirement.** Compare an IUL with other ways to save, such as retirement accounts, before you decide.
 
 If your main goal is a death benefit for your family, a simpler policy may do the job with fewer moving parts.

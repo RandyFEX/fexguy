@@ -304,7 +304,7 @@ sidebar: true
 
 <p><strong>a.</strong>&#160;any condition requiring bone marrow, stem cell, or&#160;<a href="/burial-insurance/organ-transplant/" target="_blank" rel="noreferrer noopener">organ transplant</a>&#160;(Yes – No)</p>
 
-<p><strong>b.</strong>&#160;<a href="/burial-insurance/kidney-disease/" target="_blank" rel="noreferrer noopener">kidney disease</a>&#160;requiring dialysis (Yes – No)</p>
+<p><strong>b.</strong>&#160;kidney disease&#160;requiring dialysis (Yes – No)</p>
 
 <p><strong>c.</strong>&#160;Alzheimer’s disease, dementia, mental incapacity (Yes – No)</p>
 
@@ -336,7 +336,7 @@ sidebar: true
 
 <p>b<strong>.</strong>&#160;any lung or respiratory disorder requiring the use of a nebulizer (Yes – No)</p>
 
-<p>c<strong>.</strong>&#160;any lung or respiratory disorder and currently use&#160;<a href="/burial-insurance/for-smokers/" target="_blank" rel="noreferrer noopener">tobacco</a>&#160;(Yes – No)</p>
+<p>c<strong>.</strong>&#160;any lung or respiratory disorder and currently use&#160;tobacco&#160;(Yes – No)</p>
 
 <p><strong>d.</strong>&#160;internal cancer, melanoma, lymphoma, multiple myeloma, systemic leukemia, lupus (SLE) (Yes – No)</p>
 

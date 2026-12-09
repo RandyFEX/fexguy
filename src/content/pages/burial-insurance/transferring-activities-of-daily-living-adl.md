@@ -57,7 +57,7 @@ sidebar: true
 
 <h2 id="best-insurance-option-if-you-need-help-with-transferring"><br><strong>What is my best insurance option if I need help with transferring?</strong></h2>
 
-<p>Activities of Daily Living <a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">(ADL)</a> such as eating, bathing, dressing, toileting, continence, and transferring are the basic tasks required for <a href="https://en.wikipedia.org/wiki/Activities_of_daily_living" target="_blank" rel="noreferrer noopener">self-care</a> and independent living. When people cannot do these activities independently, they need help from other people or mechanical devices to cope.</p>
+<p>Activities of Daily Living (ADL) such as eating, bathing, dressing, toileting, continence, and transferring are the basic tasks required for <a href="https://en.wikipedia.org/wiki/Activities_of_daily_living" target="_blank" rel="noreferrer noopener">self-care</a> and independent living. When people cannot do these activities independently, they need help from other people or mechanical devices to cope.</p>
 
 <p>Life insurance companies define transferring as the ability to transfer oneself from different surfaces (bed, chair or wheelchair, toilet) without assistance, such as:</p>
 
@@ -232,19 +232,19 @@ sidebar: true
 <p id="Information-We-Need-If-You-Have-Trouble-With-Transferring">Needing help from another person for transferring will significantly affect your ability to qualify for the best-priced insurance coverage because the inability to transfer to different surfaces independently is a sign of other health problems such as:</p>
 
 <ul>
-<li><a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">Alzheimer’s disease</a></li>
+<li>Alzheimer’s disease</li>
 <li><a href="/burial-insurance/lou-gehrigs-disease-als/" target="_blank" rel="noreferrer noopener">Amyotrophic lateral sclerosis</a> (ALS)</li>
 <li>Arthritis</li>
 <li><a href="/burial-insurance/cerebral-palsy/" target="_blank" rel="noreferrer noopener">Cerebral palsy</a></li>
 <li>Cystic Fibrosis</li>
-<li><a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">Dementia</a></li>
+<li>Dementia</li>
 <li><a href="/burial-insurance/heart-attack/" target="_blank" rel="noreferrer noopener">Heart attack</a></li>
 <li><a href="/burial-insurance/multiple-sclerosis/" target="_blank" rel="noreferrer noopener">Multiple Sclerosis</a></li>
 <li><a href="/burial-insurance/muscular-dystrophy/" target="_blank" rel="noreferrer noopener">Muscular dystrophy</a></li>
 <li><a href="/burial-insurance/paralysis-paralyzed/" target="_blank" rel="noreferrer noopener">Paralysis</a></li>
 <li><a href="/burial-insurance/parkinsons-disease/" target="_blank" rel="noreferrer noopener">Parkinson’s disease</a></li>
 <li>Spina bifida</li>
-<li><a href="/burial-insurance/stroke-tia/" target="_blank" rel="noreferrer noopener">Stroke</a></li>
+<li>Stroke</li>
 </ul>
 
 <p>Any of these medical conditions can cause you to be unable to transfer independently. The inability to perform transferring indicates the severity of these illnesses that may cause accidents and premature death.</p>

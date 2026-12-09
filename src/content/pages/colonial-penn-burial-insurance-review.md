@@ -246,7 +246,7 @@ Guaranteed Acceptance, But Delayed Coverage
 
 <p>This plan only fits people who can’t qualify anywhere else and are willing to accept high costs and delayed benefits.</p>
 
-<p>Even at that, you’re better off going with other companies that the <a href="/licenses/" target="_blank" rel="noreferrer noopener">Funeral Funds</a> is qualified to help you with.</p>
+<p>Even at that, you’re better off going with other companies that the Funeral Funds is qualified to help you with.</p>
 
 <p>If you’ve been declined multiple times due to advanced illness, such as terminal cancer, late-stage heart disease, or oxygen dependency, then Colonial Penn’s guaranteed-issue plan could work…if it weren’t so overpriced.</p>
 

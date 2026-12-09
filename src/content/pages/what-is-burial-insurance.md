@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 20, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Burial insurance is small coverage meant only for funeral and final costs<br>• You’ll pay more per dollar of coverage than term life insurance<br>• Many policies have waiting periods before full benefits actually pay<br>• Easy approval can hide higher costs and lower overall value<br>• Coverage amounts are limited and may not cover all expenses<br>• It’s useful only if you can’t qualify for better options</p>
 
@@ -69,7 +69,7 @@ sidebar: true
 
 <p><strong>HOW DOES BURIAL INSURANCE WORK?</strong></p>
 
-<p><strong><a href="/burial-insurance/life-insurance-no-exam/" target="_blank" rel="noreferrer noopener">No medical exam</a></strong>: final expense insurance plans have simplified underwriting, which does not require you to take a physical or medical exam. You will only need to answer some health questions. The guaranteed issue policy will not even require you to answer any health questions.</p>
+<p><strong>No medical exam</strong>: final expense insurance plans have simplified underwriting, which does not require you to take a physical or medical exam. You will only need to answer some health questions. The guaranteed issue policy will not even require you to answer any health questions.</p>
 
 <p><strong><a href="/burial-insurance/is-burial-insurance-permanent/" target="_blank" rel="noreferrer noopener">Permanent coverage</a></strong>: Coverage will last a lifetime and won’t expire at age 80. The insurance company can’t cancel your policy because of your health conditions or advancing age. </p>
 
@@ -99,7 +99,7 @@ questions policies</strong></p>
 
 <p>Even though burial insurance has relaxed underwriting, some medical conditions are so risky they are considered uninsurable. </p>
 
-<p>For these high-risk conditions, there are no health questions <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">guaranteed issue</a> policies. Applicants are guaranteed acceptance regardless of their medical conditions.</p>
+<p>For these high-risk conditions, there are no health questions guaranteed issue policies. Applicants are guaranteed acceptance regardless of their medical conditions.</p>
 
 <p><strong>3. Smaller face value options</strong></p>
 
@@ -173,7 +173,7 @@ an organization or person important to him</li>
 
 <p>It’s a “simplified issue” burial insurance with health questions. You will qualify for a level benefit plan if you answer “NO” to all the health questions on the application. </p>
 
-<p>You will get first-day coverage, and your beneficiary will receive 100% of the death benefit when you pass away. You will have <a rel="noreferrer noopener" href="/burial-insurance/life-insurance-with-no-waiting-period/" target="_blank">no waiting period</a> if you’re approved for this plan.</p>
+<p>You will get first-day coverage, and your beneficiary will receive 100% of the death benefit when you pass away. You will have no waiting period if you’re approved for this plan.</p>
 
 <p>A level benefit is your best option because it offers the
 lowest possible rate. Some insurance providers use the word
@@ -506,21 +506,21 @@ policy</strong></p>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/finding-affordable-burial-insurance/">
+<div>
 <h3 class="as-h5">Key to finding affordable burial insurance</h3>
-</a>  <a href="/life-insurance-for-hiv-positive/">
+  <a href="/life-insurance-for-hiv-positive/">
 <h3 class="as-h5">Life insurance for HIV positive [use caution]</h3>
-</a>  <a href="/how-much-does-final-expense-insurance-cost/">
+</a>  
 <h3 class="as-h5">How much does final expense insurance cost?</h3>
-</a>  <a href="/funeral-plan-insurance-policies/">
+  <a href="/funeral-plan-insurance-policies/">
 <h3 class="as-h5">Funeral plan insurance policies</h3>
-</a>  <a href="/final-expense-life-insurance-complete-guide/">
+</a>  
 <h3 class="as-h5">Final expense whole life insurance complete guide</h3>
-</a></div>
+</div>
 
 <h2 class="as-h5">4 comments</h2>
 

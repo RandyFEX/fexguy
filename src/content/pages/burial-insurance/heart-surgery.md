@@ -90,9 +90,9 @@ sidebar: true
 
 <h2>Heart surgery with comorbidities</h2>
 
-<p>Multiple health issues occurring at the same time increase the insurance company’s total risk and can limit your plan choices. Heart surgery often comes with other problems like diabetes, high blood pressure, or kidney disease. If you have congestive heart failure or a history of cancer alongside your heart surgery, most carriers will move you toward a guaranteed issue plan. Insurers view the combination of <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">heart issues</a> and lung diseases like COPD as a high-risk profile because your body has to work much harder to move oxygen through your blood.</p>
+<p>Multiple health issues occurring at the same time increase the insurance company’s total risk and can limit your plan choices. Heart surgery often comes with other problems like diabetes, high blood pressure, or kidney disease. If you have congestive heart failure or a history of cancer alongside your heart surgery, most carriers will move you toward a guaranteed issue plan. Insurers view the combination of heart issues and lung diseases like COPD as a high-risk profile because your body has to work much harder to move oxygen through your blood.</p>
 
-<p>In my experience, controlled Heart Surgery qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with some secondary health issues, such as high cholesterol or controlled high blood pressure.</p>
+<p>In my experience, controlled Heart Surgery qualifies people for immediate level burial insurance coverage even with some secondary health issues, such as high cholesterol or controlled high blood pressure.</p>
 
 <h2>Common heart surgery types</h2>
 

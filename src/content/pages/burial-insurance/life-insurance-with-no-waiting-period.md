@@ -33,7 +33,7 @@ sidebar: true
 
 <h2>What life insurance with no waiting period costs</h2>
 
-<p>First-day coverage is priced by your age, gender, health, tobacco use, coverage amount and insurance company. At <a href="/licenses/" target="_blank" rel="noreferrer noopener">Funeral Funds</a>, most people I help qualify for affordable first-day rates, even with significant health conditions.</p>
+<p>First-day coverage is priced by your age, gender, health, tobacco use, coverage amount and insurance company. At Funeral Funds, most people I help qualify for affordable first-day rates, even with significant health conditions.</p>
 
 <p><strong>Sample monthly premiums for $10,000 of coverage, non-tobacco:</strong></p>
 

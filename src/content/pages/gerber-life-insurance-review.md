@@ -353,7 +353,7 @@ sidebar: true
 <li>Terminal Illness</li>
 </ul>
 
-<p>Gerber guaranteed issue life insurance pricing is competitive compared with <a href="/aig-life-insurance-company-review/" target="_blank" rel="noreferrer noopener">AIG</a> and <a href="/colonial-penn-burial-insurance-review/" target="_blank" rel="noreferrer noopener">Colonial Penn</a>.</p>
+<p>Gerber guaranteed issue life insurance pricing is competitive compared with <a href="/aig-life-insurance-company-review/" target="_blank" rel="noreferrer noopener">AIG</a> and Colonial Penn.</p>
 
 <hr>
 

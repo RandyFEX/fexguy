@@ -67,7 +67,7 @@ sidebar: true
 
 <p>One factor that may affect your burial insurance eligibility is if you’re morbidly obese and have mobility issues. If you’re too heavy and you need help in doing any activities of daily living on your own, you may not qualify for the best plan with the best rate, but you still have other options. </p>
 
-<p>There are six <a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">activities of daily living</a> or self-care used by insurance companies to measure your mobility and functionality to determine if you will qualify for first-day coverage.</p>
+<p>There are six activities of daily living or self-care used by insurance companies to measure your mobility and functionality to determine if you will qualify for first-day coverage.</p>
 
 <ol>
 <li><a href="/burial-insurance/eating-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">Eating</a>: feeding yourself using utensils, feeding tube, or intravenously</li>

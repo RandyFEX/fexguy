@@ -81,7 +81,7 @@ sidebar: true
 
 <p>Insurance companies analyze how multiple health conditions interact because the combination of several diseases often impacts life expectancy more than a single illness alone. When you have COPD alongside heart disease or kidney issues, the underwriting process becomes more complex as the carrier must evaluate the cumulative strain these conditions place on your body. The strain on your heart from poor oxygen levels can lead to congestive heart failure, which is a major concern for carriers.</p>
 
-<p>Having more than one health issue means we must carefully choose the right company to ensure you still get first-day coverage. Controlled COPD often qualifies seniors for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>, even with secondary health issues (with the right insurance company).</p>
+<p>Having more than one health issue means we must carefully choose the right company to ensure you still get first-day coverage. Controlled COPD often qualifies seniors for immediate level burial insurance coverage, even with secondary health issues (with the right insurance company).</p>
 
 <h2>Other common health issues with COPD</h2>
 

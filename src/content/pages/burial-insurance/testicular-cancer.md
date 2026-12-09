@@ -33,7 +33,7 @@ sidebar: true
 
 <h2>Testicular cancer burial insurance medical definition &amp; health risks</h2>
 
-<p>Insurance underwriters classify the risk of testicular cancer based on how long it has been since your last surgery or treatment ended. <a href="https://en.wikipedia.org/wiki/Testicular_cancer" target="_blank" rel="noreferrer noopener">Testicular cancer</a> is a disease where cancer cells grow in the tissues of the testicles, which can sometimes spread to the lymph nodes or other organs. Poor control or a lack of follow-up care can lead to the <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> returning or spreading (metastasis), which significantly increases the risk of a life insurance claim.</p>
+<p>Insurance underwriters classify the risk of testicular cancer based on how long it has been since your last surgery or treatment ended. <a href="https://en.wikipedia.org/wiki/Testicular_cancer" target="_blank" rel="noreferrer noopener">Testicular cancer</a> is a disease where cancer cells grow in the tissues of the testicles, which can sometimes spread to the lymph nodes or other organs. Poor control or a lack of follow-up care can lead to the cancer returning or spreading (metastasis), which significantly increases the risk of a life insurance claim.</p>
 
 <h3>Life insurance companies ask these testicular cancer questions</h3>
 
@@ -175,7 +175,7 @@ sidebar: true
 
 <h3>Mark’s story</h3>
 
-<p>Mark was diagnosed with Stage 1 testicular cancer and had surgery to remove the tumor 18 months ago. He was concerned he wouldn’t qualify for <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a> because he hadn’t yet reached the full two-year mark. I helped him apply with an insurance company that is much more lenient with survivors who have been declared cured. Mark was approved for $20,000 in level coverage with no waiting period. This saved him over $40 per month compared to a graded plan.</p>
+<p>Mark was diagnosed with Stage 1 testicular cancer and had surgery to remove the tumor 18 months ago. He was concerned he wouldn’t qualify for first-day coverage because he hadn’t yet reached the full two-year mark. I helped him apply with an insurance company that is much more lenient with survivors who have been declared cured. Mark was approved for $20,000 in level coverage with no waiting period. This saved him over $40 per month compared to a graded plan.</p>
 
 <h3>David’s story</h3>
 

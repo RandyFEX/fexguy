@@ -59,8 +59,8 @@ sidebar: true
 <p><strong>Here’s more info about me:</strong></p>
 
 <ul>
-<li>My <a href="/about/">“About Page”</a></li>
-<li>My <a href="/licenses/">“Licenses Page”</a></li>
+<li>My “About Page”</li>
+<li>My “Licenses Page”</li>
 </ul>
 
 <p>If you’re just window shopping, go ahead and give me a ring at (888) 862-9456. No pressure, no sales pitch, just a friendly chat about your options that only takes a few minutes to see if you qualify.</p>

@@ -296,7 +296,7 @@ sidebar: true
 
 <h3 id="h-does-cica-life-have-same-day-approval-process"><strong>Does CICA Life have same day approval process?</strong></h3>
 
-<p>CICA Life has a simple <a href="/burial-insurance/burial-insurance-application-process/" target="_blank" rel="noreferrer noopener">application</a> process. You can apply over the phone with the help of Funeral Funds independent agents.</p>
+<p>CICA Life has a simple application process. You can apply over the phone with the help of Funeral Funds independent agents.</p>
 
 <p>Your application only takes a few minutes over the phone.</p>
 

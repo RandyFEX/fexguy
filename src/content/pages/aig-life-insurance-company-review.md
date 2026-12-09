@@ -396,7 +396,7 @@ sidebar: true
 
 <p>Beware: Some agencies only sell one product and never tell you about other companies’ lower rates.</p>
 
-<p>Informed buyers know that almost all&#160;<a href="/a-z-companies/" target="_blank" rel="noreferrer noopener">life insurance companies</a>&#160;offer better coverage and rates than AIG, and most come with no waiting period.</p>
+<p>Informed buyers know that almost all&#160;life insurance companies&#160;offer better coverage and rates than AIG, and most come with no waiting period.</p>
 
 <p>AIG is expensive for significant health issues, so it’s rarely your best choice in most cases.</p>
 

@@ -33,7 +33,7 @@ sidebar: true
 
 <h2>Ovarian cancer burial insurance medical definition &amp; health risks</h2>
 
-<p>Underwriters classify <a href="https://en.wikipedia.org/wiki/Ovarian_cancer" target="_blank" rel="noreferrer noopener">ovarian cancer</a> risk based on the age of the applicant and the number of years since the last <a href="https://www.mayoclinic.org/diseases-conditions/ovarian-cancer/diagnosis-treatment/drc-20375946" target="_blank" rel="noreferrer noopener">treatment</a> ended. Ovarian cancer is a disease where abnormal cells grow in the ovaries or fallopian tubes, and it is known for being difficult to detect in early stages. Poor control or late diagnosis often leads to the <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> spreading to the abdomen or lungs, which significantly increases the risk of mortality and triggers higher insurance premiums.</p>
+<p>Underwriters classify <a href="https://en.wikipedia.org/wiki/Ovarian_cancer" target="_blank" rel="noreferrer noopener">ovarian cancer</a> risk based on the age of the applicant and the number of years since the last <a href="https://www.mayoclinic.org/diseases-conditions/ovarian-cancer/diagnosis-treatment/drc-20375946" target="_blank" rel="noreferrer noopener">treatment</a> ended. Ovarian cancer is a disease where abnormal cells grow in the ovaries or fallopian tubes, and it is known for being difficult to detect in early stages. Poor control or late diagnosis often leads to the cancer spreading to the abdomen or lungs, which significantly increases the risk of mortality and triggers higher insurance premiums.</p>
 
 <h3>Life insurance companies ask these ovarian cancer questions</h3>
 
@@ -142,7 +142,7 @@ sidebar: true
 
 <p>Your prescription history is how the insurance carriers verify medical stability by checking for active chemotherapy or recurrence-prevention drugs.</p>
 
-<p>Recent hospitalizations for crises trigger postponement rather than permanent decline. If you have any pending tests, biopsies, or surgeries, most carriers will wait until those are complete before offering you a <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a> plan.</p>
+<p>Recent hospitalizations for crises trigger postponement rather than permanent decline. If you have any pending tests, biopsies, or surgeries, most carriers will wait until those are complete before offering you a first-day coverage plan.</p>
 
 <table>
 <thead>

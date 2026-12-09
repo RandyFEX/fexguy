@@ -25,7 +25,7 @@ sidebar: true
 <li><strong>1st-day coverage for skin cancer vs. internal cancers:</strong> Insurance companies treat basal cell and squamous cell carcinoma as low-risk conditions because they rarely spread to internal organs or systems, allowing you to get 1st-day coverage and the lowest rates.</li>
 <li><strong>Pathology reports confirm your insurance level</strong><strong>.</strong>&#160;Underwriters review your biopsy records to ensure the doctor removed all cancer cells, so the growth does not return in the same spot.</li>
 <li><strong>Multiple occurrences are common but manageable:</strong> People who have had one skin cancer often get others due to past sun damage, and carriers usually accept these repeat cases if they are treated quickly &amp; with no future procedures recommended.</li>
-<li><strong>Active lesions require complete treatment first:</strong> You must finish your surgery or freezing procedure and receive a clean bill of health before you can qualify for <a href="/burial-insurance/">first-day coverage</a>.</li>
+<li><strong>Active lesions require complete treatment first:</strong> You must finish your surgery or freezing procedure and receive a clean bill of health before you can qualify for first-day coverage.</li>
 <li><strong>A clean timeline leads to better pricing:</strong> Successful removal with no pending biopsies allows you to access standard whole-life plans rather than expensive waiting-period policies.</li>
 </ul>
 
@@ -170,7 +170,7 @@ sidebar: true
 
 <h3>Mike’s story</h3>
 
-<p>Mike has had three basal cell spots removed from his arms and neck over the past five years. He was worried that having multiple cancer diagnoses would force him into a waiting-period plan. I helped him apply with Trinity Life, and since all his pathology reports showed clear margins, he qualified for a $10,000 policy with <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day</a> coverage. He saved a lot of money because he didn’t have to pay the higher rates of a high-risk plan. Now his family has the money they need for his cremation expenses.</p>
+<p>Mike has had three basal cell spots removed from his arms and neck over the past five years. He was worried that having multiple cancer diagnoses would force him into a waiting-period plan. I helped him apply with Trinity Life, and since all his pathology reports showed clear margins, he qualified for a $10,000 policy with first-day coverage. He saved a lot of money because he didn’t have to pay the higher rates of a high-risk plan. Now his family has the money they need for his cremation expenses.</p>
 
 <h3>Linda’s story</h3>
 

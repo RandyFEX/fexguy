@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 16, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Funeral plan insurance usually offers small coverage that won’t cover everything<br>• Many plans include waiting periods before full benefits are paid<br>• You can overpay if you don’t compare better life insurance options<br>• Some policies only pay for limited situations early on<br>• Choosing the wrong plan can leave your family short on cash<br>• Funeral insurance is not the same as a prepaid funeral contract with a funeral home</p>
 
@@ -65,7 +65,7 @@ sidebar: true
 
 <h2 id="how-much-does-a-funeral-cost"><br><strong>How much does a funeral cost?</strong></h2>
 
-<p>According to the National Funeral Directors Association, the average cost of an adult funeral today is $9,135.&#160; It only includes the most commonly selected items for a traditional funeral. It does not cover the cost of the cemetery. A burial plot costs about $2,000, so the average <a href="/how-much-does-a-funeral-cost/" target="_blank" rel="noreferrer noopener">funeral cost</a> could be over $10,000.</p>
+<p>According to the National Funeral Directors Association, the average cost of an adult funeral today is $9,135.&#160; It only includes the most commonly selected items for a traditional funeral. It does not cover the cost of the cemetery. A burial plot costs about $2,000, so the average funeral cost could be over $10,000.</p>
 
 <p><strong>Here is the cost breakdown from <a href="http://www.nfda.org/news/statistics" target="_blank" rel="noreferrer noopener">NFDA</a>:&#160;</strong></p>
 
@@ -211,7 +211,7 @@ sidebar: true
 
 <h2 id="what-is-funeral-insurance"><br><strong>What is funeral insurance?</strong></h2>
 
-<p>If you do not have funds at the end of your life to cover your <a rel="noreferrer noopener" href="/final-expense-life-insurance-complete-guide/" target="_blank">final expenses</a>, then a funeral insurance policy,  cremation insurance, final expense, or <a rel="noreferrer noopener" href="/the-importance-of-burial-insurance/" target="_blank">burial insurance</a> might be an ideal solution.</p>
+<p>If you do not have funds at the end of your life to cover your final expenses, then a funeral insurance policy,  cremation insurance, final expense, or <a rel="noreferrer noopener" href="/the-importance-of-burial-insurance/" target="_blank">burial insurance</a> might be an ideal solution.</p>
 
 <p>Is burial insurance worth it? Even if you have other traditional insurance to leave behind enough money, you may not want your estate to cover your final expenses. A burial insurance plan is one of the best ways to ensure your full estate will be available to your family.</p>
 
@@ -231,7 +231,7 @@ sidebar: true
 
 <p>You are not even required to answer health questions. Since the insurance company assumes more risk in insuring you, your premiums may be higher than other policies.</p>
 
-<p>All <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">guaranteed issue</a> policies have a two-year waiting period before the full natural-death benefit is available.</p>
+<p>All guaranteed issue policies have a two-year waiting period before the full natural-death benefit is available.</p>
 
 <p>The full death benefit for natural causes will not be available to your burial insurance beneficiary until a guaranteed issue policy has been in force for two years. Should you die from natural causes before that waiting period ends, your beneficiaries will receive the premiums paid into the policy plus an additional amount set by the contract, typically 7% to 10%. Graded plans for people with health issues limit the benefit under their own schedules, including some that last three years, so be sure to look out for this important detail. I generally recommend avoiding a three-year waiting period when a two-year plan is available.</p>
 
@@ -499,21 +499,21 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/finding-affordable-burial-insurance/">
+<div>
 <h3 class="as-h5">Key to finding affordable burial insurance</h3>
-</a>  <a href="/life-insurance-for-hiv-positive/">
+  <a href="/life-insurance-for-hiv-positive/">
 <h3 class="as-h5">Life insurance for HIV positive [use caution]</h3>
-</a>  <a href="/how-much-does-final-expense-insurance-cost/">
+</a>  
 <h3 class="as-h5">How much does final expense insurance cost?</h3>
-</a>  <a href="/final-expense-life-insurance-complete-guide/">
+  
 <h3 class="as-h5">Final expense whole life insurance complete guide</h3>
-</a>  <a href="/what-to-do-when-a-loved-one-dies/">
+  
 <h3 class="as-h5">What to do when a loved one dies</h3>
-</a></div>
+</div>
 
 <h2 class="as-h5">4 comments</h2>
 

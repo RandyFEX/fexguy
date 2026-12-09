@@ -81,7 +81,7 @@ sidebar: true
 
 <p>Insurers evaluate compound health profiles to determine how interactions between <a href="https://www.lung.org/lung-health-diseases/lung-disease-lookup/sleep-apnea" target="_blank" rel="noreferrer noopener nofollow">sleep disorders</a> and other chronic illnesses increase overall mortality risk. Because untreated sleep apnea places consistent strain on the heart and metabolism, underwriters view it as a significant risk factor when paired with Type 2 diabetes or heart disease, as these combinations often lead to more severe long-term complications. If you are struggling with a high BMI alongside apnea, you need to lock in a policy before these issues lead to a permanent decline.</p>
 
-<p>Controlled Sleep Apnea qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with secondary health issues.</p>
+<p>Controlled Sleep Apnea qualifies people for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Other common health issues with sleep apnea</h2>
 
