@@ -35,10 +35,14 @@ export async function renderProposal(env, payload, fetchImpl = fetch) {
   }
 }
 
-/** Whether the proposal plan is offered for this prospect (age and state). @param {Record<string, string | undefined>} env @param {any} record @param {typeof fetch} [fetchImpl] */
-export async function proposalOffered(env, record, fetchImpl = fetch) {
+/**
+ * Whether the proposal plan is offered for this prospect (age and state). `previewFallback` (previews only): when the
+ * dialer cannot answer (for example a dialer without the proposal endpoint), the section is shown for layout review.
+ * @param {Record<string, string | undefined>} env @param {any} record @param {typeof fetch} [fetchImpl] @param {boolean} [previewFallback]
+ */
+export async function proposalOffered(env, record, fetchImpl = fetch, previewFallback = false) {
   const res = await renderProposal(env, { applicant: proposalApplicant(record), check: true }, fetchImpl);
-  if (!res || res.status !== 200) return false;
+  if (!res || res.status !== 200) return previewFallback && env.VERCEL_ENV !== 'production';
   const data = /** @type {any} */ (await res.json().catch(() => null));
   return data?.offered === true;
 }

@@ -1286,3 +1286,12 @@ test('V1.2 proposal: info, consent, phone correction with history, one queued di
   assert.equal(items[0].payload.consent.version, PROPOSAL_CONSENT_VERSION);
   assert.equal(items[0].payload.applicant.age, 50);
 });
+
+test('V1.2 proposal: the preview sample (?preview=results) shows the section; previews show it when the dialer cannot answer', async () => {
+  const fetchImpl = async () => new Response('not found', { status: 404 });
+  const c = client({ ...PREVIEW, ...FFD }, { fetchImpl, ns: `prop${++nsN}` });
+  assert.equal((await c.call({ action: 'preview-sample' })).http, 200);
+  const info = await c.call({ action: 'proposal-info' });
+  assert.equal(info.body.offered, true);
+  assert.equal(info.body.phone, '');
+});

@@ -621,10 +621,12 @@ export async function handleQuote(request, env, deps) {
       const v = await verifiedLead(request, env, store, now);
       if (!v) return json(401, { status: 'verify-required' });
       const record = await store.getLead(v.leadId);
-      if (!record || !record.phone) return json(200, { status: 'ok', offered: false });
-      const d = String(record.phone).replace(/\D/g, '').slice(-10);
-      const offered = await proposalOffered(env, record, deps.fetchImpl).catch(() => false);
-      return json(200, { status: 'ok', offered, phone: `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}`, sent: Boolean(record.proposalSms), consentVersion: PROPOSAL_CONSENT_VERSION });
+      // Previews: the direct preview sample (?preview=results, no phone) shows the section too, for review.
+      const sample = record?.mode === 'preview-sample' && env.VERCEL_ENV !== 'production';
+      if (!record || (!record.phone && !sample)) return json(200, { status: 'ok', offered: false });
+      const d = String(record.phone ?? '').replace(/\D/g, '').slice(-10);
+      const offered = await proposalOffered(env, record, deps.fetchImpl, test).catch(() => false);
+      return json(200, { status: 'ok', offered, phone: d.length === 10 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : '', sent: Boolean(record.proposalSms), consentVersion: PROPOSAL_CONSENT_VERSION });
     }
 
     case 'proposal-image': {
@@ -632,7 +634,7 @@ export async function handleQuote(request, env, deps) {
       if (!v) return json(401, { status: 'verify-required' });
       if (await store.limit([{ key: `prop:img:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 30, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
       const record = await store.getLead(v.leadId);
-      if (!record || !record.phone) return json(404, { status: 'unavailable' });
+      if (!record || (!record.phone && !(record.mode === 'preview-sample' && env.VERCEL_ENV !== 'production'))) return json(404, { status: 'unavailable' });
       const res = await renderProposal(env, { applicant: proposalApplicant(record) }, deps.fetchImpl);
       if (!res || res.status !== 200 || !/^image\/png/.test(res.headers.get('content-type') ?? '')) return json(res?.status === 422 ? 409 : 503, { status: 'unavailable', message: `Your proposal is not available right now. Please call ${FUNNEL_PHONE}.` });
       return new Response(await res.arrayBuffer(), { status: 200, headers: { 'Content-Type': 'image/png', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow', 'X-Content-Type-Options': 'nosniff' } });
@@ -646,17 +648,17 @@ export async function handleQuote(request, env, deps) {
       if (body.consent !== true || body.consentVersion !== PROPOSAL_CONSENT_VERSION) return bad('Please reload the page and try again.');
       if (await store.limit([{ key: `prop:send:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 5, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
       const record = await store.getLead(v.leadId);
-      if (!record || !record.phone) return json(401, { status: 'verify-required' });
+      if (!record || (!record.phone && !(record.mode === 'preview-sample' && env.VERCEL_ENV !== 'production'))) return json(401, { status: 'verify-required' });
       if (record.proposalSms) return json(200, { status: 'ok', duplicate: true });
-      if (!(await proposalOffered(env, record, deps.fetchImpl).catch(() => false))) return json(409, { status: 'unavailable', message: `Please call ${FUNNEL_PHONE} for your proposal.` });
+      if (!(await proposalOffered(env, record, deps.fetchImpl, test).catch(() => false))) return json(409, { status: 'unavailable', message: `Please call ${FUNNEL_PHONE} for your proposal.` });
       // Duplicate sends: once per lead (the record flag, plus an atomic once-marker against two taps at the same time).
-      if (!(await store.once(v.leadId, 'proposal-send'))) return json(200, { status: 'ok', duplicate: true });
+      if (record.mode !== 'preview-sample' && !(await store.once(v.leadId, 'proposal-send'))) return json(200, { status: 'ok', duplicate: true });
       const applicant = proposalApplicant(record);
-      if (phone !== record.phone) {
+      if (record.phone && phone !== record.phone) {
         record.phoneHistory = [...(record.phoneHistory ?? []), { phone: record.phone, replacedAt: iso, source: 'proposal-reconfirm' }];
-        record.phone = phone;
         await store.indexPhone(hash(`phone:${phone}`), v.leadId).catch(() => {});
       }
+      record.phone = phone;
       const consent = { given: true, method: 'checkbox-and-button', action: 'checked the box and tapped SEND PROPOSAL NOW', at: iso, version: PROPOSAL_CONSENT_VERSION, text: PROPOSAL_CONSENT_TEXT, phone, ip: clientIp(request), userAgent: clean(request.headers.get('user-agent'), 400) };
       record.proposalSms = consent;
       await store.putLead(v.leadId, record);
