@@ -488,6 +488,17 @@ if (root) {
       location.assign('/apply/');
     });
   }
+  // Insurance Options Page V1.6: "Answer a Few Health Questions" opens the 10 Easy Questions for this quote exactly like
+  // APPLY NOW (no new quote or lead; the answers are saved on this lead). Without a current quote it is a plain /apply/ link.
+  for (const a of root.querySelectorAll<HTMLAnchorElement>('[data-qf-hq]')) {
+    a.addEventListener('click', (e) => {
+      if (!shown || !unlocked || expired) return;
+      e.preventDefault();
+      if (applyPage) { fillAppSummary(shown.quote); show(9); return; }
+      try { sessionStorage.setItem(APPLY_QUOTE_KEY, JSON.stringify(shown.quote)); } catch {}
+      location.assign('/apply/');
+    });
+  }
   function lockCards() {
     unlocked = false;
     pricing.dataset.locked = 'true';

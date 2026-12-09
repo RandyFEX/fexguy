@@ -268,7 +268,10 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             <p class="qf-prop__done" role="status" aria-live="polite" tabindex="-1" data-qf-prop-done hidden></p>
           </section>
           ) : (
+          <>
           <button class="btn qf-prop__view qf-prop__view--top" type="button" data-qf-prop-view hidden><span class="qf-prop__l1">VIEW YOUR PROPOSAL</span><span class="qf-prop__dash"> - </span><span class="qf-prop__l2">$5,000 TO $25,000</span></button>
+          <a class="qf-prop__hq" href="/apply/" data-qf-hq>Answer a Few Health Questions to Find Your Best Plan</a>
+          </>
           )}
           <div class={fb ? 'qf-cards qf-cards--fb' : 'qf-cards'}>
             {!fb && priceCards.map((c, i) => (
@@ -384,6 +387,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
           </form>
           <p class="qf-ref" data-qf-ref hidden>Representative monthly rates. Actual premiums and availability may vary by state and insurance company.</p>
           <button class="btn qf-prop__view" type="button" data-qf-prop-view hidden><span class="qf-prop__l1">VIEW YOUR PROPOSAL</span><span class="qf-prop__dash"> - </span><span class="qf-prop__l2">$5,000 TO $25,000</span></button>
+          <a class="qf-prop__hq" href="/apply/" data-qf-hq>Answer a Few Health Questions to Find Your Best Plan</a>
           <dialog class="qf-prop-dlg" data-qf-prop-dlg aria-label="Proposal">
             <button class="qf-prop-dlg__close" type="button" data-qf-prop-close aria-label="Close">&times;</button>
             <img class="qf-prop-dlg__img" alt="" width="1080" height="1920" data-qf-prop-img />
@@ -956,6 +960,10 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-prop__view { display: block; margin: var(--space-3) auto 0; min-height: 48px; padding-inline: 1.5rem; background: #173f35; border-color: #173f35; color: #fff; font-weight: 800; }
   .qf-prop__view[hidden] { display: none; }
   .qf-prop__view--top { margin: 0 auto var(--space-3); }
+  /* Insurance Options Page V1.6: the health questions link under each proposal button. */
+  .qf-prop__hq { display: block; width: fit-content; max-width: 100%; margin: 8px auto 0; text-align: center; color: #173f35; font-weight: 700; text-decoration: underline; }
+  .qf-prop__view--top + .qf-prop__hq { margin: calc(-1 * var(--space-3) + 8px) auto var(--space-3); }
+  .qf-prop__view--top[hidden] + .qf-prop__hq { margin-top: 0; }
   /* Proposal Button V1.2: one line on desktop; two centered lines without the hyphen on phones. */
   .qf-prop__view { max-width: 100%; white-space: nowrap; text-align: center; }
   @media (max-width: 30rem) { .qf-prop__view { white-space: normal; line-height: 1.25; padding-block: 0.5rem; } .qf-prop__l1, .qf-prop__l2 { display: block; } .qf-prop__dash { display: none; } }
