@@ -1247,3 +1247,42 @@ test('V13.5: SMS consent comes only from the optional checkbox; checked selectio
   assert.equal((await stale.call({ ...startBody({}), smsConsent: true, smsConsentVersion: 'old' }, PO)).http, 400, 'checked box with unknown wording refused');
   assert.ok(!/SMS text messages/.test(CONSENT_TEXT), 'button disclosure no longer covers texts');
 });
+
+test('V1.2 proposal: info, consent, phone correction with history, one queued dialer update, no duplicate', async () => {
+  const { PROPOSAL_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT } = await import('../../server/quote/consent.js');
+  const renders = [];
+  const fetchImpl = async (url, init) => {
+    if (String(url) === 'https://dialer.test/api/proposal/render') {
+      renders.push(JSON.parse(init.body));
+      assert.ok(init.headers['x-ffd-signature'] && init.headers['x-vercel-protection-bypass']);
+      return Response.json({ offered: true });
+    }
+    return Response.json({ ok: true, id: 'x', status: 'queued' }, { status: 202 });
+  };
+  const env = { ...PREVIEW, ...FFD };
+  const c = client(env, { fetchImpl, ns: `prop${++nsN}` });
+  const start = await c.call(startBody({ firstName: 'TEST Proposal', phone: '(214) 867-5309', state: 'Texas', quote: { age: 50, gender: 'male', tobacco: false, coverage: 10000 } }));
+  assert.equal(start.http, 200);
+  const info = await c.call({ action: 'proposal-info' });
+  assert.equal(info.body.offered, true);
+  assert.equal(info.body.phone, '(214) 867-5309');
+  assert.equal(info.body.sent, false);
+  assert.deepEqual({ ...renders[0].applicant }, { firstName: 'TEST', lastName: 'Proposal', age: 50, gender: 'male', tobacco: false, state: 'Texas' });
+  assert.equal((await c.call({ action: 'proposal-send', phone: '2148675310', consent: false, consentVersion: PROPOSAL_CONSENT_VERSION })).http, 400, 'consent required');
+  const sent = await c.call({ action: 'proposal-send', phone: '(214) 867-5310', consent: true, consentVersion: PROPOSAL_CONSENT_VERSION });
+  assert.equal(sent.body.status, 'ok');
+  assert.equal(sent.body.queued, true);
+  const again = await c.call({ action: 'proposal-send', phone: '(214) 867-5310', consent: true, consentVersion: PROPOSAL_CONSENT_VERSION });
+  assert.equal(again.body.duplicate, true);
+  const rec = await c.store.getLead(start.body.lead);
+  assert.equal(rec.phone, '+12148675310');
+  assert.equal(rec.phoneHistory[0].phone, '+12148675309');
+  assert.equal(rec.proposalSms.text, PROPOSAL_CONSENT_TEXT);
+  assert.ok(rec.proposalSms.ip && rec.proposalSms.at);
+  const ids = await c.store.outboxPendingIds();
+  const items = (await Promise.all(ids.map((id) => c.store.outboxGet(id)))).filter((i) => i.payload.type === 'proposal');
+  assert.equal(items.length, 1);
+  assert.equal(items[0].payload.phone, '+12148675310');
+  assert.equal(items[0].payload.consent.version, PROPOSAL_CONSENT_VERSION);
+  assert.equal(items[0].payload.applicant.age, 50);
+});

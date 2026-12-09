@@ -1,0 +1,44 @@
+// @ts-check
+// V1.2 Personalized Text Proposal (Randy, December 2026). The proposal picture and its premiums come only from the
+// Funeral Funds Dialer (POST /api/proposal/render, signed like the lead delivery); the website never holds the rates.
+// Personal data goes only in the signed request body, never in a URL.
+import { createHmac } from 'node:crypto';
+import { dialerConfigured } from './dialer.js';
+
+/** The dialer's render endpoint, next to its lead intake. @param {Record<string, string | undefined>} env */
+export const proposalRenderUrl = (env) => String(env.FFD_LEAD_INTAKE_URL ?? '').trim().replace(/\/api\/leads\/intake\/?$/, '/api/proposal/render');
+
+/** The prospect's own submitted details for the proposal. @param {any} record */
+export function proposalApplicant(record) {
+  const q = record.quoteAtSubmission ?? {};
+  const full = String(record.firstName ?? '').trim().split(/\s+/);
+  const firstName = String(record.givenName ?? '').trim() || full[0] || '';
+  const lastName = record.givenName ? String(record.lastName ?? '').trim() : full.slice(1).join(' ');
+  return { firstName, lastName, age: Number(q.age), gender: q.gender, tobacco: q.tobacco === true, state: String(record.state ?? '') };
+}
+
+/**
+ * One signed request to the dialer's render endpoint. Never throws; returns null when not configured or unreachable.
+ * @param {Record<string, string | undefined>} env @param {Record<string, unknown>} payload @param {typeof fetch} [fetchImpl]
+ */
+export async function renderProposal(env, payload, fetchImpl = fetch) {
+  if (!dialerConfigured(env)) return null;
+  const body = JSON.stringify(payload);
+  const signature = createHmac('sha256', String(env.FFD_LEAD_INTAKE_SIGNING_SECRET).trim()).update(body).digest('hex');
+  /** @type {Record<string, string>} */
+  const headers = { 'Content-Type': 'application/json', 'x-ffd-signature': signature };
+  if (env.FFD_VERCEL_BYPASS_SECRET) headers['x-vercel-protection-bypass'] = String(env.FFD_VERCEL_BYPASS_SECRET).trim();
+  try {
+    return await fetchImpl(proposalRenderUrl(env), { method: 'POST', headers, body, redirect: 'manual', signal: AbortSignal.timeout(15_000) });
+  } catch {
+    return null;
+  }
+}
+
+/** Whether the proposal plan is offered for this prospect (age and state). @param {Record<string, string | undefined>} env @param {any} record @param {typeof fetch} [fetchImpl] */
+export async function proposalOffered(env, record, fetchImpl = fetch) {
+  const res = await renderProposal(env, { applicant: proposalApplicant(record), check: true }, fetchImpl);
+  if (!res || res.status !== 200) return false;
+  const data = /** @type {any} */ (await res.json().catch(() => null));
+  return data?.offered === true;
+}

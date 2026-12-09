@@ -22,6 +22,7 @@ import { previewRequest, previewSession, startPreviewVisit } from '@/scripts/quo
 import { toE164US } from '../../server/quote/phone.js';
 import { isValidName } from '../../server/quote/name.js';
 import { createIntro } from '@/scripts/quote-intro';
+import { initProposal } from '@/scripts/quote-proposal';
 import { createApplication } from '@/scripts/quote-application';
 
 // Direct preview access (preview and local builds only): ?preview=results
@@ -119,6 +120,8 @@ if (root) {
   const progressLabel = $('[data-qf-progress-label]');
   const progressWrap = $('[data-qf-progress-wrap]');
   const testBanner = $('[data-qf-test]');
+  // V1.2 Personalized Text Proposal (src/scripts/quote-proposal.ts).
+  initProposal(root, jsonHeaders);
   // Video introduction over the results (Randy, November 2026; src/scripts/quote-intro.ts).
   // v1.3: while the video is open only the price figures behind it are blurred
   // (presentation only; pricing, loading and expiry are unaffected).

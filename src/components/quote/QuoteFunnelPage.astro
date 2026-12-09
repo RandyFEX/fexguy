@@ -21,7 +21,7 @@ import ApplicationQuestions from '@/components/quote/ApplicationQuestions.astro'
 import { PAGE_PHONES } from '@/config/phones';
 import { US_STATES } from '@/lib/lead/lead-form';
 import { AGES, COVERAGE } from '../../../server/rates/pricing-categories.js';
-import { CONSENT_DISCLOSURE, CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_CONSENT_PROMPT, SMS_DISCLOSURE_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION } from '../../../server/quote/consent.js';
+import { CONSENT_DISCLOSURE, CONSENT_VERSION, PROPOSAL_BUTTON, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_CONSENT_PROMPT, SMS_DISCLOSURE_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION } from '../../../server/quote/consent.js';
 // V21.7: the label's two desktop lines (wording unchanged; split before "Funeral Funds").
 const SMS_LABEL_LINES = [SMS_CONSENT_LABEL.slice(0, SMS_CONSENT_LABEL.indexOf(' Funeral Funds')), SMS_CONSENT_LABEL.slice(SMS_CONSENT_LABEL.indexOf(' Funeral Funds') + 1)];
 import { QUOTE_INTRO } from '@/config/quote-intro';
@@ -255,6 +255,27 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
           </div>
           <button class="btn qf-btn-cta qf-restart" type="button" data-qf-restart hidden>Start New Quote</button>
           <p class="visually-hidden" role="status" aria-live="polite" data-qf-live></p>
+          <!-- V1.2 Personalized Text Proposal (Randy, December 2026; src/scripts/quote-proposal.ts): shown above the
+               results only when the proposal plan is offered for this prospect; the rates below never depend on it. -->
+          <section class="qf-prop" data-qf-prop aria-labelledby="qf-prop-title" hidden>
+            <h3 class="qf-prop__banner" id="qf-prop-title"><span>Let Us Text You a</span> <span>$5,000 to $25,000 Proposal</span></h3>
+            <button class="qf-prop__sample" type="button" data-qf-prop-sample>View a Sample Report</button>
+            <form class="qf-prop__form" data-qf-prop-form data-consent-version={PROPOSAL_CONSENT_VERSION} novalidate>
+              <label class="qf-prop__heading" for="qf-prop-phone">Reconfirm Your Phone Number</label>
+              <input class="qf-input qf-prop__phone" id="qf-prop-phone" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="20" aria-describedby="qf-prop-error" data-qf-prop-phone />
+              <p class="qf-error" id="qf-prop-error" data-qf-prop-error hidden></p>
+              <div class="qf-prop__row">
+                <span class="qf-prop__num" aria-hidden="true">1.</span>
+                <label class="qf-prop__choice" for="qf-prop-consent"><input type="checkbox" id="qf-prop-consent" aria-describedby="qf-prop-disclosure" data-qf-prop-consent /><span>{SMS_CONSENT_LABEL}</span></label>
+              </div>
+              <div class="qf-prop__row">
+                <span class="qf-prop__num" aria-hidden="true">2.</span>
+                <button class="btn qf-prop__send" type="submit" disabled data-qf-prop-send>{PROPOSAL_BUTTON}</button>
+              </div>
+              <p class="qf-prop__disclosure" id="qf-prop-disclosure">{SMS_DISCLOSURE_TEXT} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+            </form>
+            <p class="qf-prop__done" role="status" aria-live="polite" tabindex="-1" data-qf-prop-done hidden></p>
+          </section>
           <div class={fb ? 'qf-cards qf-cards--fb' : 'qf-cards'}>
             {!fb && priceCards.map((c, i) => (
               <article class="qf-card" data-qf-card={c.id} data-state="locked">
@@ -368,6 +389,13 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             </fieldset>
           </form>
           <p class="qf-ref" data-qf-ref hidden>Representative monthly rates. Actual premiums and availability may vary by state and insurance company.</p>
+          <button class="btn qf-prop__view" type="button" data-qf-prop-view hidden>VIEW MY PROPOSAL</button>
+          <dialog class="qf-prop-dlg" data-qf-prop-dlg aria-label="Proposal">
+            <button class="qf-prop-dlg__close" type="button" data-qf-prop-close aria-label="Close">&times;</button>
+            <img class="qf-prop-dlg__img" alt="" width="1080" height="1920" data-qf-prop-img />
+            <p class="qf-prop-dlg__msg" role="status" data-qf-prop-msg></p>
+            <a class="btn qf-prop-dlg__save" download="funeral-funds-proposal.png" data-qf-prop-save hidden>SAVE MY PROPOSAL</a>
+          </dialog>
         </section>
 
         <!-- Step 8: carrier-specific health questions after Apply Now -->
@@ -928,4 +956,35 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
      2026; after verification only): plain dark-gray text, bold heading and
      labels, left-aligned, compact; no cards, borders or backgrounds. */
 
+
+  /* V1.2 Personalized Text Proposal: compact, mobile first, above the results. */
+  .qf-prop { margin: 0 auto var(--space-3); max-width: 34rem; text-align: center; }
+  .qf-prop[hidden] { display: none; }
+  .qf-prop__banner { margin: 0 0 6px; padding: 10px 12px; background: #173f35; color: #fff; font-size: 1.25rem; font-weight: 800; line-height: 1.25; border-radius: 0.375rem; }
+  .qf-prop__banner span { display: block; }
+  .qf-prop__sample { margin: 0 0 8px; padding: 4px; background: none; border: 0; color: #173f35; font: inherit; font-size: 0.9375rem; font-weight: 600; text-decoration: underline; cursor: pointer; }
+  .qf-prop__form { display: grid; gap: 8px; }
+  .qf-prop__heading { display: block; font-size: 1.0625rem; font-weight: 800; color: #111; }
+  .qf-prop__phone { width: 100%; max-width: 16rem; margin: 0 auto; text-align: center; font-size: 1.125rem; }
+  .qf-prop__row { display: flex; align-items: center; justify-content: center; gap: 8px; text-align: left; }
+  .qf-prop__num { flex: none; font-size: 1.375rem; font-weight: 800; color: var(--color-cta); }
+  .qf-prop__choice { display: flex; align-items: center; gap: 8px; font-size: 0.875rem; line-height: 1.35; color: #111; cursor: pointer; }
+  .qf-prop__choice input { flex: none; width: 26px; height: 26px; margin: 0; accent-color: #173f35; cursor: pointer; }
+  .qf-prop__send { flex: 1; max-width: 20rem; min-height: 48px; background: #173f35; border-color: #173f35; color: #fff; font-weight: 800; font-size: 1.0625rem; }
+  .qf-prop__send:disabled { opacity: 0.45; cursor: not-allowed; }
+  .qf-prop__disclosure { margin: 0; font-size: 12px; line-height: 1.4; color: #3f4a45; }
+  .qf-prop__disclosure a { color: inherit; text-decoration: underline; }
+  .qf-prop__done { margin: 8px 0 0; padding: 10px 12px; background: #d1e7dd; color: #173f35; font-weight: 700; border-radius: 0.375rem; }
+  .qf-prop__done[hidden] { display: none; }
+  .qf-prop__view { display: block; margin: var(--space-3) auto 0; min-height: 48px; padding-inline: 1.5rem; background: #173f35; border-color: #173f35; color: #fff; font-weight: 800; }
+  .qf-prop__view[hidden] { display: none; }
+  .qf-prop-dlg { width: min(94vw, 30rem); max-height: 94vh; padding: 12px; border: 0; border-radius: 0.5rem; text-align: center; overflow: auto; }
+  .qf-prop-dlg::backdrop { background: rgb(0 0 0 / 0.7); }
+  .qf-prop-dlg__close { position: sticky; top: 0; float: right; width: 40px; height: 40px; margin: -4px -4px 4px 4px; background: #fff; border: 2px solid #173f35; border-radius: 50%; color: #173f35; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+  .qf-prop-dlg__img { display: block; width: 100%; height: auto; }
+  .qf-prop-dlg__img:not([src]) { display: none; }
+  .qf-prop-dlg__msg { margin: 8px 0 0; font-weight: 600; }
+  .qf-prop-dlg__msg:empty { display: none; }
+  .qf-prop-dlg__save { display: block; margin: 10px auto 0; background: #173f35; border-color: #173f35; color: #fff; font-weight: 800; }
+  .qf-prop-dlg__save[hidden] { display: none; }
 </style>

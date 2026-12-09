@@ -20,7 +20,7 @@
 // it is. Personal data never goes into logs, URLs or analytics.
 
 import { createHmac, randomUUID } from 'node:crypto';
-import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSIONS, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS } from './consent.js';
+import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSIONS, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS } from './consent.js';
 import { firstNameOf, isValidName } from './name.js';
 import { toE164US } from './phone.js';
 import { APPLICATION_TAG, COVERAGE_FIELD_KEY, FUNNEL_URL_FIELD_KEY, PREMIUM_FIELD_KEY, RATE_FIELD_COVERAGE, crmContact, crmSource, displayedCoverage, funnelSource, funnelUrl, sendApplicationToCrm, sendCoverageToCrm, sendLeadToCrm } from './crm.js';
@@ -33,6 +33,7 @@ import { TOKEN_TTL_MS, newToken, quoteLines, vcardNote } from './vcard.js';
 import { applicationLines, parseApplication } from './application.js';
 import { commentRates, commentsSummary } from './comments.js';
 import { deliverLeadToDbga } from './dbga.js';
+import { proposalApplicant, proposalOffered, renderProposal } from './proposal.js';
 import { applicationHealth, deliverLeadToDialer, dialerConfigured, dialerEligible, queueDialerUpdate } from './dialer.js';
 
 /** Direct preview access (preview/local only): the one fixed sample record and its quote. */
@@ -609,6 +610,60 @@ export async function handleQuote(request, env, deps) {
       await store.event(v.leadId, { at: iso, type: live ? (crm.ok ? 'crm-coverage-updated' : crm.sent ? 'crm-coverage-failed' : 'crm-coverage-skipped') : 'coverage-sync-test', ...d, status: crm.status ?? null, error: crm.error ?? null }).catch(() => {});
       if (live) console.log(JSON.stringify({ event: 'quote-crm', type: crm.ok ? 'crm-coverage-updated' : crm.sent ? 'crm-coverage-failed' : 'crm-coverage-skipped', funnel: record.funnel, status: crm.status ?? null }));
       return json(200, { status: 'ok', synced: live && crm.ok === true, fields, ...(!live ? { testMode: true, crmPreview: { contact: 'existing contact (none in test mode)', newContact: false, tag: false, note: false, fields } } : {}) });
+    }
+
+    // V1.2 Personalized Text Proposal (Randy, December 2026; server/quote/proposal.js). `proposal-info`: the
+    // submitted mobile number for the reconfirm field, whether the proposal plan is offered for this prospect, and
+    // whether it was already sent. `proposal-image`: the visitor's own proposal picture (View My Proposal; no consent
+    // needed; nothing sent). `proposal-send`: SMS consent with the exact wording shown, the confirmed number (a
+    // correction updates THIS lead and keeps the old number in its history) and one queued dialer update, once per lead.
+    case 'proposal-info': {
+      const v = await verifiedLead(request, env, store, now);
+      if (!v) return json(401, { status: 'verify-required' });
+      const record = await store.getLead(v.leadId);
+      if (!record || !record.phone) return json(200, { status: 'ok', offered: false });
+      const d = String(record.phone).replace(/\D/g, '').slice(-10);
+      const offered = await proposalOffered(env, record, deps.fetchImpl).catch(() => false);
+      return json(200, { status: 'ok', offered, phone: `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}`, sent: Boolean(record.proposalSms), consentVersion: PROPOSAL_CONSENT_VERSION });
+    }
+
+    case 'proposal-image': {
+      const v = await verifiedLead(request, env, store, now);
+      if (!v) return json(401, { status: 'verify-required' });
+      if (await store.limit([{ key: `prop:img:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 30, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
+      const record = await store.getLead(v.leadId);
+      if (!record || !record.phone) return json(404, { status: 'unavailable' });
+      const res = await renderProposal(env, { applicant: proposalApplicant(record) }, deps.fetchImpl);
+      if (!res || res.status !== 200 || !/^image\/png/.test(res.headers.get('content-type') ?? '')) return json(res?.status === 422 ? 409 : 503, { status: 'unavailable', message: `Your proposal is not available right now. Please call ${FUNNEL_PHONE}.` });
+      return new Response(await res.arrayBuffer(), { status: 200, headers: { 'Content-Type': 'image/png', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow', 'X-Content-Type-Options': 'nosniff' } });
+    }
+
+    case 'proposal-send': {
+      const v = await verifiedLead(request, env, store, now);
+      if (!v) return json(401, { status: 'verify-required' });
+      const phone = toE164US(body.phone);
+      if (!phone) return json(400, { status: 'bad-request', field: 'phone', message: 'Please enter a valid 10-digit US mobile number.' });
+      if (body.consent !== true || body.consentVersion !== PROPOSAL_CONSENT_VERSION) return bad('Please reload the page and try again.');
+      if (await store.limit([{ key: `prop:send:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 5, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
+      const record = await store.getLead(v.leadId);
+      if (!record || !record.phone) return json(401, { status: 'verify-required' });
+      if (record.proposalSms) return json(200, { status: 'ok', duplicate: true });
+      if (!(await proposalOffered(env, record, deps.fetchImpl).catch(() => false))) return json(409, { status: 'unavailable', message: `Please call ${FUNNEL_PHONE} for your proposal.` });
+      // Duplicate sends: once per lead (the record flag, plus an atomic once-marker against two taps at the same time).
+      if (!(await store.once(v.leadId, 'proposal-send'))) return json(200, { status: 'ok', duplicate: true });
+      const applicant = proposalApplicant(record);
+      if (phone !== record.phone) {
+        record.phoneHistory = [...(record.phoneHistory ?? []), { phone: record.phone, replacedAt: iso, source: 'proposal-reconfirm' }];
+        record.phone = phone;
+        await store.indexPhone(hash(`phone:${phone}`), v.leadId).catch(() => {});
+      }
+      const consent = { given: true, method: 'checkbox-and-button', action: 'checked the box and tapped SEND PROPOSAL NOW', at: iso, version: PROPOSAL_CONSENT_VERSION, text: PROPOSAL_CONSENT_TEXT, phone, ip: clientIp(request), userAgent: clean(request.headers.get('user-agent'), 400) };
+      record.proposalSms = consent;
+      await store.putLead(v.leadId, record);
+      await store.event(v.leadId, { at: iso, type: 'proposal-consent', version: PROPOSAL_CONSENT_VERSION, phoneChanged: record.phoneHistory?.at(-1)?.replacedAt === iso });
+      // The dialer sends the MMS (its opt-out, texting-hours and live-texting checks apply; simulated while live texting is off).
+      const queued = await queueDialerUpdate(env, store, record, test, { type: 'proposal', event: 'send', at: iso, phone, consent: { text: PROPOSAL_CONSENT_TEXT, version: PROPOSAL_CONSENT_VERSION, at: iso, method: consent.method, ip: consent.ip, userAgent: consent.userAgent }, applicant }).catch(() => false);
+      return json(200, { status: 'ok', queued, testMode: test });
     }
 
     // Start New Quote: end this visit's verified session. The lead's

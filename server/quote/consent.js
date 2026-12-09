@@ -118,3 +118,9 @@ export const SMS_CONSENT_VERSIONS = { 'ff-sms-consent-v1-2026-12': SMS_CONSENT_V
 // V21.2: prompt line + RECOMMENDED label + arrow + oversized box, disclosure under the row.
 export const SMS_PRESENTATION_VERSION = 'sms-checkbox-recommended-v3';
 export const SMS_PRESENTATION_VERSIONS = ['sms-checkbox-green-v1', 'sms-checkbox-orange-v2', SMS_PRESENTATION_VERSION];
+
+// V1.2 Personalized Text Proposal (Randy, December 2026): on the quote results, the visitor reconfirms the mobile
+// number, checks the box (unchecked by default) and taps SEND PROPOSAL NOW, with the SMS disclosure directly below.
+export const PROPOSAL_CONSENT_VERSION = 'ff-proposal-sms-consent-v1-2026-12';
+export const PROPOSAL_BUTTON = 'SEND PROPOSAL NOW';
+export const PROPOSAL_CONSENT_TEXT = `Checkbox: "${SMS_CONSENT_LABEL}" Button: "${PROPOSAL_BUTTON}" Disclosure: ${SMS_DISCLOSURE_TEXT} Privacy Policy | Terms of Use`;

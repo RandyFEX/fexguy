@@ -177,7 +177,7 @@ export function applicationHealth(ans) {
  * the Idempotency-Key, so every retry carries the same key. Nothing is sent here (no waiting in the quote handler):
  * the recovery run delivers it, normally within a minute.
  * @param {Record<string, string | undefined>} env @param {any} store @param {any} record @param {boolean} test
- * @param {{ type: 'coverage' | 'application', event: string | number, at: string, coverageAmount?: number, monthlyPremium?: number, health?: { question: string, answer: string }[] }} u
+ * @param {{ type: 'coverage' | 'application' | 'proposal', event: string | number, at: string, coverageAmount?: number, monthlyPremium?: number, health?: { question: string, answer: string }[], selection?: unknown, phone?: string, consent?: Record<string, unknown>, applicant?: Record<string, unknown> }} u
  */
 export async function queueDialerUpdate(env, store, record, test, u) {
   if (!dialerConfigured(env) || !dialerEligible(record, test)) return false;
@@ -188,6 +188,10 @@ export async function queueDialerUpdate(env, store, record, test, u) {
   if (u.monthlyPremium && u.monthlyPremium > 0) payload.monthlyPremium = u.monthlyPremium;
   if (u.health?.length) payload.health = u.health;
   if (u.selection) payload.selection = u.selection;
+  // V1.2 Personalized Text Proposal: the confirmed mobile number, the SMS consent evidence and the applicant details.
+  if (u.phone) payload.phone = u.phone;
+  if (u.consent) payload.consent = u.consent;
+  if (u.applicant) payload.applicant = u.applicant;
   const added = await store.outboxAdd({ id, kind: 'update', leadId: record.leadId, key: id, payload, createdAt: u.at, attempts: 0, status: 'pending', nextAt: 0 });
   if (added) await store.event(record.leadId, { at: u.at, type: 'dialer-update-queued', update: u.type, event: String(u.event) }).catch(() => {});
   return added;
