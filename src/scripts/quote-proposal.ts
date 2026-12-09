@@ -34,7 +34,9 @@ export function initProposal(root: HTMLElement, headers: Headers) {
   const post = (body: Record<string, unknown>) =>
     fetch('/api/quote/', { method: 'POST', headers: headers(), body: JSON.stringify(body), credentials: 'same-origin' });
 
-  const update = () => { send.disabled = sending || !consent.checked || !validPhone(phone.value); };
+  // V1.3: the button stays clickable; only a send in progress disables it.
+  const choice = consent.closest('label')!;
+  const update = () => { send.disabled = sending; if (consent.checked) { choice.removeAttribute('data-invalid'); consent.removeAttribute('aria-invalid'); } };
   phone.addEventListener('input', () => { err.hidden = true; update(); });
   consent.addEventListener('change', update);
 
@@ -104,7 +106,9 @@ export function initProposal(root: HTMLElement, headers: Headers) {
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (!validPhone(phone.value)) { err.textContent = 'Please enter a valid 10-digit US mobile number.'; err.hidden = false; return; }
-    if (!consent.checked || sending) return;
+    if (sending) return;
+    // V1.3: no affirmative SMS consent: highlight the unchecked box in red and focus it; nothing is sent or recorded.
+    if (!consent.checked) { choice.setAttribute('data-invalid', ''); consent.setAttribute('aria-invalid', 'true'); consent.focus(); return; }
     sending = true;
     update();
     try {
@@ -134,6 +138,7 @@ export function initProposal(root: HTMLElement, headers: Headers) {
     form.hidden = false;
     done.hidden = true;
     consent.checked = false;
+    choice.removeAttribute('data-invalid');
     err.hidden = true;
     closeDialog();
     update();

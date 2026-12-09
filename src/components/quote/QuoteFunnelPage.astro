@@ -23,6 +23,8 @@ import { US_STATES } from '@/lib/lead/lead-form';
 import { AGES, COVERAGE } from '../../../server/rates/pricing-categories.js';
 import { CONSENT_DISCLOSURE, CONSENT_VERSION, PROPOSAL_BUTTON, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_CONSENT_PROMPT, SMS_DISCLOSURE_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION } from '../../../server/quote/consent.js';
 // V21.7: the label's two desktop lines (wording unchanged; split before "Funeral Funds").
+// V1.3 proposal consent: the same label in two balanced lines (break before "from Funeral Funds").
+const PROP_LABEL_LINES = [SMS_CONSENT_LABEL.slice(0, SMS_CONSENT_LABEL.indexOf(' from Funeral Funds')), SMS_CONSENT_LABEL.slice(SMS_CONSENT_LABEL.indexOf(' from Funeral Funds') + 1)];
 const SMS_LABEL_LINES = [SMS_CONSENT_LABEL.slice(0, SMS_CONSENT_LABEL.indexOf(' Funeral Funds')), SMS_CONSENT_LABEL.slice(SMS_CONSENT_LABEL.indexOf(' Funeral Funds') + 1)];
 import { QUOTE_INTRO } from '@/config/quote-intro';
 
@@ -259,19 +261,13 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                results only when the proposal plan is offered for this prospect; the rates below never depend on it. -->
           <section class="qf-prop" data-qf-prop aria-labelledby="qf-prop-title" hidden>
             <h3 class="qf-prop__banner" id="qf-prop-title"><span>Let Us Text You a</span> <span>$5,000 to $25,000 Proposal</span></h3>
-            <button class="qf-prop__sample" type="button" data-qf-prop-sample>View a Sample Report</button>
             <form class="qf-prop__form" data-qf-prop-form data-consent-version={PROPOSAL_CONSENT_VERSION} novalidate>
               <label class="qf-prop__heading" for="qf-prop-phone">Reconfirm Your Phone Number</label>
               <input class="qf-input qf-prop__phone" id="qf-prop-phone" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="20" aria-describedby="qf-prop-error" data-qf-prop-phone />
               <p class="qf-error" id="qf-prop-error" data-qf-prop-error hidden></p>
-              <div class="qf-prop__row">
-                <span class="qf-prop__num" aria-hidden="true">1.</span>
-                <label class="qf-prop__choice" for="qf-prop-consent"><input type="checkbox" id="qf-prop-consent" aria-describedby="qf-prop-disclosure" data-qf-prop-consent /><span>{SMS_CONSENT_LABEL}</span></label>
-              </div>
-              <div class="qf-prop__row">
-                <span class="qf-prop__num" aria-hidden="true">2.</span>
-                <button class="btn qf-prop__send" type="submit" disabled data-qf-prop-send>{PROPOSAL_BUTTON}</button>
-              </div>
+              <button class="btn qf-prop__send" type="submit" data-qf-prop-send>{PROPOSAL_BUTTON}</button>
+              <button class="qf-prop__sample" type="button" data-qf-prop-sample>View a Sample Report</button>
+              <label class="qf-prop__choice" for="qf-prop-consent"><input type="checkbox" id="qf-prop-consent" aria-describedby="qf-prop-disclosure" data-qf-prop-consent /><span class="qf-prop__label">{PROP_LABEL_LINES.map((l, i) => <>{i > 0 && ' '}<span class="qf-prop__line">{l}</span></>)}</span></label>
               <p class="qf-prop__disclosure" id="qf-prop-disclosure">{SMS_DISCLOSURE_TEXT} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a></p>
             </form>
             <p class="qf-prop__done" role="status" aria-live="polite" tabindex="-1" data-qf-prop-done hidden></p>
@@ -962,16 +958,18 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-prop[hidden] { display: none; }
   .qf-prop__banner { margin: 0 0 6px; padding: 10px 12px; background: #173f35; color: #fff; font-size: 1.25rem; font-weight: 800; line-height: 1.25; border-radius: 0.375rem; }
   .qf-prop__banner span { display: block; }
-  .qf-prop__sample { margin: 0 0 8px; padding: 4px; background: none; border: 0; color: #173f35; font: inherit; font-size: 0.9375rem; font-weight: 600; text-decoration: underline; cursor: pointer; }
-  .qf-prop__form { display: grid; gap: 8px; }
+  .qf-prop__form { display: grid; gap: 8px; justify-items: center; }
   .qf-prop__heading { display: block; font-size: 1.0625rem; font-weight: 800; color: #111; }
   .qf-prop__phone { width: 100%; max-width: 16rem; margin: 0 auto; text-align: center; font-size: 1.125rem; }
-  .qf-prop__row { display: flex; align-items: center; justify-content: center; gap: 8px; text-align: left; }
-  .qf-prop__num { flex: none; font-size: 1.375rem; font-weight: 800; color: var(--color-cta); }
-  .qf-prop__choice { display: flex; align-items: center; gap: 8px; font-size: 0.875rem; line-height: 1.35; color: #111; cursor: pointer; }
+  .qf-prop__send { width: 100%; max-width: 20rem; min-height: 48px; background: #173f35; border-color: #173f35; color: #fff; font-weight: 800; font-size: 1.0625rem; }
+  .qf-prop__sample { padding: 2px 4px; background: none; border: 0; color: #173f35; font: inherit; font-size: 0.9375rem; font-weight: 600; text-decoration: underline; cursor: pointer; }
+  /* V1.3: checkbox and its two-line sentence as one centered group (never full width), wrapping naturally when narrow. */
+  .qf-prop__choice { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; font-size: 0.875rem; line-height: 1.35; color: #111; text-align: left; cursor: pointer; }
   .qf-prop__choice input { flex: none; width: 26px; height: 26px; margin: 0; accent-color: #173f35; cursor: pointer; }
-  .qf-prop__send { flex: 1; max-width: 20rem; min-height: 48px; background: #173f35; border-color: #173f35; color: #fff; font-weight: 800; font-size: 1.0625rem; }
-  .qf-prop__send:disabled { opacity: 0.45; cursor: not-allowed; }
+  .qf-prop__label { min-width: 0; }
+  .qf-prop__line { display: block; }
+  @media (max-width: 26rem) { .qf-prop__choice { padding-inline: 6px; } .qf-prop__line { display: inline; } }
+  .qf-prop__choice[data-invalid] input { outline: 3px solid #b91c1c; outline-offset: 2px; }
   .qf-prop__disclosure { margin: 0; font-size: 12px; line-height: 1.4; color: #3f4a45; }
   .qf-prop__disclosure a { color: inherit; text-decoration: underline; }
   .qf-prop__done { margin: 8px 0 0; padding: 10px 12px; background: #d1e7dd; color: #173f35; font-weight: 700; border-radius: 0.375rem; }
