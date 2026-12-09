@@ -4,6 +4,7 @@
 // Personal data goes only in the signed request body, never in a URL.
 import { createHmac } from 'node:crypto';
 import { dialerConfigured } from './dialer.js';
+import { funnelSource } from './crm.js';
 
 /** The dialer's render endpoint, next to its lead intake. @param {Record<string, string | undefined>} env */
 // Personalized Proposal Launch V1.0 (Randy, December 2026): texting the proposal stays OFF until Telnyx approval.
@@ -17,7 +18,9 @@ export function proposalApplicant(record) {
   const full = String(record.firstName ?? '').trim().split(/\s+/);
   const firstName = String(record.givenName ?? '').trim() || full[0] || '';
   const lastName = record.givenName ? String(record.lastName ?? '').trim() : full.slice(1).join(' ');
-  return { firstName, lastName, age: Number(q.age), gender: q.gender, tobacco: q.tobacco === true, state: String(record.state ?? '') };
+  // Proposal Design V1.3: the footer number by funnel (Facebook /get-rates/ 888-656-4648; the website 888-862-9456).
+  const phone = funnelSource(record) === 'Facebook' ? '888-656-4648' : '888-862-9456';
+  return { firstName, lastName, age: Number(q.age), gender: q.gender, tobacco: q.tobacco === true, state: String(record.state ?? ''), phone };
 }
 
 /**

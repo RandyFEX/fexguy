@@ -1267,7 +1267,7 @@ test('V1.2 proposal: info, consent, phone correction with history, one queued di
   assert.equal(info.body.offered, true);
   assert.equal(info.body.phone, '(214) 867-5309');
   assert.equal(info.body.sent, false);
-  assert.deepEqual({ ...renders[0].applicant }, { firstName: 'TEST', lastName: 'Proposal', age: 50, gender: 'male', tobacco: false, state: 'Texas' });
+  assert.deepEqual({ ...renders[0].applicant }, { firstName: 'TEST', lastName: 'Proposal', age: 50, gender: 'male', tobacco: false, state: 'Texas', phone: '888-862-9456' });
   assert.equal((await c.call({ action: 'proposal-send', phone: '2148675310', consent: false, consentVersion: PROPOSAL_CONSENT_VERSION })).http, 400, 'consent required');
   const sent = await c.call({ action: 'proposal-send', phone: '(214) 867-5310', consent: true, consentVersion: PROPOSAL_CONSENT_VERSION });
   assert.equal(sent.body.status, 'ok');
@@ -1307,9 +1307,12 @@ test('Proposal Launch V1.0: VIEW MY PROPOSAL renders the prospect\'s own proposa
   assert.equal(img.http, 200);
   assert.match(img.type, /^image\/png/);
   const r = renders.find((x) => !x.check);
-  assert.deepEqual({ ...r.applicant }, { firstName: 'TEST', lastName: 'Viewer', age: 62, gender: 'female', tobacco: true, state: 'Texas' });
+  assert.deepEqual({ ...r.applicant }, { firstName: 'TEST', lastName: 'Viewer', age: 62, gender: 'female', tobacco: true, state: 'Texas', phone: '888-862-9456' });
   const send = await c.call({ action: 'proposal-send', phone: '(214) 867-5309', consent: true, consentVersion: PROPOSAL_CONSENT_VERSION });
   assert.equal(send.http, 409, 'proposal texting is off');
+  const { proposalApplicant } = await import('../../server/quote/proposal.js');
+  assert.equal(proposalApplicant({ funnel: 'get-rates', quoteAtSubmission: {} }).phone, '888-656-4648', 'Facebook funnel number');
+  assert.equal(proposalApplicant({ funnel: 'free-quote', quoteAtSubmission: {} }).phone, '888-862-9456', 'website number');
   const rec = await c.store.getLead(start.body.lead);
   assert.equal(rec.proposalSms, undefined);
   const ids = await c.store.outboxPendingIds();
