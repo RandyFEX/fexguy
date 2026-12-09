@@ -60,10 +60,10 @@ function fakeCrm({ fail = false, smsFail = false } = {}) {
   return { calls, fetchImpl };
 }
 
-function client(env, { fetchImpl, ip = `10.0.0.${++ipCounter}`, now, visit = `visit${String(++ipCounter).padStart(12, '0')}`, ns } = {}) {
+function client(env, { fetchImpl, ip = `10.0.0.${++ipCounter}`, now, visit = `visit${String(++ipCounter).padStart(12, '0')}`, ns, proposalTexting } = {}) {
   let cookie = '';
   const store = quoteStore(redis.store, env, ns ? { ns } : {});
-  const deps = { store, getEngine: async () => ({ engine }), fetchImpl, now };
+  const deps = { store, getEngine: async () => ({ engine }), fetchImpl, now, proposalTexting };
   const call = async (body, { origin = ORIGIN, withCookie = true } = {}) => {
     const res = await handleQuote(new Request('https://x.test/api/quote/', {
       method: 'POST',
@@ -72,7 +72,7 @@ function client(env, { fetchImpl, ip = `10.0.0.${++ipCounter}`, now, visit = `vi
     }), env, deps);
     const set = res.headers.get('set-cookie');
     if (set) cookie = set.split(';')[0];
-    return { http: res.status, body: await res.json(), setCookie: set };
+    return { http: res.status, body: /^image\//.test(res.headers.get("content-type") ?? "") ? null : await res.json(), type: res.headers.get("content-type"), setCookie: set };
   };
   const price = async (q = { age: 65, gender: 'male', tobacco: false, coverage: 10000 }, { withCookie = true, cookieValue, visitId = visit } = {}) => {
     const c = cookieValue ?? (withCookie ? cookie : '');
@@ -1260,7 +1260,7 @@ test('V1.2 proposal: info, consent, phone correction with history, one queued di
     return Response.json({ ok: true, id: 'x', status: 'queued' }, { status: 202 });
   };
   const env = { ...PREVIEW, ...FFD };
-  const c = client(env, { fetchImpl, ns: `prop${++nsN}` });
+  const c = client(env, { fetchImpl, ns: `prop${++nsN}`, proposalTexting: true });
   const start = await c.call(startBody({ firstName: 'TEST Proposal', phone: '(214) 867-5309', state: 'Texas', quote: { age: 50, gender: 'male', tobacco: false, coverage: 10000 } }));
   assert.equal(start.http, 200);
   const info = await c.call({ action: 'proposal-info' });
@@ -1285,6 +1285,35 @@ test('V1.2 proposal: info, consent, phone correction with history, one queued di
   assert.equal(items[0].payload.phone, '+12148675310');
   assert.equal(items[0].payload.consent.version, PROPOSAL_CONSENT_VERSION);
   assert.equal(items[0].payload.applicant.age, 50);
+});
+
+test('Proposal Launch V1.0: VIEW MY PROPOSAL renders the prospect\'s own proposal; proposal texting is off', async () => {
+  const { PROPOSAL_CONSENT_VERSION } = await import('../../server/quote/consent.js');
+  const renders = [];
+  const fetchImpl = async (url, init) => {
+    if (String(url) === 'https://dialer.test/api/proposal/render') {
+      const b = JSON.parse(init.body);
+      renders.push(b);
+      return b.check ? Response.json({ offered: true }) : new Response(new Uint8Array([137, 80, 78, 71]), { headers: { 'content-type': 'image/png' } });
+    }
+    return Response.json({ ok: true, id: 'x', status: 'queued' }, { status: 202 });
+  };
+  const c = client({ ...PREVIEW, ...FFD }, { fetchImpl, ns: `prop${++nsN}` });
+  const start = await c.call(startBody({ firstName: 'TEST Viewer', phone: '(214) 867-5309', state: 'Texas', quote: { age: 62, gender: 'female', tobacco: true, coverage: 15000 } }));
+  assert.equal(start.http, 200);
+  assert.equal((await c.call({ action: 'proposal-info' })).body.offered, true);
+  const before = (await c.store.outboxPendingIds()).length;
+  const img = await c.call({ action: 'proposal-image' });
+  assert.equal(img.http, 200);
+  assert.match(img.type, /^image\/png/);
+  const r = renders.find((x) => !x.check);
+  assert.deepEqual({ ...r.applicant }, { firstName: 'TEST', lastName: 'Viewer', age: 62, gender: 'female', tobacco: true, state: 'Texas' });
+  const send = await c.call({ action: 'proposal-send', phone: '(214) 867-5309', consent: true, consentVersion: PROPOSAL_CONSENT_VERSION });
+  assert.equal(send.http, 409, 'proposal texting is off');
+  const rec = await c.store.getLead(start.body.lead);
+  assert.equal(rec.proposalSms, undefined);
+  const ids = await c.store.outboxPendingIds();
+  assert.equal(ids.length, before, 'nothing queued');
 });
 
 test('V1.2 proposal: the preview sample (?preview=results) shows the section; previews show it when the dialer cannot answer', async () => {

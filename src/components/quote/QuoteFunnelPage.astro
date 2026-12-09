@@ -21,6 +21,7 @@ import ApplicationQuestions from '@/components/quote/ApplicationQuestions.astro'
 import { PAGE_PHONES } from '@/config/phones';
 import { US_STATES } from '@/lib/lead/lead-form';
 import { AGES, COVERAGE } from '../../../server/rates/pricing-categories.js';
+import { PROPOSAL_TEXTING } from '../../../server/quote/proposal.js';
 import { CONSENT_DISCLOSURE, CONSENT_VERSION, PROPOSAL_BUTTON, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_CONSENT_PROMPT, SMS_DISCLOSURE_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION } from '../../../server/quote/consent.js';
 // V21.7: the label's two desktop lines (wording unchanged; split before "Funeral Funds").
 // V1.3 proposal consent: the same label in two balanced lines (break before "from Funeral Funds").
@@ -259,6 +260,9 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
           <p class="visually-hidden" role="status" aria-live="polite" data-qf-live></p>
           <!-- V1.2 Personalized Text Proposal (Randy, December 2026; src/scripts/quote-proposal.ts): shown above the
                results only when the proposal plan is offered for this prospect; the rates below never depend on it. -->
+          <!-- Personalized Proposal Launch V1.0: while texting is off, VIEW MY PROPOSAL replaces the text proposal section
+               (kept, inactive, for activation after Telnyx approval). -->
+          {PROPOSAL_TEXTING ? (
           <section class="qf-prop" data-qf-prop aria-labelledby="qf-prop-title" hidden>
             <h3 class="qf-prop__banner" id="qf-prop-title"><span>Let Us Text You a</span> <span>$5,000 to $25,000 Proposal</span></h3>
             <form class="qf-prop__form" data-qf-prop-form data-consent-version={PROPOSAL_CONSENT_VERSION} novalidate>
@@ -272,6 +276,9 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             </form>
             <p class="qf-prop__done" role="status" aria-live="polite" tabindex="-1" data-qf-prop-done hidden></p>
           </section>
+          ) : (
+          <button class="btn qf-prop__view qf-prop__view--top" type="button" data-qf-prop-view hidden>VIEW MY PROPOSAL</button>
+          )}
           <div class={fb ? 'qf-cards qf-cards--fb' : 'qf-cards'}>
             {!fb && priceCards.map((c, i) => (
               <article class="qf-card" data-qf-card={c.id} data-state="locked">
@@ -976,6 +983,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-prop__done[hidden] { display: none; }
   .qf-prop__view { display: block; margin: var(--space-3) auto 0; min-height: 48px; padding-inline: 1.5rem; background: #173f35; border-color: #173f35; color: #fff; font-weight: 800; }
   .qf-prop__view[hidden] { display: none; }
+  .qf-prop__view--top { margin: 0 auto var(--space-3); }
   .qf-prop-dlg { width: min(94vw, 30rem); max-height: 94vh; padding: 12px; border: 0; border-radius: 0.5rem; text-align: center; overflow: auto; }
   .qf-prop-dlg::backdrop { background: rgb(0 0 0 / 0.7); }
   .qf-prop-dlg__close { position: sticky; top: 0; float: right; width: 40px; height: 40px; margin: -4px -4px 4px 4px; background: #fff; border: 2px solid #173f35; border-radius: 50%; color: #173f35; font-size: 1.5rem; line-height: 1; cursor: pointer; }

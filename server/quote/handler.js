@@ -33,7 +33,7 @@ import { TOKEN_TTL_MS, newToken, quoteLines, vcardNote } from './vcard.js';
 import { applicationLines, parseApplication } from './application.js';
 import { commentRates, commentsSummary } from './comments.js';
 import { deliverLeadToDbga } from './dbga.js';
-import { proposalApplicant, proposalOffered, renderProposal } from './proposal.js';
+import { PROPOSAL_TEXTING, proposalApplicant, proposalOffered, renderProposal } from './proposal.js';
 import { applicationHealth, deliverLeadToDialer, dialerConfigured, dialerEligible, queueDialerUpdate } from './dialer.js';
 
 /** Direct preview access (preview/local only): the one fixed sample record and its quote. */
@@ -641,6 +641,8 @@ export async function handleQuote(request, env, deps) {
     }
 
     case 'proposal-send': {
+      // Personalized Proposal Launch V1.0: no proposal texts until texting is reactivated (nothing recorded or queued).
+      if (!(deps.proposalTexting ?? PROPOSAL_TEXTING)) return json(409, { status: 'unavailable', message: `Please call ${FUNNEL_PHONE} for your proposal.` });
       const v = await verifiedLead(request, env, store, now);
       if (!v) return json(401, { status: 'verify-required' });
       const phone = toE164US(body.phone);

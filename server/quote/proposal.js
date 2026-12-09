@@ -6,6 +6,9 @@ import { createHmac } from 'node:crypto';
 import { dialerConfigured } from './dialer.js';
 
 /** The dialer's render endpoint, next to its lead intake. @param {Record<string, string | undefined>} env */
+// Personalized Proposal Launch V1.0 (Randy, December 2026): texting the proposal stays OFF until Telnyx approval.
+// The page shows VIEW MY PROPOSAL only, and the server refuses proposal-send. Set to true to reactivate V1.3.
+export const PROPOSAL_TEXTING = false;
 export const proposalRenderUrl = (env) => String(env.FFD_LEAD_INTAKE_URL ?? '').trim().replace(/\/api\/leads\/intake\/?$/, '/api/proposal/render');
 
 /** The prospect's own submitted details for the proposal. @param {any} record */
