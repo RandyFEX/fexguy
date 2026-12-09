@@ -69,7 +69,7 @@ sidebar: true
 
 <p>These policies are all simplified issues with no medical exam needed.</p>
 
-<p>These plans are available in all U.S. states except Washington.</p>
+<p>These plans are available in all U.S. States except Washington.</p>
 
 <p>You will only need to answer a phone interview with the underwriter, and an approval decision will be provided to you over the phone.</p>
 
@@ -147,7 +147,7 @@ sidebar: true
 
 <p>The increasing death benefit amount is the unique feature of this plan.</p>
 
-<p>MWL is the most expensive plan because of the health issues it covers, and it is not available in all states.</p>
+<p>MWL is the most expensive plan because of the health issues it covers, and it is not available in all States.</p>
 
 <p>We believe a guaranteed issue policy is better than this graded plan since it only has a two-year waiting period and no health questions on the application.</p>
 
@@ -224,7 +224,7 @@ sidebar: true
 
 <p><strong>POLICY RIDERS AVAILABLE FOR PREFERRED AND STANDARD PLANS</strong></p>
 
-<p>The whole insurance policies offered by Liberty Bankers can be customized by adding optional riders for an additional premium amount. These riders can enhance or supplement your life insurance policy. However, these riders aren’t available in all states.</p>
+<p>The whole insurance policies offered by Liberty Bankers can be customized by adding optional riders for an additional premium amount. These riders can enhance or supplement your life insurance policy. However, these riders aren’t available in all States.</p>
 
 <ol>
 <li><strong>Accelerated Death Benefit Rider</strong>: “at no additional cost, accelerated death benefit provisions to help offset the expense of Terminal Illness (certified to have a life expectancy of less than 12 months) or Chronic Illness (certified by a physician), subject to the terms and conditions of the rider.*”</li>
@@ -359,7 +359,7 @@ sidebar: true
 
 <h2 id="pricing-examples"><strong>How can I get Liberty Bankers Life insurance pricing?</strong></h2>
 
-<p>Liberty Bankers rates are based on your age, gender, health, coverage amount, and the state you live in at the time of application.</p>
+<p>Liberty Bankers rates are based on your age, gender, health, coverage amount, and the State you live in at the time of application.</p>
 
 <p><strong>LIBERTY BANKERS SIMPL STANDARD: FEMALE</strong></p>
 
@@ -640,7 +640,7 @@ sidebar: true
 
 <details>
 <summary><b>Is Liberty Bankers Insurance legitimate?</b></summary>
-Liberty Bankers is a legitimate company. It is licensed to do business in all 50 states and has an A- rating from A.M. Best. Liberty Bankers is also a member of the National Association of Insurance Commissioners and the American Insurance Association.
+Liberty Bankers is a legitimate company. It is licensed to do business in all 50 States and has an A- rating from A.M. Best. Liberty Bankers is also a member of the National Association of Insurance Commissioners and the American Insurance Association.
 </details>
 
 <details>
@@ -708,7 +708,7 @@ Here are some common terms people use when searching for, or describing Liberty 
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

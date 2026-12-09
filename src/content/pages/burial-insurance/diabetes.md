@@ -200,7 +200,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong><strong>Rates may vary based on age, gender, health, and state.</strong></strong></p>
+<p><strong><strong>Rates may vary based on age, gender, health, and State.</strong></strong></p>
 
 <h2><strong>Diabetes underwriting &amp; medication history</strong></h2>
 
@@ -256,7 +256,7 @@ sidebar: true
 
 <h3><strong>Susan’s story:</strong></h3>
 
-<p>Susan was 71 and had been taking insulin since she was 55 years old, which made some companies decline her for level coverage. She also lived in a state where some of the smaller, cheaper carriers did not operate. We looked at Aflac because they have a very high tolerance for insulin use and are available almost everywhere. Susan was approved for a $25,000 policy with a Level benefit and no waiting period. Her family is now protected, and the claim is set to pay out within 24-48 hours of a claim approval. She was relieved to find a plan that didn’t treat her insulin use as a major complication.</p>
+<p>Susan was 71 and had been taking insulin since she was 55 years old, which made some companies decline her for level coverage. She also lived in a State where some of the smaller, cheaper carriers did not operate. We looked at Aflac because they have a very high tolerance for insulin use and are available almost everywhere. Susan was approved for a $25,000 policy with a Level benefit and no waiting period. Her family is now protected, and the claim is set to pay out within 24-48 hours of a claim approval. She was relieved to find a plan that didn’t treat her insulin use as a major complication.</p>
 
 <h2><strong>Diabetes</strong> <strong>financial ratings &amp; stability</strong></h2>
 

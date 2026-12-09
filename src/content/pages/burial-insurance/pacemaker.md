@@ -20,7 +20,7 @@ sidebar: true
 <h2>Pacemaker burial insurance insights</h2>
 
 <ul>
-<li><strong>The 24-month marker:</strong> This timeframe is often the primary boundary between high-cost plans with waiting periods and many 1st-day coverage low-rate plans, though each company uses its own lookback. Certain companies are often the exception for 1st-day coverage within less than 24 months, depending on your state.</li>
+<li><strong>The 24-month marker:</strong> This timeframe is often the primary boundary between high-cost plans with waiting periods and many 1st-day coverage low-rate plans, though each company uses its own lookback. Certain companies are often the exception for 1st-day coverage within less than 24 months, depending on your State.</li>
 <li><strong>Pending tests:</strong> Unresolved cardiac procedures or upcoming consultations will typically limit you to a guaranteed issue plan. Most companies require all tests to be finished and results known before offering their best rates.</li>
 <li><strong>Device stability:</strong> A consistent heart rhythm and a correctly functioning device allow me to place you with top-rated companies. These carriers prioritize applicants who have shown no complications after surgery.</li>
 <li><strong>Prescription history:</strong> Underwriters use pharmacy records to verify your cardiac health. They look for consistent use of maintenance medications to demonstrate that your condition is medically stable and well-managed.</li>
@@ -147,7 +147,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Pacemaker underwriting &amp; medication history</h2>
 

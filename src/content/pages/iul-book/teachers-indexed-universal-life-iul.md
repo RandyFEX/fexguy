@@ -75,11 +75,11 @@ sidebar: true
 
 <h2><strong>Who regulates IUL sales and why that matters</strong></h2>
 
-<p>Indexed Universal Life insurance falls under the supervision of each state’s Department of Insurance, not the federal government. That means oversight varies widely by state.</p>
+<p>Indexed Universal Life insurance falls under the supervision of each State’s Department of Insurance, not the federal government. That means oversight varies widely by State.</p>
 
 <p>The National Association of Insurance Commissioners (NAIC) created guidelines called Actuarial Guideline 49-A and later 49-B, intended to restrict how insurers illustrate potential returns.</p>
 
-<p>These rules exist because agents once exaggerated policy performance to unrealistic levels. Despite those guidelines, enforcement depends on state regulators, many of whom lack the resources to monitor thousands of active agents.</p>
+<p>These rules exist because agents once exaggerated policy performance to unrealistic levels. Despite those guidelines, enforcement depends on State regulators, many of whom lack the resources to monitor thousands of active agents.</p>
 
 <p>Some IUL pitches border on investment advice, which also falls under FINRA and SEC oversight. Both organizations have warned consumers about products marketed as “tax-free retirement” or “safe stock market alternatives.”</p>
 

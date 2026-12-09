@@ -134,7 +134,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Esophageal cancer burial insurance underwriting &amp; medication history</h2>
 
@@ -185,7 +185,7 @@ sidebar: true
 
 <p>Financial ratings verify that an insurance carrier has sufficient capital to pay death claims by assessing its total cash reserves and long-term stability. A.M. Best ratings show if a company is financially strong enough to pay your family’s claim even twenty years from today.</p>
 
-<p>The Better Business Bureau tracks how well a carrier handles customer service and claims for families in need. We also use the NAIC to monitor complaints and ensure the company complies with all applicable state insurance regulations to protect you.</p>
+<p>The Better Business Bureau tracks how well a carrier handles customer service and claims for families in need. We also use the NAIC to monitor complaints and ensure the company complies with all applicable State insurance regulations to protect you.</p>
 
 <h3>Insurance carrier ratings &amp; comparisons</h3>
 

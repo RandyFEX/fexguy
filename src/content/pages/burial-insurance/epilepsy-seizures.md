@@ -136,7 +136,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Seizures &amp; epilepsy underwriting &amp; medication history</h2>
 
@@ -266,7 +266,7 @@ sidebar: true
 
 <h3>What is the “look-back” period for seizures in burial insurance?</h3>
 
-<p>Most state-regulated policies only review your health history for the last 12 to 24 months to determine your eligibility for the lowest rates. Here is the part they do not tell you in the commercial: the insurance company has a very short memory. Most carriers only look back 2 years to check for seizure activity. If you can say “No” to a seizure during that time, you qualify for the best plan on the market. If you had a recent episode, you can still get a policy, but you might have to take a Standard rate until your health stabilizes further.</p>
+<p>Most State-regulated policies only review your health history for the last 12 to 24 months to determine your eligibility for the lowest rates. Here is the part they do not tell you in the commercial: the insurance company has a very short memory. Most carriers only look back 2 years to check for seizure activity. If you can say “No” to a seizure during that time, you qualify for the best plan on the market. If you had a recent episode, you can still get a policy, but you might have to take a Standard rate until your health stabilizes further.</p>
 
 <h3>Can I get burial insurance if I have uncontrolled seizures?</h3>
 

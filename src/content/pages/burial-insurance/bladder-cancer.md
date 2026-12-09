@@ -136,7 +136,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Bladder cancer burial insurance underwriting &amp; medication history</h2>
 
@@ -185,7 +185,7 @@ sidebar: true
 
 <h2>Bladder cancer financial ratings &amp; stability </h2>
 
-<p>Financial ratings verify that an insurance carrier possesses enough money to pay out death claims to your family by measuring their total cash reserves. A.M. Best ratings tell us if a company is strong enough to keep its promises and pay your loved ones decades from now. The Better Business Bureau (BBB) shows how well a company handles customer service and claim payouts. We also review NAIC reports to ensure the carrier complies with all applicable state insurance laws for your protection.</p>
+<p>Financial ratings verify that an insurance carrier possesses enough money to pay out death claims to your family by measuring their total cash reserves. A.M. Best ratings tell us if a company is strong enough to keep its promises and pay your loved ones decades from now. The Better Business Bureau (BBB) shows how well a company handles customer service and claim payouts. We also review NAIC reports to ensure the carrier complies with all applicable State insurance laws for your protection.</p>
 
 <h3>Insurance carrier ratings &amp; comparisons</h3>
 

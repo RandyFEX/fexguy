@@ -80,7 +80,7 @@ sidebar: true
 
 <p>You can get approved for Guaranteed issue burial insurance without answering any health questions. This policy is great for those with cognition loss or difficulty answering application questions coherently. </p>
 
-<p>The minimum age requirement to apply is 40 to 85 years old. If you are a U.S. citizen and reside in the state where this policy is sold, and you’re within the age requirement, you will be eligible for this policy.</p>
+<p>The minimum age requirement to apply is 40 to 85 years old. If you are a U.S. citizen and reside in the State where this policy is sold, and you’re within the age requirement, you will be eligible for this policy.</p>
 
 <p>The application process is quick and easy. It only takes several minutes over the phone or computer.  </p>
 

@@ -76,7 +76,7 @@ sidebar: true
 
 <ol>
 <li>The applicant must be a US citizen</li>
-<li>The product must be available in your state.</li>
+<li>The product must be available in your State.</li>
 <li>The applicant must be between the ages of 50-85.</li>
 </ol>
 
@@ -94,7 +94,7 @@ sidebar: true
 <ol>
 <li>Guaranteed acceptance life insurance policies are&#160;<strong>usually limited to $25,000 in coverage</strong>. While it’s possible to buy multiple policies to make the total coverage exceed the $25,000 in coverage, it’s not a great option to consider financially.</li>
 <li>Most guaranteed acceptance life insurance policies cost more than traditional term or whole life insurance policies that require a medical exam. The cost of the premium is higher because insurance companies take on higher risk with this type of policy; they must charge more to cover their increased risk.</li>
-<li>Waiting period: All guaranteed issue life insurance policies have a graded benefit clause which states guaranteed life insurance policy will not provide coverage for natural causes of death for a specified period, typically two years once you purchase your life insurance policy.</li>
+<li>Waiting period: All guaranteed issue life insurance policies have a graded benefit clause which States guaranteed life insurance policy will not provide coverage for natural causes of death for a specified period, typically two years once you purchase your life insurance policy.</li>
 </ol>
 
 <p>A two-year waiting period before your guaranteed acceptance life insurance policy will provide coverage for natural causes of death.</p>
@@ -339,7 +339,7 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

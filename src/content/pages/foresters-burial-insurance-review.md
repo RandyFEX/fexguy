@@ -92,7 +92,7 @@ sidebar: true
 <ul>
 <li>Lifetime coverage</li>
 <li>Level premium</li>
-<li>Available in all 50 states</li>
+<li>Available in all 50 States</li>
 <li>Maximum death benefit: $35,000</li>
 <li>Benefit schedule: First-day coverage, no waiting period</li>
 </ul>
@@ -113,7 +113,7 @@ sidebar: true
 <li>Lifetime coverage</li>
 <li>Level premium</li>
 <li>Maximum Face amount: $20,000</li>
-<li>Available in all 50 states</li>
+<li>Available in all 50 States</li>
 </ul>
 
 <p><strong>Death Benefit schedule:</strong></p>
@@ -139,7 +139,7 @@ sidebar: true
 <li>Lifetime coverage</li>
 <li>Level premium</li>
 <li>Maximum Face amount: $15,000</li>
-<li>Available in all 50 states</li>
+<li>Available in all 50 States</li>
 </ul>
 
 <p>PlanRight Modified death benefit plan is designed for people with significant health problems.</p>
@@ -187,7 +187,7 @@ sidebar: true
 <p><strong>PROS</strong></p>
 
 <ul>
-<li>Available in all 50 states</li>
+<li>Available in all 50 States</li>
 <li>Accelerated living benefits at no cost</li>
 <li>More health issues qualify for coverage</li>
 </ul>
@@ -316,7 +316,7 @@ sidebar: true
 
 <h2 id="pricing-examples"><strong>How can I get Foresters burial insurance pricing?</strong></h2>
 
-<p>Foresters rates are based on your age, gender, health, coverage amount, and the state you live in at the time of application.</p>
+<p>Foresters rates are based on your age, gender, health, coverage amount, and the State you live in at the time of application.</p>
 
 <table class="table-wrap" id="tablepress-79">
 <thead>

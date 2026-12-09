@@ -216,7 +216,7 @@ After you buy or refinance a home, you may get letters and calls about mortgage 
 **Words that should make you slow down:**
 
 - **"State benefit" or government program.** A mailer offering private life insurance isn't a government benefit, even if it uses official-looking wording.
-- **"State-regulated."** All legitimate insurance is regulated by the states, so this phrase alone proves nothing. The red flag is a letter that makes a sales offer look like a government benefit.
+- **"State-regulated."** All legitimate insurance is regulated by the States, so this phrase alone proves nothing. The red flag is a letter that makes a sales offer look like a government benefit.
 - **The VA.** A private company's letter that mentions VA home loans doesn't mean it comes from the VA. The VA does have one mortgage life insurance program, Veterans' Mortgage Life Insurance (VMLI). It's for certain service members and veterans with severe service-connected disabilities who received a VA Specially Adapted Housing grant, and it pays the mortgage lender directly. It isn't sold through mailers from private companies.
 - **Pressure.** You should be able to get a written quote that names the insurance company, and take time to review it. Be wary of "this rate expires tonight" or "I can't send anything until you commit."
 
@@ -235,9 +235,9 @@ If you've received one of these mailers, you can call me at [888-862-9456](tel:8
 | B++, B+ | Good |
 | B, B- | Fair |
 
-**3. Look at complaint history.** Your state insurance department can tell you about an insurance company's complaint history, and some states publish a complaint index. An index of 1.00 means the company's share of complaints matches its share of the business; 2.00 means twice its share, and 0.50 means half.
+**3. Look at complaint history.** Your State insurance department can tell you about an insurance company's complaint history, and some States publish a complaint index. An index of 1.00 means the company's share of complaints matches its share of the business; 2.00 means twice its share, and 0.50 means half.
 
-**4. Check the license.** Your state insurance department can confirm whether an agent and an insurance company are licensed in your state.
+**4. Check the license.** Your State insurance department can confirm whether an agent and an insurance company are licensed in your State.
 
 **5. Compare policies apples to apples.** Use the same coverage amount, the same length and the same type of coverage, and ask:
 

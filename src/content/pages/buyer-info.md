@@ -81,7 +81,7 @@ source: "live"
 
 <h2 id="h-2-find-the-best-funeral-insurance-company"># 2: FIND THE BEST FUNERAL INSURANCE COMPANY</h2>
 
-<p>It’s hard to choose the right plan if you don’t know what you’re looking for.  Individual companies may offer multiple plans based on age, health, coverage amount, and state of residence.</p>
+<p>It’s hard to choose the right plan if you don’t know what you’re looking for.  Individual companies may offer multiple plans based on age, health, coverage amount, and State of residence.</p>
 
 <p>Here are just a few of the companies that may be available for you to choose from. I don’t recommend 60-70% of these companies due to high pricing or 2-year waiting periods.</p>
 

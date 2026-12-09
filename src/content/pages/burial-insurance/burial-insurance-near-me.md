@@ -190,9 +190,9 @@ burial insurance plan.</p>
 
 <h2 id="nationwide-burial-insurance-cost"> <br><strong>How much does burial insurance cost nationwide? </strong></h2>
 
-<p>Compare available burial insurance near you. Key in your information on the free quote tool to know more about your state’s burial insurance companies and products, then get a fast, free, no-obligation quote.</p>
+<p>Compare available burial insurance near you. Key in your information on the free quote tool to know more about your State’s burial insurance companies and products, then get a fast, free, no-obligation quote.</p>
 
-<p>This article will help you find burial insurance in your state that best fits your budget and meets your needs. </p>
+<p>This article will help you find burial insurance in your State that best fits your budget and meets your needs. </p>
 
 <p>The most common death benefit is $10,000 for burial and $5,000 for cremation. You can pay your premium weekly, monthly, semi-annually, or even annually. </p>
 

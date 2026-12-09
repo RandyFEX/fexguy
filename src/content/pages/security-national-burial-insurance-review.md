@@ -207,7 +207,7 @@ sidebar: true
 
 <p><strong>OTHER BENEFITS:</strong></p>
 
-<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by state.</p>
+<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by State.</p>
 
 <h2 id="when-does-security-national-make-the-most-sense"><br><br><strong>When does Security National burial insurance make the most sense? </strong></h2>
 
@@ -598,7 +598,7 @@ sidebar: true
 
 <p><br><strong>FINANCIAL RATINGS</strong></p>
 
-<p>We could not confirm a current A.M. Best rating for Security National Life. Check A.M. Best or your state insurance department before you buy.</p>
+<p>We could not confirm a current A.M. Best rating for Security National Life. Check A.M. Best or your State insurance department before you buy.</p>
 
 <h2 id="frequently-asked-questions"><strong>  Frequently asked questions </strong></h2>
 
@@ -676,7 +676,7 @@ sidebar: true
 
 <p><br><strong>Where can I check Security National Life insurance complaints?</strong></p>
 
-<p>You can check Security National Life insurance complaints through your state insurance department or the National Association of Insurance Commissioners (NAIC) website.</p>
+<p>You can check Security National Life insurance complaints through your State insurance department or the National Association of Insurance Commissioners (NAIC) website.</p>
 
 <p><br><strong>What are the different life insurance products offered by Security National Life?</strong></p>
 

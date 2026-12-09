@@ -215,7 +215,7 @@ sidebar: true
 
 <p>Face amount options: $5,000-$25,000</p>
 
-<p>AIG has some of the lowest rates for guaranteed issue life insurance today. AIG burial insurance is a  guaranteed issue life insurance for people between 50 and 85 years old. AIG final expense insurance is issued by American General Life in all states except New York. The maximum death benefit is $25,000. Chronic illness riders and Terminal illness riders are included in the plan at no extra cost.</p>
+<p>AIG has some of the lowest rates for guaranteed issue life insurance today. AIG burial insurance is a  guaranteed issue life insurance for people between 50 and 85 years old. AIG final expense insurance is issued by American General Life in all States except New York. The maximum death benefit is $25,000. Chronic illness riders and Terminal illness riders are included in the plan at no extra cost.</p>
 
 <p><br><strong>Foresters (A: Excellent)</strong></p>
 

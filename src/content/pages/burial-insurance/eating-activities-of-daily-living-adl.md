@@ -80,7 +80,7 @@ sidebar: true
 
 <p><br><strong>STATE AVAILABILITY</strong></p>
 
-<p>Not every insurance company have their products licensed in every state. Make sure the company has guaranteed acceptance life insurance policy available in your state before applying.</p>
+<p>Not every insurance company have their products licensed in every State. Make sure the company has guaranteed acceptance life insurance policy available in your State before applying.</p>
 
 <p><br><strong>ABILITY TO ENTER A LEGAL CONTRACT</strong></p>
 
@@ -403,7 +403,7 @@ sidebar: true
 <h2 id="benefits-of-guaranteed-issue-insurance"><br><strong>Benefits of guaranteed issue burial insurance</strong></h2>
 
 <ol>
-<li><strong>Ease of issue</strong>. Qualifying for a guaranteed issue burial insurance is easy. You are not required to take a physical exam or answer any health-related questions. You will be approved even if you need help eating or doing any of the ADLs as long as you meet the age requirements and the policy is available in your state.</li>
+<li><strong>Ease of issue</strong>. Qualifying for a guaranteed issue burial insurance is easy. You are not required to take a physical exam or answer any health-related questions. You will be approved even if you need help eating or doing any of the ADLs as long as you meet the age requirements and the policy is available in your State.</li>
 <li>The monthly premium will never increase. Your monthly insurance premium is fixed, and the rate will never go up. Your premium is computed at your present age, and it is guaranteed to stay that way regardless of your advancing age or declining medical condition.</li>
 <li>Your death benefit will never decrease. Your death benefit is fixed and will never decrease. Your beneficiaries will receive 100% of your policy when you pass away.</li>
 <li>Your policy will never expire. Guaranteed issue burial insurance is whole life insurance that will last your lifetime. The policy will never end if you pay the monthly premiums on time.</li>

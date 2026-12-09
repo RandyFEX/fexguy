@@ -63,9 +63,9 @@ sidebar: true
 <li>No casket cost: you don’t need a coffin, but you can rent one from the      funeral home if you want to have a memorial service</li>
 </ul>
 
-<p>The Uniform Anatomical Gift Act governs a person’s legal right to choose whole body donation. Most states largely adopt it. </p>
+<p>The Uniform Anatomical Gift Act governs a person’s legal right to choose whole body donation. Most States largely adopt it. </p>
 
-<p>Many states instituted programs and regulations regarding
+<p>Many States instituted programs and regulations regarding
 body parts and whole body donation. United States House Bill 5318 indicates
 that Health and Human Services would oversee the body donation industry.</p>
 

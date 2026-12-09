@@ -138,7 +138,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Cerebral palsy underwriting &amp; medication history</h2>
 
@@ -260,7 +260,7 @@ sidebar: true
 
 <h3>Does using a wheelchair for cerebral palsy disqualify me from burial insurance?</h3>
 
-<p>Wheelchair use never prevents an applicant from getting a permanent insurance policy, though it may influence the specific plan tier available. A wheelchair is not a deal-breaker for most state-regulated policies. If you use a mobility aid because of cerebral palsy and not a progressive disease, many companies offer standard rates. Some simplified issue companies remain very friendly about mobility issues. If your mobility is very limited, a guaranteed issue plan accepts everyone regardless of how they get around.</p>
+<p>Wheelchair use never prevents an applicant from getting a permanent insurance policy, though it may influence the specific plan tier available. A wheelchair is not a deal-breaker for most State-regulated policies. If you use a mobility aid because of cerebral palsy and not a progressive disease, many companies offer standard rates. Some simplified issue companies remain very friendly about mobility issues. If your mobility is very limited, a guaranteed issue plan accepts everyone regardless of how they get around.</p>
 
 <h3>Will having seizures alongside cerebral palsy affect my burial insurance options?</h3>
 

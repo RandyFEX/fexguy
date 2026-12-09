@@ -301,7 +301,7 @@ The illustration that looked like a pension
 
 <p>State Departments of Insurance also publish warnings about understanding the “cost of insurance” and how it rises over time. For example, the California Department of Insurance advises policyholders to review their annual statements carefully to avoid unexpected lapses.</p>
 
-<p>While the Securities and Exchange Commission (SEC) oversees variable products, IULs are not considered securities, which means they operate outside SEC regulation. That leaves oversight primarily to state regulators, creating a gray area that many consumers are unaware of.</p>
+<p>While the Securities and Exchange Commission (SEC) oversees variable products, IULs are not considered securities, which means they operate outside SEC regulation. That leaves oversight primarily to State regulators, creating a gray area that many consumers are unaware of.</p>
 
 <p>This is why IUL buyers must rely on transparency and accountability from their agents. If you’re not given an AG 49-B compliant illustration or can’t clearly see guaranteed versus non-guaranteed values, walk away.</p>
 
@@ -435,11 +435,11 @@ The missed premium wake-up call
 
 <p>Verifying licenses, checking complaint data, and using free-look periods protect families from bad insurance decisions.</p>
 
-<p>Every state has a Department of Insurance that licenses companies and agents. You can verify any agent’s license instantly through your state’s website to confirm they’re authorized to sell life insurance where you live.</p>
+<p>Every State has a Department of Insurance that licenses companies and agents. You can verify any agent’s license instantly through your State’s website to confirm they’re authorized to sell life insurance where you live.</p>
 
 <p>The National Association of Insurance Commissioners (NAIC) operates a free tool called the Consumer Information Source. It allows you to view complaint data, financial strength, and regulatory history for each insurer before making a purchase. This is the same database regulators use to track carrier behavior.</p>
 
-<p>Another layer of protection is the 10 to 30-day free-look period required by law in most states. During this time, you can cancel a new policy and receive a full refund. If an agent rushes you or says there’s “no need to review paperwork,” that can be a clear sign to back out.</p>
+<p>Another layer of protection is the 10 to 30-day free-look period required by law in most States. During this time, you can cancel a new policy and receive a full refund. If an agent rushes you or says there’s “no need to review paperwork,” that can be a clear sign to back out.</p>
 
 <p>While the <a href="https://en.wikipedia.org/wiki/Federal_Trade_Commission" target="_blank" rel="noreferrer noopener">Federal Trade Commission (FTC)</a> oversees the Funeral Rule for transparency in funeral pricing, its same consumer-first philosophy applies here. Families deserve full cost disclosure before committing to long-term financial contracts.</p>
 
@@ -499,4 +499,4 @@ The missed premium wake-up call
 
 <p><strong>How do I find a licensed insurance agent specializing in IUL?</strong></p>
 
-<p>You can confirm an agent’s license status through your state’s Department of Insurance or the NAIC database.<br>You can verify agents through your state’s Department of Insurance or the NAIC Consumer Information Source, which lists license status and complaint history. Be wary of anyone calling themselves a “retirement specialist” or “financial educator” without proof of a life insurance license. These titles are marketing tools, not credentials. Always ask how they’re compensated and which companies they represent. Funeral Funds is a licensed broker, licensed in most states, helping first responders find transparent, guaranteed coverage that protects their families from the very first.</p>
+<p>You can confirm an agent’s license status through your State’s Department of Insurance or the NAIC database.<br>You can verify agents through your State’s Department of Insurance or the NAIC Consumer Information Source, which lists license status and complaint history. Be wary of anyone calling themselves a “retirement specialist” or “financial educator” without proof of a life insurance license. These titles are marketing tools, not credentials. Always ask how they’re compensated and which companies they represent. Funeral Funds is a licensed broker, licensed in most States, helping first responders find transparent, guaranteed coverage that protects their families from the very first.</p>

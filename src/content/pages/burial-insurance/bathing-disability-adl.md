@@ -91,7 +91,7 @@ sidebar: true
 
 <p><br><strong>STATE AVAILABILITY</strong></p>
 
-<p>Not every insurance company has their insurance products licensed in every state. Make sure the company has a guaranteed acceptance life insurance policy available in your state before you buy.</p>
+<p>Not every insurance company has their insurance products licensed in every State. Make sure the company has a guaranteed acceptance life insurance policy available in your State before you buy.</p>
 
 <p><br><strong>ABILITY TO ENTER A LEGAL CONTRACT</strong></p>
 

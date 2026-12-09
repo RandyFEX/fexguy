@@ -15,7 +15,7 @@ source: "live"
 
 <p><strong>Hi! My name is Randy, and I own Funeral Funds. </strong></p>
 
-<p><strong>I invite you to use our actual pricing calculator (red button below) to price shop the best possible rates in your state.</strong></p>
+<p><strong>I invite you to use our actual pricing calculator (red button below) to price shop the best possible rates in your State.</strong></p>
 
 <p><strong>MY RECOMMENDED COVERAGE AMOUNTS:</strong><br><strong>Cremation: $2,500 to $5,000</strong><br><strong>Burial: $10,000 to $15,000</strong><br><strong>Final Expense: $2,500 to $15,000</strong><br><strong>Life Insurance: $2,500 to $25,000</strong></p>
 

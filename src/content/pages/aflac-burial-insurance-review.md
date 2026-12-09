@@ -13,7 +13,7 @@ sidebar: true
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• Aflac offers first-day coverage if you pass health questions<br>• I don’t recommend their modified plan with a 2-year waiting period<br>• Underwriting is fairly lenient, so many people will qualify for their best rates<br>• Coverage isn’t available in all 50 states, but they are in the majority of states<br>• They offer some riders or extra benefits that other burial insurance companies do not<br>• Aflac is the #1 choice for COPD or very overweight, industry leader in these areas &amp; more</p>
+<p>• Aflac offers first-day coverage if you pass health questions<br>• I don’t recommend their modified plan with a 2-year waiting period<br>• Underwriting is fairly lenient, so many people will qualify for their best rates<br>• Coverage isn’t available in all 50 States, but they are in the majority of States<br>• They offer some riders or extra benefits that other burial insurance companies do not<br>• Aflac is the #1 choice for COPD or very overweight, industry leader in these areas &amp; more</p>
 
 <p>Aflac burial insurance is a whole life policy designed to cover funeral and final expenses, with coverage typically ranging from $2,000 to $50,000. If you qualify for their level benefit plan, you get full coverage from day one at competitive rates. The problem is that if you don’t qualify for that top tier, you get offered its Modified Plan with delays. Compared to other burial insurance options, Aflac sits in the middle. It’s solid, but not the cheapest or most flexible choice.</p>
 
@@ -176,7 +176,7 @@ sidebar: true
 <p><strong>CONS</strong></p>
 
 <ul>
-<li>Final expense plan not available in all states</li>
+<li>Final expense plan not available in all States</li>
 <li>Strict underwriting only healthy people qualify.</li>
 </ul>
 
@@ -199,7 +199,7 @@ sidebar: true
 
 <h2 id="other-benefits"><strong>Are there any riders with Aflac life insurance?</strong></h2>
 
-<p>Yes. Aflac’s Level Plan offers three optional riders. The Modified Plan does not offer them. Rider availability varies by state.</p>
+<p>Yes. Aflac’s Level Plan offers three optional riders. The Modified Plan does not offer them. Rider availability varies by State.</p>
 
 <ul>
 <li><strong>Accelerated Death Benefit Rider</strong></li>
@@ -253,7 +253,7 @@ sidebar: true
 
 <h2 id="pricing-examples"><strong>How can I get Aflac life insurance pricing?</strong></h2>
 
-<p>Aflac burial insurance plan rates are based on your age, gender, health, coverage amount, and the state you live in at the time of application.</p>
+<p>Aflac burial insurance plan rates are based on your age, gender, health, coverage amount, and the State you live in at the time of application.</p>
 
 <h3>How does Aflac burial insurance compare?</h3>
 
@@ -267,7 +267,7 @@ sidebar: true
 
 <p>Aflac was founded in 1955.</p>
 
-<p>They only offer one life insurance product, the final expense or burial insurance, in their senior product suite. Aflac Final Expense is underwritten by Tier One Insurance Company, a subsidiary of Aflac Incorporated. Their burial insurance is available in most states except West Coast and Northeast states.</p>
+<p>They only offer one life insurance product, the final expense or burial insurance, in their senior product suite. Aflac Final Expense is underwritten by Tier One Insurance Company, a subsidiary of Aflac Incorporated. Their burial insurance is available in most States except West Coast and Northeast States.</p>
 
 <h4><strong>Company address</strong></h4>
 

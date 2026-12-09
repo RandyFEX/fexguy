@@ -169,7 +169,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
           <h2 class="qf-q" id="qf-s5" tabindex="-1">What State Do You Live In?</h2>
           <label class="visually-hidden" for="qf-state">State</label>
           <select class="qf-input qf-select" id="qf-state" data-qf-state>
-            <option value="">Select your state</option>
+            <option value="">Select your State</option>
             {US_STATES.map((s) => <option>{s}</option>)}
           </select>
         </section>
@@ -278,7 +278,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             {!fb && priceCards.map((c, i) => (
               <article class="qf-card" data-qf-card={c.id} data-state="locked">
                 <div class="qf-card__logo" data-qf-logo><span class="qf-blur qf-logo-stand" aria-hidden="true">{LOGO_STAND_INS[i]}</span></div>
-                <div class="qf-card__cat"><h3 class="qf-card__label">{c.label}</h3><p class="qf-card__sub"><span class="qf-card__sub-line">For lower state-specific rates,</span> <span class="qf-card__sub-line">Call <a href="tel:8888629456">888-862-9456</a></span></p></div>
+                <div class="qf-card__cat"><h3 class="qf-card__label">{c.label}</h3><p class="qf-card__sub"><span class="qf-card__sub-line">For lower State-specific rates,</span> <span class="qf-card__sub-line">Call <a href="tel:8888629456">888-862-9456</a></span></p></div>
                 <p class="qf-card__plan" data-qf-plan><span class="qf-blur" aria-hidden="true">{PLAN_STAND_INS[i]}</span></p>
                 <p class="qf-card__price">
                   <span class="qf-card__amount" data-qf-amount><span class="qf-blur" aria-hidden="true">{['$38.47', '$52.19', '$71.36'][i]}</span><span class="visually-hidden">Loading price</span></span>
@@ -386,7 +386,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
               </div>
             </fieldset>
           </form>
-          <p class="qf-ref" data-qf-ref hidden>Representative monthly rates. Actual premiums and availability may vary by state and insurance company.</p>
+          <p class="qf-ref" data-qf-ref hidden>Representative monthly rates. Actual premiums and availability may vary by State and insurance company.</p>
           <button class="btn qf-prop__view" type="button" data-qf-prop-view hidden><span class="qf-prop__l1">VIEW YOUR PROPOSAL</span><span class="qf-prop__dash"> - </span><span class="qf-prop__l2">$5,000 TO $25,000</span></button>
           <a class="qf-prop__hq" href="/apply/" data-qf-hq>Answer a Few Health Questions to Find Your Best Plan</a>
           <dialog class="qf-prop-dlg" data-qf-prop-dlg aria-label="Proposal">

@@ -22,7 +22,7 @@ sidebar: true
 <ul>
 <li><strong>The 24-Month Lookback Rule:</strong> Underwriters focus heavily on your history over the last two years. If you have been free of insulin shock events, diabetic comas, or hospitalizations for glucose instability for at least 24 months, you should generally qualify for the lowest “Preferred” rates and immediate coverage.</li>
 <li><strong>Family Benefit and Trinity for Day-One Benefits:</strong> These carriers are the top choices for stable diabetics. If your last insulin shock was over two years ago, they will likely offer level coverage that pays out 100% from the very first day, making sure your family is never left with a waiting period.</li>
-<li><strong>A More Lenient Option for Recent Complications:</strong> If you’ve had a more recent insulin shock event (within the last 24 months), certain companies in some states can be a powerful option. They may still provide first-day coverage even for recent complications, depending on your hospitalization history and any other diabetic complications.</li>
+<li><strong>A More Lenient Option for Recent Complications:</strong> If you’ve had a more recent insulin shock event (within the last 24 months), certain companies in some States can be a powerful option. They may still provide first-day coverage even for recent complications, depending on your hospitalization history and any other diabetic complications.</li>
 <li><strong>Same-Day Approval:</strong> Top carriers use “Rapid App” technology to deliver instant decisions. This means you can be approved within 10-20 minutes of applying, with your coverage becoming active the moment your first payment is processed.</li>
 <li><strong>Medication Compliance Proves Stability:</strong> Consistently filling your prescriptions is the best way to demonstrate health stability. Underwriters check pharmacy records to ensure there are no gaps in treatment, which helps you lock in lower rates.</li>
 </ul>
@@ -141,7 +141,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2><strong>Diabetic insulin shock underwriting &amp; medication history</strong></h2>
 

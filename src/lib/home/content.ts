@@ -34,7 +34,7 @@ export const regretFree = {
     },
     {
       title: 'Identify How Much You Need',
-      text: "We'll shop multiple insurance companies and match your profile to affordable coverage options. See actual final expense costs in your home state using the interactive map below.",
+      text: "We'll shop multiple insurance companies and match your profile to affordable coverage options. See actual final expense costs in your home State using the interactive map below.",
     },
     {
       title: 'Choose A Rate You Can Afford',
@@ -65,7 +65,7 @@ export const whyPoints: { title: string; text: string; icon: HomeIconName }[] = 
   },
   {
     title: 'Licensed in Most States',
-    text: 'Call Randy to find out what options are available in your state.',
+    text: 'Call Randy to find out what options are available in your State.',
     icon: 'map',
   },
 ];

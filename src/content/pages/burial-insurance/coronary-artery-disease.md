@@ -25,7 +25,7 @@ sidebar: true
 <li><strong>Medication records verify health status:</strong> Insurance companies review your pharmacy history to see if you take maintenance drugs like statins or higher-risk medications like short or long-acting nitrates.</li>
 <li><strong>Pending cardiac tests delay approvals:</strong> It’s smart to postpone your application if you have a stress test or heart procedure scheduled but not yet completed by a doctor.</li>
 <li><strong>ADL limitations require guaranteed issue:</strong> Needing help with any core activity of daily living (bathing, dressing, eating, toileting or transferring, such as bed to chair) disqualifies you from immediate coverage and requires a guaranteed issue plan.</li>
-<li><strong>A narrow first-day exception:</strong> If coronary artery disease is your only significant condition, certain companies in some states may offer first-day coverage even after a recent event, if you meet their other requirements.</li>
+<li><strong>A narrow first-day exception:</strong> If coronary artery disease is your only significant condition, certain companies in some States may offer first-day coverage even after a recent event, if you meet their other requirements.</li>
 </ul>
 
 <figure><img fetchpriority="high" decoding="async" loading="eager" width="1024" height="536" src="/wp-content/uploads/2026/01/Coronary-Artery-Disease-Burial-Insurance-Image-1-1024x536.png" alt=""></figure>
@@ -145,7 +145,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Coronary artery disease underwriting &amp; medication history</h2>
 

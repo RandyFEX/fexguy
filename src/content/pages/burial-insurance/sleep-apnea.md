@@ -21,7 +21,7 @@ sidebar: true
 
 <ul>
 <li><strong>CPAP Compliance is a Major Asset:</strong> Insurance companies view your CPAP machine as a sign of responsibility. Consistently using your device shows you are actively preventing heart strain, which helps me get you the lowest “Preferred” rates.</li>
-<li><strong>Oxygen Use Requires a Specialist:</strong> Many big-name insurers will force a two-year waiting period if they see you use supplemental oxygen. However, I have access to specific carriers that still offer first-day coverage if the oxygen is only for sleep apnea (if you live in the right state).</li>
+<li><strong>Oxygen Use Requires a Specialist:</strong> Many big-name insurers will force a two-year waiting period if they see you use supplemental oxygen. However, I have access to specific carriers that still offer first-day coverage if the oxygen is only for sleep apnea (if you live in the right State).</li>
 <li><strong>No Medical Exams Required:</strong> You do not need a new sleep study or doctor’s note to qualify. These policies use simplified underwriting, meaning we can get an approval in minutes based on your current stability and prescription history.</li>
 <li><strong>Secondary Health Issues are Manageable:</strong> Sleep apnea often comes with high blood pressure or type 2 diabetes. As long as these “uninvited guests” are managed with medication, I can still qualify you for immediate protection without a price hike.</li>
 <li><strong>Lock in Your Rate Today:</strong> Your monthly premium is based on your age at the time of approval. Locking in your rate now ensures that even if your apnea worsens or you develop more serious breathing issues later, your price remains the same forever.</li>
@@ -140,7 +140,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Sleep apnea underwriting &amp; medication history</h2>
 

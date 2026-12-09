@@ -58,7 +58,7 @@ const phoneField = () =>
     `<input class="lead-form__input" id="lf-phone" name="Phone Number" type="tel" inputmode="tel" autocomplete="tel-national" pattern="${US_PHONE_PATTERN}" required aria-describedby="lf-phone-error">`,
   );
 
-const stateField = (states: string, wide: boolean, prompt = 'Select your state') =>
+const stateField = (states: string, wide: boolean, prompt = 'Select your State') =>
   field(
     'lf-state',
     'State',

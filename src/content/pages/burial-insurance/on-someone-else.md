@@ -100,7 +100,7 @@ sidebar: true
 
 <p><strong>LIFE INSURANCE ON A MINOR CHILD</strong></p>
 
-<p>Life insurance on a minor child follows different rules. A parent, grandparent or legal guardian may be able to apply, but the insurance company’s rules and your state’s law decide who can apply and whether a parent or legal guardian has to sign.</p>
+<p>Life insurance on a minor child follows different rules. A parent, grandparent or legal guardian may be able to apply, but the insurance company’s rules and your State’s law decide who can apply and whether a parent or legal guardian has to sign.</p>
 
 <h2 id="buying-burial-insurance-on-someone-else"><br><strong>Buying burial insurance on someone else</strong></h2>
 
@@ -290,7 +290,7 @@ sidebar: true
 
 <p><br><strong>Can grandparents get life insurance on grandchildren without parental consent?</strong></p>
 
-<p>It depends. Some insurance companies let a grandparent apply for a children’s policy, but the company’s rules and your state’s law decide whether a parent or legal guardian also has to sign.</p>
+<p>It depends. Some insurance companies let a grandparent apply for a children’s policy, but the company’s rules and your State’s law decide whether a parent or legal guardian also has to sign.</p>
 
 <p><br><strong>Can someone else pay my life insurance premiums?</strong></p>
 

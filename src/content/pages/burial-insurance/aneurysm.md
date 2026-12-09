@@ -149,7 +149,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Aneurysm underwriting &amp; medication history</h2>
 
@@ -273,7 +273,7 @@ sidebar: true
 
 <h3>Can I get first-day burial insurance coverage for a brain aneurysm?</h3>
 
-<p>First-day coverage is a realistic option for brain aneurysm survivors whose doctors successfully clipped or coiled the bulge more than 2 years ago. And even if you are currently monitoring an unruptured brain aneurysm, certain lenient carriers may provide immediate coverage in some states if the size has not changed. I will review your prescriptions and surgical history to determine whether we can approve you for full benefits today. This prevents your spouse or kids from facing a $15,000 bill for a past medical event that is now under control.</p>
+<p>First-day coverage is a realistic option for brain aneurysm survivors whose doctors successfully clipped or coiled the bulge more than 2 years ago. And even if you are currently monitoring an unruptured brain aneurysm, certain lenient carriers may provide immediate coverage in some States if the size has not changed. I will review your prescriptions and surgical history to determine whether we can approve you for full benefits today. This prevents your spouse or kids from facing a $15,000 bill for a past medical event that is now under control.</p>
 
 <h3>Does a surgically repaired aneurysm count as a pre-existing condition?</h3>
 

@@ -134,7 +134,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Pancreatic cancer burial insurance underwriting &amp; medication history</h2>
 
@@ -187,7 +187,7 @@ sidebar: true
 
 <p>Financial ratings verify that an insurance carrier possesses enough money to pay out death claims to your family by measuring their total cash reserves.</p>
 
-<p>A.M. Best ratings show us if a company is strong enough to pay your claim thirty years from today. The Better Business Bureau provides insight into how well a company treats customers when a family calls to report a loss. We also use the NAIC to monitor complaints and ensure the carrier complies with all applicable state regulations.</p>
+<p>A.M. Best ratings show us if a company is strong enough to pay your claim thirty years from today. The Better Business Bureau provides insight into how well a company treats customers when a family calls to report a loss. We also use the NAIC to monitor complaints and ensure the carrier complies with all applicable State regulations.</p>
 
 <h3>Insurance carrier ratings &amp; comparisons</h3>
 

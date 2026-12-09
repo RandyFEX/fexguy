@@ -143,7 +143,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Heart infection endocarditis underwriting &amp; medication history</h2>
 
@@ -293,4 +293,4 @@ sidebar: true
 
 <h3>Why is burial insurance better than a funeral plan for heart survivors?</h3>
 
-<p>Burial insurance is a much better deal than a pre-paid funeral plan because it provides your family with tax-free cash that can be used at any funeral home in any state. Pre-paid plans are often “bad deals” that lock your money into one specific location, which is useless if your family moves or if that business closes down. Burial insurance is a permanent asset that travels with you. If your health changes or you need to move closer to family, your policy stays in force at the same locked-in rate. It gives your loved ones total flexibility to handle your final wishes exactly as they see fit.</p>
+<p>Burial insurance is a much better deal than a pre-paid funeral plan because it provides your family with tax-free cash that can be used at any funeral home in any State. Pre-paid plans are often “bad deals” that lock your money into one specific location, which is useless if your family moves or if that business closes down. Burial insurance is a permanent asset that travels with you. If your health changes or you need to move closer to family, your policy stays in force at the same locked-in rate. It gives your loved ones total flexibility to handle your final wishes exactly as they see fit.</p>

@@ -133,7 +133,7 @@ sidebar: true
 
 <p><strong>OTHER BENEFITS:</strong></p>
 
-<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by state.</p>
+<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by State.</p>
 
 <h2 id="when-does-phoenix-life-make-the-most-sense"><br><strong>When does Phoenix Life burial insurance make the most sense?</strong></h2>
 
@@ -204,7 +204,7 @@ sidebar: true
 
 <p><strong>9.</strong> In the past five years, have you been convicted or pled guilty to any felony charge?  (Yes – No) </p>
 
-<p><strong>10.</strong> Are you currently under the supervision, custody, or control of any state or federal authority as the result of a felony conviction or guilty to felony charges? (Yes – No)</p>
+<p><strong>10.</strong> Are you currently under the supervision, custody, or control of any State or federal authority as the result of a felony conviction or guilty to felony charges? (Yes – No)</p>
 
 <p><strong>11.</strong> Are you presently involved in a bankruptcy that has not yet been discharged? (Yes – No)<br></p>
 
@@ -457,7 +457,7 @@ sidebar: true
 
 <p>Phoenix became a stock company in 2001, known as The Phoenix Companies, Inc. Nassau Re agreed to buy the company in 2015 and closed the deal in June 2016, improving the liquidity and financial strength of the organization. By 2018, Phoenix rebranded as Nassau Re. Phoenix Life continues to provide <a href="https://nsre.com/apply-for-final-expense-intro.html" target="_blank" rel="noreferrer noopener">insurance solutions</a> for the middle market.</p>
 
-<p>In most states, Phoenix Remembrance Life policies were issued by PHL Variable Insurance Company. In May 2024, PHL Variable was placed in rehabilitation under the supervision of the Connecticut Insurance Department. In December 2025, the Department told the court that PHL Variable needs to be liquidated. If you own one of these policies, check the Connecticut Insurance Department’s PHL Variable updates for how your coverage is affected.</p>
+<p>In most States, Phoenix Remembrance Life policies were issued by PHL Variable Insurance Company. In May 2024, PHL Variable was placed in rehabilitation under the supervision of the Connecticut Insurance Department. In December 2025, the Department told the court that PHL Variable needs to be liquidated. If you own one of these policies, check the Connecticut Insurance Department’s PHL Variable updates for how your coverage is affected.</p>
 
 <p><br><strong>PHOENIX LIFE FINANCIAL RATINGS</strong></p>
 
@@ -477,7 +477,7 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

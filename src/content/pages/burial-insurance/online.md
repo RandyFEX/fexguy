@@ -197,7 +197,7 @@ receive the full death benefit payout if you pass away for any reason.</p>
 
 <p>Time is the most significant advantage of a guaranteed acceptance policy. Some companies can approve your policy in less than 48 hours, others in under 15 minutes. This is the best option for those who need life insurance coverage quickly due to a court or business loan requirements.</p>
 
-<p>Your premium will be based on age, gender, and state of residence. You can buy a face amount from $2,000 to $25,000 range. If you only need burial insurance for your parents to cover your funeral and final expenses, guaranteed issue burial insurance, which can be bought online, can be your best option.</p>
+<p>Your premium will be based on age, gender, and State of residence. You can buy a face amount from $2,000 to $25,000 range. If you only need burial insurance for your parents to cover your funeral and final expenses, guaranteed issue burial insurance, which can be bought online, can be your best option.</p>
 
 <p>Guaranteed issue burial insurance has a graded death
 benefit, which means the full death benefit can be paid during the waiting period only if your

@@ -168,7 +168,7 @@ sidebar: true
 
 <h2><strong>Real-world complaints and cancellation risks</strong></h2>
 
-<p>IULs generate a steady flow of complaints to state regulators every year.</p>
+<p>IULs generate a steady flow of complaints to State regulators every year.</p>
 
 <p>Most issues come from policies that lapse earlier than expected. Veterans often discover that after ten or fifteen years, their monthly premiums have increased significantly, and their cash value has decreased or disappeared.</p>
 
@@ -206,7 +206,7 @@ sidebar: true
 
 <h2><strong>Important financial strength and consumer protection anchors</strong></h2>
 
-<p>Every life insurance company in the United States operates under state regulation.<br><br>Each state’s insurance department oversees licensing, complaint handling, and solvency standards.</p>
+<p>Every life insurance company in the United States operates under State regulation.<br><br>Each State’s insurance department oversees licensing, complaint handling, and solvency standards.</p>
 
 <p>Before buying any policy, it is wise to check two key factors: the company’s A.M. Best financial rating and its complaint record through the NAIC Consumer Information Source.</p>
 
@@ -248,9 +248,9 @@ sidebar: true
 
 <h2><strong>How to verify an agent or policy before you buy</strong></h2>
 
-<p>Before signing any life insurance contract, confirm that the person selling it is licensed in your state.</p>
+<p>Before signing any life insurance contract, confirm that the person selling it is licensed in your State.</p>
 
-<p>You can verify this by visiting your state’s insurance department website or by using the NAIC’s national lookup tool at naic.org/consumer.htm.</p>
+<p>You can verify this by visiting your State’s insurance department website or by using the NAIC’s national lookup tool at naic.org/consumer.htm.</p>
 
 <p>Request the company’s A.M. Best rating and verify its complaint ratio on the NAIC website. Both indicators reveal how the carrier performs when it matters most.</p>
 

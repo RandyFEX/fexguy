@@ -89,11 +89,11 @@ sidebar: true
 
 <ul>
 <li><strong>Age:</strong> Some plans are not available to all ages.</li>
-<li><strong>State of Residence</strong>: Some burial insurance plans are not approved in every state.</li>
+<li><strong>State of Residence</strong>: Some burial insurance plans are not approved in every State.</li>
 <li><strong>Health:</strong> You must qualify based on health. However, some plans have no questions at all.</li>
 </ul>
 
-<p>The most common age of availability is 50-85. Your general health, your state of residence, and if&#160; you are younger than 50 or older than 85 will determine your options </p>
+<p>The most common age of availability is 50-85. Your general health, your State of residence, and if&#160; you are younger than 50 or older than 85 will determine your options </p>
 
 <h2 id="who-needs-burial-insurance"><br><strong>Who needs burial insurance?</strong></h2>
 
@@ -259,7 +259,7 @@ sidebar: true
 <li>Your family needs to pay the taxes on interest or income that accumulates on invested funds.</li>
 <li> Fun funeral homes commonly mishandle or mismanage the money you pay them for your prepaid plan. Be sure to trust an established company before purchasing a prepaid plan.</li>
 <li>You’re not obligated to purchase a funeral package that includes services and goods you don’t need. You are not forced to buy everything through your prepaid provider. Embalming, coffin, and memorial service can be purchased separately if you find a cheaper price through another vendor.</li>
-<li>According to the Federal Trade Commission’s Funeral Rule, you have several rights and disclosures. Some aspects of your prepaid funeral plan are within the state jurisdiction, and the funeral rule may not apply to you. Your protection varies from state to state.</li>
+<li>According to the Federal Trade Commission’s Funeral Rule, you have several rights and disclosures. Some aspects of your prepaid funeral plan are within the State jurisdiction, and the funeral rule may not apply to you. Your protection varies from State to State.</li>
 <li>The Funeral Rule states that the funeral home should provide you with an itemized list of services.</li>
 <li>The <a href="https://www.ftc.gov/" target="_blank" rel="noreferrer noopener">Federal Trade Commission</a> recommends that you shop and compare prices from at least two funeral homes before buying a prepaid funeral plan.</li>
 </ul>
@@ -492,7 +492,7 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

@@ -251,7 +251,7 @@ sidebar: true
 
 <p>Funeral expenses can be challenging. Most of the time, some miscellaneous funeral expenses are often overlooked. Here’s a rundown of the items that may be overlooked during funeral planning.</p>
 
-<p><strong>TRANSPORTATION OF THE BODY</strong>: Transportation expenses include transporting the remains to the funeral home. If your loved one dies locally, it will not be a problem. However, additional costs may be incurred if death happens out of state.</p>
+<p><strong>TRANSPORTATION OF THE BODY</strong>: Transportation expenses include transporting the remains to the funeral home. If your loved one dies locally, it will not be a problem. However, additional costs may be incurred if death happens out of State.</p>
 
 <p><strong>BURIAL OR CREMATION COST</strong>: some funeral home does not include the actual cost of cremation in the funeral package. If they do not have a crematory, ask the funeral director if the cremation fee is included in the funeral package.</p>
 
@@ -357,7 +357,7 @@ sidebar: true
 
 <p><br><strong>How much does funeral shipping cost?</strong></p>
 
-<p>Funeral shipping can cost around $2,000 or more, depending on the distance. If a person dies out of state or overseas, the shipping costs will be higher.</p>
+<p>Funeral shipping can cost around $2,000 or more, depending on the distance. If a person dies out of State or overseas, the shipping costs will be higher.</p>
 
 <p><strong><br>How much does a casket cost?</strong></p>
 
@@ -441,7 +441,7 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

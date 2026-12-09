@@ -11,7 +11,7 @@ sidebar: true
 
 <h1>Diabetic Neuropathy Burial Insurance</h1>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Diabetic neuropathy raises risk and limits your best insurance options<br>• Many people get pushed into 2-year waiting period policies<br>• A limited number of companies in some states may offer first-day coverage, depending on your other health issues<br>• Severe symptoms can lead to denial or higher premiums<br>• Poor diabetes control makes approval much harder and more expensive<br>• Applying with the wrong company can cost you better coverage</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Diabetic neuropathy raises risk and limits your best insurance options<br>• Many people get pushed into 2-year waiting period policies<br>• A limited number of companies in some States may offer first-day coverage, depending on your other health issues<br>• Severe symptoms can lead to denial or higher premiums<br>• Poor diabetes control makes approval much harder and more expensive<br>• Applying with the wrong company can cost you better coverage</p>
 
 <p>Getting burial insurance with diabetic neuropathy depends on how severe your condition is and how well your diabetes is controlled. Diabetic neuropathy is nerve damage caused by long-term high blood sugar, and insurance companies see it as a higher risk because it often comes with other complications. Burial insurance is a type of whole life insurance built for people with health issues, but if your symptoms are severe or recent, you may be limited to plans with a 2-year waiting period or higher costs. If your condition is stable and managed well, better options may still be available.</p>
 
@@ -20,7 +20,7 @@ sidebar: true
 <h2><strong>Diabetic neuropathy burial insurance</strong> <strong>key insights</strong></h2>
 
 <ul>
-<li><strong>A company with more lenient underwriting</strong> is the top choice for immediate coverage because it is one of the only companies that still offers 1st-day benefits for nerve damage, in some states and depending on your other health issues.</li>
+<li><strong>A company with more lenient underwriting</strong> is the top choice for immediate coverage because it is one of the only companies that still offers 1st-day benefits for nerve damage, in some States and depending on your other health issues.</li>
 <li><strong>Underwriting has tightened</strong> significantly over the last three to five years, making it harder to find level coverage for neuropathy with most big-name brands.</li>
 <li><strong>Guarantee Trust Life</strong> serves as the best secondary option for those who take mood or mental health medications alongside their diabetes prescriptions.</li>
 <li><strong>Avoid Guaranteed Issue</strong> policies if your only major complication is neuropathy, as you likely qualify for better rates and faster payouts elsewhere.</li>
@@ -83,7 +83,7 @@ sidebar: true
 
 <p>Compound health profiles influence total insurance risk by showing how diabetes affects other major organs, such as the heart and kidneys. Insurers look at “comorbidity issues” such as congestive heart failure, COPD, or high blood pressure when you have nerve damage. If you have had a recent hospitalization within the last two weeks, insurers will likely be wary of offering coverage immediately. Having multiple health issues means you need to act now before your health changes even more.</p>
 
-<p>Controlled diabetic neuropathy can qualify seniors for immediate level burial insurance coverage with certain companies in some states, depending on any secondary health issues.</p>
+<p>Controlled diabetic neuropathy can qualify seniors for immediate level burial insurance coverage with certain companies in some States, depending on any secondary health issues.</p>
 
 <h2>Other common health issues with diabetic neuropathy</h2>
 
@@ -190,7 +190,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2><strong>Diabetic neuropathy underwriting &amp; medication history</strong></h2>
 
@@ -225,7 +225,7 @@ sidebar: true
 </tr>
 <tr>
 <td>Neuropathy (Gabapentin)</td>
-<td>Graded/Modified (Level with certain companies in some states)</td>
+<td>Graded/Modified (Level with certain companies in some States)</td>
 <td>12-24 Months</td>
 </tr>
 <tr>
@@ -321,7 +321,7 @@ sidebar: true
 
 <h3>Does diabetic neuropathy automatically mean a waiting period for burial insurance?</h3>
 
-<p>A diagnosis of diabetic neuropathy does not automatically trigger a waiting period because a limited number of specialized carriers offer first-day coverage in some states to individuals with stable nerve damage. If you manage your symptoms with common medications like Gabapentin or Lyrica and have no severe complications like kidney failure, you may qualify for immediate benefits. You should avoid the “bad deal” policies that force every applicant into a two-year waiting period regardless of their actual health. Finding a company with more lenient underwriting lets you secure full protection from the very first day you pay your premium. This ensures your family receives the full death benefit even if you pass away next month.</p>
+<p>A diagnosis of diabetic neuropathy does not automatically trigger a waiting period because a limited number of specialized carriers offer first-day coverage in some States to individuals with stable nerve damage. If you manage your symptoms with common medications like Gabapentin or Lyrica and have no severe complications like kidney failure, you may qualify for immediate benefits. You should avoid the “bad deal” policies that force every applicant into a two-year waiting period regardless of their actual health. Finding a company with more lenient underwriting lets you secure full protection from the very first day you pay your premium. This ensures your family receives the full death benefit even if you pass away next month.</p>
 
 <h3>Does it matter if I use insulin for my diabetic neuropathy when applying for burial insurance?</h3>
 

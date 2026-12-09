@@ -23,9 +23,9 @@ sidebar: true
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• Burial insurance can affect Medicaid eligibility if structured the wrong way<br>• Cash value life insurance may count against Medicaid asset limits<br>• Irrevocable funeral plans are often excluded from countable assets, depending on state rules<br>• Transferring policies incorrectly can trigger Medicaid penalties<br>• Not planning ahead can disqualify you from benefits when you need them<br>• Working with the wrong setup can cost you thousands in lost coverage</p>
+<p>• Burial insurance can affect Medicaid eligibility if structured the wrong way<br>• Cash value life insurance may count against Medicaid asset limits<br>• Irrevocable funeral plans are often excluded from countable assets, depending on State rules<br>• Transferring policies incorrectly can trigger Medicaid penalties<br>• Not planning ahead can disqualify you from benefits when you need them<br>• Working with the wrong setup can cost you thousands in lost coverage</p>
 
-<p>Final expense life insurance Medicaid planning is about how your policy is structured, not just owning one. Burial insurance is a type of whole life insurance, and if it builds cash value, Medicaid may count it as an asset, depending on your state and limits. The key is to use the right setup, such as an irrevocable funeral trust or a properly assigned burial policy, which can be exempt from those limits. If you do it wrong, you could lose Medicaid eligibility or face penalties. If you do it right, you protect your benefits and still cover your final expenses.</p>
+<p>Final expense life insurance Medicaid planning is about how your policy is structured, not just owning one. Burial insurance is a type of whole life insurance, and if it builds cash value, Medicaid may count it as an asset, depending on your State and limits. The key is to use the right setup, such as an irrevocable funeral trust or a properly assigned burial policy, which can be exempt from those limits. If you do it wrong, you could lose Medicaid eligibility or face penalties. If you do it right, you protect your benefits and still cover your final expenses.</p>
 
 <p>Complete my quote request form on this page to get set up correctly and avoid costly mistakes.</p>
 
@@ -37,13 +37,13 @@ sidebar: true
 
 <p>Medicaid eligibility depends on countable assets, and a policy’s cash surrender value can push applicants over the limit even when the death benefit looks small.</p>
 
-<p>If a policy’s cash surrender value is counted, it’s added to your other countable assets. When the total is over the resource limit for your state and Medicaid program, the applicant may need to cash out or reduce the policy’s value before qualifying for benefits.</p>
+<p>If a policy’s cash surrender value is counted, it’s added to your other countable assets. When the total is over the resource limit for your State and Medicaid program, the applicant may need to cash out or reduce the policy’s value before qualifying for benefits.</p>
 
-<p>Resource limits vary by state and eligibility category. Medicaid for people who are 65 or older, blind or disabled generally starts from the Supplemental Security Income (SSI) resource rules, which set a $2,000 limit for an individual. But states can use different rules, so check the limit that applies to you.</p>
+<p>Resource limits vary by State and eligibility category. Medicaid for people who are 65 or older, blind or disabled generally starts from the Supplemental Security Income (SSI) resource rules, which set a $2,000 limit for an individual. But States can use different rules, so check the limit that applies to you.</p>
 
-<p>The policy’s face value (the death benefit amount) isn’t what gets counted, but it can still matter. Under the SSI rules, if the total face value of all life insurance on a person is $1,500 or less, none of the cash value is counted. Term insurance isn’t included in that total. Above that amount, the cash surrender value, the money you could get if you cashed in the policy today, is what counts. Not every state and Medicaid program uses this rule, so check your state’s rules.</p>
+<p>The policy’s face value (the death benefit amount) isn’t what gets counted, but it can still matter. Under the SSI rules, if the total face value of all life insurance on a person is $1,500 or less, none of the cash value is counted. Term insurance isn’t included in that total. Above that amount, the cash surrender value, the money you could get if you cashed in the policy today, is what counts. Not every State and Medicaid program uses this rule, so check your State’s rules.</p>
 
-<p>Some states have additional exceptions for prepaid <a href="https://en.wikipedia.org/wiki/Burial" target="_blank" rel="noreferrer noopener">burial</a> funds or irrevocable funeral trusts. These options allow families to maintain protection while staying under the Medicaid limit.</p>
+<p>Some States have additional exceptions for prepaid <a href="https://en.wikipedia.org/wiki/Burial" target="_blank" rel="noreferrer noopener">burial</a> funds or irrevocable funeral trusts. These options allow families to maintain protection while staying under the Medicaid limit.</p>
 
 <table>
 <thead>
@@ -176,9 +176,9 @@ The “Medicaid-Friendly” postcard
 
 <p>If the insured person on Medicaid also owns the policy, the <a href="https://en.wikipedia.org/wiki/Cash_value" target="_blank" rel="noreferrer noopener">cash value</a> counts as a personal asset.</p>
 
-<p>That can cause disqualification if it pushes total countable assets over the limit. Changing the owner isn’t a simple fix. Giving a policy with cash value to someone else can count as a transfer of assets, which Medicaid reviews under its look-back rules. Check your state’s rules, or talk with your state Medicaid agency or an elder-law attorney, before you change a policy you already own.</p>
+<p>That can cause disqualification if it pushes total countable assets over the limit. Changing the owner isn’t a simple fix. Giving a policy with cash value to someone else can count as a transfer of assets, which Medicaid reviews under its look-back rules. Check your State’s rules, or talk with your State Medicaid agency or an elder-law attorney, before you change a policy you already own.</p>
 
-<p>What’s counted is usually the cash value, not the death benefit, and the face value can decide whether the cash value counts at all. A plan with a small cash value, or one placed in an irrevocable funeral trust your state allows, may not count against you.</p>
+<p>What’s counted is usually the cash value, not the death benefit, and the face value can decide whether the cash value counts at all. A plan with a small cash value, or one placed in an irrevocable funeral trust your State allows, may not count against you.</p>
 
 <p>Simplified issue whole <a href="https://en.wikipedia.org/wiki/Life_insurance#Permanent_life_insurance" target="_blank" rel="noreferrer noopener">life insurance</a> works best because it uses basic health questions instead of medical exams. These policies offer first-day coverage for most applicants and can stay compliant when ownership and beneficiaries are handled properly.</p>
 
@@ -194,7 +194,7 @@ The “Medicaid-Friendly” postcard
 
 <p>The trust is “irrevocable,” meaning you cannot withdraw or change it later. This prevents Medicaid from claiming it as your asset because it is no longer under your control.</p>
 
-<p>Each state sets its own maximum funding limit.</p>
+<p>Each State sets its own maximum funding limit.</p>
 
 <p>Many fall between $7,000 and $15,000, depending on local burial costs and other factors.</p>
 
@@ -212,13 +212,13 @@ The “Medicaid-Friendly” postcard
 
 <p>Advertising phrases create a false sense of authority even though no government agency approves insurance products.</p>
 
-<p>Every insurer operates under state insurance laws; however, this does not necessarily mean that the state has endorsed a specific product.</p>
+<p>Every insurer operates under State insurance laws; however, this does not necessarily mean that the State has endorsed a specific product.</p>
 
-<p>The phrase “state-regulated” appears in Facebook ads, mailers, and YouTube ads because it creates a false sense of credibility. It often tricks people into thinking the policy is part of a state program or backed by government funds. It’s not.</p>
+<p>The phrase “state-regulated” appears in Facebook ads, mailers, and YouTube ads because it creates a false sense of credibility. It often tricks people into thinking the policy is part of a State program or backed by government funds. It’s not.</p>
 
 <p>The same goes for “Medicaid-approved.” Medicaid does not review or approve insurance policies. Its only concern is whether your personal assets meet the eligibility spend-down limits.</p>
 
-<p>Regulatory oversight comes from your state’s Department of Insurance, and financial stability is tracked by <a href="https://en.wikipedia.org/wiki/AM_Best" target="_blank" rel="noreferrer noopener">A.M. Best</a> and the <a href="https://en.wikipedia.org/wiki/National_Association_of_Insurance_Commissioners" target="_blank" rel="noreferrer noopener">National Association of Insurance Commissioners (NAIC)</a>. These organizations monitor solvency and consumer complaints, not Medicaid compliance.</p>
+<p>Regulatory oversight comes from your State’s Department of Insurance, and financial stability is tracked by <a href="https://en.wikipedia.org/wiki/AM_Best" target="_blank" rel="noreferrer noopener">A.M. Best</a> and the <a href="https://en.wikipedia.org/wiki/National_Association_of_Insurance_Commissioners" target="_blank" rel="noreferrer noopener">National Association of Insurance Commissioners (NAIC)</a>. These organizations monitor solvency and consumer complaints, not Medicaid compliance.</p>
 
 <p>When a company claims to sell “state-regulated” or “Medicaid-approved” plans, it’s simply marketing language designed to sound official while avoiding specifics.</p>
 
@@ -229,7 +229,7 @@ The “State-Regulated” Facebook ad
 
 <p>Robert and Elaine, both 74, responded to a Facebook ad stating a life insurance plan was “state-regulated,” which implied government backing, and they scheduled a same-day call.</p>
 
-<p>The agent spoke fast, avoided paperwork, and emphasized compliance language. They believed the state wording meant the policy was reviewed for Medicaid safety.</p>
+<p>The agent spoke fast, avoided paperwork, and emphasized compliance language. They believed the State wording meant the policy was reviewed for Medicaid safety.</p>
 
 <p>I pulled the outline of coverage and explained that the phrase had no approval meaning and that the policy relied on an accidental death rider during the first 24 months.</p>
 
@@ -243,9 +243,9 @@ The “State-Regulated” Facebook ad
 
 <p>The most common mistake is ownership.</p>
 
-<p>If the insured also owns a <a href="https://en.wikipedia.org/wiki/Whole_life_insurance" target="_blank" rel="noreferrer noopener">whole life insurance</a> policy, Medicaid counts the cash value as an asset of the insured. That can push them over their state’s resource limit and force them to surrender the policy. Who owns a policy can affect how it’s treated under your state’s Medicaid resource rules, and moving a policy you already own into someone else’s name can be treated as a transfer of assets. Check the rules for your state and Medicaid category before changing ownership.</p>
+<p>If the insured also owns a <a href="https://en.wikipedia.org/wiki/Whole_life_insurance" target="_blank" rel="noreferrer noopener">whole life insurance</a> policy, Medicaid counts the cash value as an asset of the insured. That can push them over their State’s resource limit and force them to surrender the policy. Who owns a policy can affect how it’s treated under your State’s Medicaid resource rules, and moving a policy you already own into someone else’s name can be treated as a transfer of assets. Check the rules for your State and Medicaid category before changing ownership.</p>
 
-<p>Another mistake is relying on funeral homes or inexperienced agents who don’t understand Medicaid’s asset rules. They might sell a “burial plan” that doesn’t actually meet the state’s exemption requirements.</p>
+<p>Another mistake is relying on funeral homes or inexperienced agents who don’t understand Medicaid’s asset rules. They might sell a “burial plan” that doesn’t actually meet the State’s exemption requirements.</p>
 
 <p>Many seniors also try to transfer ownership to a family member after entering the Medicaid application process. That’s a major problem because <a href="https://en.wikipedia.org/wiki/Medicaid" target="_blank" rel="noreferrer noopener">Medicaid</a> applies a five-year look-back period for asset transfers when you apply for long-term care coverage, such as nursing home care (transfers made five or more years in advance are allowable).</p>
 
@@ -279,7 +279,7 @@ The “State-Regulated” Facebook ad
 </tr>
 <tr>
 <td>Funeral home burial policy</td>
-<td>Plan doesn’t meet state exemption rules</td>
+<td>Plan doesn’t meet State exemption rules</td>
 <td>Policy still counts as a spend down asset</td>
 </tr>
 <tr>
@@ -305,7 +305,7 @@ The “State-Regulated” Facebook ad
 
 <p>The most trusted rating source is A.M. Best, which measures an insurer’s financial stability. Companies like Mutual of Omaha and Aetna carry an A (Excellent) rating, indicating a strong balance sheet and a reliable claims-paying history.</p>
 
-<p>Each state’s Department of Insurance regulates the sale of policies and handles consumer complaints. The National Association of Insurance Commissioners (NAIC) also tracks complaint ratios, which reveal how well a company treats its policyholders.</p>
+<p>Each State’s Department of Insurance regulates the sale of policies and handles consumer complaints. The National Association of Insurance Commissioners (NAIC) also tracks complaint ratios, which reveal how well a company treats its policyholders.</p>
 
 <p>Before you buy, it’s smart to check both A.M. Best and NAIC data to confirm that your insurer is legitimate and financially sound. Reliable companies rarely make headlines because they quietly do what they’re supposed to do: pay families quickly after a death.</p>
 
@@ -319,11 +319,11 @@ The “State-Regulated” Facebook ad
 
 <p>If your life insurance policy names your estate as beneficiary, the payout could be subject to recovery. Medicaid may claim part or all of the funds before your family sees a dollar.</p>
 
-<p>Naming a person or an irrevocable funeral trust as beneficiary, instead of your estate, usually keeps the payout out of your probate estate. It isn’t a guarantee. Each state runs its own estate recovery program, and the rules about what can be recovered differ from state to state.</p>
+<p>Naming a person or an irrevocable funeral trust as beneficiary, instead of your estate, usually keeps the payout out of your probate estate. It isn’t a guarantee. Each State runs its own estate recovery program, and the rules about what can be recovered differ from State to State.</p>
 
 <p>Families also avoid problems by reviewing beneficiary designations every few years. If someone passes away or a name changes, update the policy immediately. Minor paperwork errors often cause delays during the claims process.</p>
 
-<p>You can also use an irrevocable funeral trust to pay final expenses directly. How these trusts are treated, including any limits, depends on your state’s rules, so confirm the details with your state Medicaid agency before you set one up.</p>
+<p>You can also use an irrevocable funeral trust to pay final expenses directly. How these trusts are treated, including any limits, depends on your State’s rules, so confirm the details with your State Medicaid agency before you set one up.</p>
 
 <p>The safest approach is to have an experienced broker review your ownership, trust, and beneficiary setup. Funeral Funds does this for clients every day, helping families avoid costly recovery surprises.</p>
 
@@ -335,13 +335,13 @@ The “State-Regulated” Facebook ad
 
 <p>If your policy builds cash value, Medicaid can count it toward your asset limit.</p>
 
-<p>To prevent this, the policy must either stay below your state’s exemption limit or be placed in an irrevocable funeral trust, if your state allows it.</p>
+<p>To prevent this, the policy must either stay below your State’s exemption limit or be placed in an irrevocable funeral trust, if your State allows it.</p>
 
-<p>Who owns a policy can affect how it’s treated under your state’s Medicaid resource rules. Changing the owner of a policy you already have can be treated as a transfer of assets.</p>
+<p>Who owns a policy can affect how it’s treated under your State’s Medicaid resource rules. Changing the owner of a policy you already have can be treated as a transfer of assets.</p>
 
-<p>Don’t change ownership of a policy to protect Medicaid eligibility without checking your state’s rules first. Giving a policy away for less than it’s worth during the five-year look-back period for long-term care Medicaid can result in delayed or denied benefits.</p>
+<p>Don’t change ownership of a policy to protect Medicaid eligibility without checking your State’s rules first. Giving a policy away for less than it’s worth during the five-year look-back period for long-term care Medicaid can result in delayed or denied benefits.</p>
 
-<p>If you already have a policy, talk to your caseworker before making any changes. Each state applies slightly different rules, and the wrong paperwork can cost you coverage.</p>
+<p>If you already have a policy, talk to your caseworker before making any changes. Each State applies slightly different rules, and the wrong paperwork can cost you coverage.</p>
 
 <p>An experienced independent broker like the Funeral Funds helps you maintain compliance with your plan from day one by structuring it correctly. That’s where Funeral Funds’s expertise saves families time, money, and stress.</p>
 
@@ -367,7 +367,7 @@ The “State-Regulated” Facebook ad
 
 <p>Most call centers promote the plan that pays them the highest commission. They don’t ask about your Medicaid status, and they rarely understand how ownership or trust rules affect eligibility.</p>
 
-<p>That’s where Funeral Funds stands apart. I’ve helped families in all 50 states qualify for real first-day coverage that fits within Medicaid rules. My work is transparent, direct, and backed by experience.</p>
+<p>That’s where Funeral Funds stands apart. I’ve helped families in all 50 States qualify for real first-day coverage that fits within Medicaid rules. My work is transparent, direct, and backed by experience.</p>
 
 <p>I compare top-rated carriers like Aetna, Mutual of Omaha, Trinity Life, and Family Benefit Life side by side to find the best fit for your health, budget, and situation.</p>
 
@@ -375,23 +375,23 @@ The “State-Regulated” Facebook ad
 
 <hr>
 
-<h2><strong>State-by-state differences in Medicaid and funeral trust rules</strong></h2>
+<h2><strong>State-by-State differences in Medicaid and funeral trust rules</strong></h2>
 
 <p>Local rules change trust limits and exemptions, so generic advice can wreck eligibility</p>
 
-<p>That means each state sets its own rules for funeral trusts, life insurance exemptions, and asset calculations.</p>
+<p>That means each State sets its own rules for funeral trusts, life insurance exemptions, and asset calculations.</p>
 
-<p>Some states allow higher trust limits, while others cap them at lower amounts. For example, certain states approve up to $15,000 for irrevocable funeral trusts, while others limit it to around $7,000.</p>
+<p>Some States allow higher trust limits, while others cap them at lower amounts. For example, certain States approve up to $15,000 for irrevocable funeral trusts, while others limit it to around $7,000.</p>
 
 <p>This variance often confuses families trying to plan for the death of a loved one.</p>
 
-<p>A local Medicaid office or a licensed insurance professional familiar with your state’s regulations can confirm current limits. It’s important not to rely on generic advice found online, because one-size-fits-all information can lead to disqualification.</p>
+<p>A local Medicaid office or a licensed insurance professional familiar with your State’s regulations can confirm current limits. It’s important not to rely on generic advice found online, because one-size-fits-all information can lead to disqualification.</p>
 
-<p>Some states require that funeral trusts name the funeral home directly as beneficiary, while others allow a family member or estate executor.</p>
+<p>Some States require that funeral trusts name the funeral home directly as beneficiary, while others allow a family member or estate executor.</p>
 
-<p>Even the treatment of small cash values from life insurance policies can differ by state, as outlined in policy manuals. When in doubt, a conversation with an experienced broker prevents costly assumptions.</p>
+<p>Even the treatment of small cash values from life insurance policies can differ by State, as outlined in policy manuals. When in doubt, a conversation with an experienced broker prevents costly assumptions.</p>
 
-<p>Funeral Funds helps families across the country navigate these state differences and find coverage that complies with Medicaid guidelines from day one.</p>
+<p>Funeral Funds helps families across the country navigate these State differences and find coverage that complies with Medicaid guidelines from day one.</p>
 
 <hr>
 
@@ -399,15 +399,15 @@ The “State-Regulated” Facebook ad
 
 <p>Public agencies publish the rules and data needed to verify claims and avoid bad actors.</p>
 
-<p>The <a href="https://en.wikipedia.org/wiki/Centers_for_Medicare_%26_Medicaid_Services" target="_blank" rel="noreferrer noopener">Centers for Medicare &amp; Medicaid Services (CMS)</a> administers the federal Medicaid program. Their website at Medicaid.gov explains how assets and burial funds are treated in each state.</p>
+<p>The <a href="https://en.wikipedia.org/wiki/Centers_for_Medicare_%26_Medicaid_Services" target="_blank" rel="noreferrer noopener">Centers for Medicare &amp; Medicaid Services (CMS)</a> administers the federal Medicaid program. Their website at Medicaid.gov explains how assets and burial funds are treated in each State.</p>
 
-<p>Your state’s Department of Insurance regulates all life insurance sales and handles consumer complaints. It verifies licensing, monitors solvency, and takes disciplinary action against unethical agents.</p>
+<p>Your State’s Department of Insurance regulates all life insurance sales and handles consumer complaints. It verifies licensing, monitors solvency, and takes disciplinary action against unethical agents.</p>
 
 <p>The National Association of Insurance Commissioners (NAIC) provides a free consumer tool to compare complaint ratios and financial data between companies. This is the same system regulators use to monitor the industry.</p>
 
 <p>A.M. Best rates each company’s financial strength. Ratings of A or higher show that an insurer is stable and likely to pay claims quickly.</p>
 
-<p>When agents claim their products are “state-approved,” check their license number through your state’s insurance department first.</p>
+<p>When agents claim their products are “state-approved,” check their license number through your State’s insurance department first.</p>
 
 <hr>
 
@@ -415,25 +415,25 @@ The “State-Regulated” Facebook ad
 
 <p><strong>Does Medicaid cover final expenses?</strong><br>Medicaid doesn’t pay funeral or burial bills.<br>Medicaid pays for healthcare and long-term care, not funerals or burial costs. Once someone passes away, their Medicaid coverage ends immediately. That’s why final expense life insurance is critical, as it provides guaranteed funds to cover funeral, burial, cremation, or medical bills that Medicaid may not cover. Funeral Funds helps Medicaid recipients get policies structured correctly so they stay eligible for benefits while still protecting their family from financial stress later.</p>
 
-<p><strong>Can Medicaid take life insurance death benefit?</strong><br>Medicaid can take a life insurance payout if it goes to your estate (so always have a family member or loved one be the beneficiary).<br>If your policy names your estate as beneficiary, the death benefit may fall under Medicaid’s Estate Recovery Program, which allows the government to claim reimbursement for care costs after death. Naming an individual or an irrevocable funeral trust instead usually keeps the payout out of your probate estate, but estate recovery rules vary by state. Funeral Funds can help you review your beneficiary setup.</p>
+<p><strong>Can Medicaid take life insurance death benefit?</strong><br>Medicaid can take a life insurance payout if it goes to your estate (so always have a family member or loved one be the beneficiary).<br>If your policy names your estate as beneficiary, the death benefit may fall under Medicaid’s Estate Recovery Program, which allows the government to claim reimbursement for care costs after death. Naming an individual or an irrevocable funeral trust instead usually keeps the payout out of your probate estate, but estate recovery rules vary by State. Funeral Funds can help you review your beneficiary setup.</p>
 
-<p><strong>Do life insurance proceeds affect Medicaid?</strong><br>Medicaid can count your policy’s cash value as an asset while you’re alive.<br>Cash value in your policy can count toward your state’s resource limit. If it puts you over, Medicaid can require you to cash it out or spend it down before benefits begin. Changing ownership can count as a transfer of assets, so check your state’s rules before you change a policy you own.</p>
+<p><strong>Do life insurance proceeds affect Medicaid?</strong><br>Medicaid can count your policy’s cash value as an asset while you’re alive.<br>Cash value in your policy can count toward your State’s resource limit. If it puts you over, Medicaid can require you to cash it out or spend it down before benefits begin. Changing ownership can count as a transfer of assets, so check your State’s rules before you change a policy you own.</p>
 
-<p><strong>Can Medicaid take my burial policy?</strong><br>Medicaid can force a spend-down of a burial policy owned by the recipient if the cash value is too high.<br>Who owns the policy can affect how it’s treated, and a policy placed in an irrevocable funeral trust your state allows is often excluded. Moving a policy you already own can count as a transfer of assets, so check the rules first. Many seniors lose coverage because they didn’t know ownership rules mattered this much.</p>
+<p><strong>Can Medicaid take my burial policy?</strong><br>Medicaid can force a spend-down of a burial policy owned by the recipient if the cash value is too high.<br>Who owns the policy can affect how it’s treated, and a policy placed in an irrevocable funeral trust your State allows is often excluded. Moving a policy you already own can count as a transfer of assets, so check the rules first. Many seniors lose coverage because they didn’t know ownership rules mattered this much.</p>
 
-<p><strong>What assets are exempt from Medicaid recovery?</strong><br>It depends on your state’s estate recovery rules.<br>When you apply, Medicaid generally doesn’t count certain assets, such as your home (under certain conditions), personal belongings, a vehicle, and properly structured funeral or burial funds. Estate recovery after death follows separate rules, and each state sets its own. Life insurance in an irrevocable funeral trust is locked for funeral expenses, but how your state treats it depends on its rules. Plan early, because transfers made during the five-year look-back period for long-term care Medicaid can be penalized.</p>
+<p><strong>What assets are exempt from Medicaid recovery?</strong><br>It depends on your State’s estate recovery rules.<br>When you apply, Medicaid generally doesn’t count certain assets, such as your home (under certain conditions), personal belongings, a vehicle, and properly structured funeral or burial funds. Estate recovery after death follows separate rules, and each State sets its own. Life insurance in an irrevocable funeral trust is locked for funeral expenses, but how your State treats it depends on its rules. Plan early, because transfers made during the five-year look-back period for long-term care Medicaid can be penalized.</p>
 
-<p><strong>Does a life insurance policy count as an asset in Medicaid?</strong><br>Medicaid can count a life insurance policy’s cash value as an asset when the applicant owns it.<br>In most cases the cash value you could withdraw today, not the death benefit, is what’s counted. Face value can still matter: under the SSI rules, if the total face value is $1,500 or less, the cash value isn’t counted. If the counted value pushes your total assets over your state’s limit, you may be told to surrender or spend down the policy.</p>
+<p><strong>Does a life insurance policy count as an asset in Medicaid?</strong><br>Medicaid can count a life insurance policy’s cash value as an asset when the applicant owns it.<br>In most cases the cash value you could withdraw today, not the death benefit, is what’s counted. Face value can still matter: under the SSI rules, if the total face value is $1,500 or less, the cash value isn’t counted. If the counted value pushes your total assets over your State’s limit, you may be told to surrender or spend down the policy.</p>
 
 <p><strong>Does life insurance death benefit count as income in Medicaid?</strong><br>Medicaid doesn’t treat a life insurance death benefit as income because it’s paid after death.<br>However, if the payout goes to your estate, it can become part of the assets subject to Medicaid recovery. To protect that money, beneficiaries should always be living individuals or an irrevocable funeral trust. Funeral Funds helps families position their policies to stay compliant so the death benefit reaches loved ones directly.</p>
 
 <p><strong>How to apply for burial insurance if I have Medicaid?</strong><br>A Medicaid recipient can apply for burial insurance through a broker who structures the policy to fit Medicaid rules.<br>You can apply through an independent broker who understands both Medicaid rules and final expense underwriting. The key is making sure the policy stays under asset limits or is placed inside a funeral trust. Most companies offer first-day coverage even if you receive Medicaid. Funeral Funds guides you through that process step-by-step, ensuring your plan meets Medicaid requirements without risking your benefits.</p>
 
-<p><strong>Are there life insurance plans compatible with Medicaid?</strong><br>Several final expense whole life plans work with Medicaid when the policy is set up correctly.<br>Several final expense whole life plans are fully compatible with Medicaid when structured correctly. An irrevocable funeral trust, where your state allows one, can keep a policy from counting, and who owns the policy can also affect how it’s treated. Most good insurance companies allow this setup. Funeral Funds specializes in designing Medicaid-friendly plans that pay immediately and protect both your benefits and your family.</p>
+<p><strong>Are there life insurance plans compatible with Medicaid?</strong><br>Several final expense whole life plans work with Medicaid when the policy is set up correctly.<br>Several final expense whole life plans are fully compatible with Medicaid when structured correctly. An irrevocable funeral trust, where your State allows one, can keep a policy from counting, and who owns the policy can also affect how it’s treated. Most good insurance companies allow this setup. Funeral Funds specializes in designing Medicaid-friendly plans that pay immediately and protect both your benefits and your family.</p>
 
 <p><strong>Can I use Medicaid to pay for final expense insurance?</strong><br>Medicaid doesn’t pay life insurance premiums.<br>Medicaid does not pay premiums or fund life insurance policies. You must purchase and maintain coverage with your own money, but it can still coexist with your benefits when managed properly. How the policy is owned and set up affects whether it’s counted as an asset. Funeral Funds makes sure every policy fits within Medicaid’s limits so you stay covered without losing eligibility.</p>
 
-<p><strong>What final expense insurance works with Medicaid?</strong><br>Simplified issue whole life insurance works best with Medicaid when ownership and trust setup are done right.<br>These plans offer first-day coverage for most health conditions and may be kept from counting by using an irrevocable funeral trust your state allows. Who owns the policy can also affect how it’s treated, so check your state’s rules before changing ownership. The key is applying before your health worsens or asset rules change. Funeral Funds helps you do this right the first time, while protecting your Medicaid eligibility and guaranteeing your family’s peace of mind.</p>
+<p><strong>What final expense insurance works with Medicaid?</strong><br>Simplified issue whole life insurance works best with Medicaid when ownership and trust setup are done right.<br>These plans offer first-day coverage for most health conditions and may be kept from counting by using an irrevocable funeral trust your State allows. Who owns the policy can also affect how it’s treated, so check your State’s rules before changing ownership. The key is applying before your health worsens or asset rules change. Funeral Funds helps you do this right the first time, while protecting your Medicaid eligibility and guaranteeing your family’s peace of mind.</p>
 
 <h2><strong>Sources</strong></h2>
 
@@ -448,7 +448,7 @@ The “State-Regulated” Facebook ad
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

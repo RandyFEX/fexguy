@@ -85,7 +85,7 @@ sidebar: true
 <li>Easy solution&#160; </li>
 </ol>
 
-<p>These plans from Transamerica don’t require a medical exam, and you only need to answer some questions about your health. The type of plan you will be eligible for will depend on your general health. These burial insurance products are available in all U.S. states. However, some riders are not available in some selected areas.</p>
+<p>These plans from Transamerica don’t require a medical exam, and you only need to answer some questions about your health. The type of plan you will be eligible for will depend on your general health. These burial insurance products are available in all U.S. States. However, some riders are not available in some selected areas.</p>
 
 <p><strong>IMMEDIATE SOLUTION PRODUCT OVERVIEW</strong></p>
 
@@ -161,7 +161,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p>If you die within the first two years, 110% of the premiums you paid minus any loan balance will be given to your beneficiary. Some states pay 30% of the death benefit in year one and 60% in year two. In year three, 100% of the death benefit will be given to your beneficiary.</p>
+<p>If you die within the first two years, 110% of the premiums you paid minus any loan balance will be given to your beneficiary. Some States pay 30% of the death benefit in year one and 60% in year two. In year three, 100% of the death benefit will be given to your beneficiary.</p>
 
 <h2 id="transamerica-burial-insurance-riders"><br><strong>TransAmerica burial insurance riders</strong></h2>
 
@@ -183,7 +183,7 @@ sidebar: true
 
 <p><br><strong>OTHER BENEFITS:</strong></p>
 
-<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by state.</p>
+<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by State.</p>
 
 <h2 id="when-does-transamerica-make-sense"><br><strong>When does TransAmerica burial insurance make the most sense?</strong></h2>
 
@@ -565,7 +565,7 @@ benefit plan.</p>
 
 <p><br><strong>Is TransAmerica Insurance legitimate?</strong></p>
 
-<p>Yes, TransAmerica Insurance is a legitimate life insurance company. The company is licensed to sell life insurance in all 50 states and has an A+ rating from the Better Business Bureau.</p>
+<p>Yes, TransAmerica Insurance is a legitimate life insurance company. The company is licensed to sell life insurance in all 50 States and has an A+ rating from the Better Business Bureau.</p>
 
 <p><br><strong>Who owns TransAmerica insurance?</strong></p>
 
@@ -740,7 +740,7 @@ benefit plan.</p>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

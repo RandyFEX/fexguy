@@ -116,7 +116,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Hodgkin’s disease burial insurance underwriting &amp; medication history</h2>
 
@@ -165,7 +165,7 @@ sidebar: true
 
 <h2>Hodgkin’s disease financial ratings &amp; stability </h2>
 
-<p>Financial ratings verify that an insurance carrier has sufficient capital to pay death claims by assessing its total cash reserves and long-term stability. A.M. Best ratings tell us that a company is financially strong enough to pay your family’s claim even if it is decades from now. The Better Business Bureau shows us how well a carrier treats its customers during the difficult time of a claim. We also check the NAIC to ensure the company complies with all applicable state regulations for your safety.</p>
+<p>Financial ratings verify that an insurance carrier has sufficient capital to pay death claims by assessing its total cash reserves and long-term stability. A.M. Best ratings tell us that a company is financially strong enough to pay your family’s claim even if it is decades from now. The Better Business Bureau shows us how well a carrier treats its customers during the difficult time of a claim. We also check the NAIC to ensure the company complies with all applicable State regulations for your safety.</p>
 
 <h3>Insurance carrier ratings &amp; comparisons</h3>
 

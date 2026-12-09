@@ -17,7 +17,7 @@ source: "live"
 
 <p>Call Randy now and he’ll get you rates right away over the phone!</p>
 
-<p><br><strong>Randy VanderVaate</strong><br>Founder &amp; Owner of Funeral Funds<br>Licensed Insurance Agent in most states<br><a href="/">FuneralFunds.com</a><br>(888) 862-9456</p>
+<p><br><strong>Randy VanderVaate</strong><br>Founder &amp; Owner of Funeral Funds<br>Licensed Insurance Agent in most States<br><a href="/">FuneralFunds.com</a><br>(888) 862-9456</p>
 
 <p><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> · Contact</p>
 

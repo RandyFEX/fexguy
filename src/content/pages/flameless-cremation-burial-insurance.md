@@ -72,7 +72,7 @@ sidebar: true
 
 <p>Flameless cremation is also more environmentally friendly than embalming or traditional cremation. </p>
 
-<p>This disposition process is currently legal in a growing number of states, but not in all of them. Check your state’s current law and whether a provider near you offers it.</p>
+<p>This disposition process is currently legal in a growing number of States, but not in all of them. Check your State’s current law and whether a provider near you offers it.</p>
 
 <h2 id="benefits-of-flameless-cremation"><br><strong>Benefits of flameless cremation </strong></h2>
 
@@ -132,7 +132,7 @@ sidebar: true
 
 <p>Traditional cremation is considerably cheaper than the cost of burial, which is about $1,500-$2,500 compared with $10,000 for burial.</p>
 
-<p>Depending on the state, the cost of alkaline hydrolysis differs.</p>
+<p>Depending on the State, the cost of alkaline hydrolysis differs.</p>
 
 <p>Prices differ from one provider to another, so ask the providers near you for a current price list.</p>
 
@@ -382,7 +382,7 @@ underwriting:</strong></p>
 
 <p><br><strong>Is aquamation legal in the US?</strong></p>
 
-<p>Aquamation is legal in a growing number of US states and is becoming an increasingly popular method of body disposition. Whether or not aquamation is available in a particular location will depend on local regulations and laws.</p>
+<p>Aquamation is legal in a growing number of US States and is becoming an increasingly popular method of body disposition. Whether or not aquamation is available in a particular location will depend on local regulations and laws.</p>
 
 <p><br><strong>What is liquid cremation?</strong></p>
 
@@ -410,7 +410,7 @@ underwriting:</strong></p>
 
 <p><br><strong>Are there any restrictions on aquamation?</strong></p>
 
-<p>While aquamation is legal in many states, some restrictions or regulations may exist. You should check with your local governing body to learn more about the laws and regulations that apply to aquamation in your area.</p>
+<p>While aquamation is legal in many States, some restrictions or regulations may exist. You should check with your local governing body to learn more about the laws and regulations that apply to aquamation in your area.</p>
 
 <p><br><strong>What chemicals are used in aquamation?</strong></p>
 
@@ -448,7 +448,7 @@ underwriting:</strong></p>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
@@ -469,7 +469,7 @@ underwriting:</strong></p>
 <div class="comments">
 <div class="comment" id="comment-1387">
 <h3 class="comment-name as-h6">Teresa </h3>                                            
-<p>Is frameless cremation available in all states?</p>
+<p>Is frameless cremation available in all States?</p>
 <div class="comment-meta">
 September 25, 2019 at 5:17 pm                    
 </div>
@@ -477,7 +477,7 @@ September 25, 2019 at 5:17 pm
 <div class="comment-replies">
 <div class="comment" id="comment-1388">
 <h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
-<p>Hi Teresa! Flameless cremation as not in all states yet,  but it is increasing in popularity. To the best of our knowledge, it is available in these states: Oregon, Missouri, Minnesota, Maryland, Maine, Kansas, Illinois, Florida, Colorado, Georgia, Wyoming, Idaho, Nevada, California, and Utah.</p>
+<p>Hi Teresa! Flameless cremation as not in all States yet,  but it is increasing in popularity. To the best of our knowledge, it is available in these States: Oregon, Missouri, Minnesota, Maryland, Maine, Kansas, Illinois, Florida, Colorado, Georgia, Wyoming, Idaho, Nevada, California, and Utah.</p>
 <div class="comment-meta">
 September 26, 2019 at 5:15 am                    
 </div>

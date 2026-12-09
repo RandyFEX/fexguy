@@ -34,7 +34,7 @@ We found regulator records showing "T-2" on this kind of mailer. We did not find
 - **It's not an insurance company.** We found no evidence of an insurance company named T2.
 - **It's not an insurance policy.** Nothing on the card gives you coverage.
 - **It's not an application.** Sending it back doesn't apply you for a policy with any insurance company.
-- **It's not a government benefit.** In the regulator examples below, these offers were insurance marketing, not a state program. We found no state program that pays $35,000 for funerals because of your age.
+- **It's not a government benefit.** In the regulator examples below, these offers were insurance marketing, not a State program. We found no State program that pays $35,000 for funerals because of your age.
 
 ## Why the mailer can look official
 
@@ -50,9 +50,9 @@ Washington, D.C.'s insurance department, the Department of Insurance, Securities
 
 ## What "state-regulated" really means
 
-Life insurance and the people who sell it are regulated by each state. So any real policy you buy has to follow your state's insurance laws.
+Life insurance and the people who sell it are regulated by each State. So any real policy you buy has to follow your State's insurance laws.
 
-But the words "state-regulated program" on a mailer don't mean your state created, pays for or sponsors a special funeral benefit. The D.C. warning makes that point plainly. You can read more in our guide to [state-regulated life insurance](/burial-insurance/state-regulated-life-insurance/).
+But the words "state-regulated program" on a mailer don't mean your State created, pays for or sponsors a special funeral benefit. The D.C. warning makes that point plainly. You can read more in our guide to [State-regulated life insurance](/burial-insurance/state-regulated-life-insurance/).
 
 ## What the form asks for
 
@@ -102,7 +102,7 @@ Some final expense policies pay the full benefit from day one. Others, like guar
 
 ## Are regulators doing anything about these mailers?
 
-Yes. Lead companies are not beyond the reach of state insurance regulators.
+Yes. Lead companies are not beyond the reach of State insurance regulators.
 
 In its 2022 presentation, the Nebraska Department of Insurance said it often sees misleading contact attempts that start with lead generators. It said lead generators can use mail and other media. It listed actions regulators can take:
 
@@ -117,7 +117,7 @@ Nebraska also warned that regulators can take action against agents or companies
 If an agent contacts you after you send in a form, slow down and ask:
 
 - What insurance company would issue this policy?
-- What is your name, and are you licensed in my state? (You can check an agent's license with your state's insurance department.)
+- What is your name, and are you licensed in my State? (You can check an agent's license with your State's insurance department.)
 - What type of policy is it?
 - How much is the monthly premium, and can it ever go up?
 - How much will it pay when I die?

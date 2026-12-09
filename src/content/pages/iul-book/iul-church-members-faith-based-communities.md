@@ -81,7 +81,7 @@ Variable universal life (VUL) is a different product. Its cash value goes into i
 
 Most IUL sales use an illustration. That's a set of pages, usually with long tables, showing how the policy might perform over many years.
 
-Illustrations have consumer-protection rules. The National Association of Insurance Commissioners (NAIC) wrote a model rule for them, and state insurance departments oversee the companies that use them.
+Illustrations have consumer-protection rules. The National Association of Insurance Commissioners (NAIC) wrote a model rule for them, and State insurance departments oversee the companies that use them.
 
 An illustration shows two kinds of numbers:
 
@@ -133,7 +133,7 @@ You don't have to decide at the event. Ask for the illustration and the details 
 - Are there surrender charges? For how many years?
 - Is this plan designed to avoid becoming a MEC?
 - How do the loans work, and what happens with taxes if the policy lapses or I surrender it with a loan?
-- Are you licensed to sell life insurance in my state, and how are you paid on this sale?
+- Are you licensed to sell life insurance in my State, and how are you paid on this sale?
 
 ## When simpler life insurance may fit better
 

@@ -206,7 +206,7 @@ sidebar: true
 <li>They will offer a guaranteed issue burial insurance with no medical exam and health questions.</li>
 </ul>
 
-<p>Your best life insurance option if you need help with ADLs is to take a guaranteed issue life insurance. Most insurers have a GI policy that is priced well. It's only about 15 to 30% more than a policy with immediate coverage. You will be approved if you are 50 to 85 years old and the plan is available in your state. Your inability to do the ADL will not matter with GI policy.</p>
+<p>Your best life insurance option if you need help with ADLs is to take a guaranteed issue life insurance. Most insurers have a GI policy that is priced well. It's only about 15 to 30% more than a policy with immediate coverage. You will be approved if you are 50 to 85 years old and the plan is available in your State. Your inability to do the ADL will not matter with GI policy.</p>
 
 <p><strong>WHEELCHAIR USE BECAUSE OF ARTHRITIS</strong></p>
 

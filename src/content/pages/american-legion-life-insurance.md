@@ -35,7 +35,7 @@ sidebar: true
 
 <p>For example, an Auxiliary member aged 50 can request $5,000, $10,000, or $25,000 of coverage. A female aged 50 pays $4.60 per month for $5,000, $9.20 for $10,000, and $23.00 for $25,000.</p>
 
-<p>A male age 50 pays $5.50 per month for $5,000, $11.00 for $10,000, and $27.50 for $25,000 for the same plan and state, based on the same Amwins rate chart for ages 50 through 54.</p>
+<p>A male age 50 pays $5.50 per month for $5,000, $11.00 for $10,000, and $27.50 for $25,000 for the same plan and State, based on the same Amwins rate chart for ages 50 through 54.</p>
 
 <p>Those premiums are not level, meaning there are rate increases at ages 55 through 59 and 60 through 64. Additionally, coverage over $5,000 reduces to $5,000 at age 80, accompanied by a premium adjustment, according to the AmWINS Guaranteed Acceptance Senior Term Life Insurance materials for ALA members.</p>
 
@@ -49,7 +49,7 @@ sidebar: true
 
 <p>LegionCare accidental death coverage is arranged and paid for on the member’s behalf by The Legionnaire Insurance Trust.</p>
 
-<p>This means the Legion endorses third-party insurance products, while the legal obligations to pay claims rest with the insurance companies and state insurance regulators, not the Legion.</p>
+<p>This means the Legion endorses third-party insurance products, while the legal obligations to pay claims rest with the insurance companies and State insurance regulators, not the Legion.</p>
 
 <hr>
 
@@ -199,15 +199,15 @@ sidebar: true
 
 <p>Many American Legion and Auxiliary members assume their organization oversees or guarantees the insurance programs connected to membership.</p>
 
-<p>These plans are private insurance products underwritten by licensed insurance companies, and all regulatory authority flows through state insurance departments and national rating agencies, not through the Legion.</p>
+<p>These plans are private insurance products underwritten by licensed insurance companies, and all regulatory authority flows through State insurance departments and national rating agencies, not through the Legion.</p>
 
 <p>The senior term plan is underwritten by Hartford Life and Accident Insurance Company.</p>
 
-<p>Hartford is regulated by the insurance department in each state where policies are issued. Any complaint, dispute, or claim issue must go through the carrier and the state regulator.</p>
+<p>Hartford is regulated by the insurance department in each State where policies are issued. Any complaint, dispute, or claim issue must go through the carrier and the State regulator.</p>
 
-<p>The accidental death programs are also underwritten by private insurance companies, including Securian Life Insurance Company for LegionCare. Securian is subject to state insurance oversight and the National Association of Insurance Commissioners (NAIC).</p>
+<p>The accidental death programs are also underwritten by private insurance companies, including Securian Life Insurance Company for LegionCare. Securian is subject to State insurance oversight and the National Association of Insurance Commissioners (NAIC).</p>
 
-<p>This means that all policy obligations rest with the insurer, not with the Legion or Auxiliary, and any concerns about claims or coverage fall under state regulatory review.</p>
+<p>This means that all policy obligations rest with the insurer, not with the Legion or Auxiliary, and any concerns about claims or coverage fall under State regulatory review.</p>
 
 <p>A.M. Best ratings apply only to the insurance companies underwriting the plans.</p>
 

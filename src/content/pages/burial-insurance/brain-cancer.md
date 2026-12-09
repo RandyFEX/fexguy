@@ -23,7 +23,7 @@ sidebar: true
 
 <ul>
 <li><strong>Tumor grade determines eligibility:</strong>&#160;low-grade, benign tumors grow slowly and offer a higher chance of cure, making them easier to obtain first-day coverage for.</li>
-<li><strong>1st-day coverage for the cured:</strong> If a doctor declares you cured and disease-free, certain insurance companies in some states may offer first-day coverage immediately, even if you have not finished a full two-year waiting period.</li>
+<li><strong>1st-day coverage for the cured:</strong> If a doctor declares you cured and disease-free, certain insurance companies in some States may offer first-day coverage immediately, even if you have not finished a full two-year waiting period.</li>
 <li><strong>Active cancer limits your options:</strong> If you currently have brain cancer, including a high-grade tumor, or are in remission, a guaranteed-issue policy with a two-year waiting period is the only choice available.</li>
 <li><strong>Daily living assistance triggers specific rules:</strong> Needing help with activities like bathing, dressing, or eating automatically moves you into a guaranteed-issue plan regardless of your cancer status.</li>
 <li><strong>The last treatment date is the primary approval metric:</strong> Insurance underwriters prioritize the date your last cancer treatment or medication ended, rather than the date of your initial diagnosis.</li>
@@ -136,7 +136,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Brain cancer burial insurance underwriting &amp; medication history</h2>
 
@@ -260,7 +260,7 @@ sidebar: true
 
 <h3>Can I qualify for first-day coverage burial insurance if I was recently cured?</h3>
 
-<p>Certain insurance companies in some states may provide first-day coverage to individuals who have been declared “fully cured” of brain cancer, even if the two-year treatment window has not yet passed. While most traditional insurers require a strict 24-month waiting period after the last treatment, specialized carriers assess the doctor’s “cured” status to offer immediate protection. This allows survivors to secure a policy that pays the full death benefit from day one without the higher costs of a guaranteed-issue plan.</p>
+<p>Certain insurance companies in some States may provide first-day coverage to individuals who have been declared “fully cured” of brain cancer, even if the two-year treatment window has not yet passed. While most traditional insurers require a strict 24-month waiting period after the last treatment, specialized carriers assess the doctor’s “cured” status to offer immediate protection. This allows survivors to secure a policy that pays the full death benefit from day one without the higher costs of a guaranteed-issue plan.</p>
 
 <h3>How do anti-seizure medications impact brain cancer insurance underwriting?</h3>
 

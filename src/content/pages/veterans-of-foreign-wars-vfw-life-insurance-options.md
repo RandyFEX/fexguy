@@ -199,7 +199,7 @@ sidebar: true
 
 <p>The National Association of Insurance Commissioners publishes complaint data for every insurer operating in the United States. This information shows how carriers resolve consumer issues and how often complaints occur relative to company size. Reviewing NAIC complaint histories helps veterans understand the performance of the carriers behind their VFW plans.</p>
 
-<p>Affiliation alone does not guarantee quality. The VFW does not regulate these insurers. The carriers must meet state insurance standards, and insurance departments, A.M. Best, and the NAIC oversee their performance.</p>
+<p>Affiliation alone does not guarantee quality. The VFW does not regulate these insurers. The carriers must meet State insurance standards, and insurance departments, A.M. Best, and the NAIC oversee their performance.</p>
 
 <p>A veteran who wants long-term life insurance must understand who stands behind the coverage. The VFW name is promotional, but the carrier’s name is what governs the protection itself.</p>
 
@@ -423,7 +423,7 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

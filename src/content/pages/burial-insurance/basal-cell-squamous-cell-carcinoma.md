@@ -129,7 +129,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Basal cell &amp; squamous cell carcinoma burial insurance underwriting &amp; medication history</h2>
 
@@ -178,7 +178,7 @@ sidebar: true
 
 <h2>Basal cell &amp; squamous cell carcinoma financial ratings &amp; stability </h2>
 
-<p>Financial ratings verify that an insurance carrier has sufficient capital to pay death claims by assessing its total cash reserves and long-term stability. A.M. Best ratings tell us if a company has the financial strength to pay your claim when the time comes. The Better Business Bureau tracks how well the company serves its customers and how quickly it resolves complaints. We also check the NAIC to ensure the company complies with all applicable state regulations for your protection.</p>
+<p>Financial ratings verify that an insurance carrier has sufficient capital to pay death claims by assessing its total cash reserves and long-term stability. A.M. Best ratings tell us if a company has the financial strength to pay your claim when the time comes. The Better Business Bureau tracks how well the company serves its customers and how quickly it resolves complaints. We also check the NAIC to ensure the company complies with all applicable State regulations for your protection.</p>
 
 <h3>Insurance carrier ratings &amp; comparisons</h3>
 

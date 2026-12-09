@@ -23,7 +23,7 @@ sidebar: true
 <li><strong>The date you are declared cancer-free is a critical milestone:</strong> Insurance companies prioritize the specific day a doctor diagnoses you to be free of cancer rather than the date of your original diagnosis.</li>
 <li><strong>Surgical removal creates an immediate path to eligibility:</strong> Removing a tumor surgically often makes it easier to find coverage than cases requiring aggressive ongoing chemotherapy or targeted radiation treatments.</li>
 <li><strong>Medical record checks verify your actual health status:</strong> Carriers use the Medical Information Bureau and pharmacy reports to flag specific cancer drugs that indicate ongoing medical treatment.</li>
-<li><strong>Remission does not mean you are cured:</strong> Underwriters view remission as a state where cancer is present but no longer growing, which typically requires a mandatory two-year waiting period.</li>
+<li><strong>Remission does not mean you are cured:</strong> Underwriters view remission as a State where cancer is present but no longer growing, which typically requires a mandatory two-year waiting period.</li>
 <li><strong>Pending medical tests will pause your application progress:</strong> You must complete all upcoming scans or procedures before an insurer will offer you a first-day coverage policy.</li>
 </ul>
 
@@ -137,7 +137,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Colorectal cancer underwriting &amp; medication history</h2>
 
@@ -190,7 +190,7 @@ sidebar: true
 
 <h2>Colorectal cancer financial ratings &amp; stability </h2>
 
-<p>Financial ratings verify that an insurance carrier possesses enough money to pay out death claims to your family by measuring their total cash reserves. A.M. Best checks the solvency of a company to make sure it can keep its promises and pay its loved ones for decades. The Better Business Bureau (BBB) helps us track how well a company treats its customers when they file a claim. We also review NAIC reports to ensure the company complies with all state insurance regulations.</p>
+<p>Financial ratings verify that an insurance carrier possesses enough money to pay out death claims to your family by measuring their total cash reserves. A.M. Best checks the solvency of a company to make sure it can keep its promises and pay its loved ones for decades. The Better Business Bureau (BBB) helps us track how well a company treats its customers when they file a claim. We also review NAIC reports to ensure the company complies with all State insurance regulations.</p>
 
 <h3>Insurance carrier ratings &amp; comparisons</h3>
 

@@ -168,7 +168,7 @@ sidebar: true
 
 <p><br><strong>OTHER BENEFITS:</strong></p>
 
-<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by state.</p>
+<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by State.</p>
 
 <h2 id="when-moo-makes-sense"><br><strong>When does Mutual of Omaha make the most sense?</strong></h2>
 
@@ -686,7 +686,7 @@ sidebar: true
 <p><strong>Cons:</strong></p>
 
 <ul>
-<li>Living Promise Whole Life Insurance is underwritten by United of Omaha Life Insurance Company, a Mutual of Omaha company. Product availability and provisions vary by state.</li>
+<li>Living Promise Whole Life Insurance is underwritten by United of Omaha Life Insurance Company, a Mutual of Omaha company. Product availability and provisions vary by State.</li>
 <li>Has build chart: You may not qualify if you are on the heavy side (obese or morbidly obese).</li>
 <li>Waiting period: The graded benefit plan comes with a 2-year waiting period.</li>
 <li>Not all health issues qualify: significant medical conditions can be denied even with the graded plan.</li>
@@ -694,11 +694,11 @@ sidebar: true
 
 <p><br><strong>How much life insurance can you get with Mutual of Omaha life insurance?</strong></p>
 
-<p>You can buy $2,000 to $50,000 of Level coverage, or up to $20,000 of Graded coverage. Limits vary by state.</p>
+<p>You can buy $2,000 to $50,000 of Level coverage, or up to $20,000 of Graded coverage. Limits vary by State.</p>
 
 <p><br><strong>What does Mutual of Omaha life insurance cost?</strong></p>
 
-<p>The cost of Mutual of Omaha life insurance for seniors varies by age, gender, state, tobacco use, and face amount. Get accurate Mutual Of Omaha life insurance costs from the Mutual of Omaha whole life insurance calculator.</p>
+<p>The cost of Mutual of Omaha life insurance for seniors varies by age, gender, State, tobacco use, and face amount. Get accurate Mutual Of Omaha life insurance costs from the Mutual of Omaha whole life insurance calculator.</p>
 
 <p><br><strong>Where can I get Mutual of Omaha insurance pricing?</strong></p>
 

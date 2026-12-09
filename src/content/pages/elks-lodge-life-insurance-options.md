@@ -240,11 +240,11 @@ sidebar: true
 
 <p>This matters for Elks members who want confidence that their families will receive funds quickly when they pass away.</p>
 
-<p>The NAIC collects complaint data from every state. When a company has a high complaint index, it means customers experience more problems with billing, service, or claim handling.</p>
+<p>The NAIC collects complaint data from every State. When a company has a high complaint index, it means customers experience more problems with billing, service, or claim handling.</p>
 
 <p>Members should avoid insurers with high complaint ratios, as these patterns tend not to improve with age. A stable company delivers consistent customer service and predictable claim results. Reviewing both A.M. Best and NAIC information gives Elks members a clear picture of who they can trust.</p>
 
-<p>Members should also verify that the insurer is licensed in their state of residence. Every state insurance department provides an online lookup tool. This helps confirm that the insurer operates legally and meets state regulatory requirements.</p>
+<p>Members should also verify that the insurer is licensed in their State of residence. Every State insurance department provides an online lookup tool. This helps confirm that the insurer operates legally and meets State regulatory requirements.</p>
 
 <p>These simple checks protect families from buying policies through call centers that promote weak carriers with poor claims experience.</p>
 
@@ -325,9 +325,9 @@ sidebar: true
 
 <hr>
 
-<h2><strong>What state insurance departments require from all policies</strong></h2>
+<h2><strong>What State insurance departments require from all policies</strong></h2>
 
-<p>Every state insurance department requires life insurance companies to follow strict rules that protect consumers.</p>
+<p>Every State insurance department requires life insurance companies to follow strict rules that protect consumers.</p>
 
 <p>Policies must include a free look period that allows buyers to cancel and receive a full refund within a set number of days. Companies must disclose whether a waiting period applies and must state clearly when the full benefit begins.</p>
 
@@ -335,7 +335,7 @@ sidebar: true
 
 <p>State regulators enforce these rules and investigate complaints when companies delay payouts. This oversight protects Elks members from unfair practices and helps hold insurers accountable.</p>
 
-<p>Understanding these requirements helps members distinguish between reliable policies and misleading products. A correct policy meets all state regulations, clearly states its terms, and delivers the benefit without unnecessary delays.</p>
+<p>Understanding these requirements helps members distinguish between reliable policies and misleading products. A correct policy meets all State regulations, clearly states its terms, and delivers the benefit without unnecessary delays.</p>
 
 <hr>
 
@@ -466,7 +466,7 @@ sidebar: true
 
 <p>It also prevents you from being limited to a single carrier that may overcharge or decline your application.</p>
 
-<p>Independent brokers collect basic information such as age, state, health history, and any major medical diagnoses. This information is used to match you with companies that are likely to offer first-day coverage.</p>
+<p>Independent brokers collect basic information such as age, State, health history, and any major medical diagnoses. This information is used to match you with companies that are likely to offer first-day coverage.</p>
 
 <p>The process does not require medical exams. Most approvals occur through prescription checks and application questions.</p>
 

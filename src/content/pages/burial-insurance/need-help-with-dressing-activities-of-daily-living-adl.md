@@ -76,7 +76,7 @@ sidebar: true
 
 <p><strong>#1:&#160;AGE REQUIREMENT:&#160;</strong>Every final expense company has its own age availability, but most guaranteed issue burial insurance companies accept applicants who are 50 to 85 years old.</p>
 
-<p><strong>#2: STATE AVAILABILITY:&#160;</strong>Not every insurance company offers its insurance products in every state. Make sure the company has a guaranteed acceptance life insurance policy available in your state before applying.</p>
+<p><strong>#2: STATE AVAILABILITY:&#160;</strong>Not every insurance company offers its insurance products in every State. Make sure the company has a guaranteed acceptance life insurance policy available in your State before applying.</p>
 
 <p><strong>#3: ABILITY TO ENTER A LEGAL CONTRACT:&#160;</strong>You must possess a mental capacity to enter into a legal contract. For example, the company may reject your application if you have advanced dementia or Alzheimer’s disease and cannot legally consent to an agreement.</p>
 

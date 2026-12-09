@@ -168,7 +168,7 @@ sidebar: true
 <p>As part of the underwriting process, the insurance company will:</p>
 
 <ul>
-<li>Want to know your age,  gender, and the state you live in.</li>
+<li>Want to know your age,  gender, and the State you live in.</li>
 <li>Ask you some health questions to determine what plans you will qualify for.</li>
 <li>Check your prescription medication history.</li>
 <li>The will allow you to get approved over the phone.</li>

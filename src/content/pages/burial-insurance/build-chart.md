@@ -605,11 +605,11 @@ The postcard that looked universal
 
 <p>Insurance regulators oversee fairness and solvency but allow companies to set their own build rules.</p>
 
-<p>No federal or state law sets a universal height and weight requirement for life insurance. Each company creates its own internal standards based on years of claims data, mortality studies, and actuarial research.</p>
+<p>No federal or State law sets a universal height and weight requirement for life insurance. Each company creates its own internal standards based on years of claims data, mortality studies, and actuarial research.</p>
 
 <p>What is regulated are the business practices surrounding those decisions.</p>
 
-<p>The National Association of Insurance Commissioners (NAIC) oversees national standards for financial solvency and consumer protection. Every state insurance department enforces those rules to make sure companies act fairly and remain financially stable.</p>
+<p>The National Association of Insurance Commissioners (NAIC) oversees national standards for financial solvency and consumer protection. Every State insurance department enforces those rules to make sure companies act fairly and remain financially stable.</p>
 
 <p>Underwriting guidelines, including insurance build charts, fall under what regulators refer to as “proprietary risk evaluation.” Insurers are allowed to determine their own acceptance criteria as long as those criteria are applied consistently and don’t discriminate based on race, gender, or disability.</p>
 
@@ -633,7 +633,7 @@ The postcard that looked universal
 </tr>
 <tr>
 <td>State Insurance Departments</td>
-<td>Enforces state-specific rules and licensing</td>
+<td>Enforces State-specific rules and licensing</td>
 <td>Market conduct, complaint resolution</td>
 </tr>
 <tr>
@@ -709,7 +709,7 @@ The postcard that looked universal
 
 <p>Experienced agents use the following sources to verify insurer strength, underwriting guidelines, and mortality statistics.</p>
 
-<p><strong><a href="https://en.wikipedia.org/wiki/AM_Best" target="_blank" rel="noreferrer noopener">A.M. Best</a>:</strong> The leading independent agency that rates the financial strength of insurance companies.<br><br><strong><a href="https://en.wikipedia.org/wiki/National_Association_of_Insurance_Commissioners" target="_blank" rel="noreferrer noopener">National Association of Insurance Commissioners (NAIC)</a>:</strong> Oversees state-level regulation and consumer protection.</p>
+<p><strong><a href="https://en.wikipedia.org/wiki/AM_Best" target="_blank" rel="noreferrer noopener">A.M. Best</a>:</strong> The leading independent agency that rates the financial strength of insurance companies.<br><br><strong><a href="https://en.wikipedia.org/wiki/National_Association_of_Insurance_Commissioners" target="_blank" rel="noreferrer noopener">National Association of Insurance Commissioners (NAIC)</a>:</strong> Oversees State-level regulation and consumer protection.</p>
 
 <p><strong><a href="https://en.wikipedia.org/wiki/Centers_for_Disease_Control_and_Prevention" target="_blank" rel="noreferrer noopener">Centers for Disease Control and Prevention (CDC)</a></strong>: Publishes national data on BMI and mortality trends used in actuarial research.<br><br><strong><a href="https://en.wikipedia.org/wiki/Social_Security_Administration" target="_blank" rel="noreferrer noopener">Social Security Administration (SSA)</a>:</strong> Maintains U.S. life expectancy and actuarial tables used by many insurers to calculate long-term risk.<br><br><strong><a href="https://en.wikipedia.org/wiki/Better_Business_Bureau" target="_blank" rel="noreferrer noopener">Better Business Bureau (BBB)</a>:</strong> Tracks consumer complaints and service history for insurance companies.</p>
 

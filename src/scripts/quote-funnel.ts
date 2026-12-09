@@ -909,7 +909,7 @@ if (root) {
       pageCd.setAttribute('role', 'timer');
       resultsTitle.replaceChildren('Book a Consultation: ', call, ' This Page Closes In ', pageCd);
     }
-    else resultsTitle.replaceChildren('Call ', call, ' for even lower-cost state-specific plans.');
+    else resultsTitle.replaceChildren('Call ', call, ' for even lower-cost State-specific plans.');
     resultsTitle.classList.remove('visually-hidden');
     // The 10-minute viewing timer keeps running unchanged but is never shown on these pages.
     resultsLead.hidden = fbResults;

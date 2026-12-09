@@ -234,12 +234,12 @@ sidebar: true
 <li><strong>Billing period</strong>: The source tables don’t label it; we show them as monthly premiums, consistent with the monthly figures quoted elsewhere on this site.</li>
 <li><strong>Plan type</strong>: The Family Benefit Life and Aetna pages don’t say which plan or rate class their samples are for. The Guarantee Trust Life samples are for its graded Heritage Plan, the plan that review covers.</li>
 <li><strong>Tobacco</strong>: Not stated for Family Benefit Life or Aetna. Our Guarantee Trust Life review notes that it charges smokers non-smoker rates.</li>
-<li><strong>State</strong>: Not stated. Rates and plan availability vary by state.</li>
+<li><strong>State</strong>: Not stated. Rates and plan availability vary by State.</li>
 <li><strong>Trinity Life</strong>: The sample rates on our Trinity Life review match Family Benefit Life’s at ages 50, 60, 70, and 80, so they aren’t repeated here.</li>
 <li><strong>Guaranteed issue</strong>: None of these samples are for a guaranteed issue plan with a two-year waiting period.</li>
 </ul>
 
-<p>Your own quote can be higher or lower. Comparing several companies for your age, health, and state is the only way to know your actual price.</p>
+<p>Your own quote can be higher or lower. Comparing several companies for your age, health, and State is the only way to know your actual price.</p>
 
 <p>Your funeral insurance cost can vary depending on the policy companies. Some factors that affect the price include:</p>
 
@@ -318,7 +318,7 @@ sidebar: true
 
 <ol>
 <li>Look for an insurance quote tool on your search engine.</li>
-<li>Fill in the required field like your gender, birthday, state of residence, and the coverage amount.</li>
+<li>Fill in the required field like your gender, birthday, State of residence, and the coverage amount.</li>
 <li>Choose your health class</li>
 <li>Study the quotes provided to know your best option.</li>
 <li>Call an independent insurance agent to confirm your options. </li>
@@ -426,7 +426,7 @@ sidebar: true
 
 <p><br><strong>How much is life insurance for a 50 year old?</strong></p>
 
-<p>In the sample rates on this page, $10,000 of coverage for a 50-year-old costs about $22 to $34 a month with Family Benefit Life or Aetna, and about $38 to $55 on Guarantee Trust Life’s graded plan. Your actual cost varies by gender, state, coverage amount, and health.</p>
+<p>In the sample rates on this page, $10,000 of coverage for a 50-year-old costs about $22 to $34 a month with Family Benefit Life or Aetna, and about $38 to $55 on Guarantee Trust Life’s graded plan. Your actual cost varies by gender, State, coverage amount, and health.</p>
 
 <p><br><strong>Is final expense insurance whole life?</strong></p>
 
@@ -458,11 +458,11 @@ sidebar: true
 
 <p><br><strong>What is the average price of final expense insurance?</strong></p>
 
-<p>The cost of final expense life insurance varies depending on your age at application, gender, state of residence, coverage amount, and health. </p>
+<p>The cost of final expense life insurance varies depending on your age at application, gender, State of residence, coverage amount, and health. </p>
 
 <p><br><strong>How much do final expense plans cost?</strong></p>
 
-<p>See the sample premium tables on this page for $10,000 of coverage at ages 50 to 80. The rate will vary depending on age, gender, state, coverage amount, and health.</p>
+<p>See the sample premium tables on this page for $10,000 of coverage at ages 50 to 80. The rate will vary depending on age, gender, State, coverage amount, and health.</p>
 
 <p><br><strong>What should someone do if they are denied final expense insurance?</strong></p>
 
@@ -512,7 +512,7 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

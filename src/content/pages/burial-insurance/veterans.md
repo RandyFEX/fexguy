@@ -162,7 +162,7 @@ sidebar: true
 
 <p>You can undoubtedly qualify for burial insurance with health questions and immediate benefits outside these severe health conditions. You will pay less and do not need to wait two years before your policy is fully enforced.</p>
 
-<p>This plan does not have a medical exam or health questions. If you are a U.S veteran between the ages of 50 and 85, you cannot be turned down for coverage no matter what your medical condition is. You will pay your rate based on age, gender, and state of residence. The death benefit is available in the $2,000 to $25,000 range.</p>
+<p>This plan does not have a medical exam or health questions. If you are a U.S veteran between the ages of 50 and 85, you cannot be turned down for coverage no matter what your medical condition is. You will pay your rate based on age, gender, and State of residence. The death benefit is available in the $2,000 to $25,000 range.</p>
 
 <p>Fast approval is the most significant advantage of guaranteed acceptance life insurance. Some companies can approve your policy in just 15 minutes to 48 hours. This is your best option if you need coverage due to a business loan or court requirement.</p>
 

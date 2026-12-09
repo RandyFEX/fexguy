@@ -128,7 +128,7 @@ Available:</strong></p>
 <ul>
 <li><strong>Guaranteed level premium</strong>: premium will never increase</li>
 <li><strong>Level death benefit</strong>: coverage will never decrease</li>
-<li><strong>Availability</strong>: all states except New York and Washington</li>
+<li><strong>Availability</strong>: all States except New York and Washington</li>
 <li><strong>Available riders</strong>: accidental death benefit rider at minimal cost</li>
 </ul>
 
@@ -209,7 +209,7 @@ Loan (APL) Option</strong></p>
 
 <p><br><strong>OTHER BENEFITS:</strong></p>
 
-<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by state.</p>
+<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by State.</p>
 
 <h2 id="when-does-baltimore-life-make-sense"><br><strong>When does Baltimore Life burial insurance make the most sense?</strong></h2>
 
@@ -553,7 +553,7 @@ then you are not eligible for any coverage.)</p>
 
 <p>Baltimore Life survived the Great Depression, the Great Recession, and World Wars. In the 1900s, it changed its name from Mutual Aid Society to Baltimore Life Insurance <a href="https://www.baltlife.com/product-portfolio/senior-life" target="_blank" rel="noreferrer noopener">Company</a>. </p>
 
-<p>The company has grown nationwide and expanded to serve 49 states and the District of Columbia. Baltimore Life’s headquarters is located in Owing Mills, Maryland.</p>
+<p>The company has grown nationwide and expanded to serve 49 States and the District of Columbia. Baltimore Life’s headquarters is located in Owing Mills, Maryland.</p>
 
 <p>Baltimore Life offers term life, whole life, and universal life insurance. They also provide other financial service products such as annuities, critical illness insurance, disability insurance, long-term care insurance, and more. However, we will focus on their burial insurance plans for this insurance review.</p>
 
@@ -643,7 +643,7 @@ financially stable and will be able to pay the claims of its policyholders. </p>
 
 <p><br><strong>Where is Baltimore Life located?</strong></p>
 
-<p>Baltimore Life has offices in Owing Mills, Maryland, and is licensed in all 50 states.</p>
+<p>Baltimore Life has offices in Owing Mills, Maryland, and is licensed in all 50 States.</p>
 
 <p><br><strong>What is Baltimore Life corporate address?</strong></p>
 

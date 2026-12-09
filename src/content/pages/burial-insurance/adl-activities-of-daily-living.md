@@ -78,7 +78,7 @@ sidebar: true
 
 <p><br><strong>STATE AVAILABILITY</strong></p>
 
-<p>Not every insurance company has its products licensed in every state. Make sure the company has guaranteed acceptance life insurance policy available in your state.</p>
+<p>Not every insurance company has its products licensed in every State. Make sure the company has guaranteed acceptance life insurance policy available in your State.</p>
 
 <p><br><strong>ABILITY TO ENTER A LEGAL CONTRACT</strong></p>
 

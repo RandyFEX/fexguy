@@ -35,7 +35,7 @@ sidebar: true
 
 <p>Low advertised prices rarely reflect the true cost of cremation once you add transportation, required fees, and even a basic memorial service.</p>
 
-<p>Direct cremation in most states actually runs between <strong>$1,500 and $2,500,</strong> and once you add in even a basic memorial service at the funeral home, the price can often climb to <strong>$6,000 or more</strong>.</p>
+<p>Direct cremation in most States actually runs between <strong>$1,500 and $2,500,</strong> and once you add in even a basic memorial service at the funeral home, the price can often climb to <strong>$6,000 or more</strong>.</p>
 
 <p><strong>Why such an eye-popping difference?</strong></p>
 
@@ -43,7 +43,7 @@ sidebar: true
 
 <p>Seniors and families often tell me the final bill looked nothing like what they were quoted. And, the problem isn’t just the money; it’s also the shock during one of the hardest weeks of your life.</p>
 
-<p><strong>Remember:</strong> Funeral Funds can show you the real cremation costs in your state and help you qualify for first-day coverage that pays the full bill -so there are no nasty surprises.</p>
+<p><strong>Remember:</strong> Funeral Funds can show you the real cremation costs in your State and help you qualify for first-day coverage that pays the full bill -so there are no nasty surprises.</p>
 
 <hr>
 
@@ -87,13 +87,13 @@ sidebar: true
 
 <p>The actual cremation takes a few hours, but legal waiting periods, paperwork, permits, and scheduling can delay when it actually occurs.</p>
 
-<p>Before the process begins, there are legal waiting periods, paperwork, permits, and sometimes approval from a medical examiner. Depending on your state, this can mean cremation doesn’t take place until <strong>24 to 72 hours</strong> after death.</p>
+<p>Before the process begins, there are legal waiting periods, paperwork, permits, and sometimes approval from a medical examiner. Depending on your State, this can mean cremation doesn’t take place until <strong>24 to 72 hours</strong> after death.</p>
 
 <p>That waiting time often catches families off guard. They expect to receive ashes quickly but end up waiting several days. Some providers also delay because they are juggling multiple families’ cremation cases.</p>
 
 <p>Families walk in expecting immediate results and walk out frustrated that the process takes longer than advertised.</p>
 
-<p><strong>Remember:</strong>Funeral Funds helps you plan ahead so there are no surprises. I’ll explain the real timeline in your state and set up insurance that covers everything while your family waits.</p>
+<p><strong>Remember:</strong>Funeral Funds helps you plan ahead so there are no surprises. I’ll explain the real timeline in your State and set up insurance that covers everything while your family waits.</p>
 
 <hr>
 
@@ -107,15 +107,15 @@ sidebar: true
 
 <p>Knowing what happens before cremation helps families decide whether they want a viewing or a simple direct cremation.</p>
 
-<p><strong><strong>Remember:</strong></strong> Funeral Funds makes sure you understand every step before you ever sign paperwork. I’ll explain what’s required in your state and help you set up coverage that fits your wishes.</p>
+<p><strong><strong>Remember:</strong></strong> Funeral Funds makes sure you understand every step before you ever sign paperwork. I’ll explain what’s required in your State and help you set up coverage that fits your wishes.</p>
 
 <hr>
 
 <h2 id="h-what-are-the-rules-about-scattering-ashes"><strong>What are the rules about scattering ashes?</strong></h2>
 
-<p>Scattering ashes is subject to state and local rules that may require permits or restrict locations, so knowing the law where you plan to scatter matters.</p>
+<p>Scattering ashes is subject to State and local rules that may require permits or restrict locations, so knowing the law where you plan to scatter matters.</p>
 
-<p>Some states allow scattering almost anywhere with permission, while others restrict it to cemeteries or designated areas. Public parks and waterways often require permits. Scattering on private property requires the landowner’s approval.</p>
+<p>Some States allow scattering almost anywhere with permission, while others restrict it to cemeteries or designated areas. Public parks and waterways often require permits. Scattering on private property requires the landowner’s approval.</p>
 
 <p>Breaking these rules can result in fines or legal consequences.</p>
 
@@ -147,9 +147,9 @@ sidebar: true
 
 <p>Medicaid is different, but the help is extremely limited.</p>
 
-<p>Some states allow a small funeral or burial allowance through Medicaid, often capped at <strong>$500 to $1,500. </strong>That’s nowhere near the <strong>$1,500 to $7,000</strong> families usually pay for cremation with or without a service. And the rules vary from state to state. In most places, Medicaid won’t pay anything at all.</p>
+<p>Some States allow a small funeral or burial allowance through Medicaid, often capped at <strong>$500 to $1,500. </strong>That’s nowhere near the <strong>$1,500 to $7,000</strong> families usually pay for cremation with or without a service. And the rules vary from State to State. In most places, Medicaid won’t pay anything at all.</p>
 
-<p><strong><strong>Remember:</strong></strong> Funeral Funds shows you exactly what your state provides, and more importantly, how to qualify for insurance that actually covers the full cost.</p>
+<p><strong><strong>Remember:</strong></strong> Funeral Funds shows you exactly what your State provides, and more importantly, how to qualify for insurance that actually covers the full cost.</p>
 
 <hr>
 
@@ -197,7 +197,7 @@ sidebar: true
 
 <p>“$695 cremation” ads usually exclude required items like transportation and death certificates, so actual direct cremation costs are much higher.</p>
 
-<p>An actual direct cremation, where the body is transported, cremated, and ashes returned, typically costs <strong>$1,500 to $2,500</strong> in most states.<br><br>That low-ball number is often a bait-and-switch.</p>
+<p>An actual direct cremation, where the body is transported, cremated, and ashes returned, typically costs <strong>$1,500 to $2,500</strong> in most States.<br><br>That low-ball number is often a bait-and-switch.</p>
 
 <p>Families find out later that transportation, the container required by law, or even the death certificate wasn’t included. Some companies even tack on extra fees for mileage if your loved one passes away outside a certain radius.</p>
 
@@ -209,15 +209,15 @@ sidebar: true
 
 <h2 id="h-what-s-the-difference-between-cremation-and-resomation"><strong>What’s the difference between cremation and resomation?</strong></h2>
 
-<p>Resomation uses water and chemicals instead of flame and is marketed as more environmentally friendly, but it’s not legal or widely available in all states.</p>
+<p>Resomation uses water and chemicals instead of flame and is marketed as more environmentally friendly, but it’s not legal or widely available in all States.</p>
 
 <p>Instead of fire, resomation uses water, heat, and chemicals to break down the body. The process is marketed as more environmentally friendly, since it uses less energy and releases fewer emissions.</p>
 
-<p>So why don’t you hear about it more? Because resomation isn’t legal in every state. As of the time this article was written, fewer than half of U.S. states allow it. Even where it is legal, few funeral homes offer it because the equipment is expensive and not widely available.</p>
+<p>So why don’t you hear about it more? Because resomation isn’t legal in every State. As of the time this article was written, fewer than half of U.S. States allow it. Even where it is legal, few funeral homes offer it because the equipment is expensive and not widely available.</p>
 
 <p>Families interested in resomation often find it costs about the same or slightly more than cremation. But the biggest hurdle isn’t price, it’s availability.</p>
 
-<p><strong><strong>Remember:</strong></strong> Funeral Funds stays on top of what’s legal in your state and what isn’t. If resomation is important to you, I’ll explain whether it’s an option where you live and how to plan coverage that pays for it.</p>
+<p><strong><strong>Remember:</strong></strong> Funeral Funds stays on top of what’s legal in your State and what isn’t. If resomation is important to you, I’ll explain whether it’s an option where you live and how to plan coverage that pays for it.</p>
 
 <hr>
 
@@ -243,7 +243,7 @@ sidebar: true
 
 <p>Unfortunately, providers don’t always explain this timeline upfront, which leaves families confused about why it’s taking so long.</p>
 
-<p><strong><strong>Remember:</strong> </strong>Funeral Funds makes sure your family knows exactly what to expect. I’ll explain realistic timelines in your state and show you how to plan coverage that takes care of everything while you wait.</p>
+<p><strong><strong>Remember:</strong> </strong>Funeral Funds makes sure your family knows exactly what to expect. I’ll explain realistic timelines in your State and show you how to plan coverage that takes care of everything while you wait.</p>
 
 <hr>
 
@@ -263,7 +263,7 @@ sidebar: true
 
 <h2 id="h-can-you-keep-ashes-at-home-legally"><strong>Can you keep ashes at home legally?</strong></h2>
 
-<p>In most states keeping cremated remains at home is legal, though travel and international transport have specific requirements.</p>
+<p>In most States keeping cremated remains at home is legal, though travel and international transport have specific requirements.</p>
 
 <p>Families often choose this option because it’s simple, affordable, and allows them to keep their loved one close.</p>
 
@@ -327,7 +327,7 @@ sidebar: true
 
 <p>They can then use it to pay for cremation, services, or any other expenses related to final arrangements. Some families even arrange for the funeral home to be paid directly from the insurance company.</p>
 
-<p>The key difference is flexibility. Unlike prepaid cremation plans that lock you into one provider, final expense insurance provides your family with cash that they can use anywhere. If you move to another state or change your mind about cremation versus burial, the money still works.</p>
+<p>The key difference is flexibility. Unlike prepaid cremation plans that lock you into one provider, final expense insurance provides your family with cash that they can use anywhere. If you move to another State or change your mind about cremation versus burial, the money still works.</p>
 
 <p>This flexibility is why final expense insurance is such a powerful tool, as it doesn’t bind your family to a decision made years earlier.</p>
 
@@ -456,11 +456,11 @@ sidebar: true
 
 <p><strong>Why do you have to wait 3 days before cremation? </strong></p>
 
-<p>Many states require a 24 to 72-hour waiting period by law. This allows time for the issuance of proper permits, medical reviews, and, in some cases, to rule out foul play. Families can expect a short delay before cremation begins.</p>
+<p>Many States require a 24 to 72-hour waiting period by law. This allows time for the issuance of proper permits, medical reviews, and, in some cases, to rule out foul play. Families can expect a short delay before cremation begins.</p>
 
 <p><strong>How much does Medicare pay for cremation?</strong> </p>
 
-<p>Medicare does not cover cremation or funeral expenses. It only covers health care. Families often rely on insurance, savings, or state assistance to cover the costs of cremation.</p>
+<p>Medicare does not cover cremation or funeral expenses. It only covers health care. Families often rely on insurance, savings, or State assistance to cover the costs of cremation.</p>
 
 <p><strong>What is the downside to cremation? </strong></p>
 
@@ -472,7 +472,7 @@ sidebar: true
 
 <p><strong>How long after death should a body be cremated?</strong> </p>
 
-<p>Cremation usually happens within a few days after death, once the permits are cleared. Timing depends on state laws and the scheduling of the funeral home. Refrigeration is used to preserve the body while waiting.</p>
+<p>Cremation usually happens within a few days after death, once the permits are cleared. Timing depends on State laws and the scheduling of the funeral home. Refrigeration is used to preserve the body while waiting.</p>
 
 <p><strong>What is better than cremation?</strong> </p>
 
@@ -522,15 +522,15 @@ sidebar: true
 
 <p>Sometimes. Medical schools and research facilities may accept body donations and cover the costs of cremation after medical studies have been completed. Some counties also provide free cremation for indigent individuals, but this is very limited.</p>
 
-<p><strong>Will the state pay for cremation?</strong> </p>
+<p><strong>Will the State pay for cremation?</strong> </p>
 
-<p>The state does not offer a statewide cremation benefit. Some counties may provide assistance to low-income families, but this is not guaranteed. Families should contact their local human services offices for more information.</p>
+<p>The State does not offer a statewide cremation benefit. Some counties may provide assistance to low-income families, but this is not guaranteed. Families should contact their local human services offices for more information.</p>
 
 <h2 class="as-h5">About Funeral Funds</h2>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

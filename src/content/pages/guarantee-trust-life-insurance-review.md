@@ -219,7 +219,7 @@ sidebar: true
 
 <h2 id="pricing-examples"><strong>How can I get life insurance pricing?</strong></h2>
 
-<p>Guarantee Trust Life rates are based on your age, gender, health, coverage amount, and the state you live in at the time of application.</p>
+<p>Guarantee Trust Life rates are based on your age, gender, health, coverage amount, and the State you live in at the time of application.</p>
 
 <table class="table-wrap" id="tablepress-226">
 <thead>

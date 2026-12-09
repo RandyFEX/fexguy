@@ -134,7 +134,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Lung disease underwriting &amp; medication history</h2>
 
@@ -261,7 +261,7 @@ sidebar: true
 
 <h3>Can I get day one burial insurance coverage if I use supplemental oxygen?</h3>
 
-<p>Securing first-day coverage while using supplemental oxygen is difficult because most insurance carriers view oxygen dependency as a sign of advanced respiratory failure. Here is the part they do not tell you in the flashy TV commercials: if you use oxygen 24/7 for lung disease, the company is usually going to make you wait 2 years for a natural death payout. Finding immediate coverage is like finding a needle in a haystack. However, if you only use that oxygen at night for sleep apnea, a specialized agent can often find you a much better deal. You should never settle for a waiting period until you check every state-regulated policy available.</p>
+<p>Securing first-day coverage while using supplemental oxygen is difficult because most insurance carriers view oxygen dependency as a sign of advanced respiratory failure. Here is the part they do not tell you in the flashy TV commercials: if you use oxygen 24/7 for lung disease, the company is usually going to make you wait 2 years for a natural death payout. Finding immediate coverage is like finding a needle in a haystack. However, if you only use that oxygen at night for sleep apnea, a specialized agent can often find you a much better deal. You should never settle for a waiting period until you check every State-regulated policy available.</p>
 
 <h3>How does recent hospitalization for lung disease affect burial insurance?</h3>
 

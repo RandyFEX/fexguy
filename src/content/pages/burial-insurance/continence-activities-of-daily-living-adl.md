@@ -84,7 +84,7 @@ sidebar: true
 
 <p><br><strong>STATE AVAILABILITY</strong></p>
 
-<p>Not every insurance company has its insurance products licensed in every state. Ensure the company has guaranteed issue whole life insurance policy available in your state before applying.</p>
+<p>Not every insurance company has its insurance products licensed in every State. Ensure the company has guaranteed issue whole life insurance policy available in your State before applying.</p>
 
 <p><br><strong>ABILITY TO ENTER A LEGAL CONTRACT</strong></p>
 

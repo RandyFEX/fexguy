@@ -36,7 +36,7 @@ const MESSAGES: Record<string, string> = {
   'Last Name': 'Please enter your last name.',
   Email: 'Please enter a valid email address, like name@example.com.',
   'Phone Number': 'Please enter a 10-digit US phone number.',
-  State: 'Please select your state.',
+  State: 'Please select your State.',
   'What can Randy help you with?': 'Please tell Randy what he can help you with.',
 };
 

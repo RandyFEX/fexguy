@@ -23,7 +23,7 @@
     "At least 300 feet from any buildings, towers or historic sites, including historic structures and cemeteries.",
     "At least 150 feet from roads, trails, campgrounds, picnic areas and other developed areas, and 150 feet from any stream or watercourse.",
     "Ashes must be scattered, not left in any container and not buried. Identifying tags and crematory containers must be disposed of outside the park.",
-    "No marker or memorial of any kind, no flowers or memorial trees, and no release of birds, butterflies or other objects. Cremation must follow state law.",
+    "No marker or memorial of any kind, no flowers or memorial trees, and no release of birds, butterflies or other objects. Cremation must follow State law.",
     "The park asks that scattering be a small, private affair away from high visitor use areas; it suggests early morning for more privacy. Permission does not exempt you from the parking tag requirement."
   ],
   "scatterLink": [
@@ -54,7 +54,7 @@
       },
       "scatterStatus": "letter",
       "drive": {
-        "route": "Newfound Gap Road (US 441) from Gatlinburg, Tennessee, or Cherokee, North Carolina, to the overlook at the state line. Check current conditions first; precipitation that falls as rain in the towns may be snow at the gap.",
+        "route": "Newfound Gap Road (US 441) from Gatlinburg, Tennessee, or Cherokee, North Carolina, to the overlook at the State line. Check current conditions first; precipitation that falls as rain in the towns may be snow at the gap.",
         "points": [{ "label": "Newfound Gap parking", "lat": 35.61057, "lon": -83.42596 }]
       },
       "final": [{ "label": "Overlook", "lat": 35.61109, "lon": -83.4246 }],

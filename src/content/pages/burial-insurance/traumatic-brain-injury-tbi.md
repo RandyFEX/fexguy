@@ -126,7 +126,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Traumatic brain injury (TBI) underwriting &amp; medication history</h2>
 
@@ -134,7 +134,7 @@ sidebar: true
 
 <p>Your prescription history is how the insurance carriers verify medical stability. Recent hospitalizations for crises trigger postponement rather than permanent decline.</p>
 
-<p>Hospital stays matter, but companies ask about them in different ways. Some ask about any hospitalization in the last 6 or 12 months, while others ask only whether you’ve been hospitalized two or more times in the last two years. That means one recent hospital stay doesn’t automatically rule out first-day coverage, and a narrow first-day option may be available through certain companies in some states if you otherwise qualify.</p>
+<p>Hospital stays matter, but companies ask about them in different ways. Some ask about any hospitalization in the last 6 or 12 months, while others ask only whether you’ve been hospitalized two or more times in the last two years. That means one recent hospital stay doesn’t automatically rule out first-day coverage, and a narrow first-day option may be available through certain companies in some States if you otherwise qualify.</p>
 
 <table>
 <thead>

@@ -51,7 +51,7 @@ sidebar: true
 
 <p>Life insurance for an 80-year-old male and life insurance for an 80-year-old female is available and affordable for most folks.</p>
 
-<p>If you are looking for life insurance for 86 to 90 years of age, the reality is that your options are extremely limited. Additionally, the few companies that offer this coverage don’t provide it in all states.</p>
+<p>If you are looking for life insurance for 86 to 90 years of age, the reality is that your options are extremely limited. Additionally, the few companies that offer this coverage don’t provide it in all States.</p>
 
 <p><strong>Here’s the lowdown on burial insurance for 80-year-olds:</strong></p>
 
@@ -335,7 +335,7 @@ sidebar: true
 
 <p><br><strong>What should I look for when buying a burial insurance policy?</strong></p>
 
-<p>When buying a burial insurance policy, you should look for a policy that has a low premium, offers a death benefit, and does not require a medical exam. You should also check to ensure the company is licensed in your state.</p>
+<p>When buying a burial insurance policy, you should look for a policy that has a low premium, offers a death benefit, and does not require a medical exam. You should also check to ensure the company is licensed in your State.</p>
 
 <p><br><strong>How much does burial insurance cost for a 80 year old?</strong></p>
 

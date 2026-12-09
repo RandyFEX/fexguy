@@ -145,7 +145,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Angina underwriting &amp; medication history</h2>
 
@@ -169,7 +169,7 @@ sidebar: true
 </tr>
 <tr>
 <td>Recent Nitroglycerin Use or Current Isosorbide</td>
-<td>Graded, Modified, or Guaranteed Issue (narrow first-day exception in some states)</td>
+<td>Graded, Modified, or Guaranteed Issue (narrow first-day exception in some States)</td>
 <td>Varies</td>
 </tr>
 <tr>

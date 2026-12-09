@@ -180,7 +180,7 @@ sidebar: true
 <li>Agents who require you to pay your premium in cash or check payable to them</li>
 </ul>
 
-<p>Do your homework. Make sure you apply to a dependable insurance company. Check with the state insurance board that regulates agents and companies. You can verify the company’s contact information through the National Association of Insurance Commissioners. They can verify if the insurance company really exists and if they are licensed to sell in your area.</p>
+<p>Do your homework. Make sure you apply to a dependable insurance company. Check with the State insurance board that regulates agents and companies. You can verify the company’s contact information through the National Association of Insurance Commissioners. They can verify if the insurance company really exists and if they are licensed to sell in your area.</p>
 
 <p>Check the company’s financial stability with rating agencies like A.M. Best Rating Services and Standard and Poor. Pick an insurance provider with an A- rating or better.</p>
 
@@ -232,9 +232,9 @@ sidebar: true
 
 <ul>
 <li>Ask your family and friends for referrals</li>
-<li>Check if the agency has a license in your state</li>
+<li>Check if the agency has a license in your State</li>
 <li>Check the agency’s credentials</li>
-<li>Check with your state insurance division to see if any complaints are lodged against the agency.</li>
+<li>Check with your State insurance division to see if any complaints are lodged against the agency.</li>
 </ul>
 
 <h2 id="frequently-asked-questions"><strong>   Frequently asked questions </strong></h2>

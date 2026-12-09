@@ -90,7 +90,7 @@ sidebar: true
 
 <p>Insurance companies assess total risk by evaluating how a stent interacts with underlying conditions such as high blood pressure or metabolic disorders. Because these secondary issues may often be the cause of the initial blockage, underwriters evaluate the management of all your health factors together to determine your final premium rate. These conditions often lead to other health complications, so it is to your advantage to get insurance now while your health is stable. We can always reshop your policy later if your health improves, but securing a plan today protects your family from future price hikes if new issues arise.</p>
 
-<p>With a controlled stent history, you will qualify for immediate burial insurance coverage from a single company (depending on your state), even with secondary health issues.</p>
+<p>With a controlled stent history, you will qualify for immediate burial insurance coverage from a single company (depending on your State), even with secondary health issues.</p>
 
 <h2>Other common health issues with a stent</h2>
 
@@ -149,7 +149,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Stent underwriting &amp; medication history</h2>
 

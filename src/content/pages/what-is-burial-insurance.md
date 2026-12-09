@@ -139,7 +139,7 @@ questions policies</strong></p>
 <li>If you decide that you no longer want the plan and ask for cancellation, you may either receive a part of your premiums or nothing.</li>
 </ul>
 
-<p>Considering buying a prepaid funeral plan? Bear in mind that it’s not legal in every state to assign the funeral home as your beneficiary. </p>
+<p>Considering buying a prepaid funeral plan? Bear in mind that it’s not legal in every State to assign the funeral home as your beneficiary. </p>
 
 <p>You must also consider the financial strength of the funeral home. There is a possibility that they may go out of business before you pass away.</p>
 
@@ -287,7 +287,7 @@ eligibility depends on several factors:</strong></p>
 
 <ol>
 <li>Age: 50-85 years old</li>
-<li>State of Residence: Some burial insurance plans are not licensed in every state.</li>
+<li>State of Residence: Some burial insurance plans are not licensed in every State.</li>
 <li>Health: Your health will determine what plan you will qualify for. If you have a terminal illness or severe medical condition, there is a guaranteed issue burial insurance you can be eligible for.</li>
 <li>Ability to enter into a legal contract: You must possess the mental capacity to enter into a legal contract to qualify.</li>
 </ol>
@@ -506,7 +506,7 @@ policy</strong></p>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

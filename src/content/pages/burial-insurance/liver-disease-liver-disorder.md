@@ -22,7 +22,7 @@ sidebar: true
 <h2>Liver disease or liver disorder burial insurance key insights</h2>
 
 <ul>
-<li><strong>First-day coverage is possible:</strong> Some insurance carriers will not offer immediate benefits if you currently have active liver function issues or a recent diagnosis, but there is one 1st-day coverage option if you qualify, and if it’s offered in your state.</li>
+<li><strong>First-day coverage is possible:</strong> Some insurance carriers will not offer immediate benefits if you currently have active liver function issues or a recent diagnosis, but there is one 1st-day coverage option if you qualify, and if it’s offered in your State.</li>
 <li><strong>Liver stability determines the best plan options:</strong> Insurance companies prioritize whether your liver condition is currently stable or progressing toward liver failure.</li>
 <li><strong>Pending tests cause automatic delays:</strong> You should never submit an application while you have medical tests or procedures pending because underwriters will deny coverage unless it’s a guaranteed issue plan with a 2-year wait.</li>
 <li><strong>Progressive liver disease requires action:</strong> Liver issues tend to get worse over time and can eventually affect your kidneys, making it important to get a policy now while you still qualify.</li>
@@ -180,7 +180,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Liver disease or disorder underwriting &amp; medication history</h2>
 

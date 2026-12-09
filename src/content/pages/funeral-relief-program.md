@@ -52,9 +52,9 @@ sidebar: true
 
 <p>I’ve spent almost a decade helping older people who are typically pretty sick get this type of final expense insurance, and I’m probably around your age, so you won’t be dealing with a fresh-out-of-training rookie.&#160;</p>
 
-<p>I specialize in 1st-day coverage, and I can price shop 20-30 companies to get you the best deal; there are usually only 3-4 that really fit your needs based on your age, health, and zip code in your state.</p>
+<p>I specialize in 1st-day coverage, and I can price shop 20-30 companies to get you the best deal; there are usually only 3-4 that really fit your needs based on your age, health, and zip code in your State.</p>
 
-<p>I’m licensed in most states, I run Funeral Funds, and my business card is at the bottom of this page</p>
+<p>I’m licensed in most States, I run Funeral Funds, and my business card is at the bottom of this page</p>
 
 <p><strong>Here’s more info about me:</strong></p>
 
@@ -71,7 +71,7 @@ sidebar: true
 
 <p><strong>CALL US (888) 862-9456, OR BOOK AN APPOINTMENT</strong></p>
 
-<p><br>Randy VanderVaate<br>Funeral Relief Program Specialist<br><a href="/">FuneralFunds.com<br></a>Licensed in most states<br>(888) 862-9456</p>
+<p><br>Randy VanderVaate<br>Funeral Relief Program Specialist<br><a href="/">FuneralFunds.com<br></a>Licensed in most States<br>(888) 862-9456</p>
 
 <p><a class="button-link" href="/free-quote/">GET 13 QUOTES NOW</a></p>
 

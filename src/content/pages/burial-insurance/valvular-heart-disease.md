@@ -146,7 +146,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Valvular heart disease underwriting &amp; medication history</h2>
 
@@ -170,7 +170,7 @@ sidebar: true
 </tr>
 <tr>
 <td>Recent Surgery</td>
-<td>Graded / Modified / Guaranteed Issue (Level with certain companies in some states)</td>
+<td>Graded / Modified / Guaranteed Issue (Level with certain companies in some States)</td>
 <td>Varies by company</td>
 </tr>
 <tr>

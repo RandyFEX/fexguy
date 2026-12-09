@@ -609,7 +609,7 @@ of their underwriting process.</p>
 
 <p id="block-87468bfd-ad23-417b-8292-ee15d6ad08f6"><br><strong>Is Lumico insurance expensive?</strong></p>
 
-<p id="block-ddd57113-1838-485b-af9e-fd888bb8d36b">You can no longer buy a new Lumico policy. The sample Preferred plan rates above show what Lumico charged. Prices vary by age, health, state, and plan, so compare quotes from several companies when you shop for new coverage.</p>
+<p id="block-ddd57113-1838-485b-af9e-fd888bb8d36b">You can no longer buy a new Lumico policy. The sample Preferred plan rates above show what Lumico charged. Prices vary by age, health, State, and plan, so compare quotes from several companies when you shop for new coverage.</p>
 
 <p id="block-e67b790c-1eea-454e-b02a-919f2f060036"><br><strong>LUMICO LIFE INSURANCE ELIGIBILITY</strong></p>
 
@@ -679,7 +679,7 @@ of their underwriting process.</p>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
