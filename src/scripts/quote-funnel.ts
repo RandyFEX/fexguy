@@ -907,7 +907,8 @@ if (root) {
       pageCd = document.createElement('span');
       pageCd.className = 'qf-cd';
       pageCd.setAttribute('role', 'timer');
-      resultsTitle.replaceChildren('Book a Consultation: ', call, ' This Page Closes In ', pageCd);
+      // Insurance Options V1.9: the call line moved to Randy's panel above the cards; only the countdown stays here.
+      resultsTitle.replaceChildren('This Page Closes In ', pageCd);
     }
     else resultsTitle.replaceChildren('Call ', call, ' for even lower-cost State-specific plans.');
     resultsTitle.classList.remove('visually-hidden');
