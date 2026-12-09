@@ -29,7 +29,7 @@ That rating means Lincoln Heritage has the financial strength to pay claims. It'
 
 ## Funeral Advantage at a glance
 
-Some plan details below come from Lincoln Heritage's agent rate book and may have changed. Terms can also vary by state.
+Some plan details below come from Lincoln Heritage's agent rate book and may have changed. Terms can also vary by State.
 
 | Feature | Funeral Advantage |
 |---|---|
@@ -69,7 +69,7 @@ The application sorts the health questions into two groups. A "yes" to an uninsu
 | Modified death benefit | Has had, or been advised to have, a diagnostic test related to any condition above (other than HIV or AIDS) and hasn't received the results yet |
 | May qualify for immediate coverage | Answers "no" to every question. That doesn't guarantee approval: Lincoln Heritage still reviews the application, including your prescription history, before it decides. |
 
-This summarizes Lincoln Heritage's Funeral Advantage application (form ICC13FEAPPR). Questions can vary by state and change over time.
+This summarizes Lincoln Heritage's Funeral Advantage application (form ICC13FEAPPR). Questions can vary by State and change over time.
 
 ### What the modified plan costs
 
@@ -94,7 +94,7 @@ Lincoln Heritage's agent rate book explains how agents should answer the health 
 | Diabetes without complications doesn't require a "yes" | Controlled diabetes alone doesn't trigger the modified plan |
 | A prescription check may be run on every Final Expense and Twenty Pay application, and if it shows you qualify only for the modified plan, the policy can be changed before it's mailed | Answering "no" doesn't lock in the immediate plan |
 | Bedridden includes anyone who can't get in or out of a bed or wheelchair without help; a care facility includes assisted living, nursing homes, group homes and rehab centers | More people are uninsurable than the short question suggests |
-| In North Carolina, the modified plan is guaranteed issue, with no health questions; in California, HIV that never progressed to AIDS can get the modified plan | Two state exceptions |
+| In North Carolina, the modified plan is guaranteed issue, with no health questions; in California, HIV that never progressed to AIDS can get the modified plan | Two State exceptions |
 
 Three things stand out:
 
@@ -165,7 +165,7 @@ Why pay thousands more over the years for funeral-planning assistance when you m
 
 ## Riders and add-ons
 
-These terms and prices come from Lincoln Heritage's rate book. Ask the agent for the current terms in your state.
+These terms and prices come from Lincoln Heritage's rate book. Ask the agent for the current terms in your State.
 
 - **Child rider:** covers a child, stepchild, grandchild or great-grandchild between 30 days old and 17. Each unit is $5,000 of term coverage that lasts to age 25, up to 5 units per child, for $2.00 a month per unit. The child must pass the rider's own health questions. At 25, it can be converted to a permanent policy of the same or a lower amount.
 - **Accidental death and dismemberment (AD&D) rider:** each unit pays $5,000 for an accidental death, $10,000 for a death in a car accident, $20,000 for a death in a common-carrier accident (such as a bus or plane) or from an act of war or terrorism, and $2,500 for a single dismemberment. It also pays up to $1,000 to bring the body home if death happens more than 200 miles from home. You can buy up to 8 units, at $1.00 to $2.25 a month per unit depending on age. It pays only for qualifying accidents, not illness.
@@ -226,7 +226,7 @@ Then compare the same coverage and the same type of plan from several companies:
 | AM Best financial strength | A (Excellent), stable, affirmed August 2026 | AM Best |
 | Better Business Bureau | Lincoln Heritage reports an A+ rating; reviews and complaint counts change often | BBB.org |
 | NAIC complaint index | Changes every year | NAIC Consumer Insurance Search |
-| State complaints | Look up or file a complaint | Your state Department of Insurance |
+| State complaints | Look up or file a complaint | Your State Department of Insurance |
 
 Online reviews are mixed. Positive reviews often mention fast claims and help with funeral planning. Negative reviews often describe sales pressure, billing problems and poor communication. Keep in mind that a BBB grade isn't a financial-strength rating.
 
@@ -259,7 +259,7 @@ Shop elsewhere first if you:
 
 The best alternatives are simplified issue whole life policies from highly rated companies that offer immediate first-day protection. These carriers use short health questionnaires to decide eligibility but don't require medical exams.
 
-Competitors like [Aetna](/aetna-burial-insurance-review/), [Trinity Life](/trinity-life-insurance-review/) and [Family Benefit Life](/family-benefit-life-burial-insurance-review/) routinely approve applicants for first-day coverage, and [Aflac](/aflac-burial-insurance-review/) and Mutual of Omaha are worth comparing too. Every insurer has its own health rules, so one of these companies can approve first-day coverage for someone Lincoln Heritage would place on its modified plan. Some competitors also offer graded or modified plans, so always ask which plan you qualify for before you buy. Which company is best depends on your age, health and state.
+Competitors like Aetna, Trinity Life and Family Benefit Life routinely approve applicants for first-day coverage, and Aflac and Mutual of Omaha are worth comparing too. Every insurer has its own health rules, so one of these companies can approve first-day coverage for someone Lincoln Heritage would place on its modified plan. Some competitors also offer graded or modified plans, so always ask which plan you qualify for before you buy. Which company is best depends on your age, health and State.
 
 ## What this means for you
 

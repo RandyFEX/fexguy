@@ -68,7 +68,7 @@ sidebar: true
 
 <p>There are two types of burial insurance or funeral insurance for seniors:</p>
 
-<p><strong>Simplified issue life insurance (Level benefit)</strong>: the <a href="/burial-insurance/burial-insurance-application-process/" target="_blank" rel="noreferrer noopener">application process</a> is simplified compared to traditional life insurance for seniors that requires a medical exam. Simplified issue policies ask basic health questions to better look at your overall health.</p>
+<p><strong>Simplified issue life insurance (Level benefit)</strong>: the application process is simplified compared to traditional life insurance for seniors that requires a medical exam. Simplified issue policies ask basic health questions to better look at your overall health.</p>
 
 <p>Potential questions life insurance companies would ask:</p>
 
@@ -96,7 +96,7 @@ sidebar: true
 
 <p>If you are asking yourself is it worth getting funeral insurance? Here are the advantages of funeral insurance for seniors.</p>
 
-<p><a href="/burial-insurance/life-insurance-no-exam/" target="_blank" rel="noreferrer noopener"><strong>No medical exam</strong></a>: Funeral insurance for seniors does not require you to undergo a medical exam. These policies can be completed on a simplified basis. You only have to answer some health questions, and the guaranteed issue policy doesn’t even have any health questions.</p>
+<p><strong>No medical exam</strong>: Funeral insurance for seniors does not require you to undergo a medical exam. These policies can be completed on a simplified basis. You only have to answer some health questions, and the guaranteed issue policy doesn’t even have any health questions.</p>
 
 <p><strong>No health questions policies available</strong>: if you have health issues and don’t want a medical exam and questions asked, there is a funeral insurance option for you: it is called a guaranteed issue policy. Everyone is guaranteed to be approved regardless of health issues. The only drawback is the price and the two-year waiting period.</p>
 
@@ -114,7 +114,7 @@ sidebar: true
 
 <p><strong>Portable</strong>: senior final expense life insurance plan is not “locked-in” with any funeral parlor. The insurance company pays in cash, and your beneficiary will receive a tax-free check equivalent to your policy’s face amount; your loved ones have the flexibility to have your funeral service wherever they choose.</p>
 
-<p><strong>Many carriers to choose from</strong>: there are many insurance companies offering <a href="/finding-affordable-burial-insurance/" target="_blank" rel="noreferrer noopener">burial insurance</a> for seniors in the market today. Everyone has a unique underwriting, so you will surely find one that will accept your health issues. All you have to do is select Male or Female in the Get Pricing box on this page to start your search.</p>
+<p><strong>Many carriers to choose from</strong>: there are many insurance companies offering burial insurance for seniors in the market today. Everyone has a unique underwriting, so you will surely find one that will accept your health issues. All you have to do is select Male or Female in the Get Pricing box on this page to start your search.</p>
 
 <h2 id="what-does-funeral-insurance-cover"><strong>What does funeral insurance cover?</strong></h2>
 
@@ -135,13 +135,13 @@ sidebar: true
 <li>Burial plot</li>
 </ul>
 
-<p>Assess the cost of everything you need for the funeral to determine how much insurance coverage you need. You can also check our <a href="/burial-insurance-calculator/" target="_blank" rel="noreferrer noopener">burial insurance calculator</a> article to get a better idea.</p>
+<p>Assess the cost of everything you need for the funeral to determine how much insurance coverage you need. You can also check our burial insurance calculator article to get a better idea.</p>
 
 <p>Also, consider other costs such as medical bills, credit card debts, and any outstanding debts. Considering all these things will make it easy to calculate how much insurance coverage you should get. If you are unsure how much you need, call Funeral Funds, and we can help you determine the right coverage amount for your needs.</p>
 
 <h2 id="cost-of-funeral-insurance"><strong>Cost of funeral insurance for seniors</strong></h2>
 
-<p>The <a href="/how-much-does-final-expense-insurance-cost/" target="_blank" rel="noreferrer noopener">cost of funeral insurance</a> for seniors will ultimately depend on the type of policy you choose, either a simplified issue or guaranteed issue.</p>
+<p>The cost of funeral insurance for seniors will ultimately depend on the type of policy you choose, either a simplified issue or guaranteed issue.</p>
 
 <p>The face amount, the insurance provider, gender, age, and health condition during the applications all work together to determine your monthly or annual premium.</p>
 
@@ -171,7 +171,7 @@ sidebar: true
 
 <p>Face Amount Options: $2,500 to $25,000</p>
 
-<p><a href="/trinity-life-insurance-review/" target="_blank" rel="noreferrer noopener">Trinity Life Insurance&#160;Company </a>offers their Golden Eagle final expense plan with first-day coverage for people 50-85 years old.</p>
+<p>Trinity Life Insurance&#160;Company offers their Golden Eagle final expense plan with first-day coverage for people 50-85 years old.</p>
 
 <p>They have has flexible underwriting, and most health conditions qualify for first-day coverage. They also have an easy same-day application and phone approval process (Trinity Life &amp; Family Benefit Life use the same application questions).<br></p>
 
@@ -195,7 +195,7 @@ sidebar: true
 
 <p>Face amount options: $2,000-$40,000</p>
 
-<p><a href="/mutual-of-omaha-burial-insurance/" target="_blank" rel="noreferrer noopener">Mutual of Omaha</a> provides some of the lowest rates on funeral insurance for seniors, particularly those over 80 years old. If you don’t have cancer, heart ailments, or major chronic diseases, there’s a good chance you will qualify for their plans. If you get approved, Mutual of Omaha burial insurance offers immediate coverage with no waiting period.</p>
+<p>Mutual of Omaha provides some of the lowest rates on funeral insurance for seniors, particularly those over 80 years old. If you don’t have cancer, heart ailments, or major chronic diseases, there’s a good chance you will qualify for their plans. If you get approved, Mutual of Omaha burial insurance offers immediate coverage with no waiting period.</p>
 
 <p><br><strong>TransAmerica (A+: Superior)</strong></p>
 
@@ -215,7 +215,7 @@ sidebar: true
 
 <p>Face amount options: $5,000-$25,000</p>
 
-<p>AIG has some of the lowest rates for guaranteed issue life insurance today. AIG burial insurance is a  guaranteed issue life insurance for people between 50 and 85 years old. AIG final expense insurance is issued by American General Life in all states except New York. The maximum death benefit is $25,000. Chronic illness riders and Terminal illness riders are included in the plan at no extra cost.</p>
+<p>AIG has some of the lowest rates for guaranteed issue life insurance today. AIG burial insurance is a  guaranteed issue life insurance for people between 50 and 85 years old. AIG final expense insurance is issued by American General Life in all States except New York. The maximum death benefit is $25,000. Chronic illness riders and Terminal illness riders are included in the plan at no extra cost.</p>
 
 <p><br><strong>Foresters (A: Excellent)</strong></p>
 
@@ -235,7 +235,7 @@ sidebar: true
 
 <p>Face amount options: $5,000 to $25,000</p>
 
-<p><a href="/gerber-life-insurance-review/" target="_blank" rel="noreferrer noopener">Gerber Life</a> only offers a guaranteed issue whole-life policy designed for people with health issues who want to secure affordable insurance coverage. Gerber offers some of the most affordable prices for guaranteed issue life insurance. The plan has a two-year graded benefit, but if the insured dies from accidental death, the full face amount will be paid even during the waiting period.</p>
+<p>Gerber Life only offers a guaranteed issue whole-life policy designed for people with health issues who want to secure affordable insurance coverage. Gerber offers some of the most affordable prices for guaranteed issue life insurance. The plan has a two-year graded benefit, but if the insured dies from accidental death, the full face amount will be paid even during the waiting period.</p>
 
 <p><br><strong>Assurity (A: Excellent)</strong></p>
 

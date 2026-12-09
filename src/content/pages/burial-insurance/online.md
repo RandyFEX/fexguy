@@ -148,7 +148,7 @@ company.</p>
 
 <p><strong>SIMPLIFIED ISSUE BURIAL INSURANCE</strong></p>
 
-<p>You can buy online a simplified issue burial insurance with <a href="/burial-insurance/life-insurance-no-exam/" target="_blank" rel="noreferrer noopener">no exam</a> but asks a few health questions you can answer with a Yes or No. </p>
+<p>You can buy online a simplified issue burial insurance with no exam but asks a few health questions you can answer with a Yes or No. </p>
 
 <p>The application process, underwriting, and approval are relaxed and quick. Simplified issue burial insurance with no waiting period has immediate coverage.</p>
 
@@ -189,7 +189,7 @@ receive the full death benefit payout if you pass away for any reason.</p>
 
 <h2 id="guaranteed-issue-burial-insurance"><br><strong>Guaranteed issue burial insurance</strong></h2>
 
-<p>You can also purchase <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">guaranteed issue burial insurance</a> online. These policies are whole life insurance policies that last your entire life. </p>
+<p>You can also purchase guaranteed issue burial insurance online. These policies are whole life insurance policies that last your entire life. </p>
 
 <p>You are not required to take a medical exam or answer health questions to qualify. You can be approved for insurance coverage regardless of your current health or pre-existing medical condition. </p>
 
@@ -197,7 +197,7 @@ receive the full death benefit payout if you pass away for any reason.</p>
 
 <p>Time is the most significant advantage of a guaranteed acceptance policy. Some companies can approve your policy in less than 48 hours, others in under 15 minutes. This is the best option for those who need life insurance coverage quickly due to a court or business loan requirements.</p>
 
-<p>Your premium will be based on age, gender, and state of residence. You can buy a face amount from $2,000 to $25,000 range. If you only need burial insurance for your parents to cover your funeral and final expenses, guaranteed issue burial insurance, which can be bought online, can be your best option.</p>
+<p>Your premium will be based on age, gender, and State of residence. You can buy a face amount from $2,000 to $25,000 range. If you only need burial insurance for your parents to cover your funeral and final expenses, guaranteed issue burial insurance, which can be bought online, can be your best option.</p>
 
 <p>Guaranteed issue burial insurance has a graded death
 benefit, which means the full death benefit can be paid during the waiting period only if your

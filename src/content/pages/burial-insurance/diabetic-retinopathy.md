@@ -37,7 +37,7 @@ sidebar: true
 
 <h2><strong>Diabetic retinopathy</strong> <strong>medical definition &amp; health risks</strong></h2>
 
-<p><a href="https://en.wikipedia.org/wiki/Diabetic_retinopathy" target="_blank" rel="noreferrer noopener">Diabetic retinopathy</a> is a medical condition where high blood sugar levels damage the tiny blood vessels in the back of the eye. Underwriters classify the risk level of diabetic retinopathy based on recent medical history and the presence of other diabetic complications. If left uncontrolled, this can lead to severe vision loss or blindness, signaling to insurers that <a href="/burial-insurance/diabetes/" target="_blank" rel="noreferrer noopener">diabetes</a> is impacting your internal systems.</p>
+<p><a href="https://en.wikipedia.org/wiki/Diabetic_retinopathy" target="_blank" rel="noreferrer noopener">Diabetic retinopathy</a> is a medical condition where high blood sugar levels damage the tiny blood vessels in the back of the eye. Underwriters classify the risk level of diabetic retinopathy based on recent medical history and the presence of other diabetic complications. If left uncontrolled, this can lead to severe vision loss or blindness, signaling to insurers that diabetes is impacting your internal systems.</p>
 
 <h3><strong>Life insurance companies ask these diabetes questions</strong></h3>
 
@@ -147,7 +147,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2><strong>Diabetic retinopathy underwriting &amp; medication history</strong></h2>
 
@@ -244,7 +244,7 @@ sidebar: true
 
 <h3>Is day one burial insurance coverage available if I have diabetic retinopathy?</h3>
 
-<p>Immediate <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a> provides a full death benefit to your beneficiaries from the moment you pay your first premium, even if you have a history of diabetic retinopathy. Several top-rated carriers do not penalize you for eye issues as long as you have avoided a diabetic coma or insulin shock for the last 2-year period. If your vision remains stable and you follow your treatment plan, you can qualify for a level benefit policy. This ensures your family receives every dollar of the death benefit if you pass away tomorrow. It is a much better deal than the “rip-off” plans that force every senior into a two-year waiting period.</p>
+<p>Immediate first-day coverage provides a full death benefit to your beneficiaries from the moment you pay your first premium, even if you have a history of diabetic retinopathy. Several top-rated carriers do not penalize you for eye issues as long as you have avoided a diabetic coma or insulin shock for the last 2-year period. If your vision remains stable and you follow your treatment plan, you can qualify for a level benefit policy. This ensures your family receives every dollar of the death benefit if you pass away tomorrow. It is a much better deal than the “rip-off” plans that force every senior into a two-year waiting period.</p>
 
 <h3>Does being legally blind from diabetic retinopathy disqualify me from burial insurance?</h3>
 

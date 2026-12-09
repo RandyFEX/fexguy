@@ -92,7 +92,7 @@ sidebar: true
 
 <p>Multiple health issues occurring simultaneously increase the total risk and can lead to higher monthly burial insurance premiums. AFib often occurs alongside other conditions like high blood pressure, sleep apnea, or obesity. Insurers worry when AFib is combined with lung issues like COPD because the heart and lungs must work together to oxygenate the body. If you have diabetes and AFib, the risk of kidney or nerve damage increases, making it vital to secure a policy while you are still mobile and independent.</p>
 
-<p>In my experience, controlled Atrial Fibrillation AFib qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with secondary health issues.</p>
+<p>In my experience, controlled Atrial Fibrillation AFib qualifies people for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Other common health issues with atrial fibrillation (AFib)</h2>
 
@@ -151,7 +151,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Atrial fibrillation AFib underwriting &amp; medication history</h2>
 

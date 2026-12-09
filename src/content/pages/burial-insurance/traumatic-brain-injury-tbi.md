@@ -24,7 +24,7 @@ sidebar: true
 <ul>
 <li><strong>First-Day Coverage for Most:</strong>&#160;If your injury happened more than 2 years ago and you are stable, I can usually find you a plan that protects your family from the very first day.</li>
 <li><strong>Independence Equals Better Rates:</strong> As long as you can manage your own daily tasks like bathing and dressing without help, you qualify for the lowest-priced plans available.</li>
-<li><strong>Seizure-Free Milestones Matter:</strong> Staying seizure-free for 12 to 24 months is the “magic number” that easily opens the door to preferred rates and <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">immediate coverage</a>.</li>
+<li><strong>Seizure-Free Milestones Matter:</strong> Staying seizure-free for 12 to 24 months is the “magic number” that easily opens the door to preferred rates and immediate coverage.</li>
 <li><strong>Stable Meds Help Your Case:</strong> Taking your maintenance medications consistently actually proves to the insurance company that you are stable and responsible, which helps me get you a better deal.</li>
 <li><strong>TBI is Not a Deal-Breaker:</strong> A past head injury doesn’t make you uninsurable; insurance companies care more about how you are functioning today than the accident that happened years ago.</li>
 </ul>
@@ -63,7 +63,7 @@ sidebar: true
 
 <h2>Traumatic brain injury (TBI) with comorbidities</h2>
 
-<p>Insurers evaluate how compound health profiles influence the total insurance risk for every applicant. If a brain injury has caused a decrease in physical activity, underwriters will investigate secondary issues such as high blood pressure or weight gain to assess your overall medical stability. When a TBI is combined with a history of <a href="/burial-insurance/stroke-tia/" target="_blank" rel="noreferrer noopener">mini-strokes</a> or heart problems, the underwriting process gets more complicated.</p>
+<p>Insurers evaluate how compound health profiles influence the total insurance risk for every applicant. If a brain injury has caused a decrease in physical activity, underwriters will investigate secondary issues such as high blood pressure or weight gain to assess your overall medical stability. When a TBI is combined with a history of mini-strokes or heart problems, the underwriting process gets more complicated.</p>
 
 <p>However, if your only major issue is the past injury and you live on your own, I can usually find you a plan with no waiting period. You need to lock this in now because, as we get older, insurers get a lot more nervous about neurological histories.</p>
 
@@ -126,7 +126,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Traumatic brain injury (TBI) underwriting &amp; medication history</h2>
 
@@ -134,7 +134,7 @@ sidebar: true
 
 <p>Your prescription history is how the insurance carriers verify medical stability. Recent hospitalizations for crises trigger postponement rather than permanent decline.</p>
 
-<p>Hospital stays matter, but companies ask about them in different ways. Some ask about any hospitalization in the last 6 or 12 months, while others ask only whether you’ve been hospitalized two or more times in the last two years. That means one recent hospital stay doesn’t automatically rule out first-day coverage, and a narrow first-day option may be available through certain companies in some states if you otherwise qualify.</p>
+<p>Hospital stays matter, but companies ask about them in different ways. Some ask about any hospitalization in the last 6 or 12 months, while others ask only whether you’ve been hospitalized two or more times in the last two years. That means one recent hospital stay doesn’t automatically rule out first-day coverage, and a narrow first-day option may be available through certain companies in some States if you otherwise qualify.</p>
 
 <table>
 <thead>
@@ -275,7 +275,7 @@ sidebar: true
 
 <h3>Can I get burial insurance if I have a TBI and a TIA (mini-stroke)?</h3>
 
-<p>Multiple <a href="/burial-insurance/neurological-disorders/" target="_blank" rel="noreferrer noopener">neurological events</a>, like strokes and brain injuries, often force an applicant into a plan with a two-year waiting period if they have occurred in the last two years.</p>
+<p>Multiple neurological events, like strokes and brain injuries, often force an applicant into a plan with a two-year waiting period if they have occurred in the last two years.</p>
 
 <p>If a person has both a TBI and a history of mini-strokes, the company sees a double fire burning in the medical records. If both events happened over 2 years ago, you can still find first-day coverage with the right carrier. Honestly, it just does not make sense to apply to a company with a long memory for past health issues. You should shop for carriers that have only cared about your health in the last 24 months to save your family money.</p>
 

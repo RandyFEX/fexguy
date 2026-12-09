@@ -8,7 +8,7 @@
       "If you are still deciding where a loved one's ashes should go, our guides to scattering ashes in U.S. national parks and scattering ashes from a cruise ship cover two other paths families often choose."
     ],
     "rules": [
-      "The Appalachian Trail is a single footpath, but it is not a single piece of land. The National Park Service administers a protected corridor, and the Trail also passes through seven National Park Service units, six national forests, and many state parks, state forests, game lands and smaller public and private parcels. Whoever manages the ground under your feet sets the rule.",
+      "The Appalachian Trail is a single footpath, but it is not a single piece of land. The National Park Service administers a protected corridor, and the Trail also passes through seven National Park Service units, six national forests, and many State parks, State forests, game lands and smaller public and private parcels. Whoever manages the ground under your feet sets the rule.",
       "That is why one overlook can allow scattering while the summit a few miles away does not, or has no published rule at all.",
       "The Appalachian Trail Conservancy, the nonprofit that coordinates care of the Trail, does not own most of this land and has not published a position on scattering ashes. Its Leave No Trace guidance asks hikers to leave natural and historical objects where they find them, which is a good guide for any ceremony.",
       "The national forests along the Trail have not published rules on scattering ashes either, and some national forests elsewhere in the country say it is not authorized. That is why every national forest place in this guide is marked Unconfirmed, and why we give the ranger district to call."
@@ -49,7 +49,7 @@
       "A place on the Appalachian Trail can hold a whole life's worth of memories. Taking someone there one last time, and doing it in a way that respects the land and the people who care for it, is a gift to them and to every family who comes after you."
     ],
     "quickAnswer": [
-      "The Appalachian Trail runs through 14 states, and many of public agencies manage the land it crosses. There is no single rule for scattering ashes on the Trail. Shenandoah National Park, the Blue Ridge Parkway and the National Park Service's own Appalachian Trail lands allow it without a permit under strict conditions. Great Smoky Mountains National Park and Harpers Ferry require permission. New York State Parks do not allow it unless the state approves. For most national forests and state lands along the Trail, no published rule could be found, so the only safe answer is to ask the land manager first."
+      "The Appalachian Trail runs through 14 States, and many of public agencies manage the land it crosses. There is no single rule for scattering ashes on the Trail. Shenandoah National Park, the Blue Ridge Parkway and the National Park Service's own Appalachian Trail lands allow it without a permit under strict conditions. Great Smoky Mountains National Park and Harpers Ferry require permission. New York State Parks do not allow it unless the State approves. For most national forests and State lands along the Trail, no published rule could be found, so the only safe answer is to ask the land manager first."
     ]
   },
   "states": [
@@ -78,7 +78,7 @@
       "order": 3,
       "heading": "Tennessee and the Great Smoky Mountains",
       "intro": [
-        "The Trail follows the Tennessee and North Carolina state line through Great Smoky Mountains National Park. The park allows scattering with a free Letter of Permission that you download from the park's website and carry with you. The park publishes two sets of distances. Its Letter of Permission (July 2026) asks you to stay 300 feet from buildings, towers, historic sites and cemeteries, 150 feet from roads, trails, campgrounds and picnic areas, and 150 feet from water. The park's own rulebook, the Superintendent's Compendium (updated June 2026), lists 200 feet, 100 feet and 150 feet for the same places. Following the letter's distances satisfies both, and the park can answer questions at (865) 436-1200. No birds, butterflies or other objects may be released, and a group of more than 25 people needs a Special Use Permit."
+        "The Trail follows the Tennessee and North Carolina State line through Great Smoky Mountains National Park. The park allows scattering with a free Letter of Permission that you download from the park's website and carry with you. The park publishes two sets of distances. Its Letter of Permission (July 2026) asks you to stay 300 feet from buildings, towers, historic sites and cemeteries, 150 feet from roads, trails, campgrounds and picnic areas, and 150 feet from water. The park's own rulebook, the Superintendent's Compendium (updated June 2026), lists 200 feet, 100 feet and 150 feet for the same places. Following the letter's distances satisfies both, and the park can answer questions at (865) 436-1200. No birds, butterflies or other objects may be released, and a group of more than 25 people needs a Special Use Permit."
       ],
       "held": [],
       "count": 4
@@ -88,7 +88,7 @@
       "order": 4,
       "heading": "Virginia",
       "intro": [
-        "Virginia holds more of the Trail than any other state, and three National Park Service units with clear, published rules.",
+        "Virginia holds more of the Trail than any other State, and three National Park Service units with clear, published rules.",
         "Shenandoah National Park allows scattering without a permit: pulverized remains, on the ground at least 100 feet from any trail, road, developed facility or water, spread so they do not collect, no scattering from the air, and nothing left behind. A permit is needed for ceremonies or gatherings that might affect park operations. The park entrance fee applies. Call (540) 999-3500 with questions.",
         "The Blue Ridge Parkway allows scattering without a permit for groups of 25 or fewer, pulverized, at least 100 feet from trails, roads, developed facilities and water. It is not allowed at Craggy Gardens, Devils Courthouse or Rough Ridge. Call 828 348-3400."
       ],
@@ -110,7 +110,7 @@
       "order": 6,
       "heading": "Maryland",
       "intro": [
-        "We could not verify a Maryland Department of Natural Resources rule on scattering ashes on an official state page, so the Maryland state park destinations are Unconfirmed: places for the remembrance, with the ashes brought back and scattered where it is allowed. The nearby C&O Canal National Historical Park, run by the National Park Service, allows scattering with its free letter permit: notify the permits office in advance, receive a permit number, and stay at least 50 feet from the towpath, roads, trails and the Potomac River."
+        "We could not verify a Maryland Department of Natural Resources rule on scattering ashes on an official State page, so the Maryland State park destinations are Unconfirmed: places for the remembrance, with the ashes brought back and scattered where it is allowed. The nearby C&O Canal National Historical Park, run by the National Park Service, allows scattering with its free letter permit: notify the permits office in advance, receive a permit number, and stay at least 50 feet from the towpath, roads, trails and the Potomac River."
       ],
       "held": [],
       "count": 3
@@ -138,7 +138,7 @@
       "order": 9,
       "heading": "New York",
       "intro": [
-        "New York State Parks does not allow ashes to be released in state parks unless the Office of Parks, Recreation and Historic Preservation officially approves."
+        "New York State Parks does not allow ashes to be released in State parks unless the Office of Parks, Recreation and Historic Preservation officially approves."
       ],
       "held": [],
       "count": 1
@@ -730,11 +730,11 @@
       "distance": 8,
       "distanceSource": "NPS (OFFICIAL, fetched): 8 mi round trip from Newfound Gap",
       "elevation": 1640,
-      "elevationSource": "Tennessee state trail sheet for Charlies Bunion (8.1 mi round trip) [official source, via search summary]",
+      "elevationSource": "Tennessee State trail sheet for Charlies Bunion (8.1 mi round trip) [official source, via search summary]",
       "time": null,
       "difficulty": 5,
       "difficultyWord": "Strenuous",
-      "difficultySource": "Strenuous: Tennessee state trail sheet [official source, via search summary]",
+      "difficultySource": "Strenuous: Tennessee State trail sheet [official source, via search summary]",
       "terrain": null,
       "accessibility": null,
       "seasonal": null,
@@ -1379,7 +1379,7 @@
       ],
       "why": "The Trail crosses open, rocky highlands where wild ponies graze, a landscape unlike any other destination in this guide.",
       "ceremony": "Walk out into the highlands together and stop where the views open up. Do not feed or touch the ponies. Overnight parking needs a reservation.",
-      "scatterPlan": "Neither Virginia State Parks nor the Jefferson National Forest publishes a scattering rule, so keep your loved one's ashes sealed in an unbreakable urn and bring them back with you. The closest verified option in this guide is the Blue Ridge Parkway, which allows scattering without a permit for groups of 25 or fewer, at least 100 feet from trails, roads, developed facilities and water, everywhere except Craggy Gardens, Devils Courthouse and Rough Ridge. The state park office can answer questions about its own land."
+      "scatterPlan": "Neither Virginia State Parks nor the Jefferson National Forest publishes a scattering rule, so keep your loved one's ashes sealed in an unbreakable urn and bring them back with you. The closest verified option in this guide is the Blue Ridge Parkway, which allows scattering without a permit for groups of 25 or fewer, at least 100 feet from trails, roads, developed facilities and water, everywhere except Craggy Gardens, Devils Courthouse and Rough Ridge. The State park office can answer questions about its own land."
     },
     {
       "id": "vi-mcafee-knob",
@@ -1756,9 +1756,9 @@
       "category": "accessible",
       "onAT": "On A.T.",
       "landManager": "Maryland DNR, Gathland State Park",
-      "landManagerEvidence": "v6 inventory (ATC state guide)",
+      "landManagerEvidence": "v6 inventory (ATC State guide)",
       "distance": 0.5,
-      "distanceSource": "v6 inventory (ATC state guide)",
+      "distanceSource": "v6 inventory (ATC State guide)",
       "elevation": null,
       "elevationSource": "Not established",
       "time": null,
@@ -1822,7 +1822,7 @@
       "description": [
         "About half a mile on the Trail, the War Correspondents Memorial Arch stands at Crampton Gap, a tall stone memorial in a quiet park setting. For a family remembering someone who served or told stories for a living, it carries special meaning."
       ],
-      "why": "The memorial arch stands in a state park with parking, an accessible restroom and drinking water, about half a mile on the Trail.",
+      "why": "The memorial arch stands in a State park with parking, an accessible restroom and drinking water, about half a mile on the Trail.",
       "ceremony": "Gather by the arch for your remembrance. The park has parking, an accessible restroom and drinking water.",
       "scatterPlan": "No Maryland Department of Natural Resources rule on scattering ashes could be verified on an official page. Keep your loved one's ashes sealed in an unbreakable urn, bring them back with you, and scatter at C&O Canal National Historical Park, which allows scattering with its free letter permit: notify the permits office in advance at (301) 745-5815, receive a permit number, and stay at least 50 feet from the towpath, roads, trails and the Potomac River."
     },
@@ -1835,9 +1835,9 @@
       "category": "accessible",
       "onAT": "On A.T.",
       "landManager": "Maryland DNR, Washington Monument State Park",
-      "landManagerEvidence": "v6 inventory (ATC state guide)",
+      "landManagerEvidence": "v6 inventory (ATC State guide)",
       "distance": 0.4,
-      "distanceSource": "v6 inventory (ATC state guide)",
+      "distanceSource": "v6 inventory (ATC State guide)",
       "elevation": null,
       "elevationSource": "Not established",
       "time": null,
@@ -2234,7 +2234,7 @@
         "remembranceOnly": true,
         "remembranceNote": null,
         "alternative": null,
-        "conditions": "No published rule. The pond is water and a protected natural area; ask the state forest office before any ceremony.",
+        "conditions": "No published rule. The pond is water and a protected natural area; ask the State forest office before any ceremony.",
         "contact": "Worthington State Forest office: 908-841-9575",
         "sourceUrls": [
           {
@@ -2315,7 +2315,7 @@
         "remembranceOnly": true,
         "remembranceNote": "unless OPRHP approves",
         "alternative": null,
-        "conditions": "NY State Parks: ashes may not be released in state parks (9 NYCRR 375.1) unless officially approved by OPRHP. Ask the park before planning.",
+        "conditions": "NY State Parks: ashes may not be released in State parks (9 NYCRR 375.1) unless officially approved by OPRHP. Ask the park before planning.",
         "contact": "NY State Parks (OPRHP) park office",
         "sourceUrls": [
           {
@@ -2364,7 +2364,7 @@
       ],
       "why": "Perkins Memorial Drive leads close to the summit, and the Appalachian Trail Conservancy lists accessible parking spaces in the summit lot.",
       "ceremony": "This is a drive-up remembrance that everyone can reach: gather by the tower and share the view. The drive is open April 1 through November 30, weather permitting.",
-      "scatterPlan": "New York State Parks does not allow ashes to be released in state parks unless the Office of Parks, Recreation and Historic Preservation officially approves. Keep your loved one's ashes sealed in an unbreakable urn and bring them back with you, or ask the park office in advance for that approval."
+      "scatterPlan": "New York State Parks does not allow ashes to be released in State parks unless the Office of Parks, Recreation and Historic Preservation officially approves. Keep your loved one's ashes sealed in an unbreakable urn and bring them back with you, or ask the park office in advance for that approval."
     },
     {
       "id": "ma-mount-greylock-summit",
@@ -2446,7 +2446,7 @@
       },
       "verification": "unverified",
       "description": [
-        "Mount Greylock is the highest point in Massachusetts, crowned by the Veterans War Memorial Tower, and the Trail crosses the summit. The summit road makes it reachable for everyone; hikers can take the state's 6.2-mile suggested day hike."
+        "Mount Greylock is the highest point in Massachusetts, crowned by the Veterans War Memorial Tower, and the Trail crosses the summit. The summit road makes it reachable for everyone; hikers can take the State's 6.2-mile suggested day hike."
       ],
       "why": "A summit road reaches the top of the highest point in Massachusetts, so the family can drive to the memorial tower.",
       "ceremony": "Gather by the memorial tower, a fitting place to honor a veteran or anyone who loved the hills. Massachusetts DCR says groups may need a special use permit, so call the reservation before a larger gathering.",
@@ -2556,7 +2556,7 @@
         "remembranceOnly": true,
         "remembranceNote": null,
         "alternative": null,
-        "conditions": "Neither the Forest Service nor New Hampshire State Parks publishes a rule. The alpine plants on the ridge are fragile; call the district office and the state park before any ceremony.",
+        "conditions": "Neither the Forest Service nor New Hampshire State Parks publishes a rule. The alpine plants on the ridge are fragile; call the district office and the State park before any ceremony.",
         "contact": "White Mountain National Forest, Pemigewasset Ranger District: (603) 536-6100",
         "sourceUrls": [
           {

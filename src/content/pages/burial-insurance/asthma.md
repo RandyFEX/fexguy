@@ -141,7 +141,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Asthma underwriting &amp; medication history</h2>
 
@@ -232,7 +232,7 @@ sidebar: true
 
 <h3>Does it matter if my asthma is considered a lung disease when applying for burial insurance?</h3>
 
-<p>The specific way an insurance company classifies your asthma determines the monthly premium you pay and the plan tier you qualify for. Some applications group asthma under a broad “<a href="/burial-insurance/respiratory-lung-conditions/" target="_blank" rel="noreferrer noopener">lung disease</a>” question that includes serious conditions like <a href="/burial-insurance/copd/" target="_blank" rel="noreferrer noopener">COPD</a> or <a href="/burial-insurance/emphysema/" target="_blank" rel="noreferrer noopener">emphysema</a>. Here is the part they do not tell you in the TV commercials: being lumped in with COPD can lead to higher premiums. However, many specialized carriers distinguish between asthma and chronic obstructive disease. I help you find those specific companies so you do not pay a “convenience tax” for a more serious condition you do not even have.</p>
+<p>The specific way an insurance company classifies your asthma determines the monthly premium you pay and the plan tier you qualify for. Some applications group asthma under a broad “<a href="/burial-insurance/respiratory-lung-conditions/" target="_blank" rel="noreferrer noopener">lung disease</a>” question that includes serious conditions like COPD or <a href="/burial-insurance/emphysema/" target="_blank" rel="noreferrer noopener">emphysema</a>. Here is the part they do not tell you in the TV commercials: being lumped in with COPD can lead to higher premiums. However, many specialized carriers distinguish between asthma and chronic obstructive disease. I help you find those specific companies so you do not pay a “convenience tax” for a more serious condition you do not even have.</p>
 
 <h3>Will using a rescue inhaler disqualify me from immediate burial insurance coverage?</h3>
 
@@ -260,4 +260,4 @@ sidebar: true
 
 <h3>Will my burial insurance claim be denied if I die from an asthma attack?</h3>
 
-<p>The insurance company will not deny a claim for an asthma attack as long as you provided honest and accurate information on your initial application. Burial insurance is a form of whole <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">life insurance</a> that pays out for any valid cause of death once the policy is active. If you have an immediate level policy, the full benefit is paid even if the attack occurs shortly after the policy starts. If you have a graded policy and pass away during the first 2 years, your beneficiaries typically receive a refund of all your premiums plus interest. This ensures your family is never left empty-handed</p>
+<p>The insurance company will not deny a claim for an asthma attack as long as you provided honest and accurate information on your initial application. Burial insurance is a form of whole life insurance that pays out for any valid cause of death once the policy is active. If you have an immediate level policy, the full benefit is paid even if the attack occurs shortly after the policy starts. If you have a graded policy and pass away during the first 2 years, your beneficiaries typically receive a refund of all your premiums plus interest. This ensures your family is never left empty-handed</p>

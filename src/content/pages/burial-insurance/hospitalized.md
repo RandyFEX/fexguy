@@ -68,7 +68,7 @@ sidebar: true
 
 <p><strong>AGE:</strong> Most companies offering guaranteed issue burial insurance accept applicants 50-85 years old, although some companies have their age requirements.</p>
 
-<p><br><strong>STATE AVAILABILITY:</strong> Some insurance companies are not licensed in every state. Ensure the company is licensed in your state before applying for coverage.</p>
+<p><br><strong>STATE AVAILABILITY:</strong> Some insurance companies are not licensed in every State. Ensure the company is licensed in your State before applying for coverage.</p>
 
 <p><br><strong>ABILITY TO ENTER A LEGAL CONTRACT: </strong>Mental capacity to enter into a legal contract is one of the requirements to qualify for burial insurance. </p>
 
@@ -77,7 +77,7 @@ sidebar: true
 <h2 id="understanding-guaranteed-issue-insurance"><br><br><strong>What you must understand about guaranteed issue burial insurance  </strong></h2>
 
 <p>Most guaranteed acceptance life insurance companies will
-only require your age, gender, resident state information, and whether or not
+only require your age, gender, resident State information, and whether or not
 you use tobacco products. The application process is simple and
 straightforward.</p>
 

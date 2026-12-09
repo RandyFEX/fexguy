@@ -56,7 +56,7 @@ sidebar: true
 
 <p><br><strong>MARIJUANA USE</strong></p>
 
-<p>Medical and recreational marijuana use has been legalized in 33 states (when this article was written). Because of this, life insurance companies have become more lenient in their underwriting procedures for marijuana users.</p>
+<p>Medical and recreational marijuana use has been legalized in 33 States (when this article was written). Because of this, life insurance companies have become more lenient in their underwriting procedures for marijuana users.</p>
 
 <p>Life insurance is now available for medical marijuana at smoker rates and for recreational use.</p>
 

@@ -78,7 +78,7 @@ sidebar: true
 
 <p><strong>Final Expense Product: </strong><a href="https://trinitylifeinsurance.com/" target="_blank" rel="noreferrer noopener">Golden Eagle Final Expense</a></p>
 
-<p><a href="/trinity-life-insurance-review/" target="_blank" rel="noreferrer noopener">Trinity Life Insurance</a> Company offers their Golden Eagle final expense plan with first-day coverage for people 50-85 years old.  </p>
+<p>Trinity Life Insurance Company offers their Golden Eagle final expense plan with first-day coverage for people 50-85 years old.  </p>
 
 <p>They have has flexible underwriting, and most health conditions qualify for first-day coverage.  They also have an easy same-day application and phone approval process (Trinity Life &amp; Family Benefit Life use the same application questions). </p>
 
@@ -96,7 +96,7 @@ sidebar: true
 <p><strong>CONS:</strong></p>
 
 <ul>
-<li>Products not available in all states</li>
+<li>Products not available in all States</li>
 <li>They do not accept check or money order payments by mail (must have checking or savings account)</li>
 </ul>
 
@@ -123,7 +123,7 @@ sidebar: true
 
 <ul>
 <li>Some of the best rates in the entire insurance industry</li>
-<li>Rates are determined by age, health, gender, state, and the coverage amount</li>
+<li>Rates are determined by age, health, gender, State, and the coverage amount</li>
 </ul>
 
 <p class="quote-cta"><a class="button-link" href="#quote">GET TRINITY LIFE QUOTE</a></p>
@@ -142,7 +142,7 @@ sidebar: true
 
 <p><strong>Final Expense Product: </strong>Golden Eagle Final Expense</p>
 
-<p><a href="/family-benefit-life-burial-insurance-review/" target="_blank" rel="noreferrer noopener">Family Benefit Life</a> offers their <a href="https://familybenefitlife.com/" target="_blank" rel="noreferrer noopener">Golden Eagle</a> final expense plan with first-day coverage for people 50-85 years old.  </p>
+<p>Family Benefit Life offers their <a href="https://familybenefitlife.com/" target="_blank" rel="noreferrer noopener">Golden Eagle</a> final expense plan with first-day coverage for people 50-85 years old.  </p>
 
 <p>They have has flexible underwriting, and most health conditions qualify for first-day coverage.  They also have an easy same-day application and phone approval process (Trinity Life &amp; Family Benefit Life use the same application questions). </p>
 
@@ -160,7 +160,7 @@ sidebar: true
 <p><strong>CONS:</strong></p>
 
 <ul>
-<li>Products not available in all states</li>
+<li>Products not available in all States</li>
 <li>They do not accept check or money order payments by mail (must have a checking or savings account)</li>
 </ul>
 
@@ -187,7 +187,7 @@ sidebar: true
 
 <ul>
 <li>Some of the best rates in the entire insurance industry</li>
-<li>Rates are determined by age, health, gender, state, and the coverage amount</li>
+<li>Rates are determined by age, health, gender, State, and the coverage amount</li>
 </ul>
 
 <p class="quote-cta"><a class="button-link" href="#quote">GET FAMILY BENEFIT LIFE QUOTE</a></p>
@@ -235,7 +235,7 @@ sidebar: true
 <p><strong>CONS:</strong></p>
 
 <ul>
-<li>Products not available in all states</li>
+<li>Products not available in all States</li>
 <li>The lowest amount of coverage available is $7,000 (but they do go up to $30,000)</li>
 <li>They do not accept check or money order payments by mail (must have a checking or savings account)</li>
 </ul>
@@ -259,7 +259,7 @@ sidebar: true
 
 <ul>
 <li>Great rates…especially for people with specific medical problems</li>
-<li>Rates are determined by age, health, gender, state, and the coverage amount</li>
+<li>Rates are determined by age, health, gender, State, and the coverage amount</li>
 </ul>
 
 <p class="quote-cta"><a class="button-link" href="#quote">GET ROYAL NEIGHBORS QUOTE</a></p>
@@ -278,7 +278,7 @@ sidebar: true
 
 <p><strong>Final Expense Product:</strong> Living Promise</p>
 
-<p><a rel="noreferrer noopener" href="/mutual-of-omaha-burial-insurance/" target="_blank">Mutual of Omaha</a>&#160;has a whole life final expense insurance policy called Living Promise. Mutual of Omaha burial insurance is a whole life final expense policy that builds cash value.</p>
+<p>Mutual of Omaha&#160;has a whole life final expense insurance policy called Living Promise. Mutual of Omaha burial insurance is a whole life final expense policy that builds cash value.</p>
 
 <p>Living Promise is available for ages 45 to 85, with no separate classifications for a smoker. You can buy $2,000 to $40,000 coverage. The Living Promise offers a great level of benefits policy.</p>
 
@@ -328,7 +328,7 @@ sidebar: true
 
 <ul>
 <li>Competitive rates in the insurance industry</li>
-<li>Rates are determined by age, health, gender, state, and the coverage amount</li>
+<li>Rates are determined by age, health, gender, State, and the coverage amount</li>
 </ul>
 
 <p class="quote-cta"><a class="button-link" href="#quote">GET MUTUAL OF OMAHA QUOTE</a></p>
@@ -351,7 +351,7 @@ sidebar: true
 
 <p>They often have the best pricing for tobacco users. If you smoke cigarettes or chew tobacco, they are a good company to price check, especially if you qualify for the immediate benefit plan.</p>
 
-<p><a href="/burial-insurance/american-amicable-life-insurance-review/" target="_blank" rel="noreferrer noopener">American Amicable</a> also has many riders. If you’re after the additional benefits the riders provide, their burial insurance plans make the most sense.</p>
+<p>American Amicable also has many riders. If you’re after the additional benefits the riders provide, their burial insurance plans make the most sense.</p>
 
 <p><strong>PROS:</strong></p>
 
@@ -368,7 +368,7 @@ sidebar: true
 <p><strong>CONS:</strong></p>
 
 <ul>
-<li>Products not available in all states</li>
+<li>Products not available in all States</li>
 <li>3-year lookback on some health conditions (whereas other companies only have 2-year lookback periods)</li>
 <li>Not good for large/obese people because they use height and weight charts to qualify people for coverage</li>
 <li>They do not accept check or money order payments by mail (must have a checking or savings account)</li>
@@ -395,7 +395,7 @@ sidebar: true
 
 <ul>
 <li>Good rates in the insurance industry</li>
-<li>Rates are determined by age, health, gender, state, and the coverage amount</li>
+<li>Rates are determined by age, health, gender, State, and the coverage amount</li>
 </ul>
 
 <p class="quote-cta"><a class="button-link" href="#quote">GET AMERICAN AMICABLE QUOTE</a></p>
@@ -416,7 +416,7 @@ sidebar: true
 
 <p>American Continental Insurance Company provides Aetna’s final expense insurance.</p>
 
-<p><a href="/aetna-burial-insurance-review/" target="_blank" rel="noreferrer noopener">Aetna</a> is among the few companies offering coverage to people up to 89 years old; this feature allows them to offer great value to many seniors looking for final expense coverage.</p>
+<p>Aetna is among the few companies offering coverage to people up to 89 years old; this feature allows them to offer great value to many seniors looking for final expense coverage.</p>
 
 <p>The Aetna burial life insurance is a whole life insurance policy guaranteed up to age 121. The premiums and the death benefit are level and will never change as long as premiums are paid. The policy builds cash value that can be used to cover premiums if there is enough money in the account. You can withdraw funds or take a loan against the cash value.</p>
 
@@ -436,7 +436,7 @@ sidebar: true
 <p><strong>CONS:</strong></p>
 
 <ul>
-<li>Products not available in all states</li>
+<li>Products not available in all States</li>
 <li>They do not accept check or money order payments by mail (must have a checking or savings account)</li>
 </ul>
 
@@ -460,7 +460,7 @@ sidebar: true
 
 <ul>
 <li>Some of the best rates in the entire insurance industry</li>
-<li>Rates are determined by age, health, gender, state, and the coverage amount</li>
+<li>Rates are determined by age, health, gender, State, and the coverage amount</li>
 </ul>
 
 <p class="quote-cta"><a class="button-link" href="#quote">GET AETNA QUOTE</a></p>
@@ -505,7 +505,7 @@ sidebar: true
 <p><strong>CONS:</strong></p>
 
 <ul>
-<li>Products not available in all states</li>
+<li>Products not available in all States</li>
 <li>They do not accept check or money order payments by mail (must have a checking or savings account)</li>
 </ul>
 
@@ -532,7 +532,7 @@ sidebar: true
 
 <ul>
 <li>Some of the best rates in the entire insurance industry</li>
-<li>Rates are determined by age, health, gender, state, and the coverage amount</li>
+<li>Rates are determined by age, health, gender, State, and the coverage amount</li>
 </ul>
 
 <p>This is an excellent plus since these medical conditions will result in a waiting period with other companies.</p>
@@ -575,7 +575,7 @@ sidebar: true
 <p><strong>CONS:</strong></p>
 
 <ul>
-<li>Products not available in all states</li>
+<li>Products not available in all States</li>
 <li>Their customer service is sometimes difficult to get in touch with for policy updates and changes</li>
 </ul>
 
@@ -601,7 +601,7 @@ sidebar: true
 <ul>
 <li>Good rates in the insurance industry</li>
 <li>Their non-smoker tobacco rates are terrific compared to other insurance companies</li>
-<li>Rates are determined by age, health, gender, state, and the coverage amount</li>
+<li>Rates are determined by age, health, gender, State, and the coverage amount</li>
 </ul>
 
 <p class="quote-cta"><a class="button-link" href="#quote">GET PROSPERITY LIFE QUOTE</a></p>
@@ -639,7 +639,7 @@ sidebar: true
 <p><strong>CONS:</strong></p>
 
 <ul>
-<li>Products not available in all states</li>
+<li>Products not available in all States</li>
 <li>They do not accept check or money order payments by mail (must have a checking or savings account)</li>
 </ul>
 
@@ -661,7 +661,7 @@ sidebar: true
 
 <ul>
 <li>Some of the best rates in the insurance industry</li>
-<li>Rates are determined by age, health, gender, state, and the coverage amount</li>
+<li>Rates are determined by age, health, gender, State, and the coverage amount</li>
 </ul>
 
 <p class="quote-cta"><a class="button-link" href="#quote">GET GUARANTEE TRUST LIFE QUOTE</a></p>
@@ -695,7 +695,7 @@ sidebar: true
 <li>Accidental death coverage is provided for the full face amount from the first day.</li>
 <li>100% Return of premium if death occurs in the first 24 months</li>
 <li>Terminal Illness &amp; Chronic Illness rides included for free</li>
-<li>Available in almost all states</li>
+<li>Available in almost all States</li>
 </ul>
 
 <p><strong>CONS:</strong></p>
@@ -729,14 +729,14 @@ sidebar: true
 <p><strong>PRICING:</strong></p>
 
 <ul>
-<li>Rates are determined by age, health, gender, state, and the coverage amount</li>
+<li>Rates are determined by age, health, gender, State, and the coverage amount</li>
 </ul>
 
 <p class="quote-cta"><a class="button-link" href="#quote">GET COREBRIDGE QUOTE</a></p>
 
 <p><strong>ALSO WORTH CONSIDERING (NOT PART OF THE RANKED LIST): GERBER LIFE GUARANTEED LIFE INSURANCE</strong></p>
 
-<p>Gerber Life Insurance Company is another guaranteed issue specialist worth comparing if you can’t qualify for 1st-day coverage. Its Guaranteed Life Insurance plan asks no health questions and requires no medical exam, and it is generally available for ages 50 to 80 with $5,000 to $25,000 of coverage (ages, amounts, and availability vary by state). If death from natural causes happens in the first two years, Gerber pays back the premiums plus 10%; an accidental death pays the full benefit. After two years, the full benefit is paid. Like any guaranteed issue plan, it costs more than a plan with health questions, so it makes sense only when 1st-day coverage isn’t available to you.</p>
+<p>Gerber Life Insurance Company is another guaranteed issue specialist worth comparing if you can’t qualify for 1st-day coverage. Its Guaranteed Life Insurance plan asks no health questions and requires no medical exam, and it is generally available for ages 50 to 80 with $5,000 to $25,000 of coverage (ages, amounts, and availability vary by State). If death from natural causes happens in the first two years, Gerber pays back the premiums plus 10%; an accidental death pays the full benefit. After two years, the full benefit is paid. Like any guaranteed issue plan, it costs more than a plan with health questions, so it makes sense only when 1st-day coverage isn’t available to you.</p>
 
 <h2 id="fearful-4"><strong>Our “Fearful 4” final expense policies</strong></h2>
 

@@ -48,7 +48,7 @@ sidebar: true
 
 <h2 id="what-is-cash-value-life-insurance"><br><strong>What is cash value life insurance?</strong></h2>
 
-<p>Permanent life insurance policies are also called cash value life insurance. Unlike <a href="/term-life-conversion-to-whole-life/" target="_blank" rel="noreferrer noopener">term life insurance</a> which only pays the death benefit during the policy term, permanent life insurance pays out the benefit no matter when you die.</p>
+<p>Permanent life insurance policies are also called cash value life insurance. Unlike term life insurance which only pays the death benefit during the policy term, permanent life insurance pays out the benefit no matter when you die.</p>
 
 <p>Cash value insurance has higher premiums than term insurance because of the investment-style savings component. Part of the premium in cash value insurance goes into a separate account that builds cash value.</p>
 

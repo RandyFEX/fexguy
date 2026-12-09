@@ -81,7 +81,7 @@ sidebar: true
 
 <p>Insurers evaluate how overlapping health profiles influence the total insurance risk for every applicant. If you have Chronic Bronchitis along with minor issues like high cholesterol, your coverage usually remains easy to get and very affordable because these conditions are easily managed. However, if you also have congestive heart failure or circulation problems, the insurance company may need to pivot to a different plan.</p>
 
-<p>It is very important to lock in your protection now while you are still healthy enough to qualify for a good plan. Controlled Chronic Bronchitis qualifies seniors for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>, even with secondary health issues.</p>
+<p>It is very important to lock in your protection now while you are still healthy enough to qualify for a good plan. Controlled Chronic Bronchitis qualifies seniors for immediate level burial insurance coverage, even with secondary health issues.</p>
 
 <h2>Other common health issues with chronic bronchitis</h2>
 
@@ -139,7 +139,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Chronic bronchitis underwriting &amp; medication history</h2>
 
@@ -274,7 +274,7 @@ sidebar: true
 
 <h3>What happens if my chronic bronchitis is classified as COPD during a burial insurance application?</h3>
 
-<p>Insurance underwriters treat chronic bronchitis and COPD as the same medical risk because both conditions involve the long-term obstruction of your airways. Most 2026 applications combine <a href="/burial-insurance/copd/" target="_blank" rel="noreferrer noopener">COPD</a>, <a href="/burial-insurance/emphysema/" target="_blank" rel="noreferrer noopener">emphysema</a>, and chronic bronchitis into a single question. If you say “yes,” the company looks at how you manage the disease. They want to see that you stay out of the hospital and avoid supplemental oxygen. As long as your case is stable, this classification will not stop you from getting a policy that keeps your family’s inheritance intact.</p>
+<p>Insurance underwriters treat chronic bronchitis and COPD as the same medical risk because both conditions involve the long-term obstruction of your airways. Most 2026 applications combine COPD, <a href="/burial-insurance/emphysema/" target="_blank" rel="noreferrer noopener">emphysema</a>, and chronic bronchitis into a single question. If you say “yes,” the company looks at how you manage the disease. They want to see that you stay out of the hospital and avoid supplemental oxygen. As long as your case is stable, this classification will not stop you from getting a policy that keeps your family’s inheritance intact.</p>
 
 <h3>Does being hospitalized for chronic bronchitis affect burial insurance eligibility?</h3>
 

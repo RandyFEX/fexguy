@@ -86,7 +86,7 @@ sidebar: true
 
 <p>When you have heart disease alongside other conditions like diabetes or high blood pressure, insurance companies view the combined health profile as a higher total risk. Underwriters look at how these secondary issues impact your heart health, as managing multiple chronic illnesses simultaneously can complicate your overall recovery and long-term stability. These issues make heart problems more dangerous and harder to treat. If you have secondary issues like kidney disease or a history of a stroke, insurers will look at your total health to find the right price.</p>
 
-<p>In my experience, controlled angina qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with secondary health issues.</p>
+<p>In my experience, controlled angina qualifies people for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Other common health issues with angina</h2>
 
@@ -145,7 +145,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Angina underwriting &amp; medication history</h2>
 
@@ -169,7 +169,7 @@ sidebar: true
 </tr>
 <tr>
 <td>Recent Nitroglycerin Use or Current Isosorbide</td>
-<td>Graded, Modified, or Guaranteed Issue (narrow first-day exception in some states)</td>
+<td>Graded, Modified, or Guaranteed Issue (narrow first-day exception in some States)</td>
 <td>Varies</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@ sidebar: true
 
 <h3>James’s story</h3>
 
-<p>James had not experienced a chest pain episode for over three years. He was still carrying a nitroglycerin prescription just in case, but he never had to use it. I helped him apply to Trinity Life because they are very friendly to patients with stable <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">heart conditions</a>. He qualified for a $15,000 first-day coverage plan at a very low rate. This policy saved him 25% compared to the graded plans he saw online. Now his family has the money they need to pay off his final bills without any waiting period.</p>
+<p>James had not experienced a chest pain episode for over three years. He was still carrying a nitroglycerin prescription just in case, but he never had to use it. I helped him apply to Trinity Life because they are very friendly to patients with stable heart conditions. He qualified for a $15,000 first-day coverage plan at a very low rate. This policy saved him 25% compared to the graded plans he saw online. Now his family has the money they need to pay off his final bills without any waiting period.</p>
 
 <h3>Linda’s story</h3>
 

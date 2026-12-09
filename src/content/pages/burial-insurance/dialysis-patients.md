@@ -11,7 +11,7 @@ sidebar: true
 
 <h1>Burial Insurance For Dialysis Patients</h1>
 
-<p><strong>Here’s the Bottom Line:</strong><br>• Dialysis usually limits you to guaranteed issue life insurance policies<br>• A narrow first-day coverage exception may be available in certain states, depending on your eligibility<br>• Most plans come with a 2-year waiting period before full payout<br>• Coverage amounts are small and may not cover all expenses<br>• You’ll pay higher premiums due to increased health risk<br>• Applying for traditional coverage will almost always lead to denial</p>
+<p><strong>Here’s the Bottom Line:</strong><br>• Dialysis usually limits you to guaranteed issue life insurance policies<br>• A narrow first-day coverage exception may be available in certain States, depending on your eligibility<br>• Most plans come with a 2-year waiting period before full payout<br>• Coverage amounts are small and may not cover all expenses<br>• You’ll pay higher premiums due to increased health risk<br>• Applying for traditional coverage will almost always lead to denial</p>
 
 <p>Getting burial insurance for dialysis patients is possible, but your options are limited. Burial insurance is a type of whole life insurance designed for people with serious health issues, including kidney failure. If you’re on dialysis, most companies won’t approve you for traditional or first-day coverage plans. However, there is an insurance company that may approve dialysis patients for first-day coverage, depending on their eligibility. Otherwise, you’ll usually qualify for guaranteed issue policies, which don’t ask health questions but include a 2-year waiting period before full benefits pay out. Coverage amounts are also smaller, typically meant just for funeral costs, not large financial needs.</p>
 
@@ -72,7 +72,7 @@ sidebar: true
 
 <h2 id="best-insurance-option"><strong>What is my best insurance option if I’m on dialysis?</strong></h2>
 
-<p>So, your kidneys are kaput and you’re hooked up to a dialysis machine? Well, good news (kinda): you might still snag that first-day coverage insurance in certain states if you’re playing by your doctor’s rules, like staying under their care and taking your prescribed medication. Just make sure you’re following their orders like a good patient who wants to live a long time.</p>
+<p>So, your kidneys are kaput and you’re hooked up to a dialysis machine? Well, good news (kinda): you might still snag that first-day coverage insurance in certain States if you’re playing by your doctor’s rules, like staying under their care and taking your prescribed medication. Just make sure you’re following their orders like a good patient who wants to live a long time.</p>
 
 <h2 id="types-of-burial-insurance"><strong>What are the types of burial insurance available for dialysis patients?</strong></h2>
 

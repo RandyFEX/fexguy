@@ -171,7 +171,7 @@ sidebar: true
 
 <h2><strong>How Globe Life advertising is designed to mislead buyers</strong></h2>
 
-<p>Some companies often use phrases like “state-regulated life insurance benefits” or “coverage available in your area.” Those words are carefully chosen to make the reader believe the offer is part of a state or federal benefit program.</p>
+<p>Some companies often use phrases like “state-regulated life insurance benefits” or “coverage available in your area.” Those words are carefully chosen to make the reader believe the offer is part of a State or federal benefit program.</p>
 
 <p>This advertising style is legal, but it is misleading.</p>
 
@@ -179,11 +179,11 @@ sidebar: true
 
 <p>That disclaimer is usually printed in small letters that most people never notice. The National Association of Insurance Commissioners (NAIC) has specifically warned consumers for years about this kind of marketing.</p>
 
-<p>Phrases such as “state-regulated” and “government-approved” are marketing language, not legal classifications. Every state regulates insurance, but the government does not endorse any company’s policy.</p>
+<p>Phrases such as “state-regulated” and “government-approved” are marketing language, not legal classifications. Every State regulates insurance, but the government does not endorse any company’s policy.</p>
 
-<p>These mailers target seniors because they are the most responsive group to official-looking offers. Many older adults assume that anything referencing their state or “government benefits” must be legitimate. By the time they realize the policy is private, they have already applied.</p>
+<p>These mailers target seniors because they are the most responsive group to official-looking offers. Many older adults assume that anything referencing their State or “government benefits” must be legitimate. By the time they realize the policy is private, they have already applied.</p>
 
-<p>If you ever receive a letter suggesting you qualify for a “state-regulated benefit,” take a moment to read the small print. You will almost always find that the offer is from a private insurance company, not your state or federal government.</p>
+<p>If you ever receive a letter suggesting you qualify for a “state-regulated benefit,” take a moment to read the small print. You will almost always find that the offer is from a private insurance company, not your State or federal government.</p>
 
 <hr>
 
@@ -203,7 +203,7 @@ sidebar: true
 
 <p>A 45-year-old buyer might start at around $10 to $15 per month for a small amount of coverage, but by the time they reach age 65, that same plan could cost hundreds of dollars.</p>
 
-<p>Since coverage ends at age 80 or 90, depending on your state, you could spend decades overpaying for a policy that disappears when you are most likely to need it.</p>
+<p>Since coverage ends at age 80 or 90, depending on your State, you could spend decades overpaying for a policy that disappears when you are most likely to need it.</p>
 
 <p>Globe Life’s whole life plans are not much better.</p>
 
@@ -296,7 +296,7 @@ sidebar: true
 
 <p>The company allows cancellations at any time; however, refunds are only available during the “free look” period, typically within the first thirty days.</p>
 
-<p>Most states require the insurer to refund your payment in full. After that, the refund depends on whether your policy is term or whole life.</p>
+<p>Most States require the insurer to refund your payment in full. After that, the refund depends on whether your policy is term or whole life.</p>
 
 <p>For term life coverage, you typically receive no refund after the free look period ends. Once the premium is paid, that money covers your insurance for the current month, and nothing carries forward.</p>
 
@@ -318,7 +318,7 @@ sidebar: true
 
 <p>Globe Life’s term policy renews every five years, and the premium increases each time. The increase is automatic. You do not have to file new paperwork or reapply, but you will pay more simply because you are older. That means your coverage becomes less affordable over time, even if your health never changes.</p>
 
-<p>Also, Globe Life term policies end at age 80 or 90, depending on your state. That is a problem for seniors who want coverage to handle final expenses or burial costs. Once the policy ends, there is no payout and no refund. If you live long enough to outlast the policy, you lose everything you’ve paid in.</p>
+<p>Also, Globe Life term policies end at age 80 or 90, depending on your State. That is a problem for seniors who want coverage to handle final expenses or burial costs. Once the policy ends, there is no payout and no refund. If you live long enough to outlast the policy, you lose everything you’ve paid in.</p>
 
 <p>Globe Life’s maximum term coverage typically caps at around $100,000. That might sound like a lot, but it is rarely enough to cover a full mortgage balance, replace income, or ensure long-term financial security for your family.</p>
 
@@ -479,13 +479,13 @@ sidebar: true
 
 <p>It holds an A rating from A.M. Best, indicating a strong ability to meet its financial obligations (AMBest.com). From a solvency standpoint, there is no concern about the company’s ability to pay claims.</p>
 
-<p>Globe Life operates under state insurance regulations. Every life insurance company must comply with the laws of the state where the policyholder lives.</p>
+<p>Globe Life operates under State insurance regulations. Every life insurance company must comply with the laws of the State where the policyholder lives.</p>
 
-<p>Globe Life And Accident Insurance Company is based (domiciled) in Nebraska, so the Nebraska Department of Insurance is its primary regulator, but the company must also comply with rules in each state where it sells policies. These state agencies oversee solvency, claim practices, and consumer complaints.</p>
+<p>Globe Life And Accident Insurance Company is based (domiciled) in Nebraska, so the Nebraska Department of Insurance is its primary regulator, but the company must also comply with rules in each State where it sells policies. These State agencies oversee solvency, claim practices, and consumer complaints.</p>
 
 <p>The National Association of Insurance Commissioners (NAIC) also plays a significant role in protecting consumers. The NAIC maintains a public database that tracks complaints, regulatory actions, and financial filings for all licensed insurers in the United States.</p>
 
-<p>Globe Life’s complaint ratio has remained above the national average in multiple reporting years. That statistic comes directly from state regulators, not competitors or review websites.</p>
+<p>Globe Life’s complaint ratio has remained above the national average in multiple reporting years. That statistic comes directly from State regulators, not competitors or review websites.</p>
 
 <p>A strong company rating should not be the deciding factor when buying life insurance. What matters most is how the policy performs for you and your family. A solid A.M. Best score does not stop rates from increasing or policies from expiring at age 80 or 90.</p>
 
@@ -495,15 +495,15 @@ sidebar: true
 
 <p>Many seniors believe Globe Life is connected to a government benefit program because of how its marketing looks.</p>
 
-<p>Some people say the mailers often use language such as “state-regulated life insurance” or “benefits available in your area.” That makes the offer sound like something official or sponsored by the state. It is not. Globe Life is a private company selling commercial insurance policies.</p>
+<p>Some people say the mailers often use language such as “state-regulated life insurance” or “benefits available in your area.” That makes the offer sound like something official or sponsored by the State. It is not. Globe Life is a private company selling commercial insurance policies.</p>
 
 <p>The Federal Trade Commission (FTC) monitors advertising to prevent outright deception, but there is a gray area between what is legal and what is misleading.</p>
 
 <p>As long as a company includes a disclaimer that it is not affiliated with the government, regulators allow the marketing to stand. The problem is that the disclaimer is often buried in small print or placed in a corner where most people never notice it.</p>
 
-<p>The National Association of Insurance Commissioners (NAIC) and several state insurance departments have issued warnings about “government look-alike” mailers.</p>
+<p>The National Association of Insurance Commissioners (NAIC) and several State insurance departments have issued warnings about “government look-alike” mailers.</p>
 
-<p>These are promotional materials designed to mimic official documents while technically staying within legal guidelines. They work because seniors tend to trust anything that references their state or uses a seal that resembles a government emblem.</p>
+<p>These are promotional materials designed to mimic official documents while technically staying within legal guidelines. They work because seniors tend to trust anything that references their State or uses a seal that resembles a government emblem.</p>
 
 <p>No private insurer, including Globe Life, can sell government-regulated life insurance. There are only a few true government life insurance programs in the United States, and they are limited to specific groups.</p>
 
@@ -628,7 +628,7 @@ sidebar: true
 
 <p>Finally, check the refund section of the contract.</p>
 
-<p>Globe Life’s term policies do not build cash value, and most whole life versions build very little. If you cancel, you likely receive nothing back unless you are still within the thirty-day free look period required by your state.</p>
+<p>Globe Life’s term policies do not build cash value, and most whole life versions build very little. If you cancel, you likely receive nothing back unless you are still within the thirty-day free look period required by your State.</p>
 
 <p>Reading the fine print before signing is not optional. It is the only way to know whether a policy will actually protect your family.</p>
 
@@ -640,7 +640,7 @@ sidebar: true
 <li>This is a modified premium term-to-age-90 product. Globe Life term insurance product terminates at age 90, after which you lose your coverage and won’t get your money back.</li>
 <li>The initial term period can either be 1,2,3,4 or 5 years. The first term depends on your issue age. If you were 55 years old when you purchased your plan, you would pay depending on your age bracket, which is 51-55. When you turn 56, you move into another age bracket, and your Globe Life price increases accordingly. In this case, the initial term period is only one year because you move into another age bracket when you turn 56.</li>
 <li>All renewal term periods begin at a 5-year plus one age (i.e., 21, 26, 31, 36…86) Just as in the case above when you turn 56, you will need to renew your term and pay the price increase for that particular age bracket. Your next term renewal will be when you turn 61 years old. You will notice that you need to pay a different premium as you age. The older you are, the more expensive the premiums become.</li>
-<li>The policy will terminate at the policy anniversary following the insured’s 90th birthday. Globe term life insurance policy is only available up to age 90 in most states. In Alabama, Georgia, Mississippi, Missouri, Oklahoma, South Carolina, Tennessee, Washington, D.C., and New York, Globe Life’s term policy ends at age 80 instead. Those who outlive their policy will no longer be covered.</li>
+<li>The policy will terminate at the policy anniversary following the insured’s 90th birthday. Globe term life insurance policy is only available up to age 90 in most States. In Alabama, Georgia, Mississippi, Missouri, Oklahoma, South Carolina, Tennessee, Washington, D.C., and New York, Globe Life’s term policy ends at age 80 instead. Those who outlive their policy will no longer be covered.</li>
 </ol>
 
 <hr>
@@ -649,7 +649,7 @@ sidebar: true
 
 <p>The first step is to read your policy carefully. Look at the renewal dates, premium schedule, and coverage limits. You will find that your term life rate increases every five years and that your policy expires at a certain age.</p>
 
-<p>If you are still in the first thirty days, you can use the free look period to cancel and receive a full refund. Every state requires this option, and Globe Life must honor it.</p>
+<p>If you are still in the first thirty days, you can use the free look period to cancel and receive a full refund. Every State requires this option, and Globe Life must honor it.</p>
 
 <p>If your policy has been active for longer, you can still cancel at any time; however, you may not receive a refund for any payments made beyond the current month.</p>
 
@@ -679,7 +679,7 @@ sidebar: true
 
 <p>Over the course of ten or twenty years, you could easily save thousands of dollars while maintaining stronger protection.</p>
 
-<p>Buying through an independent broker like Funeral Funds is what makes this possible. A broker can compare every company available in your state, explain the differences in underwriting, and help you lock in the best option for your health and budget.</p>
+<p>Buying through an independent broker like Funeral Funds is what makes this possible. A broker can compare every company available in your State, explain the differences in underwriting, and help you lock in the best option for your health and budget.</p>
 
 <p>Final expense insurance should make your life easier, not more expensive.</p>
 

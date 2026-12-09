@@ -63,7 +63,7 @@ sidebar: true
 
 <p>There are no annual increases and no surprises later. That level premium is one of the reasons seniors prefer these plans to term insurance, which may increase dramatically or end abruptly.</p>
 
-<p>Gender, state regulations, and tobacco use also shift the rates.</p>
+<p>Gender, State regulations, and tobacco use also shift the rates.</p>
 
 <p>Tobacco is the biggest driver after age because the difference between tobacco and non-tobacco pricing is wider as people get older. These differences add up over a lifetime, which is why applying sooner rather than later makes a meaningful difference.</p>
 
@@ -161,19 +161,19 @@ sidebar: true
 
 <h2><strong>State specific rules impact no exam final expense policies</strong></h2>
 
-<p>Every life insurance policy sold in the United States is regulated at the state level, and that includes no exam final expense plans.</p>
+<p>Every life insurance policy sold in the United States is regulated at the State level, and that includes no exam final expense plans.</p>
 
-<p>Each state has a Department of Insurance that oversees how policies are approved, marketed, and handled.</p>
+<p>Each State has a Department of Insurance that oversees how policies are approved, marketed, and handled.</p>
 
-<p>One of the most important state rules is the free look period.</p>
+<p>One of the most important State rules is the free look period.</p>
 
-<p>This is the window of time, often 10 to 30 days, during which a new policyholder can review the policy and cancel it for a full refund if anything does not match what was explained. The exact number of days depends on the state, and these rules are published publicly so consumers can verify them easily.</p>
+<p>This is the window of time, often 10 to 30 days, during which a new policyholder can review the policy and cancel it for a full refund if anything does not match what was explained. The exact number of days depends on the State, and these rules are published publicly so consumers can verify them easily.</p>
 
 <p>States also enforce clear guidelines around replacing an existing life insurance policy.<br><br>If someone already has coverage, the agent must complete required forms and disclosures so the consumer understands whether switching makes sense. This prevents people from being pressured into unnecessary changes that could cost them money or benefits.</p>
 
 <p>States regulate claim handling as well.</p>
 
-<p>While timelines vary, insurers are required to process claims promptly upon receipt of the necessary documents. Some states even require payment of interest if a claim is delayed beyond a certain number of days, giving families additional protection during a difficult time.</p>
+<p>While timelines vary, insurers are required to process claims promptly upon receipt of the necessary documents. Some States even require payment of interest if a claim is delayed beyond a certain number of days, giving families additional protection during a difficult time.</p>
 
 <p>These rules make sure that seniors are treated fairly and that companies cannot alter policy terms or practices without regulatory approval. Understanding these rules helps consumers know what to expect and gives them confidence in the policy they choose.</p>
 
@@ -183,9 +183,9 @@ sidebar: true
 
 <p>No exam final expense policies fall under the same regulatory structure as every other life insurance product, and that structure is built to protect consumers.</p>
 
-<p>State Departments of Insurance monitor licensing, continuing education, advertising practices, and complaint handling. Agents must be licensed in each state where they sell, and companies must meet strict filing requirements before they can offer any policy to the public.</p>
+<p>State Departments of Insurance monitor licensing, continuing education, advertising practices, and complaint handling. Agents must be licensed in each State where they sell, and companies must meet strict filing requirements before they can offer any policy to the public.</p>
 
-<p>The National Association of Insurance Commissioners develops standardized guidelines that many states adopt.</p>
+<p>The National Association of Insurance Commissioners develops standardized guidelines that many States adopt.</p>
 
 <p>These guidelines address how policies should be worded, how replacements must be handled, how complaints are investigated, and how insurers maintain financial reserves.</p>
 
@@ -195,7 +195,7 @@ sidebar: true
 
 <p>Without this oversight, insurance companies would be able to change terms or adjust practices without accountability.</p>
 
-<p>When consumers understand that these policies sit inside a regulated system with clear oversight, the entire process feels less intimidating. They can trust that the rules are not arbitrary and that policies sold in their state are approved, monitored, and enforced for fairness.</p>
+<p>When consumers understand that these policies sit inside a regulated system with clear oversight, the entire process feels less intimidating. They can trust that the rules are not arbitrary and that policies sold in their State are approved, monitored, and enforced for fairness.</p>
 
 <hr>
 
@@ -309,7 +309,7 @@ sidebar: true
 
 <p>Another advantage of working with a broker is the ability to avoid declines. A decline from one company does not mean someone is uninsurable. It simply means that the particular insurer’s rules did not fit the applicant’s situation. Brokers use those signals to redirect the applicant to a company that views the same condition more favorably. This prevents the frustration that comes from being told “no” when a better option exists.</p>
 
-<p>The broker also manages state-required forms, replacement notices, and application procedures to ensure the process is handled correctly. This prevents mistakes that can cause delays or unintended lapses in coverage. When all of these pieces come together, approval becomes smoother, pricing becomes fairer, and the applicant avoids being pushed into the wrong type of policy.</p>
+<p>The broker also manages State-required forms, replacement notices, and application procedures to ensure the process is handled correctly. This prevents mistakes that can cause delays or unintended lapses in coverage. When all of these pieces come together, approval becomes smoother, pricing becomes fairer, and the applicant avoids being pushed into the wrong type of policy.</p>
 
 <hr>
 

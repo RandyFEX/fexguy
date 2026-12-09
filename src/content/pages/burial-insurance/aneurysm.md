@@ -92,7 +92,7 @@ sidebar: true
 
 <p>A.M. Best letter grades act as a report card that proves an insurance company is financially strong enough to pay your family’s death claim. Looking at these scores alongside BBB ratings provides a comprehensive view of both the company’s financial position and its customer treatment. Insurers consider your overall health picture because high blood pressure or smoking increases the risk of rupture. Securing coverage while you are stable is the best move, as you never know when a secondary health issue might arise.</p>
 
-<p>Controlled Aneurysm qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with secondary <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">health issues</a>.</p>
+<p>Controlled Aneurysm qualifies people for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Other common health issues with an aneurysm</h2>
 
@@ -149,7 +149,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Aneurysm underwriting &amp; medication history</h2>
 
@@ -273,7 +273,7 @@ sidebar: true
 
 <h3>Can I get first-day burial insurance coverage for a brain aneurysm?</h3>
 
-<p>First-day coverage is a realistic option for brain aneurysm survivors whose doctors successfully clipped or coiled the bulge more than 2 years ago. And even if you are currently monitoring an unruptured brain aneurysm, certain lenient carriers may provide immediate coverage in some states if the size has not changed. I will review your prescriptions and surgical history to determine whether we can approve you for full benefits today. This prevents your spouse or kids from facing a $15,000 bill for a past medical event that is now under control.</p>
+<p>First-day coverage is a realistic option for brain aneurysm survivors whose doctors successfully clipped or coiled the bulge more than 2 years ago. And even if you are currently monitoring an unruptured brain aneurysm, certain lenient carriers may provide immediate coverage in some States if the size has not changed. I will review your prescriptions and surgical history to determine whether we can approve you for full benefits today. This prevents your spouse or kids from facing a $15,000 bill for a past medical event that is now under control.</p>
 
 <h3>Does a surgically repaired aneurysm count as a pre-existing condition?</h3>
 

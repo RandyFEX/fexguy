@@ -51,7 +51,7 @@ sidebar: true
 
 <p>Life insurance for an 80-year-old male and life insurance for an 80-year-old female is available and affordable for most folks.</p>
 
-<p>If you are looking for life insurance for 86 to 90 years of age, the reality is that your options are extremely limited. Additionally, the few companies that offer this coverage don’t provide it in all states.</p>
+<p>If you are looking for life insurance for 86 to 90 years of age, the reality is that your options are extremely limited. Additionally, the few companies that offer this coverage don’t provide it in all States.</p>
 
 <p><strong>Here’s the lowdown on burial insurance for 80-year-olds:</strong></p>
 
@@ -60,12 +60,12 @@ sidebar: true
 <li>Even with health problems, you can get approved for this coverage.</li>
 <li>Once approved, your policy will not expire as long as you keep making the premium payments.</li>
 <li>Once approved, your monthly premium will never increase as you age.</li>
-<li>You can get approved for a policy with <a href="/burial-insurance/life-insurance-with-no-waiting-period/" target="_blank" rel="noreferrer noopener">no waiting period</a> (never purchase a policy from the television advertisement, magazine advertisement, or letter that shows up in your mailbox).</li>
+<li>You can get approved for a policy with no waiting period (never purchase a policy from the television advertisement, magazine advertisement, or letter that shows up in your mailbox).</li>
 </ul>
 
 <h3><strong>Here is some info for the older guys!</strong></h3>
 
-<p>If you are a male looking for life insurance for over the eighties, you have <a href="/final-expense-life-insurance-complete-guide/" target="_blank" rel="noreferrer noopener">final expense</a> needs that are approaching quickly; we can help you find the following:</p>
+<p>If you are a male looking for life insurance for over the eighties, you have final expense needs that are approaching quickly; we can help you find the following:</p>
 
 <ul>
 <li>Funeral insurance for 80-year-old male, or burial insurance for an 80-year-old male</li>
@@ -93,7 +93,7 @@ sidebar: true
 
 <p>If you’re looking for life insurance for elderly parents over 80 years old or life insurance for grandmother or father, we can also help you. Many adult children shop for the funeral, burial, or cremation policies for parents or loved ones. A large part of what we do at Funeral Funds is to help adult children find burial policies for senior parents.</p>
 
-<p>We understand shopping around for final expense insurance is probably not your cup of tea. We are happy to provide burial policy quotes, so you can ensure your parents get the cheap burial insurance or <a href="/finding-affordable-burial-insurance/" target="_blank" rel="noreferrer noopener">cheap funeral insurance</a> they require.</p>
+<p>We understand shopping around for final expense insurance is probably not your cup of tea. We are happy to provide burial policy quotes, so you can ensure your parents get the cheap burial insurance or cheap funeral insurance they require.</p>
 
 <p>We understand our senior parents or grandparents are often on a fixed income and need affordable burial insurance options and affordable funeral insurance policies.</p>
 
@@ -335,7 +335,7 @@ sidebar: true
 
 <p><br><strong>What should I look for when buying a burial insurance policy?</strong></p>
 
-<p>When buying a burial insurance policy, you should look for a policy that has a low premium, offers a death benefit, and does not require a medical exam. You should also check to ensure the company is licensed in your state.</p>
+<p>When buying a burial insurance policy, you should look for a policy that has a low premium, offers a death benefit, and does not require a medical exam. You should also check to ensure the company is licensed in your State.</p>
 
 <p><br><strong>How much does burial insurance cost for a 80 year old?</strong></p>
 

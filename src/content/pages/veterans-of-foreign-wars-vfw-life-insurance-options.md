@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 15, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Most VFW life insurance is accident-only, not full life coverage<br>• The only no-cost coverage is a small accidental death benefit, up to $1,000, that drops to 50% at age 75<br>• Term life, senior term life and extra accident coverage must be bought separately through the VFW Insurance Program<br>• Term coverage can rise in price with age and may end at a set age<br>• Many veterans think they’re covered when they’re not</p>
 
@@ -199,7 +199,7 @@ sidebar: true
 
 <p>The National Association of Insurance Commissioners publishes complaint data for every insurer operating in the United States. This information shows how carriers resolve consumer issues and how often complaints occur relative to company size. Reviewing NAIC complaint histories helps veterans understand the performance of the carriers behind their VFW plans.</p>
 
-<p>Affiliation alone does not guarantee quality. The VFW does not regulate these insurers. The carriers must meet state insurance standards, and insurance departments, A.M. Best, and the NAIC oversee their performance.</p>
+<p>Affiliation alone does not guarantee quality. The VFW does not regulate these insurers. The carriers must meet State insurance standards, and insurance departments, A.M. Best, and the NAIC oversee their performance.</p>
 
 <p>A veteran who wants long-term life insurance must understand who stands behind the coverage. The VFW name is promotional, but the carrier’s name is what governs the protection itself.</p>
 
@@ -423,18 +423,18 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/finding-affordable-burial-insurance/">
+<div>
 <h3 class="as-h5">Key to finding affordable burial insurance</h3>
-</a>  <a href="/life-insurance-for-hiv-positive/">
+  <a href="/life-insurance-for-hiv-positive/">
 <h3 class="as-h5">Life insurance for HIV positive [use caution]</h3>
-</a>  <a href="/how-much-does-final-expense-insurance-cost/">
+</a>  
 <h3 class="as-h5">How much does final expense insurance cost?</h3>
-</a>  <a href="/funeral-plan-insurance-policies/">
+  <a href="/funeral-plan-insurance-policies/">
 <h3 class="as-h5">Funeral plan insurance policies</h3>
-</a>  <a href="/final-expense-life-insurance-complete-guide/">
+</a>  
 <h3 class="as-h5">Final expense whole life insurance complete guide</h3>
-</a></div>
+</div>

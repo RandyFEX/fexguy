@@ -85,7 +85,7 @@ sidebar: true
 
 <p><br><strong>ASSISTANCE WITH ACTIVITIES OF DAILY LIVING</strong></p>
 
-<p>Every final expense life insurance company always asks if you need help in performing <a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">activities of daily living</a>. If you have a severe type of muscular dystrophy, you will need help with ADLs as your condition gets worse.</p>
+<p>Every final expense life insurance company always asks if you need help in performing activities of daily living. If you have a severe type of muscular dystrophy, you will need help with ADLs as your condition gets worse.</p>
 
 <p>Insurance companies define assistance with daily living activities as needing help with the following: <a href="/burial-insurance/eating-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">eating</a>, <a href="/burial-insurance/bathing-disability-adl/" target="_blank" rel="noreferrer noopener">bathing</a>, <a href="/burial-insurance/need-help-with-dressing-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">dressing</a>, <a href="/burial-insurance/toileting-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">toileting</a>, <a href="/burial-insurance/transferring-activities-of-daily-living-adl/">transferring</a>, and <a href="/burial-insurance/continence-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">continence</a>.</p>
 

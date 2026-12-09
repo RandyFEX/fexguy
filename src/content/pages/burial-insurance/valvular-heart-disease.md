@@ -24,7 +24,7 @@ sidebar: true
 <li><strong>Surgery history triggers specific windows:</strong> If a doctor has recommended valve surgery or you have recently had one, most companies require a 24-month wait before offering first-day coverage.</li>
 <li><strong>Comorbidities impact the final offer:</strong> Underwriters consider your health in its entirety, so issues like high blood pressure or COPD, combined with valve disease, can change which company is your best fit.</li>
 <li><strong>Pending tests cause automatic delays:</strong> You should never apply for insurance while waiting for heart test results, as this will force you into a more expensive plan with a 24-month waiting period.</li>
-<li><strong>ADL status determines eligibility:</strong> If your <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">heart condition</a> is severe enough that you need help eating, bathing, or dressing, you will only qualify for a guaranteed issue policy.</li>
+<li><strong>ADL status determines eligibility:</strong> If your heart condition is severe enough that you need help eating, bathing, or dressing, you will only qualify for a guaranteed issue policy.</li>
 </ul>
 
 <p>I’m always on the lookout for more insurance companies that will offer affordable protection for Valvular Heart Disease. Because of this, most people I help will have no trouble qualifying for and affording an instant-approval policy.</p>
@@ -87,7 +87,7 @@ sidebar: true
 
 <p>When multiple health issues occur simultaneously, the combined stress on the cardiovascular system increases the total insurance risk. Because conditions like high blood pressure or high cholesterol force the heart to work significantly harder, underwriters view these alongside valve disease to determine if the heart can maintain long-term stability under the added strain. Insurers also look for a history of stroke or COPD, as these conditions often overlap with heart issues. Managing all these problems together is the key to getting the best price.</p>
 
-<p>In my experience, controlled Valvular Heart Disease qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with secondary health issues.</p>
+<p>In my experience, controlled Valvular Heart Disease qualifies people for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Other common health issues with valvular heart disease</h2>
 
@@ -146,7 +146,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Valvular heart disease underwriting &amp; medication history</h2>
 
@@ -170,7 +170,7 @@ sidebar: true
 </tr>
 <tr>
 <td>Recent Surgery</td>
-<td>Graded / Modified / Guaranteed Issue (Level with certain companies in some states)</td>
+<td>Graded / Modified / Guaranteed Issue (Level with certain companies in some States)</td>
 <td>Varies by company</td>
 </tr>
 <tr>

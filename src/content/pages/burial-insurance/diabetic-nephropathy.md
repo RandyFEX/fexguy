@@ -82,7 +82,7 @@ sidebar: true
 
 <p>Overlapping health conditions directly influence your total insurance risk because they reveal how kidney damage often impacts the health of your heart and lungs. If you have other issues like congestive heart failure, AFib, or COPD, underwriters must factor these linked conditions into your application to determine the cumulative risk to the carrier. These “comorbidity issues” tell the insurance company if your body is under too much stress. If you just came out of the hospital, we should hold off on sending your application until your health is stable again.</p>
 
-<p>Controlled diabetic nephropathy qualifies seniors for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with secondary health issues.</p>
+<p>Controlled diabetic nephropathy qualifies seniors for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Other common health issues with diabetic nephropathy</h2>
 
@@ -141,7 +141,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2><strong>Diabetic nephropathy underwriting &amp; medication history</strong></h2>
 
@@ -236,7 +236,7 @@ sidebar: true
 
 <h3>Does it matter to burial insurance if I have type 1 vs. type 2 diabetes with kidney issues?</h3>
 
-<p>The specific type of <a href="/burial-insurance/diabetes/" target="_blank" rel="noreferrer noopener">diabetes</a> you manage primarily determines your monthly premium and the risk category assigned to your policy by an underwriter. Type 1 diabetics with nephropathy often face higher costs because the insurance company views the condition as a sign of long-term systemic stress. Type 2 diabetics who develop kidney issues later in life might find more competitive rates. But here is the part they do not tell you in the commercial: both types will likely be directed toward standard or guaranteed-issue tiers. You should avoid the “rip-off” plans that promise the lowest rates to everyone, because they will just decline you later and waste your time.</p>
+<p>The specific type of diabetes you manage primarily determines your monthly premium and the risk category assigned to your policy by an underwriter. Type 1 diabetics with nephropathy often face higher costs because the insurance company views the condition as a sign of long-term systemic stress. Type 2 diabetics who develop kidney issues later in life might find more competitive rates. But here is the part they do not tell you in the commercial: both types will likely be directed toward standard or guaranteed-issue tiers. You should avoid the “rip-off” plans that promise the lowest rates to everyone, because they will just decline you later and waste your time.</p>
 
 <h3>How does being diagnosed with kidney disease before age 40 or 50 affect my burial insurance rates?</h3>
 

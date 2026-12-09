@@ -24,7 +24,7 @@ sidebar: true
 <li><strong>Prescription History Tells Your Story:</strong> Underwriters confirm control and severity by checking for the consistent use of daily maintenance medications like diuretics and beta-blockers.</li>
 <li><strong>Guaranteed issue plans:</strong> These serve as a reliable safety net if you have had recent hospitalizations, need help with activities of daily living, or require home oxygen.</li>
 <li><strong>Total Health Outlook:</strong> Insurers evaluate comorbidities such as diabetes or kidney disease before determining your final premium and eligibility.</li>
-<li><strong>Best Case Offer:</strong> This is the top choice because there is a carrier that may offer first-day coverage in certain states for those with stable heart failure. </li>
+<li><strong>Best Case Offer:</strong> This is the top choice because there is a carrier that may offer first-day coverage in certain States for those with stable heart failure. </li>
 </ul>
 
 <p>More carriers may eventually offer expanded immediate-coverage options for people with <a href="https://en.wikipedia.org/wiki/Heart_failure" target="_blank" rel="noreferrer noopener">Congestive Heart Failure</a>. Most people will have no trouble qualifying for and affording an instant-approval policy.</p>
@@ -84,9 +84,9 @@ sidebar: true
 
 <h2>Congestive heart failure with comorbidities</h2>
 
-<p>Multiple health problems at the same time change your total insurance risk because a weak heart often happens alongside other serious problems like diabetes, kidney disease, or past strokes. Having several medical issues at once makes the insurance company look much closer at your file to see how those grouped conditions affect your life. Insurers look at your whole health picture because having multiple issues makes it harder for your body to stay stable. Getting coverage now is important because new <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">health issues</a> can pop up and make it harder to qualify for the best plans later.</p>
+<p>Multiple health problems at the same time change your total insurance risk because a weak heart often happens alongside other serious problems like diabetes, kidney disease, or past strokes. Having several medical issues at once makes the insurance company look much closer at your file to see how those grouped conditions affect your life. Insurers look at your whole health picture because having multiple issues makes it harder for your body to stay stable. Getting coverage now is important because new health issues can pop up and make it harder to qualify for the best plans later.</p>
 
-<p>Controlled Congestive Heart Failure may qualify people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> in certain states, if CHF is their only significant health issue.</p>
+<p>Controlled Congestive Heart Failure may qualify people for immediate level burial insurance coverage in certain States, if CHF is their only significant health issue.</p>
 
 <h2>Other common health issues with congestive heart failure</h2>
 
@@ -108,7 +108,7 @@ sidebar: true
 <h2>Understanding congestive heart failure policy types</h2>
 
 <ul>
-<li><strong>Level</strong>: Level burial insurance offers 1st-day coverage and pays the full death benefit from day one. Only a very limited number of companies in certain states may offer this to people with controlled CHF.</li>
+<li><strong>Level</strong>: Level burial insurance offers 1st-day coverage and pays the full death benefit from day one. Only a very limited number of companies in certain States may offer this to people with controlled CHF.</li>
 <li><strong>Graded</strong>: Graded burial insurance limits benefits during the 12 to 24 months for health or medical-related causes of death. Guarantee Trust Life is typically a “sure thing” for a CHF approval.</li>
 <li><strong>Guaranteed Issue</strong>: Guaranteed issue burial insurance requires no health questions but includes a 2-year waiting period before it pays out for causes of death related to health or medical conditions. Gerber Life would be a fine choice for this type of plan.</li>
 </ul>
@@ -145,7 +145,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Congestive heart failure underwriting &amp; medication history</h2>
 
@@ -164,7 +164,7 @@ sidebar: true
 <tbody>
 <tr>
 <td>Controlled, CHF Only Significant Issue</td>
-<td>Level (very few companies, some states)</td>
+<td>Level (very few companies, some States)</td>
 <td>None</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@ sidebar: true
 
 <h3>Thomas’s story</h3>
 
-<p>Thomas was diagnosed with heart failure over 3 years ago, and he assumed he could only get a plan with a waiting period. After reviewing his records, I found that he had not been hospitalized and that his medications were very stable. I helped him apply with a company that can accept stable CHF in his state, and he was approved for a $15,000 policy with full first-day coverage. This plan allowed him to lock in a rate 30% lower than the guaranteed-issue offers he received in the mail. Thomas can now rest easy knowing his funeral costs are completely taken care of.</p>
+<p>Thomas was diagnosed with heart failure over 3 years ago, and he assumed he could only get a plan with a waiting period. After reviewing his records, I found that he had not been hospitalized and that his medications were very stable. I helped him apply with a company that can accept stable CHF in his State, and he was approved for a $15,000 policy with full first-day coverage. This plan allowed him to lock in a rate 30% lower than the guaranteed-issue offers he received in the mail. Thomas can now rest easy knowing his funeral costs are completely taken care of.</p>
 
 <h3>Martha’s story</h3>
 
@@ -261,7 +261,7 @@ sidebar: true
 
 <h3>Is day one burial insurance coverage available for heart failure patients?</h3>
 
-<p>Immediate day one coverage is available for CHF patients who meet specific stability requirements, but only through a very limited number of carriers in certain states. Some specialized carriers expanded their eligibility criteria to offer level benefits (no waiting period) to individuals with managed CHF who are not currently hospitalized and have a high ejection fraction. Most standard companies decline CHF for first-day coverage, even after 24 stable months. I recommend we look at your recent records to see if we can skip the convenience tax of a waiting period.</p>
+<p>Immediate day one coverage is available for CHF patients who meet specific stability requirements, but only through a very limited number of carriers in certain States. Some specialized carriers expanded their eligibility criteria to offer level benefits (no waiting period) to individuals with managed CHF who are not currently hospitalized and have a high ejection fraction. Most standard companies decline CHF for first-day coverage, even after 24 stable months. I recommend we look at your recent records to see if we can skip the convenience tax of a waiting period.</p>
 
 <h3>How does the NYHA heart failure class affect my burial insurance options?</h3>
 

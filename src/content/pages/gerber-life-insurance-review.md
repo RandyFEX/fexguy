@@ -84,7 +84,7 @@ sidebar: true
 
 <h2 id="h-gerber-life-insurance-pricing"><strong>Gerber Life insurance pricing</strong></h2>
 
-<p>Gerber guaranteed issue life insurance rates are based on your age, gender, coverage amount, and the state you live in at the time of application.</p>
+<p>Gerber guaranteed issue life insurance rates are based on your age, gender, coverage amount, and the State you live in at the time of application.</p>
 
 <table class="table-wrap" id="tablepress-53">
 <thead>
@@ -353,7 +353,7 @@ sidebar: true
 <li>Terminal Illness</li>
 </ul>
 
-<p>Gerber guaranteed issue life insurance pricing is competitive compared with <a href="/aig-life-insurance-company-review/" target="_blank" rel="noreferrer noopener">AIG</a> and <a href="/colonial-penn-burial-insurance-review/" target="_blank" rel="noreferrer noopener">Colonial Penn</a>.</p>
+<p>Gerber guaranteed issue life insurance pricing is competitive compared with <a href="/aig-life-insurance-company-review/" target="_blank" rel="noreferrer noopener">AIG</a> and Colonial Penn.</p>
 
 <hr>
 
@@ -389,7 +389,7 @@ sidebar: true
 
 <p>The purpose of Gerber Life was to provide a means for families to protect both their children and parents with simple insurance policies. In 2018, Western &amp; Southern Financial purchased Gerber Life, but the company continues to operate under the Gerber name.</p>
 
-<p>The company is licensed in all 50 states and backed by excellent financial ratings. AM Best rates Gerber Life A+ (Superior). Millions of policies are enforced today.</p>
+<p>The company is licensed in all 50 States and backed by excellent financial ratings. AM Best rates Gerber Life A+ (Superior). Millions of policies are enforced today.</p>
 
 <p>This means the company will have no difficulty paying insurance claims or meeting financial obligations in the future.</p>
 

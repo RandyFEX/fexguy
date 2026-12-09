@@ -43,7 +43,7 @@ sidebar: true
 
 <p>The paperwork is straightforward.</p>
 
-<p>The funeral home collects basic information, prepares the necessary authorizations, and schedules the cremation once all signatures and state requirements are in place. Because the process is streamlined, most charges appear on a simple, itemized contract that is easy to understand.</p>
+<p>The funeral home collects basic information, prepares the necessary authorizations, and schedules the cremation once all signatures and State requirements are in place. Because the process is streamlined, most charges appear on a simple, itemized contract that is easy to understand.</p>
 
 <p>Most direct-cremation packages include the transfer of the body, the required cremation container, cremation, and the return of the ashes. This keeps pricing consistent across providers, which is why direct cremation is often the most predictable option for families who want a clear, single-payment path.</p>
 
@@ -97,19 +97,19 @@ sidebar: true
 
 <h2><strong>State laws: burial and cremation procedures, paperwork, timing, and final cost</strong></h2>
 
-<p>Every state has its own rules that determine how quickly burial or cremation can occur, what paperwork is required, and what professionals must be involved.</p>
+<p>Every State has its own rules that determine how quickly burial or cremation can occur, what paperwork is required, and what professionals must be involved.</p>
 
-<p>These laws affect both timing and cost, and failing to account for them can delay the process.<br>Death certificates must be filed within state timelines, and the number of required certified copies varies depending on the type of estate and the financial accounts involved.</p>
+<p>These laws affect both timing and cost, and failing to account for them can delay the process.<br>Death certificates must be filed within State timelines, and the number of required certified copies varies depending on the type of estate and the financial accounts involved.</p>
 
-<p>Some families need only a few. Others need ten or more. Each certified copy carries a state set fee.</p>
+<p>Some families need only a few. Others need ten or more. Each certified copy carries a State set fee.</p>
 
-<p>Cremation laws often include mandatory waiting periods before the procedure can begin.<br>These waiting periods vary by state and may apply even when the family wants a simple, direct cremation. If signatures are incomplete or authorizations are delayed, the funeral home cannot legally proceed, which can extend storage and care charges.</p>
+<p>Cremation laws often include mandatory waiting periods before the procedure can begin.<br>These waiting periods vary by State and may apply even when the family wants a simple, direct cremation. If signatures are incomplete or authorizations are delayed, the funeral home cannot legally proceed, which can extend storage and care charges.</p>
 
 <p>Burial has its own regulatory structure.</p>
 
-<p>Some states require burial occur within a specific period unless refrigeration or embalming is used. Cemetery paperwork must be completed before the funeral home can schedule a burial time, and this coordination is handled by both the cemetery and the funeral home.</p>
+<p>Some States require burial occur within a specific period unless refrigeration or embalming is used. Cemetery paperwork must be completed before the funeral home can schedule a burial time, and this coordination is handled by both the cemetery and the funeral home.</p>
 
-<p>Families planning for final expense coverage should understand that state rules add time and cost to both burial and cremation. A well-sized policy accounts for these administrative expenses, so the family is not pressed for cash during required waiting periods or paperwork delays.</p>
+<p>Families planning for final expense coverage should understand that State rules add time and cost to both burial and cremation. A well-sized policy accounts for these administrative expenses, so the family is not pressed for cash during required waiting periods or paperwork delays.</p>
 
 <p>State regulations exist to protect the public and maintain proper care standards, but they also create mandatory costs that must be matched with appropriate insurance coverage.</p>
 
@@ -137,9 +137,9 @@ sidebar: true
 
 <hr>
 
-<h2><strong>Cremation legal steps that vary by state</strong></h2>
+<h2><strong>Cremation legal steps that vary by State</strong></h2>
 
-<p>A cremation cannot begin until all authorization documents are completed, signed, and verified under state law.</p>
+<p>A cremation cannot begin until all authorization documents are completed, signed, and verified under State law.</p>
 
 <p>This requirement protects families and ensures that every cremation is documented correctly, but it also creates delays when paperwork is incomplete.</p>
 
@@ -151,7 +151,7 @@ sidebar: true
 
 <p>Medical examiner or coroner approval may be required before cremation.</p>
 
-<p>This requirement varies by state, and some jurisdictions need additional forms or clearances depending on the cause of death, the presence of specific medical devices, or whether an investigation is pending.</p>
+<p>This requirement varies by State, and some jurisdictions need additional forms or clearances depending on the cause of death, the presence of specific medical devices, or whether an investigation is pending.</p>
 
 <p>For families planning, these authorization rules matter because they affect when the cremation can legally occur and how long the funeral home must hold the remains.</p>
 
@@ -183,9 +183,9 @@ sidebar: true
 
 <hr>
 
-<h2><strong>Crematories operate under state licensing</strong></h2>
+<h2><strong>Crematories operate under State licensing</strong></h2>
 
-<p>Crematories are regulated at the state level, and these rules are designed to protect families through strict identification, documentation, and operational standards. When families understand these rules, they can choose providers with confidence.</p>
+<p>Crematories are regulated at the State level, and these rules are designed to protect families through strict identification, documentation, and operational standards. When families understand these rules, they can choose providers with confidence.</p>
 
 <p>State licensing requires crematories to meet training, facility, and equipment standards.</p>
 
@@ -193,7 +193,7 @@ sidebar: true
 
 <p>A chain-of-custody system must be used from the moment the funeral home takes possession of the remains. Identification tags, paperwork tracking, and logged transfers ensure that each set of remains is accounted for at every step. These systems are mandatory and audited during inspections.</p>
 
-<p>Cremation logs must be maintained and stored for a specific period under state law. These logs detail the date, time, identification, and the operator responsible for the procedure. This documentation provides transparency and traceability for families.</p>
+<p>Cremation logs must be maintained and stored for a specific period under State law. These logs detail the date, time, identification, and the operator responsible for the procedure. This documentation provides transparency and traceability for families.</p>
 
 <p>Understanding these rules helps families know what to expect from a crematory and reinforces the importance of selecting a reputable provider. When families are confident in the handling process, they can make decisions based on their preferences rather than fear or misunderstanding.</p>
 
@@ -203,21 +203,21 @@ sidebar: true
 
 <hr>
 
-<h2><strong>Ash scattering laws differ between states and public areas</strong></h2>
+<h2><strong>Ash scattering laws differ between States and public areas</strong></h2>
 
-<p>Ash scattering is often viewed as a flexible and straightforward option, but every state sets rules for where and how ashes can be scattered.</p>
+<p>Ash scattering is often viewed as a flexible and straightforward option, but every State sets rules for where and how ashes can be scattered.</p>
 
 <p>Families who overlook these rules can face restrictions or be forced to adjust plans after the cremation has already taken place.</p>
 
-<p>Some states allow scattering on public land if it is done respectfully and does not create a disturbance. Other states require permission from the managing agency or impose distance requirements from trails, waterways, or public use areas. These differences matter when families have a specific scattering location in mind.</p>
+<p>Some States allow scattering on public land if it is done respectfully and does not create a disturbance. Other States require permission from the managing agency or impose distance requirements from trails, waterways, or public use areas. These differences matter when families have a specific scattering location in mind.</p>
 
 <p>Bodies of water have their own rules.</p>
 
-<p>Many states follow guidelines that allow scattering in rivers, lakes, or oceans if the ashes are dispersed away from shore and do not violate environmental protections. Certain areas may require notification or prohibit the release of non-biodegradable items during the scattering.</p>
+<p>Many States follow guidelines that allow scattering in rivers, lakes, or oceans if the ashes are dispersed away from shore and do not violate environmental protections. Certain areas may require notification or prohibit the release of non-biodegradable items during the scattering.</p>
 
 <p>Private property requires the landowner’s permission.</p>
 
-<p>This applies even if a relative owns the property. Families sometimes plan to scatter ashes at a childhood home, cabin, or farm without realizing that legal consent is required under state law.</p>
+<p>This applies even if a relative owns the property. Families sometimes plan to scatter ashes at a childhood home, cabin, or farm without realizing that legal consent is required under State law.</p>
 
 <p>Because scattering laws differ, planning prevents families from creating a vision they cannot fulfill.</p>
 
@@ -227,13 +227,13 @@ sidebar: true
 
 <hr>
 
-<h2><strong>Transporting remains across state lines triggers additional requirements for burial or cremation planning</strong></h2>
+<h2><strong>Transporting remains across State lines triggers additional requirements for burial or cremation planning</strong></h2>
 
-<p>Transporting remains across state lines is common when families live far apart, but it requires specific permits and documentation.</p>
+<p>Transporting remains across State lines is common when families live far apart, but it requires specific permits and documentation.</p>
 
-<p>Each state sets its own rules, and funeral homes must follow these regulations exactly.<br>When transporting an uncremated body, most states require a transit permit issued by the local health department or registrar.</p>
+<p>Each State sets its own rules, and funeral homes must follow these regulations exactly.<br>When transporting an uncremated body, most States require a transit permit issued by the local health department or registrar.</p>
 
-<p>This permit confirms that the death has been properly recorded and that the funeral home is authorized to transport the remains. Families who move a loved one from one state to another must allow time for this permit to be processed.</p>
+<p>This permit confirms that the death has been properly recorded and that the funeral home is authorized to transport the remains. Families who move a loved one from one State to another must allow time for this permit to be processed.</p>
 
 <p>Airline transport has additional rules.</p>
 
@@ -243,7 +243,7 @@ sidebar: true
 
 <p>Some airlines allow ashes in carry-on luggage if they are placed in an X-ray-friendly container. Others require the ashes to travel as checked luggage. Mailing ashes through USPS is also allowed if specific packaging and tracking procedures are followed.</p>
 
-<p>Families planning a burial in a home state or cremation in a preferred location must plan for these transportation rules. Transport fees, airline charges, permits, and containers all add to the total cost. These items must be included when sizing a final expense policy for burial or cremation because funeral home service packages do not cover them.</p>
+<p>Families planning a burial in a home State or cremation in a preferred location must plan for these transportation rules. Transport fees, airline charges, permits, and containers all add to the total cost. These items must be included when sizing a final expense policy for burial or cremation because funeral home service packages do not cover them.</p>
 
 <p>Understanding cross-state transport rules ensures that families avoid delays and unexpected administrative fees during an already emotional time.</p>
 
@@ -420,7 +420,7 @@ sidebar: true
 
 <p>State insurance departments regulate life insurance companies and ensure they follow consumer protection laws.</p>
 
-<p>These agencies handle licensing, oversight, solvency reviews, and consumer complaints. When evaluating a policy, families can check with their state department to verify that the insurer is authorized to operate and in good standing.</p>
+<p>These agencies handle licensing, oversight, solvency reviews, and consumer complaints. When evaluating a policy, families can check with their State department to verify that the insurer is authorized to operate and in good standing.</p>
 
 <p>Choosing a strong insurer matters because final expense policies are designed to be kept for decades. A financially stable company with a good regulatory record is more likely to pay claims quickly and handle beneficiary needs without complications.</p>
 

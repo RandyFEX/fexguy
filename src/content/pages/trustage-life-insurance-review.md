@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 17, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• TruStage is easy to get, but usually costs more long-term<br>• Term life premiums increase every 5 years as you enter a new age band, and coverage ends at 80<br>• Whole life premiums are level and do not increase<br>• Guaranteed issue plans include a 2-year waiting period<br>• Coverage amounts are lower than those of many competing companies<br>• Convenience often means paying more for less flexibility</p>
 
@@ -204,13 +204,13 @@ sidebar: true
 
 <ul>
 <li><a href="/life-insurance-for-hiv-positive/" target="_blank" rel="noreferrer noopener">HIV</a>, <a href="/burial-insurance/aids-hiv/" target="_blank" rel="noreferrer noopener">AIDS</a>, or AIDS-Related Complex</li>
-<li><a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">Cancer</a> (except basal cell)</li>
-<li><a href="/burial-insurance/stroke-tia/" target="_blank" rel="noreferrer noopener">Stroke</a></li>
-<li><a href="/burial-insurance/diabetes/" target="_blank" rel="noreferrer noopener">Diabetes</a> requiring <a href="/burial-insurance/insulin-diabetics/" target="_blank" rel="noreferrer noopener">Insulin</a></li>
-<li>Heart Disease/ Condition (except <a href="/burial-insurance/high-blood-pressure/" target="_blank" rel="noreferrer noopener">high blood pressure</a>)</li>
+<li>Cancer (except basal cell)</li>
+<li>Stroke</li>
+<li>Diabetes requiring <a href="/burial-insurance/insulin-diabetics/" target="_blank" rel="noreferrer noopener">Insulin</a></li>
+<li>Heart Disease/ Condition (except high blood pressure)</li>
 <li><a href="/burial-insurance/bipolar-disorder/" target="_blank" rel="noreferrer noopener">Mental Disorder</a></li>
 <li><a href="/burial-insurance/drug-alcohol-abuse/" target="_blank" rel="noreferrer noopener">Alcohol</a> or <a href="/burial-insurance/drug-abuse-treatment/" target="_blank" rel="noreferrer noopener">Drug Abuse</a></li>
-<li>Chronic <a href="/burial-insurance/liver-disease/" target="_blank" rel="noreferrer noopener">Liver Disease</a></li>
+<li>Chronic Liver Disease</li>
 <li>Chronic Disorder of the Brain or Spinal Nerve</li>
 <li>Chronic <a href="/burial-insurance/depression/" target="_blank" rel="noreferrer noopener">Depression</a></li>
 <li>Chronic <a href="/burial-insurance-kidney-failure/" target="_blank" rel="noreferrer noopener">Kidney Disease</a></li>
@@ -842,15 +842,15 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/aarp-life-insurance-review/">
+<div>
 <h3 class="as-h5">AARP life insurance review: is it worth it?</h3>
-</a>  <a href="/lincoln-heritage-funeral-advantage-review/">
+  
 <h3 class="as-h5">Lincoln Heritage Funeral Advantage review: worst insurance ever?</h3>
-</a>  <a href="/trustage-price-increase/">
+  <a href="/trustage-price-increase/">
 <h3 class="as-h5">TruStage price increase</h3>
 </a>  <a href="/lumico-burial-insurance-review/">
 <h3 class="as-h5">Lumico burial insurance review: pros &amp; cons</h3>

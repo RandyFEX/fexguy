@@ -14,11 +14,11 @@ sidebar: true
 
 <p>last updated on April 23, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Final expense policies are easier to get but offer smaller payouts<br>• Some plans delay full benefits with 2-year waiting periods<br>• Applying with the wrong company can limit your coverage options<br>• Costs per dollar of coverage are higher than those of term life insurance<br>• Many people don’t realize coverage may not pay immediately</p>
 
@@ -32,7 +32,7 @@ sidebar: true
 
 <h2><strong>What final expense insurance costs and why prices vary</strong></h2>
 
-<p><a href="/how-much-does-final-expense-insurance-cost/" target="_blank" rel="noreferrer noopener">Final expense insurance costs</a> depend on age, health, tobacco use, gender, and how each insurance company prices risk.</p>
+<p>Final expense insurance costs depend on age, health, tobacco use, gender, and how each insurance company prices risk.</p>
 
 <p>Younger applicants pay less because the insurer's risk is lower, and the cost rises steadily each year someone waits to apply, which is why early planning always leads to stronger pricing.</p>
 
@@ -44,9 +44,9 @@ sidebar: true
 
 <p>Some health conditions lead to slightly higher premiums or graded policies, while others still qualify for level benefit coverage. The company you apply with determines whether your health profile is treated as a minor concern or a major risk.</p>
 
-<p>State regulations also affect pricing, as each state sets rules for how policies are filed, approved, and sold.</p>
+<p>State regulations also affect pricing, as each State sets rules for how policies are filed, approved, and sold.</p>
 
-<p>The same applicant can see slightly different premiums depending on the state where the policy is issued. This is why independent agents compare multiple carriers across state lines to find the strongest fit.</p>
+<p>The same applicant can see slightly different premiums depending on the State where the policy is issued. This is why independent agents compare multiple carriers across State lines to find the strongest fit.</p>
 
 <p>When families understand how pricing works, they realize that delaying coverage does not make premiums easier to manage. Waiting only makes policies more expensive and reduces the chance of qualifying for first-day benefits.</p>
 
@@ -68,7 +68,7 @@ sidebar: true
 
 <p>People with certain recent surgeries, cancer treatments, heart events, or uncontrolled conditions may only qualify for a guaranteed-issue or modified plan. It is not ideal, but it is better than having no coverage at all, especially when the alternative is leaving families without any resources.</p>
 
-<p>Our goal at the <a href="/licenses/" target="_blank" rel="noreferrer noopener">Funeral Funds</a> is to always qualify our clients for first-day coverage.</p>
+<p>Our goal at the Funeral Funds is to always qualify our clients for first-day coverage.</p>
 
 <p>Getting placed in the correct policy depends on finding the company whose underwriting guidelines best match your health history. The wrong company can impose an unnecessary waiting period, while the right one may offer full benefits immediately.</p>
 
@@ -115,7 +115,7 @@ The postcard that promised “Immediate Protection”
 
 <p>The right coverage amount comes from adding up funeral services, cemetery costs, and common extra expenses families forget.</p>
 
-<p>The National Funeral Directors Association reports that the <a href="/how-much-does-a-funeral-cost/" target="_blank" rel="noreferrer noopener">median cost of a funeral</a> with burial is $8,300, and the median cost of a funeral with cremation is $6,280.</p>
+<p>The National Funeral Directors Association reports that the median cost of a funeral with burial is $8,300, and the median cost of a funeral with cremation is $6,280.</p>
 
 <p>Burial requires cemetery charges, which are often billed separately.</p>
 
@@ -125,7 +125,7 @@ The postcard that promised “Immediate Protection”
 
 <p>A direct cremation is the lowest-cost choice, but many families still want viewing or memorial services. When those services are added, the total moves closer to traditional funeral pricing.</p>
 
-<p>The Cremation Association of North America reports vast price differences across states and providers.</p>
+<p>The Cremation Association of North America reports vast price differences across States and providers.</p>
 
 <p>Transportation fees, obituary notices, certified death certificates, clothing, and preparation fees also add to the total. Families often forget these secondary expenses until they appear in the final bill.</p>
 
@@ -278,13 +278,13 @@ The no-exam shortcut that backfired
 
 <p>Medicaid has strict rules about countable and non-countable assets.</p>
 
-<p>A final expense policy with cash value can sometimes be considered an asset, depending on size and state regulations. This becomes important for seniors applying for Medicaid-funded long-term care.</p>
+<p>A final expense policy with cash value can sometimes be considered an asset, depending on size and State regulations. This becomes important for seniors applying for Medicaid-funded long-term care.</p>
 
-<p>When someone needs to reduce assets to qualify for <a href="https://en.wikipedia.org/wiki/Medicaid" target="_blank" rel="noreferrer noopener">Medicaid</a>, some states require specific policies to be surrendered or the cash value to be depleted. Others allow burial funds to be excluded. State Medicaid offices publish these rules publicly, but they vary widely by state.</p>
+<p>When someone needs to reduce assets to qualify for <a href="https://en.wikipedia.org/wiki/Medicaid" target="_blank" rel="noreferrer noopener">Medicaid</a>, some States require specific policies to be surrendered or the cash value to be depleted. Others allow burial funds to be excluded. State Medicaid offices publish these rules publicly, but they vary widely by State.</p>
 
 <p>Irrevocable funeral trusts are sometimes used when families need to protect funds from Medicaid spend-down rules.</p>
 
-<p>These trusts must comply with state law and be structured correctly to be considered exempt. They lock the money in place for funeral costs only, which gives families a dedicated resource that Medicaid cannot require them to surrender.</p>
+<p>These trusts must comply with State law and be structured correctly to be considered exempt. They lock the money in place for funeral costs only, which gives families a dedicated resource that Medicaid cannot require them to surrender.</p>
 
 <p>Final expense policies can work together with Medicaid planning, but families need to understand the rules clearly. Applying for the right type of policy prevents surprises during the spend-down process and protects family control over funeral decisions.</p>
 
@@ -310,7 +310,7 @@ The no-exam shortcut that backfired
 
 <p>Prepaid plans often lock in pricing based on current costs, but they do not always account for future expenses or changes in service choices. Families who want a different arrangement than the one prepaid may face additional charges not covered by the original plan.</p>
 
-<p>Some states regulate prepaid plans heavily, while others offer fewer protections.</p>
+<p>Some States regulate prepaid plans heavily, while others offer fewer protections.</p>
 
 <p>If the plan is mismanaged or the trust is not maintained correctly, the money may not be available when needed. Final expense policies avoid these risks because payouts go directly to the beneficiary rather than to the funeral home.</p>
 
@@ -318,7 +318,7 @@ The no-exam shortcut that backfired
 
 <hr>
 
-<h2><strong>How regulations, state rules, and the FTC funeral rule affect your rights</strong></h2>
+<h2><strong>How regulations, State rules, and the FTC funeral rule affect your rights</strong></h2>
 
 <p>State laws and federal rules protect consumers when buying insurance and arranging funeral services.</p>
 
@@ -330,11 +330,11 @@ The no-exam shortcut that backfired
 
 <p>State insurance departments also enforce free-look periods.</p>
 
-<p>This gives policyholders time to review the policy after delivery and cancel for a full refund if the terms are not acceptable. The length of the free-look window varies by state, but most fall between ten and thirty days.</p>
+<p>This gives policyholders time to review the policy after delivery and cancel for a full refund if the terms are not acceptable. The length of the free-look window varies by State, but most fall between ten and thirty days.</p>
 
 <p>States regulate replacements to prevent families from being pressured into switching policies unnecessarily. Agents must show why a replacement benefits the consumer and disclose surrender charges, any lost value, and any changes in coverage.</p>
 
-<p>Consumers can file complaints with their state insurance department if they believe an agent or company acted improperly. These investigations protect policyholders and help maintain fair practices across the industry.</p>
+<p>Consumers can file complaints with their State insurance department if they believe an agent or company acted improperly. These investigations protect policyholders and help maintain fair practices across the industry.</p>
 
 <p>Understanding these rights helps families compare plans with confidence and avoid misleading sales tactics.</p>
 
@@ -371,13 +371,13 @@ The no-exam shortcut that backfired
 The “State-Regulated” sales call
 </h3>
 
-<p>Phone call pitch, state-regulated senior benefit, caused James and Linda, both 68, to assume the plan was backed by a public program.</p>
+<p>Phone call pitch, State-regulated senior benefit, caused James and Linda, both 68, to assume the plan was backed by a public program.</p>
 
-<p>James took a call after dinner from someone claiming to review a state-regulated benefit tied to their ZIP code. The agent spoke quickly, referenced compliance language, and pushed them to apply before a deadline. Linda heard “state-regulated” and thought it worked like a government benefit.</p>
+<p>James took a call after dinner from someone claiming to review a State-regulated benefit tied to their ZIP code. The agent spoke quickly, referenced compliance language, and pushed them to apply before a deadline. Linda heard “state-regulated” and thought it worked like a government benefit.</p>
 
-<p>The wording created false confidence. Every life insurance policy follows state rules, but this one used that phrase to mask a graded benefit structure with reduced payouts early on. No one explained how health answers could change approval levels.</p>
+<p>The wording created false confidence. Every life insurance policy follows State rules, but this one used that phrase to mask a graded benefit structure with reduced payouts early on. No one explained how health answers could change approval levels.</p>
 
-<p>I pulled the recorded application and explained what state-regulated actually means and what it doesn’t. After a full underwriting review, they were placed with a carrier that approved $20,000 of first-day coverage meant to cover burial, cemetery costs, and travel, paying the entire benefit immediately.</p>
+<p>I pulled the recorded application and explained what State-regulated actually means and what it doesn’t. After a full underwriting review, they were placed with a carrier that approved $20,000 of first-day coverage meant to cover burial, cemetery costs, and travel, paying the entire benefit immediately.</p>
 
 <hr>
 
@@ -439,7 +439,7 @@ The “State-Regulated” sales call
 
 <p>Prepaid funeral plans are often misunderstood, as they lock in prices at a specific funeral home but do not provide a general payout that can be used anywhere. If the funeral home changes ownership or closes, the plan may lose value or become difficult to use. These plans also do not cover medical bills, travel, or unexpected costs.</p>
 
-<p>Final expense insurance gives families flexibility. The beneficiary can use the payout at any funeral home in any state for any expense related to the death. The policy also pays a tax-free benefit directly to the family, preventing delays and keeping control in their hands.</p>
+<p>Final expense insurance gives families flexibility. The beneficiary can use the payout at any funeral home in any State for any expense related to the death. The policy also pays a tax-free benefit directly to the family, preventing delays and keeping control in their hands.</p>
 
 <p>This flexibility is why final expense whole life is the most practical choice for covering funeral and cremation costs.</p>
 
@@ -457,9 +457,9 @@ The “State-Regulated” sales call
 
 <p>Many families forget to name a secondary beneficiary, which can delay claims. Primary and contingent beneficiaries should be listed clearly to avoid confusion later.</p>
 
-<p>You must also understand your state’s free-look period.</p>
+<p>You must also understand your State’s free-look period.</p>
 
-<p>This gives you the right to review the policy after delivery and cancel for a full refund if it does not match what you agreed to. Your agent should explain how the free-look window works in your state.</p>
+<p>This gives you the right to review the policy after delivery and cancel for a full refund if it does not match what you agreed to. Your agent should explain how the free-look window works in your State.</p>
 
 <p>The best way to apply is through an independent agent like Funeral Funds, who can determine which underwriting option best fits your needs. The agent’s job is not to push a specific company but to place you with the insurer that treats your health history the most favorably.</p>
 
@@ -584,7 +584,7 @@ The accidental rider confusion
 
 <p>Reviewing your plan every few years helps protect against these changes.</p>
 
-<p>Families should add coverage when major life events occur. This includes marriage, divorce, moving to a new state, or taking on additional financial responsibilities.</p>
+<p>Families should add coverage when major life events occur. This includes marriage, divorce, moving to a new State, or taking on additional financial responsibilities.</p>
 
 <p>Beneficiaries may also need updates as family structures change.</p>
 
@@ -648,4 +648,4 @@ The accidental rider confusion
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>

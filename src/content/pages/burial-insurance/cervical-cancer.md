@@ -47,7 +47,7 @@ sidebar: true
 <li><strong>Aflac&#160;Decline</strong>: Within the past 2 years, have you been diagnosed with, received, or been advised to receive chemotherapy or radiation for any form of cancer, excluding basal cell or squamous cell skin cancer?</li>
 <li><strong>Aflac&#160;Decline&#160;</strong>: Have you ever been diagnosed with more than one occurrence of the same or a different type of cancer?</li>
 <li><strong>Family Benefit Life Decline</strong>: Within the past 24 months, have you been diagnosed or treated by a medical professional for, or taken medication for, internal cancer, leukemia, or melanoma?</li>
-<li><strong>Guarantee Trust Life Graded</strong>: Within the last 24 months, have you been diagnosed by a member of the medical profession with <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">Cancer</a> (excluding Stage or Grade 1 <a href="/burial-insurance/prostate-cancer/" target="_blank" rel="noreferrer noopener">Prostate Cancer</a>, Carcinoma in Situ and <a href="/burial-insurance/basal-cell-squamous-cell-carcinoma/" target="_blank" rel="noreferrer noopener">Squamous Cell</a> or Basal Cell Carcinoma) or received treatment by a member of the medical profession (excluding checkups while in remission, routine screening and maintenance medications) with radiation therapy, chemotherapy including oral medication or immunotherapy?</li>
+<li><strong>Guarantee Trust Life Graded</strong>: Within the last 24 months, have you been diagnosed by a member of the medical profession with Cancer (excluding Stage or Grade 1 <a href="/burial-insurance/prostate-cancer/" target="_blank" rel="noreferrer noopener">Prostate Cancer</a>, Carcinoma in Situ and <a href="/burial-insurance/basal-cell-squamous-cell-carcinoma/" target="_blank" rel="noreferrer noopener">Squamous Cell</a> or Basal Cell Carcinoma) or received treatment by a member of the medical profession (excluding checkups while in remission, routine screening and maintenance medications) with radiation therapy, chemotherapy including oral medication or immunotherapy?</li>
 <li><strong>Liberty Bankers Life Decline</strong>: Have you, the Proposed Insured, ever been diagnosed, treated, tested positive for, or been given medical advice by a member of the medical profession for congestive heart failure (CHF), cardiomyopathy, memory loss, Alzheimer’s, senile dementia, dementia, heart defibrillator implant, 2 or more instances of internal cancer(s), or terminal illness (“terminal illness” means a disease or illness that is expected to result in death within 24 months)?</li>
 <li><strong>Mutual of Omaha Decline</strong>: Has the Proposed Insured ever been diagnosed by a licensed medical professional with, received treatment by a licensed medical professional for, or been advised to seek treatment by a licensed medical professional for Alzheimer’s Disease, Dementia, Huntington’s Disease, Sickle Cell Anemia, Myelodysplastic Syndrome (MDS), Lou Gehrig’s Disease (ALS), Hydrocephalus, Muscular Dystrophy, Quadriplegia, Paraplegia, Down Syndrome, Intellectual Developmental Disorder, Congestive Heart Failure, Cirrhosis, Metastatic Cancer or recurrent Cancer of the same type?</li>
 <li><strong>Mutual of Omaha Decline&#160;</strong>: In the past 2 years, has the Proposed Insured been diagnosed with, been treated for or advised by a licensed medical professional to receive treatment for any form of cancer (except basal or squamous cell skin cancer)?</li>
@@ -138,7 +138,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Cervical cancer burial insurance underwriting &amp; medication history</h2>
 
@@ -181,7 +181,7 @@ sidebar: true
 
 <h3>Sarah’s story</h3>
 
-<p>Sarah was diagnosed with Stage 1 cervical cancer three years ago and finished her treatment shortly after. She was worried that her history would make insurance too expensive or force her into a waiting period. I helped her apply with Family Benefit Life because she had been treatment-free for over 24 months. She qualified for a $15,000 level plan with immediate <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a>. This plan saved her more than 20% compared to the guaranteed-issue plans she found online. Now she knows her funeral costs are fully covered.</p>
+<p>Sarah was diagnosed with Stage 1 cervical cancer three years ago and finished her treatment shortly after. She was worried that her history would make insurance too expensive or force her into a waiting period. I helped her apply with Family Benefit Life because she had been treatment-free for over 24 months. She qualified for a $15,000 level plan with immediate first-day coverage. This plan saved her more than 20% compared to the guaranteed-issue plans she found online. Now she knows her funeral costs are fully covered.</p>
 
 <h3>Maria’s story</h3>
 

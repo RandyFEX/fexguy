@@ -56,7 +56,7 @@ sidebar: true
 
 <p>Term insurance lasts for a temporary period, typically 10, 15, 20, and 30 years but this plan terminates after you pass 80. Whether you’re healthy or terminally ill, once you pass 80, your policy may expire, and you will not get your money back.</p>
 
-<p>Many well-known insurance companies such as <a href="/aarp-burial-insurance-review/" target="_blank" rel="noreferrer noopener">AARP</a> and <a href="/globe-life-price-increase/" target="_blank" rel="noreferrer noopener">Globe Life</a> offer term life insurance as burial insurance. These are fine companies, but some of their products are inappropriate for your burial insurance needs.&#160; Most people understand that term life insurance is not real burial insurance!</p>
+<p>Many well-known insurance companies such as <a href="/aarp-burial-insurance-review/" target="_blank" rel="noreferrer noopener">AARP</a> and Globe Life offer term life insurance as burial insurance. These are fine companies, but some of their products are inappropriate for your burial insurance needs.&#160; Most people understand that term life insurance is not real burial insurance!</p>
 
 <p>In the mail, you will typically see these companies offering term insurance for seniors. They offer coverage and say the premium is locked in at your current age (and this is not true).&#160;Term life insurance sold to seniors as burial insurance typically increases in pricing every five years.</p>
 
@@ -180,7 +180,7 @@ sidebar: true
 <li>Agents who require you to pay your premium in cash or check payable to them</li>
 </ul>
 
-<p>Do your homework. Make sure you apply to a dependable insurance company. Check with the state insurance board that regulates agents and companies. You can verify the company’s contact information through the National Association of Insurance Commissioners. They can verify if the insurance company really exists and if they are licensed to sell in your area.</p>
+<p>Do your homework. Make sure you apply to a dependable insurance company. Check with the State insurance board that regulates agents and companies. You can verify the company’s contact information through the National Association of Insurance Commissioners. They can verify if the insurance company really exists and if they are licensed to sell in your area.</p>
 
 <p>Check the company’s financial stability with rating agencies like A.M. Best Rating Services and Standard and Poor. Pick an insurance provider with an A- rating or better.</p>
 
@@ -232,9 +232,9 @@ sidebar: true
 
 <ul>
 <li>Ask your family and friends for referrals</li>
-<li>Check if the agency has a license in your state</li>
+<li>Check if the agency has a license in your State</li>
 <li>Check the agency’s credentials</li>
-<li>Check with your state insurance division to see if any complaints are lodged against the agency.</li>
+<li>Check with your State insurance division to see if any complaints are lodged against the agency.</li>
 </ul>
 
 <h2 id="frequently-asked-questions"><strong>   Frequently asked questions </strong></h2>

@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 17, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• TruStage term life prices increase every 5 years automatically<br>• Your monthly payment keeps rising as you get older<br>• It starts cheap but can become expensive later on<br>• Many people don’t realize it’s not level term coverage<br>• Rising costs can make the policy hard to keep long-term</p>
 
@@ -190,7 +190,7 @@ premium factor for death benefits of $101,000 through $300,000.”</p>
 
 <p>Based on the rate chart TruStage term life insurance tends to be more expensive than other companies offering level term policies. Additionally, term life insurance is never appropriate for your burial needs as you age. </p>
 
-<p>You can also read our other reviews on <a href="/globe-life-price-increase/" target="_blank" rel="noreferrer noopener">Globe Life</a>, <a href="/aarp-burial-insurance-review/" target="_blank" rel="noreferrer noopener">AARP</a>, <a href="/lumico-burial-insurance-review/" target="_blank" rel="noreferrer noopener">Lumico</a>, and <a href="/colonial-penn-two-year-wait/" target="_blank" rel="noreferrer noopener">Colonial Penn</a> by clicking the link. </p>
+<p>You can also read our other reviews on Globe Life, <a href="/aarp-burial-insurance-review/" target="_blank" rel="noreferrer noopener">AARP</a>, <a href="/lumico-burial-insurance-review/" target="_blank" rel="noreferrer noopener">Lumico</a>, and <a href="/colonial-penn-two-year-wait/" target="_blank" rel="noreferrer noopener">Colonial Penn</a> by clicking the link. </p>
 
 <p>If you purchased term life insurance with TruStage with a premium that increases in price every five years, we hope you will replace it with level premium term life insurance.</p>
 
@@ -346,17 +346,17 @@ premium factor for death benefits of $101,000 through $300,000.”</p>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/aarp-life-insurance-review/">
+<div>
 <h3 class="as-h5">AARP life insurance review: is it worth it?</h3>
-</a>  <a href="/lincoln-heritage-funeral-advantage-review/">
+  
 <h3 class="as-h5">Lincoln Heritage Funeral Advantage review: worst insurance ever?</h3>
-</a>  <a href="/trustage-life-insurance-review/">
+  
 <h3 class="as-h5">TruStage burial insurance review: pros &amp; cons</h3>
-</a>  <a href="/lumico-burial-insurance-review/">
+  <a href="/lumico-burial-insurance-review/">
 <h3 class="as-h5">Lumico burial insurance review: pros &amp; cons</h3>
 </a>  <a href="/colonial-penn-two-year-wait/">
 <h3 class="as-h5">Colonial Penn two year wait</h3>

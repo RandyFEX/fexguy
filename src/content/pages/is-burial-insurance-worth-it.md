@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 17, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Burial insurance helps keep funeral and final expenses from becoming a burden on your family<br>• Burial insurance costs more for less coverage than other life insurance<br>• Many policies have waiting periods before full benefits actually pay out<br>• Coverage amounts are small and may not cover full funeral costs<br>• Easy approval can hide higher prices and weaker long-term value<br>• It makes sense if your health blocks better, cheaper options<br>• It’s often unnecessary if you already have enough life insurance</p>
 
@@ -126,9 +126,9 @@ health questions that you may see on the application:</strong></p>
 <p>Is burial insurance worth it? Let’s examine the pros</p>
 
 <ul>
-<li><a href="/burial-insurance/life-insurance-no-exam/" target="_blank" rel="noreferrer noopener">No medical exam</a></li>
+<li>No medical exam</li>
 <li>First-day coverage</li>
-<li><a href="/burial-insurance/life-insurance-with-no-waiting-period/" target="_blank" rel="noreferrer noopener">No waiting period</a></li>
+<li>No waiting period</li>
 <li>Minor health issues like high blood pressure and high cholesterol are accepted.</li>
 <li>Less expensive than guaranteed issue burial insurance</li>
 </ul>
@@ -143,7 +143,7 @@ health questions that you may see on the application:</strong></p>
 
 <p><br><strong>GUARANTEED ISSUE BURIAL INSURANCE</strong></p>
 
-<p><a rel="noreferrer noopener" href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank">Guaranteed issue</a> (GI) burial insurance is a <a rel="noreferrer noopener" href="/burial-insurance/no-questions-asked/" target="_blank">no health questions</a> policy. You skip the medical exam and the health questions. </p>
+<p>Guaranteed issue (GI) burial insurance is a <a rel="noreferrer noopener" href="/burial-insurance/no-questions-asked/" target="_blank">no health questions</a> policy. You skip the medical exam and the health questions. </p>
 
 <p>You will be approved for coverage regardless of your medical condition. </p>
 
@@ -354,21 +354,21 @@ associated with smoking and how it shortens life expectancy.</p>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/finding-affordable-burial-insurance/">
+<div>
 <h3 class="as-h5">Key to finding affordable burial insurance</h3>
-</a>  <a href="/life-insurance-for-hiv-positive/">
+  <a href="/life-insurance-for-hiv-positive/">
 <h3 class="as-h5">Life insurance for HIV positive [use caution]</h3>
-</a>  <a href="/how-much-does-final-expense-insurance-cost/">
+</a>  
 <h3 class="as-h5">How much does final expense insurance cost?</h3>
-</a>  <a href="/funeral-plan-insurance-policies/">
+  <a href="/funeral-plan-insurance-policies/">
 <h3 class="as-h5">Funeral plan insurance policies</h3>
-</a>  <a href="/final-expense-life-insurance-complete-guide/">
+</a>  
 <h3 class="as-h5">Final expense whole life insurance complete guide</h3>
-</a></div>
+</div>
 
 <h2 class="as-h5">1 comment</h2>
 

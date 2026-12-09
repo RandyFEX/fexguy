@@ -81,7 +81,7 @@ source: "live"
 
 <h2 id="h-2-find-the-best-funeral-insurance-company"># 2: FIND THE BEST FUNERAL INSURANCE COMPANY</h2>
 
-<p>It’s hard to choose the right plan if you don’t know what you’re looking for.  Individual companies may offer multiple plans based on age, health, coverage amount, and state of residence.</p>
+<p>It’s hard to choose the right plan if you don’t know what you’re looking for.  Individual companies may offer multiple plans based on age, health, coverage amount, and State of residence.</p>
 
 <p>Here are just a few of the companies that may be available for you to choose from. I don’t recommend 60-70% of these companies due to high pricing or 2-year waiting periods.</p>
 
@@ -369,8 +369,8 @@ source: "live"
 
 <div class="button-link"><a href="tel:8888629456" target="_blank" rel="noreferrer noopener"><strong><strong><strong><strong><strong><strong><strong><strong>CALL RANDY NOW (888) 862-9456</strong></strong></strong></strong></strong></strong></strong></strong></a></div>
 
-<p><strong><a href="/about/" target="_blank" rel="noreferrer noopener">VISIT MY ABOUT PAGE</a></strong></p>
+<p><strong>VISIT MY ABOUT PAGE</strong></p>
 
-<p><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> · <a href="/contact/" target="_blank" rel="noopener">Contact</a></p>
+<p><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> · Contact</p>
 
 <p><a href="tel:8888629456" id="callnowbutton">GET RATES NOW (888) 862-9456</a></p>

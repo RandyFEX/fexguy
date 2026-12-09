@@ -219,7 +219,7 @@ sidebar: true
 <p><strong>CONS</strong></p>
 
 <ul>
-<li>Not available in all states</li>
+<li>Not available in all States</li>
 <li>Expensive rates compared with other insurance companies</li>
 </ul>
 
@@ -275,7 +275,7 @@ sidebar: true
 
 <p><strong>a) </strong>diabetes requiring insulin, with complications, or requiring 3 or more medications (Yes – No)</p>
 
-<p><strong>b) </strong>Internal <a rel="noreferrer noopener" href="/burial-insurance/cancer/" target="_blank">Cancer</a>, malignant melanoma, leukemia, Hodgkin’s Disease, or lymphoma (Yes – No)</p>
+<p><strong>b) </strong>Internal Cancer, malignant melanoma, leukemia, Hodgkin’s Disease, or lymphoma (Yes – No)</p>
 
 <p><strong>c) </strong>heart surgery including bypass, angioplasty or stent placement, congestive heart failure, heart attack, stroke, peripheral vascular disease, or aneurysm; (Yes – No)</p>
 
@@ -301,9 +301,9 @@ sidebar: true
 
 <h3><strong>What are the current alternatives to Great Western?</strong></h3>
 
-<p>If you are in reasonable health, start with companies that ask health questions and offer first-day coverage, so the full death benefit is available from the first day. Our <a href="/a-z-companies/" target="_blank" rel="noreferrer noopener">company reviews</a> compare many of them.</p>
+<p>If you are in reasonable health, start with companies that ask health questions and offer first-day coverage, so the full death benefit is available from the first day. Our company reviews compare many of them.</p>
 
-<p>If your health rules out first-day coverage, a guaranteed issue plan may be the right fit. One option is Gerber Life’s Guaranteed Life Insurance, which accepts applicants ages 50 to 80 (50 to 75 in New York) with no health questions, for $5,000 to $25,000 of coverage. If death from natural causes happens in the first two years, it pays 110% of the premiums earned instead of the full benefit; an accidental death, as defined in the policy, is covered in full. Rates depend on your age, sex and state, so compare quotes before you buy. Read our <a href="/gerber-life-insurance-review/" target="_blank" rel="noreferrer noopener">Gerber Life review</a> for details.</p>
+<p>If your health rules out first-day coverage, a guaranteed issue plan may be the right fit. One option is Gerber Life’s Guaranteed Life Insurance, which accepts applicants ages 50 to 80 (50 to 75 in New York) with no health questions, for $5,000 to $25,000 of coverage. If death from natural causes happens in the first two years, it pays 110% of the premiums earned instead of the full benefit; an accidental death, as defined in the policy, is covered in full. Rates depend on your age, sex and State, so compare quotes before you buy. Read our Gerber Life review for details.</p>
 
 <h3><strong>Did Great Western have a same day approval process?</strong></h3>
 
@@ -311,7 +311,7 @@ sidebar: true
 
 <h2 id="pricing-examples"><strong>What did Great Western life insurance cost?</strong></h2>
 
-<p>Great Western life insurance rates were based on your age, gender, health, coverage amount, and the state you lived in at the time of application. The sample rates below are from when the plans were sold; they are not current quotes.</p>
+<p>Great Western life insurance rates were based on your age, gender, health, coverage amount, and the State you lived in at the time of application. The sample rates below are from when the plans were sold; they are not current quotes.</p>
 
 <table class="table-wrap" id="tablepress-40">
 <thead>
@@ -469,7 +469,7 @@ sidebar: true
 
 <p>Great Western Insurance Company (GWIC) was established in 1983 in Ogden, Utah. It was founded by John E. Lindquist, the owner of Lindquist Mortuaries and Cemeteries, a family business spanning five generations.</p>
 
-<p>From the start, Great Western writes life insurance and annuities specifically intended to fund pre-arranged funeral funds. Great Western Insurance is licensed in 46 states and the District of Columbia.</p>
+<p>From the start, Great Western writes life insurance and annuities specifically intended to fund pre-arranged funeral funds. Great Western Insurance is licensed in 46 States and the District of Columbia.</p>
 
 <p>After operating independently for over three decades, Great Western was acquired by the American Enterprise Group in 2018. In 2023, American Enterprise Group began operating under the Wellabe name, and Wellabe stopped offering new final expense policies effective August 31, 2024. </p>
 
@@ -499,7 +499,7 @@ sidebar: true
 
 <p>Some agencies only sold Great Western products and never told you about other companies’ lower rates.</p>
 
-<p>Informed buyers know that almost all&#160;<a href="/a-z-companies/" target="_blank" rel="noreferrer noopener">other life insurance companies</a>&#160;offer better coverage and rates, and most come with no waiting period.</p>
+<p>Informed buyers know that almost all&#160;other life insurance companies&#160;offer better coverage and rates, and most come with no waiting period.</p>
 
 <h3><strong>Which health conditions did Great Western not accept?</strong></h3>
 

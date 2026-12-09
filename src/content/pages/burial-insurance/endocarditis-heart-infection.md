@@ -84,9 +84,9 @@ sidebar: true
 
 <h2>Heart infection endocarditis with comorbidities</h2>
 
-<p>Multiple <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">health issues</a> occurring at the same time increase the total risk for the life insurance company. Endocarditis often affects people who already have heart valve disease or other chronic health problems. Insurers watch for diabetes or kidney disease because these issues make it much harder for your body to fight off a second infection. Having a history of a stroke or a pacemaker also makes the insurance company view you as a higher risk.</p>
+<p>Multiple health issues occurring at the same time increase the total risk for the life insurance company. Endocarditis often affects people who already have heart valve disease or other chronic health problems. Insurers watch for diabetes or kidney disease because these issues make it much harder for your body to fight off a second infection. Having a history of a stroke or a pacemaker also makes the insurance company view you as a higher risk.</p>
 
-<p>In my experience, controlled heart infection endocarditis qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with secondary health issues.</p>
+<p>In my experience, controlled heart infection endocarditis qualifies people for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Other common health issues with endocarditis heart infection</h2>
 
@@ -143,7 +143,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Heart infection endocarditis underwriting &amp; medication history</h2>
 
@@ -293,4 +293,4 @@ sidebar: true
 
 <h3>Why is burial insurance better than a funeral plan for heart survivors?</h3>
 
-<p>Burial insurance is a much better deal than a pre-paid funeral plan because it provides your family with tax-free cash that can be used at any funeral home in any state. Pre-paid plans are often “bad deals” that lock your money into one specific location, which is useless if your family moves or if that business closes down. Burial insurance is a permanent asset that travels with you. If your health changes or you need to move closer to family, your policy stays in force at the same locked-in rate. It gives your loved ones total flexibility to handle your final wishes exactly as they see fit.</p>
+<p>Burial insurance is a much better deal than a pre-paid funeral plan because it provides your family with tax-free cash that can be used at any funeral home in any State. Pre-paid plans are often “bad deals” that lock your money into one specific location, which is useless if your family moves or if that business closes down. Burial insurance is a permanent asset that travels with you. If your health changes or you need to move closer to family, your policy stays in force at the same locked-in rate. It gives your loved ones total flexibility to handle your final wishes exactly as they see fit.</p>

@@ -81,7 +81,7 @@ sidebar: true
 
 <h2 id="can-you-get-burial-insurance"><strong>Can I get burial insurance if I have uncontrolled high blood pressure?</strong></h2>
 
-<p>Yes, people will often qualify for first-day coverage insurance with no waiting period if they have high blood pressure or uncontrolled high blood pressure, provided they have been taking <a href="https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/types-of-blood-pressure-medications" target="_blank" rel="noreferrer noopener">medications</a> for high blood pressure and following their doctors’ recommendations. These plans for uncontrolled high blood pressure are not available in all states, so feel free to contact us if you have any questions.</p>
+<p>Yes, people will often qualify for first-day coverage insurance with no waiting period if they have high blood pressure or uncontrolled high blood pressure, provided they have been taking <a href="https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/types-of-blood-pressure-medications" target="_blank" rel="noreferrer noopener">medications</a> for high blood pressure and following their doctors’ recommendations. These plans for uncontrolled high blood pressure are not available in all States, so feel free to contact us if you have any questions.</p>
 
 <h2 id="burial-insurance-available"><strong>Types of burial insurance for people with uncontrolled high blood pressure?</strong></h2>
 

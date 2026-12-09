@@ -116,7 +116,7 @@ sidebar: true
 
 <h2 id="burial-insurance-cost"><strong>How much does liver cirrhosis burial insurance cost?</strong></h2>
 
-<p>Premiums for burial insurance with liver cirrhosis can be all over the place. They’ll depend on your age, gender, where you live, the type of policy you pick, how much coverage you want, and, of course, the state of your health and how bad your liver cirrhosis is.</p>
+<p>Premiums for burial insurance with liver cirrhosis can be all over the place. They’ll depend on your age, gender, where you live, the type of policy you pick, how much coverage you want, and, of course, the State of your health and how bad your liver cirrhosis is.</p>
 
 <p><strong>Here’s a pricing example for a persistent 60-year-old female with liver cirrhosis:</strong></p>
 

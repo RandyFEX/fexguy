@@ -82,7 +82,7 @@ sidebar: true
 
 <h3><br><strong>Suicide clause</strong></h3>
 
-<p>The life insurance suicide clause determines when the policy will begin to pay for suicide or intentional acts of self-harm. Each state has different regulations regarding suicide exclusion periods but most states have a two-year limit.</p>
+<p>The life insurance suicide clause determines when the policy will begin to pay for suicide or intentional acts of self-harm. Each State has different regulations regarding suicide exclusion periods but most States have a two-year limit.</p>
 
 <p>Life insurance companies generally do not pay if the insured dies from suicide or self-harm within the first two years of the policy. They will only refund the premiums paid without interest. </p>
 
@@ -100,7 +100,7 @@ sidebar: true
 
 <p>After the contestability period, your life insurance policy cannot be contested by the company other than non-payment. </p>
 
-<p>The contestability period is different from a <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">guaranteed acceptance</a> policy, with a two-year waiting period until the full death benefit is available.</p>
+<p>The contestability period is different from a guaranteed acceptance policy, with a two-year waiting period until the full death benefit is available.</p>
 
 <h2 id="what-is-the-purpose-of-contestability-period"><br><strong>What is the purpose of contestability period?</strong></h2>
 
@@ -216,7 +216,7 @@ sidebar: true
 
 <p><br><strong>What’s a contestability clause?</strong></p>
 
-<p>A contestability clause is a provision in an insurance contract that states the company can cancel or deny a claim if there has been any material misrepresentation on the application.</p>
+<p>A contestability clause is a provision in an insurance contract that States the company can cancel or deny a claim if there has been any material misrepresentation on the application.</p>
 
 <p><br><strong>Why do insurance companies have a contestability period?</strong></p>
 
@@ -272,7 +272,7 @@ sidebar: true
 
 <p><br><strong>How long does a beneficiary have to claim a life insurance policy?</strong></p>
 
-<p>The amount of time a beneficiary has to claim a life insurance policy will typically depend on the state where the policy was purchased. In many cases, the beneficiary will have up to two years to make a claim. However, it is important to check with the insurance company to verify this information.</p>
+<p>The amount of time a beneficiary has to claim a life insurance policy will typically depend on the State where the policy was purchased. In many cases, the beneficiary will have up to two years to make a claim. However, it is important to check with the insurance company to verify this information.</p>
 
 <p><br><strong>Why do insurance claims get rejected?</strong></p>
 

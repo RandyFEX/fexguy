@@ -163,7 +163,7 @@ function renderMortality(state: string, metric: string) {
     const all22 = COUNTS[state]?.['All causes'];
     const share = n != null && all22 ? pct(n / all22) : 'n/a';
     return `<tr><td>${i + 1}</td><td>${c}${lag}</td><td>${r}</td><td>${u ?? 'n/a'}</td><td>${vs}</td><td>${n != null ? num(n) : 'n/a'}</td><td>${share}</td></tr>`;
-  }).join('') || '<tr><td colspan="7">No data for this state.</td></tr>';
+  }).join('') || '<tr><td colspan="7">No data for this State.</td></tr>';
   const lagged = rows.filter(([c]) => latestIdx(c) < QI).map(([c]) => `${c}: 12 months ending ${qLabel(latestIdx(c))}`);
   $<HTMLElement>('[data-fcm-lag]')!.textContent = lagged.length ? `†Latest published period: ${lagged.join('; ')}.` : '';
   const all = rateOf(state, 'All causes');
@@ -185,7 +185,7 @@ function renderMortality(state: string, metric: string) {
   const cell = (sex: string, a: string) => { const v = d?.[sex]?.[a]; return v == null ? 'n/a' : num(v); };
   $<HTMLElement>('[data-fcm-agesex]')!.innerHTML = d
     ? AGES.map((a) => `<tr><th scope="row">${a === 'All Ages' ? 'All ages' : a}</th><td>${cell('Male', a)}</td><td>${cell('Female', a)}</td><td>${cell('All Sexes', a)}</td></tr>`).join('')
-    : '<tr><td colspan="4">No data for this state.</td></tr>';
+    : '<tr><td colspan="4">No data for this State.</td></tr>';
 
   // U.S. by sex and age for the selected cause.
   const demo = US_DEMO[metric];
@@ -212,7 +212,7 @@ function renderMortality(state: string, metric: string) {
 function trendChart(el: HTMLElement, state: string, metric: string, a0: [number, number | null][], b0: [number, number | null][], ends: [string, string], label: (x: number) => string, unit: string) {
   const a = a0.filter((p): p is [number, number] => p[1] != null);
   const b = b0.filter((p): p is [number, number] => p[1] != null);
-  if (!a.length) { el.innerHTML = '<p class="fcm-note">Not available for this state.</p>'; return; }
+  if (!a.length) { el.innerHTML = '<p class="fcm-note">Not available for this State.</p>'; return; }
   const xs = a0.map((p) => p[0]);
   const x0 = Math.min(...xs), x1 = Math.max(...xs);
   const all = [...a, ...b].map((p) => p[1]);
@@ -290,7 +290,7 @@ function initCosts() {
   };
   const directCard = () => {
     const dc = DIRECT[state];
-    if (!dc) return `<div class="fcm-stat"><strong>${CALL_US}</strong>Direct cremation<span class="fcm-stat__sub">No statewide figure for this state</span>${localList()}</div>`;
+    if (!dc) return `<div class="fcm-stat"><strong>${CALL_US}</strong>Direct cremation<span class="fcm-stat__sub">No statewide figure for this State</span>${localList()}</div>`;
     const range = dc.low != null && dc.high != null ? `; range ${money(dc.low)} to ${money(dc.high)}` : '';
     const today = dcToday(dc);
     const head = today != null ? money(today) : dcMoney(dc.value);
@@ -373,8 +373,8 @@ function renderSummary(state: string) {
   if (state === US) parts.push('Burial and cremation with viewing: national NFDA medians.');
   else if (region) parts.push(`Burial and cremation with viewing: regional estimates for the ${region} census region (NFDA).`);
   if (dc) parts.push(dcToday(dc) != null
-    ? `Direct cremation: state survey (${dc.whenLabel ?? dc.year}${dc.n ? `, ${dc.kind} of ${dc.n} funeral homes` : `, ${dc.kind}`}), adjusted for inflation.`
-    : `Direct cremation: state survey (${dc.whenLabel ?? dc.year}${dc.n ? `, ${dc.kind} of ${dc.n} funeral homes` : ''}).`);
+    ? `Direct cremation: State survey (${dc.whenLabel ?? dc.year}${dc.n ? `, ${dc.kind} of ${dc.n} funeral homes` : `, ${dc.kind}`}), adjusted for inflation.`
+    : `Direct cremation: State survey (${dc.whenLabel ?? dc.year}${dc.n ? `, ${dc.kind} of ${dc.n} funeral homes` : ''}).`);
   else if (localFor(state).length) parts.push('Direct cremation: no statewide survey; see local surveys in Funeral Costs.');
   $<HTMLElement>('[data-fcm-sum-costnote]')!.textContent = parts.join(' ');
 }

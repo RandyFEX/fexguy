@@ -40,7 +40,7 @@ source: "live"
 <li><strong>“$9.95 Per Unit”</strong> is a MANDATORY 2-YEAR WAITING period policy with low coverage.</li>
 <li><strong>“Pays Out In 24 Hours”</strong> is false, as it takes longer than 24 hours to get a death certificate.</li>
 <li><strong>“Send In This Postcard For Free Information”</strong> will get you non-stop phone calls for months.</li>
-<li><strong>“State Regulated”</strong> or <strong>“State Approved” </strong>is FAKE! The state doesn’t approve, issue, or pay claims.</li>
+<li><strong>“State Regulated”</strong> or <strong>“State Approved” </strong>is FAKE! The State doesn’t approve, issue, or pay claims.</li>
 <li><strong>“Enrollment Ends Soon”</strong> is a ridiculous claim, as burial insurance can be purchased year-round.</li>
 <li><strong>“Limited-Time Offer”</strong> is just a scare tactic because you can buy this insurance year-round.</li>
 <li><strong>“$1 a Day”</strong> (or other “teaser” rates) is a classic Bait &amp; Switch sales tactic…don’t get fooled.</li>
@@ -225,7 +225,7 @@ source: "live"
 <li>Heart Issues: AFIB, HBP, etc.</li>
 <li>Kidney or Liver issues</li>
 <li>Mood disorders: bipolar, schizophrenia, depression, etc</li>
-<li>See a complete list here&gt;&gt;&gt; <a href="/a-z-health/" target="_blank" rel="noreferrer noopener">A to Z Health Conditions Accepted</a></li>
+<li>See a complete list here&gt;&gt;&gt; A to Z Health Conditions Accepted</li>
 </ul>
 
 <p><strong>Guaranteed issue</strong> policies ask no health questions, don’t check your background, and approve everyone who qualifies, but as discussed in the last chapter, they have a MANDATORY 2-YEAR waiting period and cost significantly more per thousand dollars of coverage.</p>
@@ -247,17 +247,17 @@ source: "live"
 
 <p>The phrase “State Regulated Programs”, or anything that sounds like it, is your first <strong>RED FLAG</strong> telling you to be suspicious.</p>
 
-<p>One of the <strong>most common deceptive marketing tactics</strong> is the claim that there’s a new “State-Regulated Burial Insurance Program” available. They say this to make you think the government or state endorses their final expense insurance policies.&#160;</p>
+<p>One of the <strong>most common deceptive marketing tactics</strong> is the claim that there’s a new “State-Regulated Burial Insurance Program” available. They say this to make you think the government or State endorses their final expense insurance policies.&#160;</p>
 
 <p>They often use patriotic red, white, and blue imagery <strong>to fool you into thinking</strong> that this is a benefit associated with Social Security.</p>
 
 <p>However, i<strong>t’s all a lie</strong>, because this insurance is only sold by private life insurance companies.</p>
 
-<p>Insurance is regulated at the state level, but this means that companies must adhere to state guidelines on licensing, policy terms, and financial reserves.</p>
+<p>Insurance is regulated at the State level, but this means that companies must adhere to State guidelines on licensing, policy terms, and financial reserves.</p>
 
 <p><strong>Let’s be 100% clear:</strong> the government&#160;<strong>NEVER</strong> offers, endorses, or pays claims for these life insurance policies. Deceptive ads twist regulatory language to appear “official” when they are just trying to mislead you to get your name and telephone information.</p>
 
-<p>When you see claims like “New benefit for residents receiving Social Security,” or “State-regulated program just released,” or “state-approved,” <strong>it’s not new, it’s not state-sponsored, and it’s not exclusive; it’s just a scam.</strong></p>
+<p>When you see claims like “New benefit for residents receiving Social Security,” or “State-regulated program just released,” or “state-approved,” <strong>it’s not new, it’s not State-sponsored, and it’s not exclusive; it’s just a scam.</strong></p>
 
 <p><strong>NEVER work with companies</strong> that advertise with this “State Regulated” or similar language that tries to deceive you.</p>
 
@@ -266,7 +266,7 @@ source: "live"
 <ul>
 <li>“State-Regulated Program” is a red flag: it’s private insurance, not government-sponsored.</li>
 <li>Ads using patriotic language or Social Security references are designed to mislead you.</li>
-<li>Final expense insurance is regulated by states, but <strong>never</strong> endorsed or paid for by the government.</li>
+<li>Final expense insurance is regulated by States, but <strong>never</strong> endorsed or paid for by the government.</li>
 <li>These deceptive ads twist regulatory language to look official and get your personal info.</li>
 <li>Don’t trust companies that use misleading phrases like “state-approved” or “new government benefit.”</li>
 <li>If you’re unsure what’s real and what’s a scam, get a free expert review by calling Randy VanderVaate of Funeral Funds at <strong><a href="tel:8888629456">888-862-9456</a></strong>.</li>
@@ -557,7 +557,7 @@ source: "live"
 </li>
 <li><strong>Verify the agent’s license.</strong>
 <ul>
-<li>Look them up on your state’s Department of Insurance website.</li>
+<li>Look them up on your State’s Department of Insurance website.</li>
 </ul>
 </li>
 <li><strong>Keep everything organized.</strong>
@@ -645,7 +645,7 @@ source: "live"
 
 <h3><strong>The Pitfalls</strong></h3>
 
-<p><strong>Not all prepaid funeral plans are created equal.</strong> Some aren’t backed by insurance or a state-regulated trust, which means:</p>
+<p><strong>Not all prepaid funeral plans are created equal.</strong> Some aren’t backed by insurance or a State-regulated trust, which means:</p>
 
 <ul>
 <li>If the funeral home closes or changes ownership, your money could disappear</li>

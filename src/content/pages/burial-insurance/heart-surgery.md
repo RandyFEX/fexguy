@@ -22,7 +22,7 @@ sidebar: true
 <h2>Heart surgery burial insurance key insights</h2>
 
 <ul>
-<li><strong>The two-year window applies at most companies:</strong> Most insurance carriers require you to wait a full 24 months after your procedure before they will offer you a first-day coverage plan. One insurance company does offer first-day coverage without that wait if your doctor has medically cleared and released you, your condition is stable, you meet its other underwriting requirements, and its plan is available in your state.</li>
+<li><strong>The two-year window applies at most companies:</strong> Most insurance carriers require you to wait a full 24 months after your procedure before they will offer you a first-day coverage plan. One insurance company does offer first-day coverage without that wait if your doctor has medically cleared and released you, your condition is stable, you meet its other underwriting requirements, and its plan is available in your State.</li>
 <li><strong>Daily living skills impact eligibility:</strong> You must be able to perform basic tasks like bathing and dressing yourself to qualify for any plan other than a guaranteed issue policy.</li>
 <li><strong>Stability signals a fixed condition:</strong> Underwriters view heart surgery as a one-time fix rather than a progressive disease, which helps your case once the initial recovery period ends.</li>
 <li><strong>Pending tests cause automatic delays:</strong> Carriers will postpone your application if you have any upcoming heart scans or follow-up procedures that your doctor has not yet completed.</li>
@@ -90,9 +90,9 @@ sidebar: true
 
 <h2>Heart surgery with comorbidities</h2>
 
-<p>Multiple health issues occurring at the same time increase the insurance company’s total risk and can limit your plan choices. Heart surgery often comes with other problems like diabetes, high blood pressure, or kidney disease. If you have congestive heart failure or a history of cancer alongside your heart surgery, most carriers will move you toward a guaranteed issue plan. Insurers view the combination of <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">heart issues</a> and lung diseases like COPD as a high-risk profile because your body has to work much harder to move oxygen through your blood.</p>
+<p>Multiple health issues occurring at the same time increase the insurance company’s total risk and can limit your plan choices. Heart surgery often comes with other problems like diabetes, high blood pressure, or kidney disease. If you have congestive heart failure or a history of cancer alongside your heart surgery, most carriers will move you toward a guaranteed issue plan. Insurers view the combination of heart issues and lung diseases like COPD as a high-risk profile because your body has to work much harder to move oxygen through your blood.</p>
 
-<p>In my experience, controlled Heart Surgery qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with some secondary health issues, such as high cholesterol or controlled high blood pressure.</p>
+<p>In my experience, controlled Heart Surgery qualifies people for immediate level burial insurance coverage even with some secondary health issues, such as high cholesterol or controlled high blood pressure.</p>
 
 <h2>Common heart surgery types</h2>
 
@@ -155,7 +155,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Heart surgery underwriting &amp; medication history</h2>
 
@@ -209,7 +209,7 @@ sidebar: true
 
 <h2>Heart surgery financial ratings &amp; stability</h2>
 
-<p>Financial ratings identify why financial stability verifies a carrier’s ability to pay death claims to your family. A.M. Best measures the solvency of an insurance company to ensure they have the money to pay out its benefits. The BBB tracks how well they treat their customers during the claims process. A company’s financial rating matters, but it isn’t the only thing to weigh: whether you can qualify, whether your full benefit starts on the first day, what the policy costs, and whether it’s available in your state matter too.</p>
+<p>Financial ratings identify why financial stability verifies a carrier’s ability to pay death claims to your family. A.M. Best measures the solvency of an insurance company to ensure they have the money to pay out its benefits. The BBB tracks how well they treat their customers during the claims process. A company’s financial rating matters, but it isn’t the only thing to weigh: whether you can qualify, whether your full benefit starts on the first day, what the policy costs, and whether it’s available in your State matter too.</p>
 
 <h3>Insurance carrier ratings &amp; comparisons</h3>
 
@@ -280,7 +280,7 @@ sidebar: true
 
 <h3>Can I get first-day burial insurance coverage for a recent heart stent or bypass?</h3>
 
-<p>First-day coverage is available for recent heart procedures through one insurance company that does not use a strict 2-year look-back period. Most “Big Name” companies will turn you down or make you wait if your surgery was recent, but I perform a quick background check on your prescriptions to see if you qualify with the one company that can accept you immediately. If your doctor has medically cleared and released you, your condition is stable, you meet the company’s other underwriting requirements, and its plan is available in your state, we can get you full protection today. This prevents your kids from getting stuck with a $15,000 funeral bill just because you had a life-saving procedure a few months ago.</p>
+<p>First-day coverage is available for recent heart procedures through one insurance company that does not use a strict 2-year look-back period. Most “Big Name” companies will turn you down or make you wait if your surgery was recent, but I perform a quick background check on your prescriptions to see if you qualify with the one company that can accept you immediately. If your doctor has medically cleared and released you, your condition is stable, you meet the company’s other underwriting requirements, and its plan is available in your State, we can get you full protection today. This prevents your kids from getting stuck with a $15,000 funeral bill just because you had a life-saving procedure a few months ago.</p>
 
 <h3>Do burial insurance companies check my heart surgery records?</h3>
 

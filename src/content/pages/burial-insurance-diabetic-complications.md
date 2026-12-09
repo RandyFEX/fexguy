@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 14, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
@@ -107,7 +107,7 @@ sidebar: true
 </thead>
 <tbody>
 <tr>
-<td>Certain companies in some states: Level</td>
+<td>Certain companies in some States: Level</td>
 <td>1st-Day Coverage</td>
 </tr>
 <tr>
@@ -155,7 +155,7 @@ sidebar: true
 
 <p><strong>NEUROPATHY</strong> (Nerve/Circulatory Issues due to Diabetes)<br>Nerve or circulatory issues? A few insurance companies still have your back with first-day coverage insurance.</p>
 
-<p><strong>NEPHROPATHY</strong> (Kidney issues due to diabetes)<br>Dealing with kidney issues or dialysis due to uncontrolled diabetes? There’s burial insurance out there that’ll accept you for a first-day coverage plan, depending on what plans are available in your state.</p>
+<p><strong>NEPHROPATHY</strong> (Kidney issues due to diabetes)<br>Dealing with kidney issues or dialysis due to uncontrolled diabetes? There’s burial insurance out there that’ll accept you for a first-day coverage plan, depending on what plans are available in your State.</p>
 
 <p><strong>RETINOPATHY</strong> (Eye issues due to diabetes)<br>Got eye issues from diabetes? First-day coverage insurance is your best option. Clear vision on coverage!</p>
 
@@ -176,7 +176,7 @@ sidebar: true
 </thead>
 <tbody>
 <tr>
-<td>Certain companies in some states: Level, 1st-Day Coverage</td>
+<td>Certain companies in some States: Level, 1st-Day Coverage</td>
 <td>$47.25</td>
 </tr>
 <tr>
@@ -209,7 +209,7 @@ sidebar: true
 </thead>
 <tbody>
 <tr>
-<td>Certain companies in some states: Level, 1st-Day Coverage</td>
+<td>Certain companies in some States: Level, 1st-Day Coverage</td>
 <td>$53.09</td>
 </tr>
 <tr>
@@ -362,7 +362,7 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 

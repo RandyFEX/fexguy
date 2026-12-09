@@ -68,11 +68,11 @@ sidebar: true
 <p><br><strong>Here are the most common types of terminal illness the insurance companies care about:</strong></p>
 
 <ul>
-<li><a href="/cancer-insurance/">Advanced cancer</a></li>
+<li>Advanced cancer</li>
 <li><a href="/burial-insurance/lou-gehrigs-disease-als/" target="_blank" rel="noreferrer noopener">Amyotrophic lateral sclerosis (ALS)</a></li>
 <li><a href="/burial-insurance/lung-disease/" target="_blank" rel="noreferrer noopener">Chronic lung problems</a></li>
 <li><a href="/burial-insurance/cystic-fibrosis/" target="_blank" rel="noreferrer noopener">Cystic Fibrosis</a></li>
-<li><a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">Dementia</a> and <a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">Alzheimer’s disease</a></li>
+<li>Dementia and Alzheimer’s disease</li>
 <li><a href="/burial-insurance/heart-disease/" target="_blank" rel="noreferrer noopener">Heart diseases</a> such as severe <a href="/burial-insurance/coronary-artery-disease/" target="_blank" rel="noreferrer noopener">coronary artery disease</a></li>
 <li><a href="/burial-insurance/aids-hiv/" target="_blank" rel="noreferrer noopener">HIV/ AIDS</a></li>
 <li><a href="/burial-insurance-kidney-failure/" target="_blank" rel="noreferrer noopener">End-stage renal failure</a></li>

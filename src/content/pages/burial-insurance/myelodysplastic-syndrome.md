@@ -58,7 +58,7 @@ sidebar: true
 <p>Insurance companies evaluate marrow function to determine the likelihood of a claim.</p>
 
 <ul>
-<li><strong>Testing &amp; Test Results</strong>: Underwriters look for stable white and red blood cell counts over the last 12 months. They define “controlled” as a state where you are not currently undergoing active transfusions or waiting for new diagnostic results.</li>
+<li><strong>Testing &amp; Test Results</strong>: Underwriters look for stable white and red blood cell counts over the last 12 months. They define “controlled” as a State where you are not currently undergoing active transfusions or waiting for new diagnostic results.</li>
 <li><strong>Common Medications</strong>: Medication stability reduces the insurance company’s perceived mortality risk.</li>
 <li><strong>Why it Matters</strong>: Your test results dictate your risk class and final price. If your blood levels are erratic, insurers see you as a “walking risk” and will hike your rates or force a wait period.</li>
 </ul>
@@ -136,7 +136,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Myelodysplastic syndrome MDS underwriting &amp; medication history</h2>
 

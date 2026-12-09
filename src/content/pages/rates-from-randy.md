@@ -15,7 +15,7 @@ source: "live"
 
 <p><strong>Hi! My name is Randy, and I own Funeral Funds. </strong></p>
 
-<p><strong>I invite you to use our actual pricing calculator (red button below) to price shop the best possible rates in your state.</strong></p>
+<p><strong>I invite you to use our actual pricing calculator (red button below) to price shop the best possible rates in your State.</strong></p>
 
 <p><strong>MY RECOMMENDED COVERAGE AMOUNTS:</strong><br><strong>Cremation: $2,500 to $5,000</strong><br><strong>Burial: $10,000 to $15,000</strong><br><strong>Final Expense: $2,500 to $15,000</strong><br><strong>Life Insurance: $2,500 to $25,000</strong></p>
 
@@ -23,6 +23,6 @@ source: "live"
 
 <p><em><strong>Final Expense</strong></em></p>
 
-<p><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> · <a href="/contact/" target="_blank" rel="noopener">Contact</a></p>
+<p><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> · Contact</p>
 
 <p><a href="tel:8888629456" id="callnowbutton">GET RATES NOW (888) 862-9456</a></p>

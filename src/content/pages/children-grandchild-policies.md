@@ -12,7 +12,7 @@ source: "new"
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• Children’s life insurance is different from the final expense insurance adults buy for themselves<br>• On some policies, a grandparent can be the one who applies and pays<br>• Whether a parent or legal guardian has to sign depends on the insurance company and your state’s law<br>• Compare each policy’s issue ages, premium, ownership rules and any option to buy more coverage later<br>• Make sure the adults your family depends on have the coverage they need too</p>
+<p>• Children’s life insurance is different from the final expense insurance adults buy for themselves<br>• On some policies, a grandparent can be the one who applies and pays<br>• Whether a parent or legal guardian has to sign depends on the insurance company and your State’s law<br>• Compare each policy’s issue ages, premium, ownership rules and any option to buy more coverage later<br>• Make sure the adults your family depends on have the coverage they need too</p>
 
 ## What is children's life insurance?
 
@@ -35,7 +35,7 @@ It depends on the insurance company. Usually a parent, grandparent or legal guar
 
 Gerber Life, for example, says a child's parent, grandparent or permanent legal guardian may apply for its Grow-Up Plan, and that a parent's signature is needed only where required by law.
 
-So a grandparent can apply for some children's policies. Whether a parent or legal guardian also has to take part or sign depends on the insurance company and the law in your state. Ask before you apply.
+So a grandparent can apply for some children's policies. Whether a parent or legal guardian also has to take part or sign depends on the insurance company and the law in your State. Ask before you apply.
 
 ## Owner, insured and beneficiary
 
@@ -86,7 +86,7 @@ This is a product feature, not something every children's policy has.
 
 ## Two current examples
 
-Product details can change and may vary by state, so check the current terms before you apply.
+Product details can change and may vary by State, so check the current terms before you apply.
 
 ### Gerber Life Grow-Up Plan
 
@@ -139,7 +139,7 @@ Have questions about coverage for yourself or your family? Call me at [888-862-9
 
 ### Can a grandparent buy life insurance on a grandchild?
 
-On some policies, yes. Some children's policies let a grandparent apply and own the policy. Whether a parent or legal guardian also has to sign depends on the insurance company and your state's law.
+On some policies, yes. Some children's policies let a grandparent apply and own the policy. Whether a parent or legal guardian also has to sign depends on the insurance company and your State's law.
 
 ### Is children's life insurance the same as burial insurance?
 

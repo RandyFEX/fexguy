@@ -51,7 +51,7 @@ sidebar: true
 
 <h2 id="can-i-get-burial-insurance-if-i-use-blood-thinners"><strong>Can I get burial insurance if I use blood thinners?</strong></h2>
 
-<p><strong>YES:</strong> If you have a history of AFIB or a stroke, for example, the insurance companies will want to know when these events occurred before issuing 1st-day coverage. If the right companies are available in your state, you may qualify for 1st-day coverage even if your circulatory issue occurred recently.</p>
+<p><strong>YES:</strong> If you have a history of AFIB or a stroke, for example, the insurance companies will want to know when these events occurred before issuing 1st-day coverage. If the right companies are available in your State, you may qualify for 1st-day coverage even if your circulatory issue occurred recently.</p>
 
 <p><strong>NO: </strong>If your stroke was recent and you’ve been prescribed medications to maintain your health, many companies will not approve you until two years have passed from the date of your stroke. Heart attacks, stents, aneurysms, or other significant medical events would also be reviewed carefully before the insurance company issued you a policy if your health issues occurred within the last two years.</p>
 
@@ -65,7 +65,7 @@ sidebar: true
 
 <h2 id="what-is-my-best-insurance-option-if-i-use-blood-thinners"><strong>What is my best insurance option if I use blood thinners?</strong></h2>
 
-<p>If you’re taking blood thinners because of a recent heart attack, stroke, or cardiovascular surgery (within the last two years), you may qualify for 1st-day coverage if certain companies and policies are available in your state.&#160;</p>
+<p>If you’re taking blood thinners because of a recent heart attack, stroke, or cardiovascular surgery (within the last two years), you may qualify for 1st-day coverage if certain companies and policies are available in your State.&#160;</p>
 
 <p>The best plans with first-day coverage ask some health questions, but if you go with the correct insurance company, these will not limit your ability to get great coverage at the best rates. &#160;With these companies, you’ll often get official approval from the insurance company within minutes!</p>
 

@@ -173,7 +173,7 @@ sidebar: true
 <li><strong>Nursing Home Confinement Rider: </strong>Death benefit can also be accessed if the insured is continuously confined in a nursing home and expected to be confined until death.</li>
 <li><strong>Chronic Illness Rider</strong>: Access up to 25% death benefit when insured is diagnosed with chronic illness.</li>
 <li><strong>Limited-Pay Feature</strong>: you will not have to pay additional premiums and your coverage will remain in-force until age 100 when you reach your maximum payment age. Maximum payment age is determined by gender, face amount and age.</li>
-<li><strong>Policy Loans: </strong> You can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by state.</li>
+<li><strong>Policy Loans: </strong> You can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by State.</li>
 </ul>
 
 <h2 id="getting-approved"><strong>How do I get approved by AIG?</strong></h2>
@@ -256,7 +256,7 @@ sidebar: true
 
 <h2 id="pricing-examples"><strong>How can I get AIG&#160;burial insurance pricing?</strong></h2>
 
-<p>AIG’s pricing is based primarily on your age, health, gender, face amount, and state you live in at the time of application.</p>
+<p>AIG’s pricing is based primarily on your age, health, gender, face amount, and State you live in at the time of application.</p>
 
 <table class="table-wrap" id="tablepress-38">
 <thead>
@@ -338,7 +338,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p>This pricing is for illustration purposes only and is subject to change without notice. Your premium will depend on your age, gender, face amount or coverage, health, and the state you live. </p>
+<p>This pricing is for illustration purposes only and is subject to change without notice. Your premium will depend on your age, gender, face amount or coverage, health, and the State you live. </p>
 
 <p>Select Male or Female in the Get Pricing box on this page to get accurate pricing.</p>
 
@@ -396,7 +396,7 @@ sidebar: true
 
 <p>Beware: Some agencies only sell one product and never tell you about other companies’ lower rates.</p>
 
-<p>Informed buyers know that almost all&#160;<a href="/a-z-companies/" target="_blank" rel="noreferrer noopener">life insurance companies</a>&#160;offer better coverage and rates than AIG, and most come with no waiting period.</p>
+<p>Informed buyers know that almost all&#160;life insurance companies&#160;offer better coverage and rates than AIG, and most come with no waiting period.</p>
 
 <p>AIG is expensive for significant health issues, so it’s rarely your best choice in most cases.</p>
 

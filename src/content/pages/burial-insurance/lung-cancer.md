@@ -33,7 +33,7 @@ sidebar: true
 
 <h2>Lung cancer medical definition &amp; health risks</h2>
 
-<p>Life insurance underwriters classify <a href="https://en.wikipedia.org/wiki/Lung_cancer" target="_blank" rel="noreferrer noopener">lung cancer</a> as a high-risk medical condition based on the stage of the disease and the date of your last treatment. Lung cancer is a disease where harmful cells grow uncontrollably in the lungs and form tumors that interfere with your breathing. Poor control of this condition allows the <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> to spread to other vital organs or cause respiratory failure. These risks make it difficult for standard companies to offer immediate coverage without a significant period of stable health.</p>
+<p>Life insurance underwriters classify <a href="https://en.wikipedia.org/wiki/Lung_cancer" target="_blank" rel="noreferrer noopener">lung cancer</a> as a high-risk medical condition based on the stage of the disease and the date of your last treatment. Lung cancer is a disease where harmful cells grow uncontrollably in the lungs and form tumors that interfere with your breathing. Poor control of this condition allows the cancer to spread to other vital organs or cause respiratory failure. These risks make it difficult for standard companies to offer immediate coverage without a significant period of stable health.</p>
 
 <h3>Life insurance companies ask these lung cancer questions</h3>
 
@@ -78,7 +78,7 @@ sidebar: true
 
 <p>Multiple health issues simultaneously increase total insurance risk by increasing the likelihood of medical complications. Lung cancer frequently occurs alongside COPD or emphysema because of a shared history of tobacco use. Underwriters view this combination as high-risk because breathing problems make it harder for the body to recover from <a href="https://www.mayoclinic.org/diseases-conditions/lung-cancer/diagnosis-treatment/drc-20374627" target="_blank" rel="noreferrer noopener nofollow">cancer treatments</a>. If you have heart disease or diabetes, the insurance company considers the combined strain on your vital organs.</p>
 
-<p>It is very important to buy this insurance now because a new diagnosis or a cancer flare-up could make you uninsurable for <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a>. In my experience, once you have been declared cancer-free for the company’s lookback period, you may qualify for immediate level burial insurance coverage even with secondary health issues.</p>
+<p>It is very important to buy this insurance now because a new diagnosis or a cancer flare-up could make you uninsurable for first-day coverage. In my experience, once you have been declared cancer-free for the company’s lookback period, you may qualify for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Understanding lung cancer policy types</h2>
 

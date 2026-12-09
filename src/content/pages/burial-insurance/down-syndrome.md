@@ -120,7 +120,7 @@ sidebar: true
 
 <p><br><strong>STATE AVAILABILITY</strong></p>
 
-<p>Not every burial insurance company has its products licensed in every state. Make sure the company you will apply to has a guaranteed acceptance life insurance policy available in your state.</p>
+<p>Not every burial insurance company has its products licensed in every State. Make sure the company you will apply to has a guaranteed acceptance life insurance policy available in your State.</p>
 
 <h2 id="what-types-of-burial-insurance-should-i-avoid"><br><strong>What types of burial insurance should I avoid?</strong></h2>
 

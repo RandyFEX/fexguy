@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 14, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
@@ -242,11 +242,11 @@ The postcard that promised peace of mind
 “State benefit” on a TV ad
 </h3>
 
-<p>Linda and Mark, both 72, called a number from a Senior Legacy Life television ad that suggested a state-regulated benefit tied to their eligibility.</p>
+<p>Linda and Mark, both 72, called a number from a Senior Legacy Life television ad that suggested a State-regulated benefit tied to their eligibility.</p>
 
 <p>The agent spoke quickly and focused on approval speed, not coverage timing. What wasn’t explained was that the plan relied on guaranteed issue underwriting, which delays full benefits for natural death. They assumed the wording meant oversight and protection similar to a public program.</p>
 
-<p>I reviewed the application notes and clarified that the language was marketing, not a benefit category, and that nothing about the plan involved a state agency. Their health answers showed they could pass basic underwriting without trouble.</p>
+<p>I reviewed the application notes and clarified that the language was marketing, not a benefit category, and that nothing about the plan involved a State agency. Their health answers showed they could pass basic underwriting without trouble.</p>
 
 <p>They ended up with a $20,000 first-day whole life policy designed to handle burial and final household expenses with the full payout available immediately.</p>
 
@@ -347,11 +347,11 @@ The postcard that promised peace of mind
 
 <p>“Senior Legacy” sounds trustworthy, patriotic, and familiar. It’s the kind of phrase seniors associate with dignity and family values. Marketing companies use names like that on purpose, hoping it builds instant trust.</p>
 
-<p>Then they take it further by designing mailers that look like government forms or official state notices.</p>
+<p>Then they take it further by designing mailers that look like government forms or official State notices.</p>
 
 <p>Many use bold letters such as “FINAL EXPENSE BENEFIT INFORMATION” or “<a href="/burial-insurance/state-regulated-life-insurance/">STATE REGULATED PROGRAM</a>.” Some even add fake reference codes and official-looking seals to make it appear legitimate.</p>
 
-<p>What people don’t see is that these mailers are printed by private marketing firms that sell the responses. They are not from any state agency or life insurance carrier. The company collecting the cards isn’t the same one issuing the policy.</p>
+<p>What people don’t see is that these mailers are printed by private marketing firms that sell the responses. They are not from any State agency or life insurance carrier. The company collecting the cards isn’t the same one issuing the policy.</p>
 
 <p>The <a href="https://en.wikipedia.org/wiki/Federal_Trade_Commission" target="_blank" rel="noreferrer noopener">Federal Trade Commission (FTC)</a> has warned consumers for years about these deceptive “state benefit” mailers, which prey on seniors trying to protect their families.</p>
 
@@ -441,7 +441,7 @@ Five calls after one form
 
 <ol>
 <li>Ask for the agent’s full legal name and license number. Every legitimate agent has one.</li>
-<li>Look up their license using your state’s Department of Insurance website. Every state has a free public lookup tool.</li>
+<li>Look up their license using your State’s Department of Insurance website. Every State has a free public lookup tool.</li>
 <li>Ask which company will issue the policy. Write down the insurer’s full name and policy type.</li>
 <li>Check the insurer’s A.M. Best rating to make sure it’s at least a B+ or higher.</li>
 <li>Confirm your first payment method is made directly to the insurer, not the agent or marketing company.</li>
@@ -457,7 +457,7 @@ Five calls after one form
 
 <p>Independent brokers can compare multiple carriers and often place seniors in lower-cost plans with immediate coverage.</p>
 
-<p>Independent brokers like me at the <a href="/licenses/" target="_blank" rel="noreferrer noopener">Funeral Funds</a> work directly with A-rated carriers, including Mutual of Omaha, Family Benefit, Trinity Life, and Aetna Accendo.</p>
+<p>Independent brokers like me at the Funeral Funds work directly with A-rated carriers, including Mutual of Omaha, Family Benefit, Trinity Life, and Aetna Accendo.</p>
 
 <p>These companies offer simplified-issue whole life policies that pay the full death benefit immediately upon approval.</p>
 
@@ -471,11 +471,11 @@ Five calls after one form
 
 <h2><strong>Who owns Senior Legacy and Senior Legacy Life?</strong></h2>
 
-<p>Senior Legacy operates through loosely connected marketing entities, while Senior Legacy Life is a registered insurance agency with state licensing.</p>
+<p>Senior Legacy operates through loosely connected marketing entities, while Senior Legacy Life is a registered insurance agency with State licensing.</p>
 
 <p>Senior Legacy Life, on the other hand, is a licensed agency registered with the National Association of Insurance Commissioners (NAIC).</p>
 
-<p>You can verify their active license and the states they’re approved to sell in by checking your state’s Department of Insurance license lookup tool.</p>
+<p>You can verify their active license and the States they’re approved to sell in by checking your State’s Department of Insurance license lookup tool.</p>
 
 <p><strong>The key distinction is this:</strong></p>
 
@@ -500,7 +500,7 @@ Five calls after one form
 
 <ol>
 <li><strong>File a complaint with the Federal Trade Commission (FTC).</strong> Use the online portal at reportfraud.ftc.gov. Attach photos of the mailer and the envelope it came in.</li>
-<li><strong>Contact your State Department of Insurance.</strong> Every state regulator tracks unauthorized marketing activity. They can confirm whether the sender is licensed or just selling data.</li>
+<li><strong>Contact your State Department of Insurance.</strong> Every State regulator tracks unauthorized marketing activity. They can confirm whether the sender is licensed or just selling data.</li>
 <li><strong>Report fake government-looking mailers to the U.S. Postal Inspection Service.</strong> This group investigates mail fraud and deceptive solicitations.</li>
 <li><strong>Tell your family members.</strong> Scammers rely on silence. Talking about what you received protects others from the same trap.</li>
 </ol>
@@ -555,18 +555,18 @@ Five calls after one form
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/finding-affordable-burial-insurance/">
+<div>
 <h3 class="as-h5">Key to finding affordable burial insurance</h3>
-</a>  <a href="/life-insurance-for-hiv-positive/">
+  <a href="/life-insurance-for-hiv-positive/">
 <h3 class="as-h5">Life insurance for HIV positive [use caution]</h3>
-</a>  <a href="/how-much-does-final-expense-insurance-cost/">
+</a>  
 <h3 class="as-h5">How much does final expense insurance cost?</h3>
-</a>  <a href="/funeral-plan-insurance-policies/">
+  <a href="/funeral-plan-insurance-policies/">
 <h3 class="as-h5">Funeral plan insurance policies</h3>
-</a>  <a href="/final-expense-life-insurance-complete-guide/">
+</a>  
 <h3 class="as-h5">Final expense whole life insurance complete guide</h3>
-</a></div>
+</div>

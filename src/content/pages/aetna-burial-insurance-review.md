@@ -13,7 +13,7 @@ sidebar: true
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• Aetna offers first-day coverage if you pass health questions<br>• I don’t recommend their modified plan with a 2-year waiting period<br>• Aetna checks your health answers, prescription history and MIB records, and may do a phone interview<br>• Coverage isn’t available in all 50 states, but they are in the majority of states<br>• They offer some riders or extra benefits that other burial insurance companies do not</p>
+<p>• Aetna offers first-day coverage if you pass health questions<br>• I don’t recommend their modified plan with a 2-year waiting period<br>• Aetna checks your health answers, prescription history and MIB records, and may do a phone interview<br>• Coverage isn’t available in all 50 States, but they are in the majority of States<br>• They offer some riders or extra benefits that other burial insurance companies do not</p>
 
 <p>Aetna burial insurance is a whole life policy designed to cover funeral and final expenses, with coverage typically ranging from $2,000 to $50,000. If you qualify for their level benefit plan, you get full coverage from day one at competitive rates. The problem is that people who don’t qualify for that top tier get pushed into a modified plan with delays. Compared to other burial insurance options, Aetna sits in the middle. It’s solid, but not the cheapest or most flexible choice.</p>
 
@@ -122,7 +122,7 @@ sidebar: true
 
 <p><strong>#2: GRADED BENEFIT</strong></p>
 
-<p>This graded plan is from an older version of Aetna’s final expense product. Current carrier materials we found list only level and modified benefits, so ask whether a graded plan is available in your state.</p>
+<p>This graded plan is from an older version of Aetna’s final expense product. Current carrier materials we found list only level and modified benefits, so ask whether a graded plan is available in your State.</p>
 
 <p>Issue ages: 40 to 75, age last birthday</p>
 
@@ -221,7 +221,7 @@ sidebar: true
 <p><strong>CONS</strong></p>
 
 <ul>
-<li>Final expense plan not available in all states</li>
+<li>Final expense plan not available in all States</li>
 <li>Some health answers place you in Standard Level or the Modified plan instead of the best rates.</li>
 </ul>
 
@@ -268,7 +268,7 @@ sidebar: true
 <li><strong>Policy Loans</strong></li>
 </ul>
 
-<p>Rider availability and terms vary by state, so ask which riders are offered where you live. If you want a nursing home confinement benefit or policy loans, ask whether your policy includes them; we couldn’t confirm those features in the current carrier materials we found.</p>
+<p>Rider availability and terms vary by State, so ask which riders are offered where you live. If you want a nursing home confinement benefit or policy loans, ask whether your policy includes them; we couldn’t confirm those features in the current carrier materials we found.</p>
 
 <h2 id="getting-approved"><strong>How do I get approved by Aetna?</strong></h2>
 
@@ -304,7 +304,7 @@ sidebar: true
 
 <p><strong>a.</strong>&#160;any condition requiring bone marrow, stem cell, or&#160;<a href="/burial-insurance/organ-transplant/" target="_blank" rel="noreferrer noopener">organ transplant</a>&#160;(Yes – No)</p>
 
-<p><strong>b.</strong>&#160;<a href="/burial-insurance/kidney-disease/" target="_blank" rel="noreferrer noopener">kidney disease</a>&#160;requiring dialysis (Yes – No)</p>
+<p><strong>b.</strong>&#160;kidney disease&#160;requiring dialysis (Yes – No)</p>
 
 <p><strong>c.</strong>&#160;Alzheimer’s disease, dementia, mental incapacity (Yes – No)</p>
 
@@ -336,7 +336,7 @@ sidebar: true
 
 <p>b<strong>.</strong>&#160;any lung or respiratory disorder requiring the use of a nebulizer (Yes – No)</p>
 
-<p>c<strong>.</strong>&#160;any lung or respiratory disorder and currently use&#160;<a href="/burial-insurance/for-smokers/" target="_blank" rel="noreferrer noopener">tobacco</a>&#160;(Yes – No)</p>
+<p>c<strong>.</strong>&#160;any lung or respiratory disorder and currently use&#160;tobacco&#160;(Yes – No)</p>
 
 <p><strong>d.</strong>&#160;internal cancer, melanoma, lymphoma, multiple myeloma, systemic leukemia, lupus (SLE) (Yes – No)</p>
 
@@ -412,7 +412,7 @@ sidebar: true
 
 <h2 id="pricing-examples"><strong>How can I get Aetna life insurance pricing?</strong></h2>
 
-<p>Aetna burial insurance plan rates are based on your age, gender, health, coverage amount, and the state you live in at the time of application.</p>
+<p>Aetna burial insurance plan rates are based on your age, gender, health, coverage amount, and the State you live in at the time of application.</p>
 
 <table class="table-wrap" id="tablepress-102">
 <thead>
@@ -626,7 +626,7 @@ sidebar: true
 
 <p>American Continental Insurance Company (ACI) was established in 2005 and became part of the Aetna Group of Companies in 2011. ACI was one of the two underwriters of Aetna’s final expense product.</p>
 
-<p>They only offer one life insurance product, the final expense or burial insurance, in their senior product suite. Today, the two Aetna insurance companies that write this policy are Accendo Insurance Company, a CVS Health company, and Continental Life Insurance Company of Brentwood, Tennessee. Availability varies by state and by issuing company.</p>
+<p>They only offer one life insurance product, the final expense or burial insurance, in their senior product suite. Today, the two Aetna insurance companies that write this policy are Accendo Insurance Company, a CVS Health company, and Continental Life Insurance Company of Brentwood, Tennessee. Availability varies by State and by issuing company.</p>
 
 <h4><strong>Contact info</strong></h4>
 

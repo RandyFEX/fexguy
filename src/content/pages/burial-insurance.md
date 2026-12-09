@@ -141,7 +141,7 @@ sidebar: true
 
 <h3><strong>State regulations and carrier competition</strong></h3>
 
-<p>State regulations also affect your final price because each state sets unique rules for how insurance products are filed and approved.<sup></sup> You may see slightly different premiums for the same policy depending on the state where your coverage is issued.<sup></sup> Independent agents navigate these variations by comparing multiple carriers across state lines to find the strongest financial fit for your budget. Delaying your application only makes policies more expensive and reduces your chances of qualifying for immediate first-day benefits.</p>
+<p>State regulations also affect your final price because each State sets unique rules for how insurance products are filed and approved.<sup></sup> You may see slightly different premiums for the same policy depending on the State where your coverage is issued.<sup></sup> Independent agents navigate these variations by comparing multiple carriers across State lines to find the strongest financial fit for your budget. Delaying your application only makes policies more expensive and reduces your chances of qualifying for immediate first-day benefits.</p>
 
 <hr>
 
@@ -259,9 +259,9 @@ sidebar: true
 <li><strong>Keep Information Current:</strong> Ensure you have the full legal names, dates of birth, and Social Security numbers for your beneficiaries to streamline the claims process.</li>
 </ul>
 
-<h3><strong>Step 3: leverage your state’s free-look period</strong></h3>
+<h3><strong>Step 3: leverage your State’s free-look period</strong></h3>
 
-<p>One of the strongest consumer protections you have is the state-mandated free-look period. This is a window, typically 10 to 30 days, depending on where you live, that begins when you receive your physical policy.</p>
+<p>One of the strongest consumer protections you have is the State-mandated free-look period. This is a window, typically 10 to 30 days, depending on where you live, that begins when you receive your physical policy.</p>
 
 <ul>
 <li><strong>Your Right to Cancel:</strong> During this time, you have the right to review every page of the contract. If the terms, premiums, or payout schedules do not match what you discussed with your agent, you can cancel the policy and receive a full 100% refund of any premiums paid.</li>
@@ -350,7 +350,7 @@ sidebar: true
 <p>Families should avoid naming a minor as a direct beneficiary because insurance companies cannot legally pay large sums of money to a child.</p>
 
 <ul>
-<li><strong>Court Intervention:</strong> If a minor is named, a judge may be required to appoint a guardian to oversee the funds until the child reaches adulthood (age 18 or 21, depending on the state). This process is expensive and can consume a large portion of the death benefit in legal fees.</li>
+<li><strong>Court Intervention:</strong> If a minor is named, a judge may be required to appoint a guardian to oversee the funds until the child reaches adulthood (age 18 or 21, depending on the State). This process is expensive and can consume a large portion of the death benefit in legal fees.</li>
 <li><strong>The Solution:</strong> Naming a trusted adult as a custodian under the Uniform Transfers to Minors Act (UTMA) or establishing a simple trust makes the funds available immediately for the child’s care.</li>
 </ul>
 

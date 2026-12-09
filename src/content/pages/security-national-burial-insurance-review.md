@@ -207,7 +207,7 @@ sidebar: true
 
 <p><strong>OTHER BENEFITS:</strong></p>
 
-<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by state.</p>
+<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by State.</p>
 
 <h2 id="when-does-security-national-make-the-most-sense"><br><br><strong>When does Security National burial insurance make the most sense? </strong></h2>
 
@@ -237,9 +237,9 @@ sidebar: true
 
 <p><strong>3.</strong> Do you need assistance or supervision with dressing, eating, personal hygiene (bathing or toilet), or transferring to or from bed or chair?  (Yes – No) </p>
 
-<p><strong>4. </strong>Are you now, or within the past 90 days, been diagnosed, tested, or treated by a licensed member of the medical profession for any tumors or <a rel="noreferrer noopener" href="/burial-insurance/cancer/" target="_blank">cancers</a>, except basal cell skin cancer?  (Yes – No) </p>
+<p><strong>4. </strong>Are you now, or within the past 90 days, been diagnosed, tested, or treated by a licensed member of the medical profession for any tumors or cancers, except basal cell skin cancer?  (Yes – No) </p>
 
-<p><strong>5.</strong> Have you received medical advice, treatment, been advised to have treatment or surgery, or take medication for <a rel="noreferrer noopener" href="/burial-insurance/dementia-alzheimers/" target="_blank">Alzheimer’s</a>, ALS (Lou Gehrig’s disease, sickle cell anemia, hepatitis, cirrhosis of the liver, cystic fibrosis, cystic fibrosis, brain aneurysm, or <a rel="noreferrer noopener" href="/burial-insurance/organ-transplant/" target="_blank">organ transplant</a>?  (Yes – No) </p>
+<p><strong>5.</strong> Have you received medical advice, treatment, been advised to have treatment or surgery, or take medication for Alzheimer’s, ALS (Lou Gehrig’s disease, sickle cell anemia, hepatitis, cirrhosis of the liver, cystic fibrosis, cystic fibrosis, brain aneurysm, or <a rel="noreferrer noopener" href="/burial-insurance/organ-transplant/" target="_blank">organ transplant</a>?  (Yes – No) </p>
 
 <p><strong>6.</strong> Are you currently receiving dialysis treatment?  (Yes – No) </p>
 
@@ -598,7 +598,7 @@ sidebar: true
 
 <p><br><strong>FINANCIAL RATINGS</strong></p>
 
-<p>We could not confirm a current A.M. Best rating for Security National Life. Check A.M. Best or your state insurance department before you buy.</p>
+<p>We could not confirm a current A.M. Best rating for Security National Life. Check A.M. Best or your State insurance department before you buy.</p>
 
 <h2 id="frequently-asked-questions"><strong>  Frequently asked questions </strong></h2>
 
@@ -676,7 +676,7 @@ sidebar: true
 
 <p><br><strong>Where can I check Security National Life insurance complaints?</strong></p>
 
-<p>You can check Security National Life insurance complaints through your state insurance department or the National Association of Insurance Commissioners (NAIC) website.</p>
+<p>You can check Security National Life insurance complaints through your State insurance department or the National Association of Insurance Commissioners (NAIC) website.</p>
 
 <p><br><strong>What are the different life insurance products offered by Security National Life?</strong></p>
 

@@ -41,7 +41,7 @@ sidebar: true
 
 <h3>Life insurance companies ask these bladder cancer questions</h3>
 
-<p>Different life insurance companies ask different questions to decide which bladder <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> applicants they may approve.</p>
+<p>Different life insurance companies ask different questions to decide which bladder cancer applicants they may approve.</p>
 
 <ul>
 <li><strong>Aetna Decline</strong>: Within the past 2 years, have you been diagnosed with, received, or been advised to receive chemotherapy or radiation for any form of cancer, excluding basal cell or squamous cell skin cancer?</li>
@@ -65,7 +65,7 @@ sidebar: true
 <li><strong>Surgical Details:</strong> Carriers want to know if you had a simple tumor scraping or a full bladder removal surgery.</li>
 </ul>
 
-<p>The correct use of medications over time should reduce your mortality risk, allowing the insurance companies to offer you better <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">coverage options</a>.</p>
+<p>The correct use of medications over time should reduce your mortality risk, allowing the insurance companies to offer you better coverage options.</p>
 
 <p>Why it Matters: Your tumor grade and cancer stage determine your risk class and whether you pay a higher or lower premium for your coverage.</p>
 
@@ -136,7 +136,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Bladder cancer burial insurance underwriting &amp; medication history</h2>
 
@@ -185,7 +185,7 @@ sidebar: true
 
 <h2>Bladder cancer financial ratings &amp; stability </h2>
 
-<p>Financial ratings verify that an insurance carrier possesses enough money to pay out death claims to your family by measuring their total cash reserves. A.M. Best ratings tell us if a company is strong enough to keep its promises and pay your loved ones decades from now. The Better Business Bureau (BBB) shows how well a company handles customer service and claim payouts. We also review NAIC reports to ensure the carrier complies with all applicable state insurance laws for your protection.</p>
+<p>Financial ratings verify that an insurance carrier possesses enough money to pay out death claims to your family by measuring their total cash reserves. A.M. Best ratings tell us if a company is strong enough to keep its promises and pay your loved ones decades from now. The Better Business Bureau (BBB) shows how well a company handles customer service and claim payouts. We also review NAIC reports to ensure the carrier complies with all applicable State insurance laws for your protection.</p>
 
 <h3>Insurance carrier ratings &amp; comparisons</h3>
 

@@ -79,9 +79,9 @@ sidebar: true
 
 <p>Having multiple health issues occurring simultaneously will increase your overall insurance risk and influence your policy options. If a benign tumor is combined with conditions like diabetes or heart failure, underwriters must evaluate how these risks overlap to determine your medical stability. Complications that lead to hospital stays or help with daily living tasks change which carrier will accept your application.</p>
 
-<p>I often see people with brain tumors develop secondary <a href="/burial-insurance/neurological-disorders/" target="_blank" rel="noreferrer noopener">neurological issues</a> or mobility struggles that make underwriters nervous. Because of this, getting coverage now is vital because these combined issues can make finding a plan harder as you get older.</p>
+<p>I often see people with brain tumors develop secondary neurological issues or mobility struggles that make underwriters nervous. Because of this, getting coverage now is vital because these combined issues can make finding a plan harder as you get older.</p>
 
-<p>You do not want to wait until a small issue becomes a big one, as controlled brain tumors qualify people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>, even with some secondary health issues.</p>
+<p>You do not want to wait until a small issue becomes a big one, as controlled brain tumors qualify people for immediate level burial insurance coverage, even with some secondary health issues.</p>
 
 <h2>Other health issues with brain tumor</h2>
 
@@ -140,7 +140,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Brain tumor underwriting &amp; medication history</h2>
 
@@ -284,4 +284,4 @@ sidebar: true
 
 <h3>Does burial insurance cover death from brain tumor complications?</h3>
 
-<p>Permanent life insurance policies cover all medical complications, including <a href="/burial-insurance/stroke-tia/" target="_blank" rel="noreferrer noopener">strokes</a> or infections. Your beneficiaries receive a lump-sum payout to handle all final arrangements and outstanding bills. The company has to pay the check whether you pass away from the tumor itself or a sudden complication. This money lets your kids pay the funeral director and handle your last affairs without financial stress.</p>
+<p>Permanent life insurance policies cover all medical complications, including strokes or infections. Your beneficiaries receive a lump-sum payout to handle all final arrangements and outstanding bills. The company has to pay the check whether you pass away from the tumor itself or a sudden complication. This money lets your kids pay the funeral director and handle your last affairs without financial stress.</p>

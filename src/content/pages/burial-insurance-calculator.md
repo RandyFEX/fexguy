@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 14, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
@@ -258,11 +258,11 @@ sidebar: true
 
 <ol>
 <li>Do you have <a href="/burial-insurance/valvular-heart-disease/" target="_blank" rel="noreferrer noopener">heart disease</a>?</li>
-<li>Have you ever had a <a href="/burial-insurance/stroke-tia/" target="_blank" rel="noreferrer noopener">stroke</a>?</li>
+<li>Have you ever had a stroke?</li>
 <li>Do you have kidney disease?</li>
 <li>Have you been diagnosed with terminal illnesses like cancer in the last two years?</li>
 <li>Do you have <a href="/life-insurance-for-hiv-positive/" target="_blank" rel="noreferrer noopener">HIV</a> or <a href="/burial-insurance/aids-hiv/" target="_blank" rel="noreferrer noopener">AIDS</a>?</li>
-<li>Do you have any cognitive impairment like <a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">dementia</a> or <a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">Alzheimer’s disease</a>?</li>
+<li>Do you have any cognitive impairment like dementia or Alzheimer’s disease?</li>
 <li>Do you have a <a href="/burial-insurance/disability/" target="_blank" rel="noreferrer noopener">disability</a> that needs a wheelchair or confinement to a nursing home?</li>
 </ol>
 
@@ -288,7 +288,7 @@ sidebar: true
 <li>Terminal illness</li>
 <li>AIDS or HIV</li>
 <li><a href="/burial-insurance/wheelchair-users/" target="_blank" rel="noreferrer noopener">Wheelchair</a>-bound because of chronic illness or disease</li>
-<li>Mobility issue, needing help with <a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">activities of daily living</a> such as <a href="/burial-insurance/eating-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">eating</a>, <a href="/burial-insurance/bathing-disability-adl/" target="_blank" rel="noreferrer noopener">bathing</a>, <a href="/burial-insurance/need-help-with-dressing-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">dressing</a>, <a href="/burial-insurance/toileting-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">toileting</a>, <a href="/burial-insurance/continence-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">continence</a>, transferring</li>
+<li>Mobility issue, needing help with activities of daily living such as <a href="/burial-insurance/eating-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">eating</a>, <a href="/burial-insurance/bathing-disability-adl/" target="_blank" rel="noreferrer noopener">bathing</a>, <a href="/burial-insurance/need-help-with-dressing-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">dressing</a>, <a href="/burial-insurance/toileting-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">toileting</a>, <a href="/burial-insurance/continence-activities-of-daily-living-adl/" target="_blank" rel="noreferrer noopener">continence</a>, transferring</li>
 </ul>
 
 <p>Guaranteed issue policies will accept applicants with these medical conditions. Since the insurance companies assume higher risk, the cost of GI policies is higher than first-day coverage for people who qualify for it.</p>
@@ -443,21 +443,21 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/finding-affordable-burial-insurance/">
+<div>
 <h3 class="as-h5">Key to finding affordable burial insurance</h3>
-</a>  <a href="/life-insurance-for-hiv-positive/">
+  <a href="/life-insurance-for-hiv-positive/">
 <h3 class="as-h5">Life insurance for HIV positive [use caution]</h3>
-</a>  <a href="/how-much-does-final-expense-insurance-cost/">
+</a>  
 <h3 class="as-h5">How much does final expense insurance cost?</h3>
-</a>  <a href="/funeral-plan-insurance-policies/">
+  <a href="/funeral-plan-insurance-policies/">
 <h3 class="as-h5">Funeral plan insurance policies</h3>
-</a>  <a href="/final-expense-life-insurance-complete-guide/">
+</a>  
 <h3 class="as-h5">Final expense whole life insurance complete guide</h3>
-</a></div>
+</div>
 
 <h2 class="as-h5">2 comments</h2>
 

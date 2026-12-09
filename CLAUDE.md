@@ -2602,6 +2602,19 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   The heading text, anchors and the headings' ALL CAPS display are not
   changed. `npm run verify` fails on an ALL CAPS entry in any table of
   contents (acronyms alone don't count).
+- **State capitalization standard** (Randy, December 2026): in all published,
+  customer-facing content (headings, article text, FAQs, menus, visible labels
+  and editorial metadata such as titles, descriptions and JSON-LD text values),
+  capitalize State and States whenever they refer to an actual U.S. State,
+  multiple U.S. States, State government or a State regulatory authority:
+  "State-regulated life insurance", "regulated by the State", "all 50 States",
+  "State insurance department", "State laws", "varies by State", "State of
+  Texas", "State-by-State". Keep existing Title Case. Don't capitalize other
+  senses (state of health, emotional state, the verb "states that", non-U.S.
+  uses such as a ship's flag state or Dutch state waters), and never change
+  direct quotations (quoted mailer or source wording, customer reviews,
+  carrier application questions), URLs, slugs, file paths, code identifiers,
+  structured-data property names, keyword lists or functional values.
 - Navigation labels (primary nav and the Resources dropdown) are short Title
   Case labels (Randy, October 2026), e.g. "A to Z Final Expense Companies",
   "IUL Playbook"; destination pages keep their full titles and H1s.

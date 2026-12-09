@@ -116,11 +116,11 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Hodgkin’s disease burial insurance underwriting &amp; medication history</h2>
 
-<p>Prescription history provides the insurance carriers with a reliable way to verify your medical stability by checking if you are taking active cancer drugs or maintenance meds. Managing your follow-up scans and staying on top of your medications are positive signs to underwriters. One insider tip is to wait until you are discharged from the hospital before applying for <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a> to avoid an automatic decline. Completing your pending tests first is another smart move, as a clean bill of health helps secure a better price.</p>
+<p>Prescription history provides the insurance carriers with a reliable way to verify your medical stability by checking if you are taking active cancer drugs or maintenance meds. Managing your follow-up scans and staying on top of your medications are positive signs to underwriters. One insider tip is to wait until you are discharged from the hospital before applying for first-day coverage to avoid an automatic decline. Completing your pending tests first is another smart move, as a clean bill of health helps secure a better price.</p>
 
 <p>Your prescription history is how the insurance carriers verify medical stability by checking for any cancer-related treatment regimes. Recent hospitalizations for crises trigger postponement rather than permanent decline. If you cannot perform basic tasks such as bathing or dressing, a two-year waiting-period plan is the appropriate choice.</p>
 
@@ -157,7 +157,7 @@ sidebar: true
 
 <h3>Robert’s story</h3>
 
-<p>Robert beat Hodgkin’s disease four years ago and hasn’t needed a single treatment since then. He was worried that having “<a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a>” in his file would make insurance too expensive. Because he had been cured for over two years, I helped him qualify for a first-day coverage plan with Trinity Life. This $15,000 policy secured him the lowest possible rate and protected his family from the very first payment. He was pleased to learn that his healthy recovery allowed him to skip the waiting periods most TV ads mention.</p>
+<p>Robert beat Hodgkin’s disease four years ago and hasn’t needed a single treatment since then. He was worried that having “cancer” in his file would make insurance too expensive. Because he had been cured for over two years, I helped him qualify for a first-day coverage plan with Trinity Life. This $15,000 policy secured him the lowest possible rate and protected his family from the very first payment. He was pleased to learn that his healthy recovery allowed him to skip the waiting periods most TV ads mention.</p>
 
 <h3>Sarah’s story</h3>
 
@@ -165,7 +165,7 @@ sidebar: true
 
 <h2>Hodgkin’s disease financial ratings &amp; stability </h2>
 
-<p>Financial ratings verify that an insurance carrier has sufficient capital to pay death claims by assessing its total cash reserves and long-term stability. A.M. Best ratings tell us that a company is financially strong enough to pay your family’s claim even if it is decades from now. The Better Business Bureau shows us how well a carrier treats its customers during the difficult time of a claim. We also check the NAIC to ensure the company complies with all applicable state regulations for your safety.</p>
+<p>Financial ratings verify that an insurance carrier has sufficient capital to pay death claims by assessing its total cash reserves and long-term stability. A.M. Best ratings tell us that a company is financially strong enough to pay your family’s claim even if it is decades from now. The Better Business Bureau shows us how well a carrier treats its customers during the difficult time of a claim. We also check the NAIC to ensure the company complies with all applicable State regulations for your safety.</p>
 
 <h3>Insurance carrier ratings &amp; comparisons</h3>
 

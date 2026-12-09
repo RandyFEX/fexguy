@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 16, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Oxford Life’s health questions are relatively strict, and it’s not always cheapest<br>• Applicants who don’t qualify need a 2-year waiting period plan from another company<br>• Coverage amounts are smaller compared to other companies<br>• Rates can be higher depending on your health and age<br>• The wrong plan can limit payouts in the first 2 years</p>
 
@@ -178,7 +178,7 @@ sidebar: true
 <li>Have you tested positive for exposure to the HIV <gwmw>infection HIV</gwmw> antibodies in a test taken for the purpose of obtaining insurance or have you been diagnosed by a physician as having Acquired Immune Deficiency Syndrome (<a href="/burial-insurance/aids-hiv/" target="_blank" rel="noreferrer noopener">AIDS</a>), AIDS-related complex (ARC) caused by HIV infection or other sickness or condition derived from such infection? (Yes – No)</li>
 <li>Are you currently: <a href="/burial-insurance/hospitalized/" target="_blank" rel="noreferrer noopener">hospitalized</a>, confined to a bed or nursing facility, or using oxygen equipment to assist in breathing, or receiving Hospice Care? (Yes – No)</li>
 <li>Have you been diagnosed by a member of the medical profession with diabetes prior to age 30 or have you been treated by a member of the medical profession for: <a href="/burial-insurance/diabetic-insulin-shock/" target="_blank" rel="noreferrer noopener">insulin shock</a>, <a href="/burial-insurance/diabetic-coma/" target="_blank" rel="noreferrer noopener">diabetic coma</a>, retinopathy, or diabetic neuropathy? (Yes – No)</li>
-<li>Have you ever been medically diagnosed, treated, or taken medication for <a href="/burial-insurance/congestive-heart-failure/" target="_blank" rel="noreferrer noopener">congestive heart failure</a> (CHF), cardiomyopathy, <a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">Alzheimer’s</a>, <a href="/burial-insurance/dementia-alzheimers/" target="_blank" rel="noreferrer noopener">dementia</a>, organic brain syndrome, <a href="/burial-insurance/schizophrenia/" target="_blank" rel="noreferrer noopener">schizophrenia</a>, <a href="/burial-insurance/bipolar-disorder/" target="_blank" rel="noreferrer noopener">bipolar disorder</a>, organic brain syndrome (acute or chronic mental dysfunction or mental incapacity, Lou Gehrig’s disease (ALS), or Huntington’s disease? (Yes – No)</li>
+<li>Have you ever been medically diagnosed, treated, or taken medication for <a href="/burial-insurance/congestive-heart-failure/" target="_blank" rel="noreferrer noopener">congestive heart failure</a> (CHF), cardiomyopathy, Alzheimer’s, dementia, organic brain syndrome, <a href="/burial-insurance/schizophrenia/" target="_blank" rel="noreferrer noopener">schizophrenia</a>, <a href="/burial-insurance/bipolar-disorder/" target="_blank" rel="noreferrer noopener">bipolar disorder</a>, organic brain syndrome (acute or chronic mental dysfunction or mental incapacity, Lou Gehrig’s disease (ALS), or Huntington’s disease? (Yes – No)</li>
 <li>Within the past 24 months, have you been confined more than twice to a hospital, nursing facility, convalescent care facility, assisted living facility, mental facility, or Hospice Care? (Yes – No)</li>
 <li>Within the past 24 months, have you been diagnosed or treated by a member of the medical profession for:  internal cancer or melanoma, leukemia, lymphoma, stroke, transient ischemic attack (TIA), or have you had an amputation caused by any disease? (Yes – No)</li>
 <li>Have you been diagnosed or treated by a member of the medical profession for more than one occurrence or any metastasis of any cancer in your lifetime (excluding basal or squamous cell skin cancer), or are you currently being treated for cancer or recurrence of cancer? (Yes – No)</li>
@@ -491,7 +491,7 @@ sidebar: true
 
 <p>On November 21, 1997, Oxford Life purchased 100% of the share of Encore Financial Inc., the parent company of North American Insurance Company. NAI merged with Encore Financial, becoming a subsidiary of Oxford Life.</p>
 
-<p>In November 2000, Oxford Life purchased Christian Fidelity Life Insurance Company. Oxford life is licensed in 48 states and DC. Oxford Life and its subsidiaries North American Insurance and Christian Fidelity Life offer products to the senior market, including burial insurance whole life, single premium whole life, fixed indexed annuities, and Medicare supplement products.</p>
+<p>In November 2000, Oxford Life purchased Christian Fidelity Life Insurance Company. Oxford life is licensed in 48 States and DC. Oxford Life and its subsidiaries North American Insurance and Christian Fidelity Life offer products to the senior market, including burial insurance whole life, single premium whole life, fixed indexed annuities, and Medicare supplement products.</p>
 
 <p><br><strong>OXFORD LIFE FINANCIAL STRENGTH</strong></p>
 
@@ -675,17 +675,17 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/aarp-life-insurance-review/">
+<div>
 <h3 class="as-h5">AARP life insurance review: is it worth it?</h3>
-</a>  <a href="/lincoln-heritage-funeral-advantage-review/">
+  
 <h3 class="as-h5">Lincoln Heritage Funeral Advantage review: worst insurance ever?</h3>
-</a>  <a href="/trustage-life-insurance-review/">
+  
 <h3 class="as-h5">TruStage burial insurance review: pros &amp; cons</h3>
-</a>  <a href="/trustage-price-increase/">
+  <a href="/trustage-price-increase/">
 <h3 class="as-h5">TruStage price increase</h3>
 </a>  <a href="/lumico-burial-insurance-review/">
 <h3 class="as-h5">Lumico burial insurance review: pros &amp; cons</h3>
@@ -704,7 +704,7 @@ June 15, 2021 at 10:54 pm
 <div class="comment-replies">
 <div class="comment" id="comment-11303">
 <h3 class="comment-name as-h6">Final Expense Guy </h3>                                            
-<p>Michael: Here is our buyer's guide page for you to check out. <a href="/buyers-guide/" rel="ugc">https://funeralfunds.com/buyers-guide/</a></p>
+<p>Michael: Here is our buyer's guide page for you to check out. https://funeralfunds.com/buyers-guide/</p>
 <div class="comment-meta">
 June 16, 2021 at 3:18 pm                    
 </div>

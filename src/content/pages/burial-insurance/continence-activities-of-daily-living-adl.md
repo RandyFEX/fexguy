@@ -56,7 +56,7 @@ sidebar: true
 
 <h2 id="best-insurance-option-if-you-need-help-with-continence"><br><strong>What is my best insurance option if I need help with continence?</strong></h2>
 
-<p>Activities of daily living (<a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">ADL)</a>  such as continence, eating, bathing, dressing, toileting, and transferring are used by life insurance companies to assess the applicants’ function and independence:</p>
+<p>Activities of daily living (ADL)  such as continence, eating, bathing, dressing, toileting, and transferring are used by life insurance companies to assess the applicants’ function and independence:</p>
 
 <p>Life insurance companies define continence as maintaining bladder and bowel control and performing personal hygiene tasks. It includes managing and caring for a catheter, ostomy, or urinary catheter collection bag and applying diapers or disposable barrier pads.</p>
 
@@ -84,7 +84,7 @@ sidebar: true
 
 <p><br><strong>STATE AVAILABILITY</strong></p>
 
-<p>Not every insurance company has its insurance products licensed in every state. Ensure the company has guaranteed issue whole life insurance policy available in your state before applying.</p>
+<p>Not every insurance company has its insurance products licensed in every State. Ensure the company has guaranteed issue whole life insurance policy available in your State before applying.</p>
 
 <p><br><strong>ABILITY TO ENTER A LEGAL CONTRACT</strong></p>
 

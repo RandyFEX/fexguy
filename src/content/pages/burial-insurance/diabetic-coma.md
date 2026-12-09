@@ -33,7 +33,7 @@ sidebar: true
 
 <h2>Diabetic coma medical definition &amp; health risks</h2>
 
-<p>A <a href="https://en.wikipedia.org/wiki/Diabetic_coma" target="_blank" rel="noreferrer noopener">diabetic coma</a> is a medical emergency where a person becomes unresponsive because their blood sugar is dangerously high or low. Underwriters classify the risk level of diabetic coma based on how much time has passed since the hospital stay. If you do not manage your <a href="/burial-insurance/diabetes/" target="_blank" rel="noreferrer noopener">diabetes</a> well, it can lead to this life-threatening event that causes the brain to shut off temporarily.</p>
+<p>A <a href="https://en.wikipedia.org/wiki/Diabetic_coma" target="_blank" rel="noreferrer noopener">diabetic coma</a> is a medical emergency where a person becomes unresponsive because their blood sugar is dangerously high or low. Underwriters classify the risk level of diabetic coma based on how much time has passed since the hospital stay. If you do not manage your diabetes well, it can lead to this life-threatening event that causes the brain to shut off temporarily.</p>
 
 <h3><strong>Life insurance companies ask these diabetic coma questions</strong></h3>
 
@@ -135,7 +135,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Diabetic coma underwriting &amp; medication history</h2>
 
@@ -261,7 +261,7 @@ sidebar: true
 
 <h3>Will insulin shock history disqualify me from day one burial insurance coverage?</h3>
 
-<p>A history of insulin shock will only disqualify you from <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a> if the medical crisis happened within the last 24 months. Many burial insurance carriers offer day-one coverage to applicants who have remained free of hospitalization for over 2 years. If your shock happened more recently, the insurer will typically move you to a modified plan, which carries a waiting period for natural death. But remember, a covered accidental death can pay the full benefit to your family from the moment you pay your first premium. You should never leave your family unprotected just because one company said “no” to immediate benefits.</p>
+<p>A history of insulin shock will only disqualify you from first-day coverage if the medical crisis happened within the last 24 months. Many burial insurance carriers offer day-one coverage to applicants who have remained free of hospitalization for over 2 years. If your shock happened more recently, the insurer will typically move you to a modified plan, which carries a waiting period for natural death. But remember, a covered accidental death can pay the full benefit to your family from the moment you pay your first premium. You should never leave your family unprotected just because one company said “no” to immediate benefits.</p>
 
 <h3>What type of death is not covered by burial insurance for diabetics?</h3>
 

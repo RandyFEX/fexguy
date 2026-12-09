@@ -126,11 +126,11 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Cancer burial insurance underwriting &amp; medication history</h2>
 
-<p>Prescription history identifies the role of medical stability by showing if you currently take maintenance drugs to keep your cancer from returning. One underwriting tip is to wait until you are a full 24 months past your last treatment before applying for <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">level coverage</a> to avoid a surprise decline. You should also be aware that some carriers treat “cancer-free” as meaning no more monitoring or testing is needed at all. Another tip is to double-check your pharmacy records because a refill for an old chemo drug can trigger a 2-year wait even if you are in remission.</p>
+<p>Prescription history identifies the role of medical stability by showing if you currently take maintenance drugs to keep your cancer from returning. One underwriting tip is to wait until you are a full 24 months past your last treatment before applying for level coverage to avoid a surprise decline. You should also be aware that some carriers treat “cancer-free” as meaning no more monitoring or testing is needed at all. Another tip is to double-check your pharmacy records because a refill for an old chemo drug can trigger a 2-year wait even if you are in remission.</p>
 
 <p>Your prescription history is how the insurance carriers verify medical stability. Recent hospitalizations for crises trigger postponement rather than permanent decline. If you were in the hospital for surgery or a complication in the last 90 days, you typically need to wait until you are fully discharged from your doctor’s care before applying.</p>
 
@@ -167,7 +167,7 @@ sidebar: true
 
 <h3>Thomas’ story</h3>
 
-<p>Thomas finished his last round of chemo for <a href="/burial-insurance/colorectal-cancer/" target="_blank" rel="noreferrer noopener">colon cancer</a> 3 years ago and has had clean scans ever since. He was concerned that his history would require an expensive plan with a long wait. Since he was more than 2 years treatment-free, I helped him find a level-benefit plan with Trinity Life. This plan provided him with $15,000 in <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a> and saved him nearly 30% compared to other quotes he received. He can now rest easy knowing his funeral costs are fully covered.</p>
+<p>Thomas finished his last round of chemo for <a href="/burial-insurance/colorectal-cancer/" target="_blank" rel="noreferrer noopener">colon cancer</a> 3 years ago and has had clean scans ever since. He was concerned that his history would require an expensive plan with a long wait. Since he was more than 2 years treatment-free, I helped him find a level-benefit plan with Trinity Life. This plan provided him with $15,000 in first-day coverage and saved him nearly 30% compared to other quotes he received. He can now rest easy knowing his funeral costs are fully covered.</p>
 
 <h3>Martha’s story</h3>
 

@@ -21,7 +21,7 @@ sidebar: true
 
 <ul>
 <li><strong>Tobacco rates often apply to users:</strong> Most insurance companies simply assign a higher tobacco premium to anyone who has used marijuana or nicotine products within the last 12 months.</li>
-<li><strong>State legality affects drug disclosures:</strong> If marijuana is legal in your state, you can truthfully answer “NO” to questions about illegal drug use on most insurance applications.</li>
+<li><strong>State legality affects drug disclosures:</strong> If marijuana is legal in your State, you can truthfully answer “NO” to questions about illegal drug use on most insurance applications.</li>
 <li><strong>Treatment for heavy use may apply:</strong> If your marijuana use was intense enough to require therapy or medical intervention, underwriters want to see at least 24 months of stability.</li>
 <li><strong>Criminal history impacts policy approval:</strong> Convictions related to the distribution of substances or other serious crimes can block you from getting the best burial insurance rates.</li>
 <li><strong>Method of use changes risk profiles:</strong> While many carriers group all smokers together, some may offer better plans for edible users if they have no other respiratory issues.</li>
@@ -33,7 +33,7 @@ sidebar: true
 
 <h2>Marijuana use medical definition &amp; health risks</h2>
 
-<p>Insurance underwriters classify the risk level of marijuana use by evaluating the frequency of consumption and whether it is legal under state or local legal regulations. Because marijuana can be used for both medical and recreational purposes, insurers assess usage patterns to determine if it impacts the applicant’s overall physical health or safety. While many states have legalized it, insurers still evaluate how it affects your heart and lungs. Poor control or heavy use can sometimes lead to mental health struggles or respiratory issues that concern insurance companies.</p>
+<p>Insurance underwriters classify the risk level of marijuana use by evaluating the frequency of consumption and whether it is legal under State or local legal regulations. Because marijuana can be used for both medical and recreational purposes, insurers assess usage patterns to determine if it impacts the applicant’s overall physical health or safety. While many States have legalized it, insurers still evaluate how it affects your heart and lungs. Poor control or heavy use can sometimes lead to mental health struggles or respiratory issues that concern insurance companies.</p>
 
 <h3>Marijuana use underwriting basics</h3>
 
@@ -119,11 +119,11 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Marijuana use underwriting &amp; medication history</h2>
 
-<p>The insurance carrier identifies medical stability by reviewing your prescription history to determine whether substances are being used for medically supervised treatment or recreational purposes. Being transparent about your usage and following your state’s specific laws is a smart move during the application process to ensure your coverage is issued accurately. If marijuana is legal where you live, you can often avoid the “illegal drug” label that causes automatic declines. Consistently following your doctor’s advice for other conditions shows the insurer that you are a responsible applicant.</p>
+<p>The insurance carrier identifies medical stability by reviewing your prescription history to determine whether substances are being used for medically supervised treatment or recreational purposes. Being transparent about your usage and following your State’s specific laws is a smart move during the application process to ensure your coverage is issued accurately. If marijuana is legal where you live, you can often avoid the “illegal drug” label that causes automatic declines. Consistently following your doctor’s advice for other conditions shows the insurer that you are a responsible applicant.</p>
 
 <p>Your prescription history is how the insurance carriers verify medical stability. Recent hospitalizations for crises trigger postponement rather than permanent decline.</p>
 
@@ -160,7 +160,7 @@ sidebar: true
 
 <h3>David’s story</h3>
 
-<p>David uses marijuana recreationally a few times a week in a state where it is fully legal. He was worried that he would be declined or forced into a 2-year waiting period. I helped him apply with Family Benefit Life, where he disclosed his usage as a tobacco user. He received instant approval for a $15,000 first-day coverage plan. This policy allowed him to arrange for his funeral costs without any stress for his family. He only pays a few dollars more per month than a non-smoker would.</p>
+<p>David uses marijuana recreationally a few times a week in a State where it is fully legal. He was worried that he would be declined or forced into a 2-year waiting period. I helped him apply with Family Benefit Life, where he disclosed his usage as a tobacco user. He received instant approval for a $15,000 first-day coverage plan. This policy allowed him to arrange for his funeral costs without any stress for his family. He only pays a few dollars more per month than a non-smoker would.</p>
 
 <h3>Karen’s story</h3>
 
@@ -231,7 +231,7 @@ sidebar: true
 
 <h3>Can individuals who use marijuana qualify for burial insurance?</h3>
 
-<p>Specialized burial insurance companies approve marijuana users every single day because these plans are built for seniors with all kinds of lifestyle habits. I have sat with plenty of folks who think their evening gummy or medicinal vape makes them uninsurable, but honestly, it just does not make sense to go unprotected when most carriers see this as a minor issue. While traditional life insurance might require a medical exam and blood tests, burial insurance uses simplified questions that focus on your major health history. Most applicants qualify easily, though the specific plan you get often depends more on the health condition you are treating than the marijuana itself. You do not have to settle for a “bad deal” just because you use a plant that is legal in most states.</p>
+<p>Specialized burial insurance companies approve marijuana users every single day because these plans are built for seniors with all kinds of lifestyle habits. I have sat with plenty of folks who think their evening gummy or medicinal vape makes them uninsurable, but honestly, it just does not make sense to go unprotected when most carriers see this as a minor issue. While traditional life insurance might require a medical exam and blood tests, burial insurance uses simplified questions that focus on your major health history. Most applicants qualify easily, though the specific plan you get often depends more on the health condition you are treating than the marijuana itself. You do not have to settle for a “bad deal” just because you use a plant that is legal in most States.</p>
 
 <h3>Does marijuana use lead to higher smoker burial insurance rates?</h3>
 

@@ -27,7 +27,7 @@ sidebar: true
 <li><strong>Solutions for Every Outcome:</strong> If a stroke has caused lasting physical challenges that require help with daily activities<strong>,</strong> a Guaranteed Issue plan ensures your family is protected regardless of your medical history.</li>
 </ul>
 
-<p>I have helped countless families navigate the confusing world of final expense insurance after a brain health scare. Many carriers now offer <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">immediate-coverage</a> options for people who manage their condition with the right medication. Most people will have no trouble qualifying for an affordable policy that starts protecting their family on day one.</p>
+<p>I have helped countless families navigate the confusing world of final expense insurance after a brain health scare. Many carriers now offer immediate-coverage options for people who manage their condition with the right medication. Most people will have no trouble qualifying for an affordable policy that starts protecting their family on day one.</p>
 
 <figure><img fetchpriority="high" decoding="async" loading="eager" width="1024" height="536" src="/wp-content/uploads/2026/01/Stroke-TIA-Burial-Insurance-Image-1024x536.png" alt=""></figure>
 
@@ -139,7 +139,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Stroke &amp; TIA underwriting &amp; medication history</h2>
 
@@ -257,11 +257,11 @@ sidebar: true
 
 <h3>Is there a waiting period for burial insurance after a TIA?</h3>
 
-<p>The insurance company determines your waiting period by checking the calendar to see how much time has passed since your last medical event. If your TIA occurred more than 2 years ago, most state-regulated policies offer first-day coverage with no waiting period. With some companies, if your TIA was within the last 12 months, it usually triggers a mandatory two-year waiting period for natural death benefits. If you pass away from natural causes during those first 24 months, the company simply refunds your premiums plus 10% interest to your beneficiaries. A covered accidental death can still pay the full benefit starting on day one. Always check with me in specialty cases like this.</p>
+<p>The insurance company determines your waiting period by checking the calendar to see how much time has passed since your last medical event. If your TIA occurred more than 2 years ago, most State-regulated policies offer first-day coverage with no waiting period. With some companies, if your TIA was within the last 12 months, it usually triggers a mandatory two-year waiting period for natural death benefits. If you pass away from natural causes during those first 24 months, the company simply refunds your premiums plus 10% interest to your beneficiaries. A covered accidental death can still pay the full benefit starting on day one. Always check with me in specialty cases like this.</p>
 
 <h3>How do burial insurance companies distinguish between a TIA and a major stroke?</h3>
 
-<p>Insurance underwriters perform a quick background check on your prescriptions to determine if you suffered permanent <a href="/burial-insurance/neurological-disorders/" target="_blank" rel="noreferrer noopener">neurological</a> damage or a minor event. A TIA acts like a warning shot that misses the target without leaving you in a wheelchair or requiring constant care. Since these events resolve quickly, underwriters treat you with more respect and offer lower rates than they give to major stroke victims. This distinction saves you or your family money on premiums and leaves more cash behind for your kids.</p>
+<p>Insurance underwriters perform a quick background check on your prescriptions to determine if you suffered permanent neurological damage or a minor event. A TIA acts like a warning shot that misses the target without leaving you in a wheelchair or requiring constant care. Since these events resolve quickly, underwriters treat you with more respect and offer lower rates than they give to major stroke victims. This distinction saves you or your family money on premiums and leaves more cash behind for your kids.</p>
 
 <h3>Will blood thinners for TIA affect my burial insurance eligibility?</h3>
 

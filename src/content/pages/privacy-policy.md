@@ -17,7 +17,7 @@ sidebar: true
 
 <h2>Information you give us on the website</h2>
 
-<p>Our online quote tool (the Free Quote page) asks for your answers to its quote questions (gender, age, tobacco use, how you would use the money, coverage amount and state), then your full name and mobile phone number. When you click “see my rates,” we save what you entered, the time, the consent statement shown under the button, the page and campaign information described below, and your IP address and browser details in our own records (stored with Upstash, a database service), and send your name, phone number, state and quote details to our customer records system so Randy can follow up. The quote tool does not use Formspark or Cloudflare Turnstile.</p>
+<p>Our online quote tool (the Free Quote page) asks for your answers to its quote questions (gender, age, tobacco use, how you would use the money, coverage amount and State), then your full name and mobile phone number. When you click “see my rates,” we save what you entered, the time, the consent statement shown under the button, the page and campaign information described below, and your IP address and browser details in our own records (stored with Upstash, a database service), and send your name, phone number, State and quote details to our customer records system so Randy can follow up. The quote tool does not use Formspark or Cloudflare Turnstile.</p>
 
 <p>Our callback request form sends what you enter to Formspark, a third-party online form service. The form asks for:</p>
 

@@ -63,7 +63,7 @@ sidebar: true
 <p><strong>Use the Get Pricing box on this page to check out the rates and insurers available: select Male or Female, then answer a few quick questions. Insurers base quotes on information like this:</strong></p>
 
 <ul>
-<li>State of residence: rates may vary because states regulate life insurance carriers.</li>
+<li>State of residence: rates may vary because States regulate life insurance carriers.</li>
 <li>Birthday: insurance rates vary by age</li>
 <li>Health class: your health class will vary depending on your excellent, decent, or poor health.</li>
 <li>Coverage amount you want: select from $2,000 to $100,000</li>
@@ -84,15 +84,15 @@ sidebar: true
 
 <p><strong>Types of Final Expense Insurance</strong></p>
 
-<p><strong>Simplified Issue</strong>: this type of policy is a simplified version of regular insurance. It does not require a <a rel="noreferrer noopener" href="/burial-insurance/life-insurance-no-exam/" target="_blank">medical exam</a>, but some health questions will be asked on the application. This final expense life insurance no exam has immediate coverage starting on the first day.</p>
+<p><strong>Simplified Issue</strong>: this type of policy is a simplified version of regular insurance. It does not require a medical exam, but some health questions will be asked on the application. This final expense life insurance no exam has immediate coverage starting on the first day.</p>
 
 <p>If you answer NO to the health questions, your coverage will be approved. Part of the underwriting process is a background check on medical history, prescription medication, and motor vehicle records.</p>
 
 <p><strong>Guaranteed issue</strong>: is a type of policy that guarantees approval regardless of your existing health condition. You are not required to take a medical exam or answer any health questions.</p>
 
-<p>As long as the policy is available in your state and you fall in the age bracket, the company is guaranteed to offer you a policy.</p>
+<p>As long as the policy is available in your State and you fall in the age bracket, the company is guaranteed to offer you a policy.</p>
 
-<p>If you have a pre-existing health condition that makes it impossible to qualify for traditional life insurance, you should consider a <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">guaranteed issue</a> policy. GI policy comes with a graded death benefit or a two-year waiting period.</p>
+<p>If you have a pre-existing health condition that makes it impossible to qualify for traditional life insurance, you should consider a guaranteed issue policy. GI policy comes with a graded death benefit or a two-year waiting period.</p>
 
 <p><strong>Features of Final Expense Insurance</strong>:</p>
 

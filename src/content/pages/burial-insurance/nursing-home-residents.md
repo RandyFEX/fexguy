@@ -71,7 +71,7 @@ sidebar: true
 
 <h2 id="why-we-don’t-recommend-guaranteed-issue-insurance"><br><strong>What to weigh before buying guaranteed issue life insurance in a nursing home</strong></h2>
 
-<p>If you are in a nursing home with a terminal illness, buying <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">guaranteed issue</a> life insurance will not help your family much at all.&#160;</p>
+<p>If you are in a nursing home with a terminal illness, buying guaranteed issue life insurance will not help your family much at all.&#160;</p>
 
 <p>Here are the things to weigh before buying guaranteed acceptance life insurance as a nursing home resident:</p>
 

@@ -85,7 +85,7 @@ sidebar: true
 
 <p>Insurers evaluate compound health profiles to determine how interactions between mental and physical ailments increase overall mortality risk. Because conditions like depression often occur alongside heart or lung disease, underwriters worry that a decline in mental health could lead to a lapse in managing critical physical medications. It is like a domino effect because one small slip can trigger a major medical event. Getting your coverage now ensures your family is protected before a secondary health issue complicates matters.</p>
 
-<p>Controlled depression qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with secondary health issues.</p>
+<p>Controlled depression qualifies people for immediate level burial insurance coverage even with secondary health issues.</p>
 
 <h2>Other common health issues with depression</h2>
 
@@ -144,7 +144,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Depression underwriting &amp; medication history</h2>
 
@@ -256,7 +256,7 @@ sidebar: true
 
 <h3>Can you get burial insurance if you suffer from depression?</h3>
 
-<p>Insurance companies approve permanent burial insurance policies for applicants with depression every day because most final expense carriers do not even include <a href="/burial-insurance/mental-health-conditions/" target="_blank" rel="noreferrer noopener">mental health</a> on their health questionnaires. Many people think a depression diagnosis is a big deal to an underwriter. Honestly, it just does not make sense to worry about it. Most final expense companies ignore your mental health history and focus strictly on your heart, lungs, and kidneys. These carriers treat you exactly like anyone else on your block. This lets you get a policy that covers your kids’ funeral costs up to $15,000 without any extra hassle.</p>
+<p>Insurance companies approve permanent burial insurance policies for applicants with depression every day because most final expense carriers do not even include mental health on their health questionnaires. Many people think a depression diagnosis is a big deal to an underwriter. Honestly, it just does not make sense to worry about it. Most final expense companies ignore your mental health history and focus strictly on your heart, lungs, and kidneys. These carriers treat you exactly like anyone else on your block. This lets you get a policy that covers your kids’ funeral costs up to $15,000 without any extra hassle.</p>
 
 <h3>Does being on antidepressants affect burial insurance eligibility?</h3>
 

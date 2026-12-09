@@ -33,7 +33,7 @@ sidebar: true
 
 <h2><strong><strong>Diabetic amputation</strong></strong> <strong>medical definition &amp; health risks</strong></h2>
 
-<p>Insurers classify the risk level of diabetic amputation by reviewing your recent medical history. Diabetic amputation is the surgical removal of a body part to stop severe infections caused by high blood sugar. Poor control of <a href="/burial-insurance/diabetes/" target="_blank" rel="noreferrer noopener">diabetes</a> can lead to permanent nerve damage and slow-healing wounds that eventually require surgery.</p>
+<p>Insurers classify the risk level of diabetic amputation by reviewing your recent medical history. Diabetic amputation is the surgical removal of a body part to stop severe infections caused by high blood sugar. Poor control of diabetes can lead to permanent nerve damage and slow-healing wounds that eventually require surgery.</p>
 
 <h3><strong>Life insurance companies ask these diabetic amputation questions</strong></h3>
 
@@ -82,7 +82,7 @@ sidebar: true
 
 <p>Having several health issues at once changes how insurance companies look at your life expectancy. When a doctor removes a body part, and you also have heart or kidney problems, insurers see a much higher risk. These secondary issues suggest that the diabetes has caused widespread damage to your organs and blood vessels.</p>
 
-<p>It is important to secure coverage now before new complications arise that could limit your choices. Controlled diabetic amputation qualifies seniors for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>, even with secondary health issues.</p>
+<p>It is important to secure coverage now before new complications arise that could limit your choices. Controlled diabetic amputation qualifies seniors for immediate level burial insurance coverage, even with secondary health issues.</p>
 
 <h2><strong>Other common health issues with diabetic amputation</strong></h2>
 
@@ -139,7 +139,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2><strong>Diabetic amputation underwriting &amp; medication history</strong></h2>
 

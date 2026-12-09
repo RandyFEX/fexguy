@@ -32,7 +32,7 @@ The faith-based version adds religious language, such as stewardship, getting ou
 
 You might hear this pitch at church, at a faith-based event or through a Christian money program. This isn't about anyone's faith, and it isn't a warning about churches. The question here is simple: does the policy do what the pitch says it does?
 
-The idea comes from a strategy called Infinite Banking. It was built around dividend-paying whole life insurance, not IUL. Chapter 6 of my [IUL Playbook](/iul-book/) explains why it doesn't carry over well to IUL.
+The idea comes from a strategy called Infinite Banking. It was built around dividend-paying whole life insurance, not IUL. Chapter 6 of my IUL Playbook explains why it doesn't carry over well to IUL.
 
 ## Three things to keep separate
 
@@ -81,7 +81,7 @@ Variable universal life (VUL) is a different product. Its cash value goes into i
 
 Most IUL sales use an illustration. That's a set of pages, usually with long tables, showing how the policy might perform over many years.
 
-Illustrations have consumer-protection rules. The National Association of Insurance Commissioners (NAIC) wrote a model rule for them, and state insurance departments oversee the companies that use them.
+Illustrations have consumer-protection rules. The National Association of Insurance Commissioners (NAIC) wrote a model rule for them, and State insurance departments oversee the companies that use them.
 
 An illustration shows two kinds of numbers:
 
@@ -133,7 +133,7 @@ You don't have to decide at the event. Ask for the illustration and the details 
 - Are there surrender charges? For how many years?
 - Is this plan designed to avoid becoming a MEC?
 - How do the loans work, and what happens with taxes if the policy lapses or I surrender it with a loan?
-- Are you licensed to sell life insurance in my state, and how are you paid on this sale?
+- Are you licensed to sell life insurance in my State, and how are you paid on this sale?
 
 ## When simpler life insurance may fit better
 
@@ -141,9 +141,9 @@ An IUL can be appropriate in some situations. But it's more complex than term li
 
 Start with what you need the insurance to do:
 
-- **Protect your family while you're working, or cover a mortgage.** Term life insurance covers a set number of years and is often the lowest-cost way to get a large death benefit. See my [term life insurance guide](/term-life-insurance-guide-everyone/).
+- **Protect your family while you're working, or cover a mortgage.** Term life insurance covers a set number of years and is often the lowest-cost way to get a large death benefit. See my term life insurance guide.
 - **Lifelong coverage with set premiums.** Traditional whole life has level premiums and guaranteed cash value.
-- **Paying for a funeral and final bills.** Final expense insurance is a smaller whole life policy built for that job. See my [final expense insurance guide](/final-expense-life-insurance-complete-guide/).
+- **Paying for a funeral and final bills.** Final expense insurance is a smaller whole life policy built for that job. See my final expense insurance guide.
 - **Saving for retirement.** Compare an IUL with other ways to save, such as retirement accounts, before you decide.
 
 If your main goal is a death benefit for your family, a simpler policy may do the job with fewer moving parts.

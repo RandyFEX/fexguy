@@ -100,7 +100,7 @@ sidebar: true
 
 <p><strong>LIFE INSURANCE ON A MINOR CHILD</strong></p>
 
-<p>Life insurance on a minor child follows different rules. A parent, grandparent or legal guardian may be able to apply, but the insurance company’s rules and your state’s law decide who can apply and whether a parent or legal guardian has to sign.</p>
+<p>Life insurance on a minor child follows different rules. A parent, grandparent or legal guardian may be able to apply, but the insurance company’s rules and your State’s law decide who can apply and whether a parent or legal guardian has to sign.</p>
 
 <h2 id="buying-burial-insurance-on-someone-else"><br><strong>Buying burial insurance on someone else</strong></h2>
 
@@ -121,7 +121,7 @@ sidebar: true
 
 <p><br><strong>BUYING BURIAL INSURANCE FOR ELDERLY PARENTS</strong></p>
 
-<p>Can you buy burial insurance for your parents? Children can purchase life insurance policies on their <a href="/burial-insurance/parents/" target="_blank" rel="noreferrer noopener">parents</a>. Adult children can get life insurance for parents no medical exam and become responsible for making premium payments instead of letting their <a href="/burial-insurance/can-i-buy-life-insurance-on-my-mother/" target="_blank" rel="noreferrer noopener">mother</a> or father struggle to pay the premium.</p>
+<p>Can you buy burial insurance for your parents? Children can purchase life insurance policies on their parents. Adult children can get life insurance for parents no medical exam and become responsible for making premium payments instead of letting their <a href="/burial-insurance/can-i-buy-life-insurance-on-my-mother/" target="_blank" rel="noreferrer noopener">mother</a> or father struggle to pay the premium.</p>
 
 <p>Children need to show insurable interest and parents consent to buy burial insurance on them.</p>
 
@@ -145,7 +145,7 @@ sidebar: true
 
 <p>One great thing a grandparent can do is to offer to pay for a life insurance policy on their grandchildren, making their parents the beneficiaries and owners of the policy. This can help the parents who are struggling financially and can’t afford to pay the premiums to buy a life insurance policy on their children.</p>
 
-<p>To learn how these policies work, who can apply and what to check first, see our guide to <a href="/children-grandchild-policies/">life insurance for children and grandchildren</a>.</p>
+<p>To learn how these policies work, who can apply and what to check first, see our guide to life insurance for children and grandchildren.</p>
 
 <p>A whole life insurance policy builds cash value over time. The owner can usually borrow against it, but policy loans charge interest and can lower the cash value and the death benefit. This would be an excellent birthday gift for a grandchild.</p>
 
@@ -290,7 +290,7 @@ sidebar: true
 
 <p><br><strong>Can grandparents get life insurance on grandchildren without parental consent?</strong></p>
 
-<p>It depends. Some insurance companies let a grandparent apply for a children’s policy, but the company’s rules and your state’s law decide whether a parent or legal guardian also has to sign.</p>
+<p>It depends. Some insurance companies let a grandparent apply for a children’s policy, but the company’s rules and your State’s law decide whether a parent or legal guardian also has to sign.</p>
 
 <p><br><strong>Can someone else pay my life insurance premiums?</strong></p>
 

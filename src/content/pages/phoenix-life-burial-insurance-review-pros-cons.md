@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 17, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Phoenix Life offers first-day coverage but usually costs more than competitors<br>• Lower financial ratings mean it’s not as strong as top insurers<br>• Health issues can disqualify you from their best plans quickly<br>• Coverage shrinks with age, limiting what older applicants can qualify for<br>• Many people overpay when better companies offer similar or lower rates<br>• It works best only for specific health conditions that other companies reject</p>
 
@@ -133,7 +133,7 @@ sidebar: true
 
 <p><strong>OTHER BENEFITS:</strong></p>
 
-<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by state.</p>
+<p><strong>POLICY LOANS </strong>: you can borrow up to 100% of your cash value. This is tax-free. Loans reduce your cash value amount and are subtracted from your death benefit. The interest on policy loans varies by State.</p>
 
 <h2 id="when-does-phoenix-life-make-the-most-sense"><br><strong>When does Phoenix Life burial insurance make the most sense?</strong></h2>
 
@@ -166,7 +166,7 @@ sidebar: true
 
 <p>If any of the following answers YES, the application should not be completed or submitted.</p>
 
-<p><strong>1.</strong> Are you currently hospitalized, or do you require the assistance of another person in performing any of the following <a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">activities of daily living</a>: bathing, dressing, toileting, eating, walking, or continence? (Yes – No)</p>
+<p><strong>1.</strong> Are you currently hospitalized, or do you require the assistance of another person in performing any of the following activities of daily living: bathing, dressing, toileting, eating, walking, or continence? (Yes – No)</p>
 
 <p><strong>2.</strong> In the past 12 months, have you been confined to a nursing facility or received hospice care, or have you used <a href="/burial-insurance/oxygen-use/" target="_blank" rel="noreferrer noopener">oxygen</a> equipment to assist in breathing?  (Yes – No) </p>
 
@@ -204,7 +204,7 @@ sidebar: true
 
 <p><strong>9.</strong> In the past five years, have you been convicted or pled guilty to any felony charge?  (Yes – No) </p>
 
-<p><strong>10.</strong> Are you currently under the supervision, custody, or control of any state or federal authority as the result of a felony conviction or guilty to felony charges? (Yes – No)</p>
+<p><strong>10.</strong> Are you currently under the supervision, custody, or control of any State or federal authority as the result of a felony conviction or guilty to felony charges? (Yes – No)</p>
 
 <p><strong>11.</strong> Are you presently involved in a bankruptcy that has not yet been discharged? (Yes – No)<br></p>
 
@@ -457,7 +457,7 @@ sidebar: true
 
 <p>Phoenix became a stock company in 2001, known as The Phoenix Companies, Inc. Nassau Re agreed to buy the company in 2015 and closed the deal in June 2016, improving the liquidity and financial strength of the organization. By 2018, Phoenix rebranded as Nassau Re. Phoenix Life continues to provide <a href="https://nsre.com/apply-for-final-expense-intro.html" target="_blank" rel="noreferrer noopener">insurance solutions</a> for the middle market.</p>
 
-<p>In most states, Phoenix Remembrance Life policies were issued by PHL Variable Insurance Company. In May 2024, PHL Variable was placed in rehabilitation under the supervision of the Connecticut Insurance Department. In December 2025, the Department told the court that PHL Variable needs to be liquidated. If you own one of these policies, check the Connecticut Insurance Department’s PHL Variable updates for how your coverage is affected.</p>
+<p>In most States, Phoenix Remembrance Life policies were issued by PHL Variable Insurance Company. In May 2024, PHL Variable was placed in rehabilitation under the supervision of the Connecticut Insurance Department. In December 2025, the Department told the court that PHL Variable needs to be liquidated. If you own one of these policies, check the Connecticut Insurance Department’s PHL Variable updates for how your coverage is affected.</p>
 
 <p><br><strong>PHOENIX LIFE FINANCIAL RATINGS</strong></p>
 
@@ -477,17 +477,17 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/aarp-life-insurance-review/">
+<div>
 <h3 class="as-h5">AARP life insurance review: is it worth it?</h3>
-</a>  <a href="/lincoln-heritage-funeral-advantage-review/">
+  
 <h3 class="as-h5">Lincoln Heritage Funeral Advantage review: worst insurance ever?</h3>
-</a>  <a href="/trustage-life-insurance-review/">
+  
 <h3 class="as-h5">TruStage burial insurance review: pros &amp; cons</h3>
-</a>  <a href="/trustage-price-increase/">
+  <a href="/trustage-price-increase/">
 <h3 class="as-h5">TruStage price increase</h3>
 </a>  <a href="/lumico-burial-insurance-review/">
 <h3 class="as-h5">Lumico burial insurance review: pros &amp; cons</h3>

@@ -141,7 +141,7 @@ sidebar: true
 
 <h3>Is Royal Neighbors of America a legitimate burial insurance company?</h3>
 
-<p>Royal Neighbors of America is a legitimate non-profit fraternal benefit society that has been in operation since 1895.<sup></sup> Headquartered in Rock Island, Illinois, it is one of the largest women-led insurance organizations in the United States and is legally authorized to sell life insurance and annuities in nearly every state.<sup></sup> Unlike traditional commercial insurers, Royal Neighbors reinvests a portion of its revenue into community service projects and member scholarships rather than paying dividends to corporate stockholders.<sup></sup></p>
+<p>Royal Neighbors of America is a legitimate non-profit fraternal benefit society that has been in operation since 1895.<sup></sup> Headquartered in Rock Island, Illinois, it is one of the largest women-led insurance organizations in the United States and is legally authorized to sell life insurance and annuities in nearly every State.<sup></sup> Unlike traditional commercial insurers, Royal Neighbors reinvests a portion of its revenue into community service projects and member scholarships rather than paying dividends to corporate stockholders.<sup></sup></p>
 
 <h3>What is the catch with Royal Neighbors burial insurance?</h3>
 

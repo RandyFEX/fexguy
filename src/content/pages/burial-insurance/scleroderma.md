@@ -258,7 +258,7 @@ sidebar: true
 <p><strong>Raynaud’s phenomenon</strong></p>
 
 <ul>
-<li>Vasodilators (Hydralazine, Minoxidil) <a href="/burial-insurance/high-blood-pressure/">High blood pressure</a> medications to treat scleroderma are okay with life insurance companies and won’t cause you to pay more premiums.</li>
+<li>Vasodilators (Hydralazine, Minoxidil) High blood pressure medications to treat scleroderma are okay with life insurance companies and won’t cause you to pay more premiums.</li>
 </ul>
 
 <p><strong>Gastroesophageal Reflux Disease or GERD</strong></p>

@@ -106,7 +106,7 @@ const jsonLd = [
   <div class="container fcm" data-pagefind-body data-page-type="utility" data-page-reason="Interactive funeral cost and mortality map.">
     <h1>{title}</h1>
     <p class="fcm-lead">
-      Pick a state to see its leading causes of death, then see how much funeral prices have risen over the last 20
+      Pick a State to see its leading causes of death, then see how much funeral prices have risen over the last 20
       years, what a funeral could cost in the future, and how much of that cost your coverage and savings would pay.
     </p>
 
@@ -182,10 +182,10 @@ const jsonLd = [
             </fieldset>
             <ul class="fcm-dz__notes" data-fcm-dz-notes aria-live="polite"></ul>
             <p class="fcm-note">
-              The curve shows the share of people in the selected state who reach 50 and are still living at each later
-              age ({le.year} NCHS state life table). The solid line is the estimated life expectancy at birth for men or
+              The curve shows the share of people in the selected State who reach 50 and are still living at each later
+              age ({le.year} NCHS State life table). The solid line is the estimated life expectancy at birth for men or
               women. The Death Danger Zone (red) runs from the earliest age linked to a selected condition up to that line;
-              ages after it are gray. Condition markers place a published figure against this state's average; they
+              ages after it are gray. Condition markers place a published figure against this State's average; they
               illustrate published research and are not a prediction for any one person. Sources are listed under each marker and in Sources
               and Methodology below.
             </p>
@@ -209,7 +209,7 @@ const jsonLd = [
       </p>
       <div class="fcm-scroll" tabindex="0">
         <table class="fcm-table">
-          <thead><tr><th scope="col">Region and states</th><th scope="col">Burial, 2023 median</th><th scope="col">Burial, estimated today</th><th scope="col">vs. national</th><th scope="col">Cremation, 2023 median</th><th scope="col">Cremation, estimated today</th><th scope="col">vs. national</th></tr></thead>
+          <thead><tr><th scope="col">Region and States</th><th scope="col">Burial, 2023 median</th><th scope="col">Burial, estimated today</th><th scope="col">vs. national</th><th scope="col">Cremation, 2023 median</th><th scope="col">Cremation, estimated today</th><th scope="col">vs. national</th></tr></thead>
           <tbody>
             {nfda.regions.map((r) => (
               <tr><th scope="row">{r.name}<br /><span class="fcm-note">{r.states.join(', ')}</span></th><td>{money(r.burial2023)}</td><td>{money(r.burial2023 * cpiFactor)}</td><td>{vsNat(r.burial2023, nfda.national.burial2023)}</td><td>{money(r.cremation2023)}</td><td>{money(r.cremation2023 * cpiFactor)}</td><td>{vsNat(r.cremation2023, nfda.national.cremation2023)}</td></tr>
@@ -224,7 +224,7 @@ const jsonLd = [
         {Object.entries(directCremation.states).map(([st, d]) => 'n' in d
           ? `${st}, ${d.whenLabel}: ${d.kind} ${dcMoney(d.value)} of ${d.n} funeral homes (range ${money(d.low)} to ${money(d.high)}; ${d.source}).`
           : `${st}, ${d.year} ${d.kind}: ${money(d.value)} (range ${money(d.low)} to ${money(d.high)}; ${d.source}).`).join(' ')}
-        No published figure is available for other states.
+        No published figure is available for other States.
       </p>
         </div>
       </div>
@@ -235,7 +235,7 @@ const jsonLd = [
       <h3 class="fcm-h3">Historical funeral inflation</h3>
       <p>
         The U.S. Bureau of Labor Statistics tracks funeral prices in the Consumer Price Index. These increases are
-        national; BLS does not publish a funeral price index for individual states.
+        national; BLS does not publish a funeral price index for individual States.
       </p>
       <div class="fcm-hist" data-fcm-hist></div>
       <p class="fcm-note">
@@ -247,7 +247,7 @@ const jsonLd = [
       <div id="fcm-future-sec">
       <h3 class="fcm-h3">Funeral cost calculator</h3>
       <p>
-        The calculator starts from the estimate for the selected state. Funeral prices vary widely from one funeral home to the next, so for a closer figure ask a
+        The calculator starts from the estimate for the selected State. Funeral prices vary widely from one funeral home to the next, so for a closer figure ask a
         funeral home near you for its General Price List (the FTC Funeral Rule requires funeral homes to give you one),
         then enter its total for the type of funeral you want.
       </p>
@@ -326,9 +326,9 @@ const jsonLd = [
             </table>
           </div>
           <div class="fcm-trend" data-fcm-trend-final></div>
-          <p class="fcm-note">{LATEST} is the latest year in CDC's downloadable state table of final death counts by cause.</p>
+          <p class="fcm-note">{LATEST} is the latest year in CDC's downloadable State table of final death counts by cause.</p>
         </details>
-      <h3 class="fcm-h3" id="fcm-states-h">Death rates and leading cause by state</h3>
+      <h3 class="fcm-h3" id="fcm-states-h">Death rates and leading cause by State</h3>
       <p class="fcm-note">Age-adjusted death rates per 100,000, {periodLabel} (provisional; for causes whose latest quarter is not yet published, the latest published 12 months). Deaths: {recent.deaths2022.year}, all causes (provisional).</p>
       <div class="fcm-scroll" tabindex="0">
         <table class="fcm-table">
@@ -349,7 +349,7 @@ const jsonLd = [
             <tbody data-fcm-agesex></tbody>
           </table>
         </div>
-        <p class="fcm-note">Deaths from all causes (provisional). CDC does not publish causes by age and sex for each state in a downloadable table.</p>
+        <p class="fcm-note">Deaths from all causes (provisional). CDC does not publish causes by age and sex for each State in a downloadable table.</p>
 
         <h3 class="fcm-h3">U.S. death rate by age and sex: <span data-fcm-trend-cause>All causes</span></h3>
         <div class="fcm-scroll" tabindex="0">
@@ -406,7 +406,7 @@ const jsonLd = [
       </ul>
       <p>
         Read the rule at <a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-453" rel="noopener">eCFR, 16 CFR Part 453</a>.
-        States add their own rules for funeral homes, cemeteries and preneed contracts; your state's funeral or
+        States add their own rules for funeral homes, cemeteries and preneed contracts; your State's funeral or
         cemetery licensing board can tell you what applies where you live.
       </p>
     </section>
@@ -421,24 +421,24 @@ const jsonLd = [
           <a href={cpi.sourceUrl} rel="noopener">BLS series {cpi.series}</a>.
         </li>
         <li>
-          <strong>Future Costs:</strong> today's price (the estimate for the selected state, or the price you enter) × (1 + yearly increase)<sup>years</sup>. The default yearly
+          <strong>Future Costs:</strong> today's price (the estimate for the selected State, or the price you enter) × (1 + yearly increase)<sup>years</sup>. The default yearly
           increase is the funeral index's average annual change over the last 20 years. You can change it.
         </li>
         <li>
           <strong>Funeral Cost Estimates:</strong> {nfda.source}: "{s2023.title}" ({s2023.date}; survey mailed
           {s2023.surveyMailed}, {s2023.respondents} member funeral homes), median prices for nine census regions and the
-          nation. Each state uses its region's median, multiplied by the BLS funeral index for {cpiLabel} divided by
+          nation. Each State uses its region's median, multiplied by the BLS funeral index for {cpiLabel} divided by
           July 2023 (factor {cpiFactor.toFixed(3)}). These are modeled planning estimates: NFDA did not measure
-          individual states, and NFDA members may not represent every funeral home.
+          individual States, and NFDA members may not represent every funeral home.
           Packages: {nfda.packages.burial} {nfda.packages.cremation}
           Direct cremation is not reported in NFDA's releases, so no direct cremation estimate is shown.
           <a href={s2023.url} rel="noopener">NFDA 2023 release</a>.
         </li>
         <li>
-          <strong>Direct Cremation:</strong> shown only for states with a funeral consumer organization price survey:
+          <strong>Direct Cremation:</strong> shown only for States with a funeral consumer organization price survey:
           Washington's published statewide average, and medians calculated here from the individual funeral-home prices
           that Funeral Consumers Alliance affiliates publish, using only prices that share one definition. Figures are
-          never combined across states; definitions and years differ by state. The headline figure is an estimate based
+          never combined across States; definitions and years differ by State. The headline figure is an estimate based
           on historical data: the observed figure multiplied by the BLS funeral index for {cpiLabel} divided by the index
           for the survey's period ({Object.entries(directCremation.states).filter(([, d]) => d.cpiRef).map(([st, d]) => `${st}: ${d.cpiRef!.label}`).join('; ')}).
           Georgia's figure is a current listing and is not adjusted. The observed figure is shown with each estimate.
@@ -477,7 +477,7 @@ const jsonLd = [
         </li>
         <li>
           <strong>Life Expectancy:</strong> {le.source}, {le.year}: expectation of life at age 65 and at birth for the
-          total, male and female populations, from each state's period life table. <a href={le.sourceUrl} rel="noopener">State life tables</a>,
+          total, male and female populations, from each State's period life table. <a href={le.sourceUrl} rel="noopener">State life tables</a>,
           <a href={le.usSourceUrl} rel="noopener">U.S. life tables</a>.
         </li>
         <li>
@@ -490,8 +490,8 @@ const jsonLd = [
           they are not years of life lost, so they are not placed on the graph.
         </li>
         <li>
-          <strong>Health Conditions:</strong> only published figures, each placed against the state's average for
-          illustration; they are national study results, not state figures, and are never added together. Combined
+          <strong>Health Conditions:</strong> only published figures, each placed against the State's average for
+          illustration; they are national study results, not State figures, and are never added together. Combined
           figures appear only where the study published them.{' '}
           {[health.conditions.diabetes, health.conditions.copd, health.conditions.alzheimers].map((c) => (
             <>{c.label}: {c.source}. <a href={c.url} rel="noopener">PubMed</a>.{' '}</>

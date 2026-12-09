@@ -97,7 +97,7 @@ premiums you’ve paid plus 10% interest.</p>
 
 <p> <strong>Best Option:</strong> Guaranteed issue burial insurance<br><br><br><strong>ACTIVITIES OF DAILY LIVING</strong></p>
 
-<p>Blindness can affect your mobility and may require you to need help with the <a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">activities of daily living</a>. </p>
+<p>Blindness can affect your mobility and may require you to need help with the activities of daily living. </p>
 
 <p>Almost all life insurance companies with underwriting (health questions) ask about activities of daily living on their life insurance application.</p>
 

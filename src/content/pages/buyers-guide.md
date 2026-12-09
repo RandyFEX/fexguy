@@ -131,7 +131,7 @@ source: "live"
 <ul>
 <li><strong>WEBSITE: </strong>Ask your agent for a business website. If they cannot provide one, don’t work with them.</li>
 <li><strong>CAPTIVE vs. INDEPENDENT AGENT: </strong>Captive agents work for one company only and often only sell term life insurance or 2-year waiting period policies. Independent agents like Randy can price shop many different companies to get you the best pricing.</li>
-<li><strong>LICENSES:</strong> Ask your agent to provide a valid state license number.</li>
+<li><strong>LICENSES:</strong> Ask your agent to provide a valid State license number.</li>
 <li><strong>PHONE NUMBER: </strong>Ask your agent for a phone number that you can call them back on and verify that the phone number is correct.</li>
 <li><strong>EMAIL:</strong> Ask your agent for an email address. If they provide a Gmail, Yahoo, AOL, Verizon, or any other non-secure email, don’t do business with them.</li>
 <li><strong>POLITENESS: </strong>If your agent is not polite, you shouldn’t work with them now or in the future.</li>
@@ -180,7 +180,7 @@ source: "live"
 <li>Globe Life: Term life insurance, 5-year price increases, cancels after age 80</li>
 <li>Great Western: No health questions, 2-year waiting period only</li>
 <li>Grange Insurance</li>
-<li>Greek Catholic Union: Good pricing, limited state availability</li>
+<li>Greek Catholic Union: Good pricing, limited State availability</li>
 <li><strong>Guarantee Trust Life: GREAT for CHF, COPD, heart problems, serious health issue</strong></li>
 <li><strong>Liberty Bankers Life: Niche carrier for specific health problems</strong></li>
 <li>Lifeshield Life Insurance Company</li>

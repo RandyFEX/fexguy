@@ -94,7 +94,7 @@ sidebar: true
 
 <p>A full-blown stroke can cause learning problems and lifelong disabilities. A stroke may affect life insurance eligibility depending on the time you had it. </p>
 
-<p>If your stroke was over two years, you will qualify for the level death benefit to most burial insurance companies. We encourage you to read our full article on burial insurance with <a href="/burial-insurance/stroke-tia/">stroke</a>.</p>
+<p>If your stroke was over two years, you will qualify for the level death benefit to most burial insurance companies. We encourage you to read our full article on burial insurance with stroke.</p>
 
 <p><strong>If your stroke was over 2 years ago</strong></p>
 

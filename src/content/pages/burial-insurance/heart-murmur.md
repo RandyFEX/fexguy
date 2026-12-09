@@ -90,7 +90,7 @@ sidebar: true
 
 <p>When multiple health conditions occur simultaneously, insurance companies view the combined profile as higher risk, which often leads to higher monthly premiums. A heart murmur paired with diabetes or lung disease requires underwriters to perform a more detailed review of your cardiovascular health to determine how these conditions interact and affect your long-term stability. If you also have congestive heart failure, most carriers will move you toward a plan with a waiting period. Chronic lung issues like COPD increase risk because they put extra strain on a heart that already has an irregular flow sound.</p>
 
-<p>In my experience, a controlled heart murmur qualifies people for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a>, even with secondary health issues.</p>
+<p>In my experience, a controlled heart murmur qualifies people for immediate level burial insurance coverage, even with secondary health issues.</p>
 
 <h2>Other common health issues with heart murmur</h2>
 
@@ -149,7 +149,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Heart murmur underwriting &amp; medication history</h2>
 
@@ -190,7 +190,7 @@ sidebar: true
 
 <h3>Robert’s story</h3>
 
-<p>Robert was 66 years old and had lived with a heart murmur since he was a teenager. He was worried that he would have to pay high rates or wait two years for his coverage to start. I helped him apply with Family Benefit Life because they are very understanding of stable <a href="/burial-insurance/heart-conditions/" target="_blank" rel="noreferrer noopener">heart conditions</a>. Robert qualified for a $15,000 first-day coverage plan with a very low monthly payment. He used the extra money he saved to take his grandkids to dinner every month.</p>
+<p>Robert was 66 years old and had lived with a heart murmur since he was a teenager. He was worried that he would have to pay high rates or wait two years for his coverage to start. I helped him apply with Family Benefit Life because they are very understanding of stable heart conditions. Robert qualified for a $15,000 first-day coverage plan with a very low monthly payment. He used the extra money he saved to take his grandkids to dinner every month.</p>
 
 <h3>Linda’s story</h3>
 

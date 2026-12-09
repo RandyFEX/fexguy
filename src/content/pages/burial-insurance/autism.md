@@ -35,7 +35,7 @@ sidebar: true
 
 <h2>Autism medical definition &amp; health risks</h2>
 
-<p>Insurers classify the risk level of autism based on medical history and how the <a href="/burial-insurance/mental-health-conditions/" target="_blank" rel="noreferrer noopener">condition</a> affects daily communication and social interaction. Because autism is a developmental condition, underwriters evaluate independent living skills and steady employment to determine your final insurance rate. Since it is not a progressive disease, your health profile stays relatively stable compared to someone with a physical illness.</p>
+<p>Insurers classify the risk level of autism based on medical history and how the condition affects daily communication and social interaction. Because autism is a developmental condition, underwriters evaluate independent living skills and steady employment to determine your final insurance rate. Since it is not a progressive disease, your health profile stays relatively stable compared to someone with a physical illness.</p>
 
 <p>However, poor control or a lack of independence can lead to secondary issues like social isolation or severe depression. Insurance companies focus on your ability to function because they want to ensure you can manage your health and your policy independently.</p>
 
@@ -90,7 +90,7 @@ sidebar: true
 
 <p>Insurers evaluate how overlapping health profiles influence the total insurance risk for every applicant. If you have autism alongside epilepsy, the insurer will scrutinize your safety risk to determine if additional accidental death protections are necessary. Sleep disorders are also common and can lead to long-term strain on your heart or immune system if left untreated. Many people also deal with chronic anxiety or depression, which can affect your risk class if those conditions lead to self-harm or frequent hospital visits.</p>
 
-<p>The most important message is that you need to lock in your protection now before a secondary diagnosis makes you harder to cover. Controlled autism allows for immediate level burial <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">insurance coverage</a> even with the most common secondary health issues.</p>
+<p>The most important message is that you need to lock in your protection now before a secondary diagnosis makes you harder to cover. Controlled autism allows for immediate level burial insurance coverage even with the most common secondary health issues.</p>
 
 <h2>Other common health issues with autism</h2>
 
@@ -190,7 +190,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Autism underwriting &amp; medication history</h2>
 

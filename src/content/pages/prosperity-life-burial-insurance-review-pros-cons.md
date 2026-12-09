@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 17, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Prosperity offers strong first-day coverage for many health conditions<br>• Graded plans reduce payouts in first 2 years significantly<br>• Modified plans are expensive and come with strict waiting periods<br>• Coverage amounts are smaller and focused on final expenses only<br>• Choosing the wrong plan can cut your payout early on</p>
 
@@ -244,7 +244,7 @@ process. There are three parts of the health questions that you must answer
 
 <ul>
 <li>Is the Proposed Insured currently or in the last 30 days been: hospitalized, committed to a psychiatric facility, bedridden, confined to a nursing home, receiving hospice or home health care,&#160; wheelchair-bound due to a chronic illness or disease, or waiting for an organ transplant? (Yes – No)</li>
-<li>Does the Proposed insured currently require assistance or supervision with <a href="/burial-insurance/adl-activities-of-daily-living/" target="_blank" rel="noreferrer noopener">activities of daily living</a> such as taking medications, eating, bathing, dressing, toileting, continence, or transferring? (Yes – No)</li>
+<li>Does the Proposed insured currently require assistance or supervision with activities of daily living such as taking medications, eating, bathing, dressing, toileting, continence, or transferring? (Yes – No)</li>
 </ul>
 
 <p><strong>Within the past 12 months has the Proposed Insured:</strong></p>
@@ -255,7 +255,7 @@ process. There are three parts of the health questions that you must answer
 <li>Had or been advised by a doctor to have <a href="/burial-insurance/dialysis-patients/" target="_blank" rel="noreferrer noopener">Kidney Dialysis</a>? (Yes – No)</li>
 <li>Has the Proposed Insured ever been diagnosed or treated for Acquired Immune Deficiency Syndrome (AIDS) and or Human Immunodeficiency Virus (HIV) infection by a licensed member of the medical profession? (Yes – No)</li>
 <li>Has the Proposed Insured ever been diagnosed or received treatment for Alzheimer’s disease, dementia, Lou Gehrig’s/Amyotrophic Lateral Sclerosis (<a href="/burial-insurance/lou-gehrigs-disease-als/" target="_blank" rel="noreferrer noopener">ALS</a>), <a href="/burial-insurance/cirrhosis/" target="_blank" rel="noreferrer noopener">Liver Cirrhosis</a> (Stage C) or been diagnosed as having a terminal illness that is expected to result in death within the next 24 months? (Yes – No)</li>
-<li>Has the Proposed Insured ever been diagnosed with more than one occurrence of the same or different type of <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> or is the Proposed Insured currently receiving treatment (including taking medication) for any form of cancer (excluding basal cell skin cancer)? (Yes – No)</li>
+<li>Has the Proposed Insured ever been diagnosed with more than one occurrence of the same or different type of cancer or is the Proposed Insured currently receiving treatment (including taking medication) for any form of cancer (excluding basal cell skin cancer)? (Yes – No)</li>
 </ul>
 
 <p>If you answered “Yes” to any of the above medical conditions, we work with different A-rated life insurance companies, and we can often get you insurance coverage even with these health issues.</p>
@@ -708,17 +708,17 @@ their burial insurance policies. </p>
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/aarp-life-insurance-review/">
+<div>
 <h3 class="as-h5">AARP life insurance review: is it worth it?</h3>
-</a>  <a href="/lincoln-heritage-funeral-advantage-review/">
+  
 <h3 class="as-h5">Lincoln Heritage Funeral Advantage review: worst insurance ever?</h3>
-</a>  <a href="/trustage-life-insurance-review/">
+  
 <h3 class="as-h5">TruStage burial insurance review: pros &amp; cons</h3>
-</a>  <a href="/trustage-price-increase/">
+  <a href="/trustage-price-increase/">
 <h3 class="as-h5">TruStage price increase</h3>
 </a>  <a href="/lumico-burial-insurance-review/">
 <h3 class="as-h5">Lumico burial insurance review: pros &amp; cons</h3>

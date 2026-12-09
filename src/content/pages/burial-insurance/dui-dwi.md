@@ -88,9 +88,9 @@ sidebar: true
 <li>OUII: Operating Under the Influence of intoxicating liquor</li>
 </ul>
 
-<p>DUI is the most common acronym used in most states for driving under the influence. States that use the DWI include Arkansas, Alaska, Connecticut, Louisiana, Missouri, New Jersey, New Mexico, New York, Nebraska, Texas, and West Virginia.</p>
+<p>DUI is the most common acronym used in most States for driving under the influence. States that use the DWI include Arkansas, Alaska, Connecticut, Louisiana, Missouri, New Jersey, New Mexico, New York, Nebraska, Texas, and West Virginia.</p>
 
-<p><br><strong>The following acronyms are used in the states listed below:</strong></p>
+<p><br><strong>The following acronyms are used in the States listed below:</strong></p>
 
 <ul>
 <li>OUI: Massachusetts, Rhode Island</li>

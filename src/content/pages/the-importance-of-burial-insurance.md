@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 21, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
@@ -89,15 +89,15 @@ sidebar: true
 
 <ul>
 <li><strong>Age:</strong> Some plans are not available to all ages.</li>
-<li><strong>State of Residence</strong>: Some burial insurance plans are not approved in every state.</li>
+<li><strong>State of Residence</strong>: Some burial insurance plans are not approved in every State.</li>
 <li><strong>Health:</strong> You must qualify based on health. However, some plans have no questions at all.</li>
 </ul>
 
-<p>The most common age of availability is 50-85. Your general health, your state of residence, and if&#160; you are younger than 50 or older than 85 will determine your options </p>
+<p>The most common age of availability is 50-85. Your general health, your State of residence, and if&#160; you are younger than 50 or older than 85 will determine your options </p>
 
 <h2 id="who-needs-burial-insurance"><br><strong>Who needs burial insurance?</strong></h2>
 
-<p><strong>People in these situations need <a href="/burial-insurance/parents/" target="_blank" rel="noreferrer noopener">burial insurance</a>:</strong></p>
+<p><strong>People in these situations need burial insurance:</strong></p>
 
 <ol>
 <li>Those who have no life insurance coverage.</li>
@@ -145,7 +145,7 @@ sidebar: true
 
 <p>If you answer no to all the health questions, you will easily qualify for a level benefit plan.</p>
 
-<p>You are covered immediately upon approval and first payment, and your beneficiary will receive the full death benefit if you pass away. There will be <a rel="noreferrer noopener" href="/burial-insurance/life-insurance-with-no-waiting-period/" target="_blank">no waiting period</a> if you qualify.</p>
+<p>You are covered immediately upon approval and first payment, and your beneficiary will receive the full death benefit if you pass away. There will be no waiting period if you qualify.</p>
 
 <p>A level death benefit is the best possible rating you can receive. You will be able to access the insurer’s lowest possible rate. “Preferred” is the other term for the best rating plan.</p>
 
@@ -259,7 +259,7 @@ sidebar: true
 <li>Your family needs to pay the taxes on interest or income that accumulates on invested funds.</li>
 <li> Fun funeral homes commonly mishandle or mismanage the money you pay them for your prepaid plan. Be sure to trust an established company before purchasing a prepaid plan.</li>
 <li>You’re not obligated to purchase a funeral package that includes services and goods you don’t need. You are not forced to buy everything through your prepaid provider. Embalming, coffin, and memorial service can be purchased separately if you find a cheaper price through another vendor.</li>
-<li>According to the Federal Trade Commission’s Funeral Rule, you have several rights and disclosures. Some aspects of your prepaid funeral plan are within the state jurisdiction, and the funeral rule may not apply to you. Your protection varies from state to state.</li>
+<li>According to the Federal Trade Commission’s Funeral Rule, you have several rights and disclosures. Some aspects of your prepaid funeral plan are within the State jurisdiction, and the funeral rule may not apply to you. Your protection varies from State to State.</li>
 <li>The Funeral Rule states that the funeral home should provide you with an itemized list of services.</li>
 <li>The <a href="https://www.ftc.gov/" target="_blank" rel="noreferrer noopener">Federal Trade Commission</a> recommends that you shop and compare prices from at least two funeral homes before buying a prepaid funeral plan.</li>
 </ul>
@@ -492,21 +492,21 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/finding-affordable-burial-insurance/">
+<div>
 <h3 class="as-h5">Key to finding affordable burial insurance</h3>
-</a>  <a href="/life-insurance-for-hiv-positive/">
+  <a href="/life-insurance-for-hiv-positive/">
 <h3 class="as-h5">Life insurance for HIV positive [use caution]</h3>
-</a>  <a href="/how-much-does-final-expense-insurance-cost/">
+</a>  
 <h3 class="as-h5">How much does final expense insurance cost?</h3>
-</a>  <a href="/funeral-plan-insurance-policies/">
+  <a href="/funeral-plan-insurance-policies/">
 <h3 class="as-h5">Funeral plan insurance policies</h3>
-</a>  <a href="/final-expense-life-insurance-complete-guide/">
+</a>  
 <h3 class="as-h5">Final expense whole life insurance complete guide</h3>
-</a></div>
+</div>
 
 <h2 class="as-h5">4 comments</h2>
 

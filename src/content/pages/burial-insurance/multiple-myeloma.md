@@ -40,7 +40,7 @@ sidebar: true
 <p>Different life insurance companies ask different questions to decide which multiple myeloma applicants they may approve.</p>
 
 <ul>
-<li><strong>Aetna Decline</strong>: Within the past 2 years, have you been diagnosed with, received, or been advised to receive chemotherapy or radiation for any form of <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a>, excluding basal cell or squamous cell skin cancer?</li>
+<li><strong>Aetna Decline</strong>: Within the past 2 years, have you been diagnosed with, received, or been advised to receive chemotherapy or radiation for any form of cancer, excluding basal cell or squamous cell skin cancer?</li>
 <li><strong>Aetna Decline</strong>: Have you ever been diagnosed with more than one occurrence of the same or a different type of cancer?</li>
 <li><strong>Aflac&#160;Decline</strong>: Within the past 2 years, have you been diagnosed with, received, or been advised to receive chemotherapy or radiation for any form of cancer, excluding <a href="/burial-insurance/basal-cell-squamous-cell-carcinoma/" target="_blank" rel="noreferrer noopener">basal cell</a> or squamous cell skin cancer?</li>
 <li><strong>Aflac&#160;Decline&#160;</strong>: Have you ever been diagnosed with more than one occurrence of the same or a different type of cancer?</li>
@@ -132,7 +132,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Rates may vary based on age, gender, health, and state.</strong></p>
+<p><strong>Rates may vary based on age, gender, health, and State.</strong></p>
 
 <h2>Multiple myeloma burial insurance underwriting &amp; medication history</h2>
 
@@ -256,7 +256,7 @@ sidebar: true
 
 <h3>How do maintenance drugs like Revlimid affect burial insurance eligibility?</h3>
 
-<p>Insurance underwriters view maintenance medications as a form of active treatment when determining your eligibility for <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a>. Because drugs like Revlimid or Velcade are used to suppress cancer cells, most carriers require you to be completely finished with all prescriptions for 24 months before offering a “Level” benefit.</p>
+<p>Insurance underwriters view maintenance medications as a form of active treatment when determining your eligibility for first-day coverage. Because drugs like Revlimid or Velcade are used to suppress cancer cells, most carriers require you to be completely finished with all prescriptions for 24 months before offering a “Level” benefit.</p>
 
 <h3>Does smoldering myeloma allow for immediate burial insurance?</h3>
 

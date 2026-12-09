@@ -66,7 +66,7 @@ sidebar: true
 
 <h2 id="getting-burial-insurance-with-arrhythmia"><strong>Can I get burial insurance if I have arrhythmia?</strong></h2>
 
-<p><strong>YES: </strong>You can qualify forfirst-day coverage&#160;<strong>d</strong>epending on your overall health and the plans available in your state.</p>
+<p><strong>YES: </strong>You can qualify forfirst-day coverage&#160;<strong>d</strong>epending on your overall health and the plans available in your State.</p>
 
 <p><strong>NO: </strong>If you have significant health issues other than arrhythmia, you may not qualify for a first-day coverage plan.</p>
 

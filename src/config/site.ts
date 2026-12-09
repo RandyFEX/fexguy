@@ -316,7 +316,7 @@ export const site: SiteConfig = {
     // old Funeral Funds profiles were removed and not replaced.
     social: [],
     notes: [
-      '<small>Funeral Funds or funeralfunds.com is an independently operated life insurance agency licensed in most states. We specialize in locating 1st-day coverage insurance for our clients. Product and policy availability, features, and benefits may vary by state and health. </small>',
+      '<small>Funeral Funds or funeralfunds.com is an independently operated life insurance agency licensed in most States. We specialize in locating 1st-day coverage insurance for our clients. Product and policy availability, features, and benefits may vary by State and health. </small>',
       '<small>We are not endorsed by, directly affiliated with, maintained, authorized, or sponsored by any companies mentioned within Funeral Funds or funeralfunds.com. The use of any trade name or trademark is for identification and reference purposes only and does not imply any association with the trademark holder of their product brand.</small>',
       '<small>All company names and products are the registered trademarks of their original owners and Funeral Funds or funeralfunds.com declares no affiliation, sponsorship, nor any partnerships with any registered trademarks unless otherwise stated.</small>',
       '<small>The content on this website is for general informational and educational purposes only and should not be construed as professional advice. We make no warranties or guarantees regarding the accuracy, completeness, or currency of the information provided. For guidance specific to your situation, please call us directly at 888-862-9456.</small>',

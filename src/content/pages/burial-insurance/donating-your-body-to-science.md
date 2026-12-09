@@ -63,9 +63,9 @@ sidebar: true
 <li>No casket cost: you don’t need a coffin, but you can rent one from the      funeral home if you want to have a memorial service</li>
 </ul>
 
-<p>The Uniform Anatomical Gift Act governs a person’s legal right to choose whole body donation. Most states largely adopt it. </p>
+<p>The Uniform Anatomical Gift Act governs a person’s legal right to choose whole body donation. Most States largely adopt it. </p>
 
-<p>Many states instituted programs and regulations regarding
+<p>Many States instituted programs and regulations regarding
 body parts and whole body donation. United States House Bill 5318 indicates
 that Health and Human Services would oversee the body donation industry.</p>
 
@@ -150,7 +150,7 @@ then sign up for whole body donation.</p>
 
 <p><strong>It’s possible that the body donation program may decline to accept your body donation; therefore, you need to be prepared and have a backup plan.</strong></p>
 
-<p>You need to have something to cover the cost of your funeral and other final expenses. Having <a href="/the-importance-of-burial-insurance/" target="_blank" rel="noreferrer noopener">burial insurance</a>, <a href="/final-expense-life-insurance-complete-guide/" target="_blank" rel="noreferrer noopener">final expense</a> insurance, or funeral insurance to cover the cost of your end-of-life expenses will lift the financial burden on your family.</p>
+<p>You need to have something to cover the cost of your funeral and other final expenses. Having <a href="/the-importance-of-burial-insurance/" target="_blank" rel="noreferrer noopener">burial insurance</a>, final expense insurance, or funeral insurance to cover the cost of your end-of-life expenses will lift the financial burden on your family.</p>
 
 <h2 id="donating-your-body-to-science"><br><strong>Donating your body to science: frequently asked questions </strong></h2>
 

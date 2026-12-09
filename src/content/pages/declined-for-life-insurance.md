@@ -66,7 +66,7 @@ sidebar: true
 
 <p><strong>#2. Elevated Glucose or Blood Sugar Level</strong></p>
 
-<p>High glucose or blood sugar level can indicate diabetes, which is a cause of the decline. To understand this, we have put a separate article on diabetes. If you have diabetes, please read our article <a href="/burial-insurance/diabetes/" target="_blank" rel="noreferrer noopener">Diabetic and Diabetes</a> burial insurance eligibility.</p>
+<p>High glucose or blood sugar level can indicate diabetes, which is a cause of the decline. To understand this, we have put a separate article on diabetes. If you have diabetes, please read our article Diabetic and Diabetes burial insurance eligibility.</p>
 
 <p>A high blood sugar level is often not discovered by applicants until they undergo a medical exam. High glucose or blood sugar levels usually have no noticeable physical symptoms.</p>
 
@@ -96,7 +96,7 @@ sidebar: true
 
 <p><strong>#7. A History of Cancer</strong></p>
 
-<p>A history of <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> puts you in a high-risk category in life insurance. Your life insurance approval or decline will depend on your cancer type and how long you have been in remission.</p>
+<p>A history of cancer puts you in a high-risk category in life insurance. Your life insurance approval or decline will depend on your cancer type and how long you have been in remission.</p>
 
 <p>Skin cancer is viewed as a less severe form of cancer that life insurance companies typically approve. The more severe types of cancer, like breast cancer and lung cancer, may cause a decline.</p>
 

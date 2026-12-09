@@ -33,13 +33,13 @@ sidebar: true
 
 <h2>What life insurance with no waiting period costs</h2>
 
-<p>First-day coverage is priced by your age, gender, health, tobacco use, coverage amount and insurance company. At <a href="/licenses/" target="_blank" rel="noreferrer noopener">Funeral Funds</a>, most people I help qualify for affordable first-day rates, even with significant health conditions.</p>
+<p>First-day coverage is priced by your age, gender, health, tobacco use, coverage amount and insurance company. At Funeral Funds, most people I help qualify for affordable first-day rates, even with significant health conditions.</p>
 
 <p><strong>Sample monthly premiums for $10,000 of coverage, non-tobacco:</strong></p>
 
 <table> <thead> <tr> <th>Age and gender</th> <th>Mutual of Omaha Living Promise Level Benefit (first day)</th> <th>Aetna Accendo Final Expense, Preferred (first day)</th> <th>Gerber Life Guaranteed Life (2-year wait)</th> </tr> </thead> <tbody> <tr> <td>60, female</td> <td>$32.87</td> <td>$40.51</td> <td>$51.06</td> </tr> <tr> <td>60, male</td> <td>$43.76</td> <td>$51.10</td> <td>$63.89</td> </tr> <tr> <td>65, female</td> <td>$41.01</td> <td>$47.60</td> <td>$62.61</td> </tr> <tr> <td>65, male</td> <td>$56.48</td> <td>$58.19</td> <td>$85.16</td> </tr> <tr> <td>70, female</td> <td>$53.24</td> <td>$58.19</td> <td>$75.53</td> </tr> <tr> <td>70, male</td> <td>$74.61</td> <td>$73.15</td> <td>$99.18</td> </tr> <tr> <td>75, female</td> <td>$72.41</td> <td>$75.86</td> <td>$108.17</td> </tr> <tr> <td>75, male</td> <td>$99.97</td> <td>$101.41</td> <td>$139.52</td> </tr> <tr> <td>80, female</td> <td>$98.43</td> <td>$101.41</td> <td>$176.37</td> </tr> <tr> <td>80, male</td> <td>$139.73</td> <td>$140.26</td> <td>$247.32</td> </tr> </tbody> </table>
 
-<p><br>Texas rates with monthly bank draft, from Mutual of Omaha’s and Aetna’s 2026 rate guides and Gerber Life’s rate card GL-RC 0922. Your rate depends on your state, health and the plan you qualify for. Mutual of Omaha Living Promise Level Benefit is issued at ages 45 to 85, Aetna Accendo Final Expense at 40 to 89, and Gerber Life Guaranteed Life at 50 to 80.</p>
+<p><br>Texas rates with monthly bank draft, from Mutual of Omaha’s and Aetna’s 2026 rate guides and Gerber Life’s rate card GL-RC 0922. Your rate depends on your State, health and the plan you qualify for. Mutual of Omaha Living Promise Level Benefit is issued at ages 45 to 85, Aetna Accendo Final Expense at 40 to 89, and Gerber Life Guaranteed Life at 50 to 80.</p>
 
 <p><strong>How insurance companies set your first-day rate:</strong></p>
 
@@ -168,7 +168,7 @@ sidebar: true
 
 <h2>“State-regulated” mailers, lead vendors and how to avoid them</h2>
 
-<p>“State-regulated” life insurance is marketing language, not a government program, and many people who receive this junk mail consider it a SCAM. Your state’s Department of Insurance regulates every life insurance policy sold in your state, which means insurance companies must follow state laws on licensing, pricing and solvency. It does not mean the state created or sponsors the policy. No state or federal government sells private life insurance to the public, and a real government program would come from an official agency such as the <a href="https://en.wikipedia.org/wiki/Social_Security_Administration" target="_blank" rel="noreferrer noopener">Social Security Administration</a>, the Department of Veterans Affairs or your state insurance department, not a third-party mailer.</p>
+<p>“State-regulated” life insurance is marketing language, not a government program, and many people who receive this junk mail consider it a SCAM. Your State’s Department of Insurance regulates every life insurance policy sold in your State, which means insurance companies must follow State laws on licensing, pricing and solvency. It does not mean the State created or sponsors the policy. No State or federal government sells private life insurance to the public, and a real government program would come from an official agency such as the <a href="https://en.wikipedia.org/wiki/Social_Security_Administration" target="_blank" rel="noreferrer noopener">Social Security Administration</a>, the Department of Veterans Affairs or your State insurance department, not a third-party mailer.</p>
 
 <p>Most “instant approval” and “state-regulated program” ads come from lead vendors and agents who sell only guaranteed acceptance plans. They target seniors, who are more likely to trust anything that looks official, then collect your information and sell it to call centers.</p>
 
@@ -181,14 +181,14 @@ sidebar: true
 <li>“Guaranteed acceptance for everyone ages 40-85”</li>
 </ul>
 
-<p>Those phrases almost always mean a two-year waiting period plan with higher premiums and lower benefit amounts. Ask, “Which insurance company underwrites this policy?” If the person can’t name the company and its A.M. Best rating, that’s a warning sign. Verify any agent on your state Department of Insurance website or with the <a href="https://en.wikipedia.org/wiki/National_Association_of_Insurance_Commissioners" target="_blank" rel="noreferrer noopener">National Association of Insurance Commissioners (NAIC)</a> license lookup tool; both list active licenses, company appointments and complaint records. A qualified broker gives you a written quote showing the insurance company’s name, the policy form number and the exact death benefit amount from the start.</p>
+<p>Those phrases almost always mean a two-year waiting period plan with higher premiums and lower benefit amounts. Ask, “Which insurance company underwrites this policy?” If the person can’t name the company and its A.M. Best rating, that’s a warning sign. Verify any agent on your State Department of Insurance website or with the <a href="https://en.wikipedia.org/wiki/National_Association_of_Insurance_Commissioners" target="_blank" rel="noreferrer noopener">National Association of Insurance Commissioners (NAIC)</a> license lookup tool; both list active licenses, company appointments and complaint records. A qualified broker gives you a written quote showing the insurance company’s name, the policy form number and the exact death benefit amount from the start.</p>
 
 <h3>
 🔍
-The “state-regulated” postcard that wasn’t a state program
+The “state-regulated” postcard that wasn’t a State program
 </h3>
 
-<p>Margaret, age 75, answered a postcard that looked official and mentioned her state insurance department. The phone number reached a lead vendor’s sales desk that skipped the health questions and presented the offer as a limited enrollment benefit. No state agency was involved, and the plan was guaranteed issue with a mandatory waiting period for natural-cause deaths.</p>
+<p>Margaret, age 75, answered a postcard that looked official and mentioned her State insurance department. The phone number reached a lead vendor’s sales desk that skipped the health questions and presented the offer as a limited enrollment benefit. No State agency was involved, and the plan was guaranteed issue with a mandatory waiting period for natural-cause deaths.</p>
 
 <p>I confirmed her independence and stable health, explained what “state-regulated” really means, and placed her with a first-day coverage insurance company. Her $25,000 policy is in force immediately and is intended to cover funeral services, cemetery costs and final household bills from the day it starts.</p>
 
@@ -269,7 +269,7 @@ The “state-regulated” postcard that wasn’t a state program
 <ol>
 <li>Financial strength: start with the <a href="https://en.wikipedia.org/wiki/AM_Best" target="_blank" rel="noreferrer noopener">A.M. Best</a> rating, an independent grade of an insurance company’s ability to pay claims. A- (Excellent) or higher is considered financially strong.</li>
 <li>Underwriting flexibility: choose insurance companies that accept your specific health conditions.</li>
-<li>Customer service: check the National Association of Insurance Commissioners (NAIC) complaint index, which compares a company’s complaints with its size (a lower score means better service), plus licensing with your state Department of Insurance and reviews on the Better Business Bureau (BBB) website.</li>
+<li>Customer service: check the National Association of Insurance Commissioners (NAIC) complaint index, which compares a company’s complaints with its size (a lower score means better service), plus licensing with your State Department of Insurance and reviews on the Better Business Bureau (BBB) website.</li>
 </ol>
 
 <p>A policy is only as good as the insurance company behind it. A cheap premium means nothing if your family struggles to collect the death benefit.</p>

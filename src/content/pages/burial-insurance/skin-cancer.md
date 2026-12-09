@@ -59,7 +59,7 @@ sidebar: true
 
 <ul>
 <li><strong>Testing &amp; Test Results:</strong> Insurers review the pathology report to assess the tumor’s Breslow depth (thickness) and Clark level.</li>
-<li>Stage 0 (in situ) or Stage 1 is low risk, while Stages 3 or 4 indicate the <a href="/burial-insurance/cancer/" target="_blank" rel="noreferrer noopener">cancer</a> has spread.</li>
+<li>Stage 0 (in situ) or Stage 1 is low risk, while Stages 3 or 4 indicate the cancer has spread.</li>
 <li><strong>Controlled vs. Uncontrolled:</strong> Controlled means the cancer was surgically removed with clear margins, and you have no new growths. Uncontrolled means you are currently doing chemo or have a pending biopsy.</li>
 </ul>
 
@@ -139,7 +139,7 @@ sidebar: true
 
 <h3>Linda’s story</h3>
 
-<p>Linda survived melanoma 4 years ago and wanted to make sure her cremation costs were covered. Because she had been clear of treatment for more than 2 years, she qualified for a <a href="/burial-insurance/" target="_blank" rel="noreferrer noopener">first-day coverage</a> plan. We placed her with Family Benefit Life, which offered her a locked-in rate that will never increase. This gave her the peace of mind that her daughter wouldn’t have to pay for her final bills out of pocket.</p>
+<p>Linda survived melanoma 4 years ago and wanted to make sure her cremation costs were covered. Because she had been clear of treatment for more than 2 years, she qualified for a first-day coverage plan. We placed her with Family Benefit Life, which offered her a locked-in rate that will never increase. This gave her the peace of mind that her daughter wouldn’t have to pay for her final bills out of pocket.</p>
 
 <h3>Skin cancer insurance rates &amp; approvals</h3>
 

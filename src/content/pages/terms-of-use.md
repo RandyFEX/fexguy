@@ -16,9 +16,9 @@ sidebar: true
 
 <h2>About the website</h2>
 
-<p>Funeral Funds is an independent life insurance agency run by Randy VanderVaate, a licensed life insurance agent. Randy is licensed in most states. The website provides general information about life insurance and a way to request help from Randy.</p>
+<p>Funeral Funds is an independent life insurance agency run by Randy VanderVaate, a licensed life insurance agent. Randy is licensed in most States. The website provides general information about life insurance and a way to request help from Randy.</p>
 
-<p>Insurance products are issued by insurance companies, not by Funeral Funds. Product and policy availability, features, benefits and prices may vary by state, insurance company and health. Nothing on the website is an offer of insurance or a guarantee of coverage or price; coverage depends on the insurance company’s application and approval.</p>
+<p>Insurance products are issued by insurance companies, not by Funeral Funds. Product and policy availability, features, benefits and prices may vary by State, insurance company and health. Nothing on the website is an offer of insurance or a guarantee of coverage or price; coverage depends on the insurance company’s application and approval.</p>
 
 <p>We are not endorsed by, directly affiliated with, maintained, authorized or sponsored by any company mentioned on the website, unless we say otherwise. Company names and trademarks are used for identification and reference only.</p>
 

@@ -314,7 +314,7 @@ decrease. Your beneficiaries will receive your 100% death benefit payout.</p>
 
 <p><strong>State Availability</strong></p>
 
-<p>Some insurance companies are not licensed in all states. Make sure that the company you apply to is licensed in your state before you apply for coverage.</p>
+<p>Some insurance companies are not licensed in all States. Make sure that the company you apply to is licensed in your State before you apply for coverage.</p>
 
 <p><strong>Ability to Enter a Legal Contract </strong></p>
 

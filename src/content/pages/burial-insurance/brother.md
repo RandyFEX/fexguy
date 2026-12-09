@@ -157,7 +157,7 @@ the MIB and perform a prescription check to determine eligibility.</p>
 
 <p>Time is the most significant benefit of a guaranteed acceptance policy. Some companies can approve your policy in less than 48 hours, others in just 15 minutes. This is the best option for those who quickly need life insurance coverage for their brother due to court or business loan requirements.</p>
 
-<p>His premium will be based on his age, gender, and state of residence. You can buy a face amount from $2,000 to $25,000 range. If you only need life insurance to cover your brother’s funeral and final expenses, guaranteed issue burial insurance which can be bought online, can be your best option (we can help you with this).</p>
+<p>His premium will be based on his age, gender, and State of residence. You can buy a face amount from $2,000 to $25,000 range. If you only need life insurance to cover your brother’s funeral and final expenses, guaranteed issue burial insurance which can be bought online, can be your best option (we can help you with this).</p>
 
 <p>Guaranteed issue burial insurance has a graded death
 benefit, which means the full death benefit can be paid during the waiting period only if your

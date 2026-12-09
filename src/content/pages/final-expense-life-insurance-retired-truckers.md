@@ -15,11 +15,11 @@ sidebar: true
 
 <p>last updated on April 15, 2026</p>
 
-<p>Written by <a rel="noreferrer noopener" href="/randy-vandervaate/" target="_blank">Randy VanderVaate</a></p>
+<p>Written by Randy VanderVaate</p>
 
-<p><a href="/licenses/" target="_blank" rel="noreferrer noopener">Licensed Agent</a> | <a href="/about/" target="_blank" rel="noreferrer noopener">Founder</a> of Funeral Funds</p>
+<p>Licensed Agent | Founder of Funeral Funds</p>
 
-<p>✓ Verified ✓ | View Our <a href="/editorial-guidelines/" target="_blank" rel="noreferrer noopener">Editorial Guidelines</a></p>
+<p>✓ Verified ✓ | View Our Editorial Guidelines</p>
 
 <p><strong>Here’s the Bottom Line:</strong><br>• Retired truckers often overpay due to past health or driving risks<br>• Many assume they can’t qualify and settle for worse policies<br>• Some get stuck with 2-year waiting period plans unnecessarily<br>• Coverage needs are smaller, but pricing can still be high<br>• The wrong company can deny you or charge way more</p>
 
@@ -139,7 +139,7 @@ sidebar: true
 
 <p>The only funeral-related payment Social Security offers is the lump sum death benefit. The amount is $255. This number has not changed in more than sixty years. It does not adjust for inflation and does not reflect the current price of a funeral.</p>
 
-<p>The average funeral with burial often costs between $8,000 and $12,000, depending on the state. Cremation with a service usually falls between $4,000 and $6,000. A $255 benefit covers almost nothing in either situation. Families still pay the full balance out of pocket.</p>
+<p>The average funeral with burial often costs between $8,000 and $12,000, depending on the State. Cremation with a service usually falls between $4,000 and $6,000. A $255 benefit covers almost nothing in either situation. Families still pay the full balance out of pocket.</p>
 
 <p>Many retired truckers assume their spouse will receive a larger Social Security benefit.</p>
 
@@ -227,7 +227,7 @@ sidebar: true
 
 <p>A traditional funeral with burial often costs between $8,000 and $12,000. Some parts of the country see totals of $15,000 or more when a family chooses a visitation, a casket, and a cemetery plot.</p>
 
-<p>Cremation with a service usually falls between $4,000 and $6,000. Direct cremation without a service can still cost $1,000 to $2,500, depending on the state. These prices continue to rise every few years.</p>
+<p>Cremation with a service usually falls between $4,000 and $6,000. Direct cremation without a service can still cost $1,000 to $2,500, depending on the State. These prices continue to rise every few years.</p>
 
 <p>Retired truckers who drove for decades remember when funeral costs were far lower. Many expect a funeral to cost around $3,000 or $4,000 because that is what they paid for a parent years ago.</p>
 
@@ -493,7 +493,7 @@ sidebar: true
 
 <p>Retired truckers who want extra room for family needs, medical bills, or small debts often select $20,000 to $25,000. These amounts provide a buffer that helps the spouse manage everything without using credit cards or loans.</p>
 
-<p>Some retired truckers choose smaller coverage amounts between $5,000 and $8,000 if they prefer a simple direct cremation. Direct cremation without a service can start around $1,000 to $2,500, depending on the state.</p>
+<p>Some retired truckers choose smaller coverage amounts between $5,000 and $8,000 if they prefer a simple direct cremation. Direct cremation without a service can start around $1,000 to $2,500, depending on the State.</p>
 
 <p>Adding a small gathering or memorial raises the cost. A $5,000 policy is enough for a basic cremation, but many families find that $8,000 gives more flexibility.</p>
 
@@ -639,18 +639,18 @@ sidebar: true
 
 <picture><source type="image/avif" srcset="/images/logo/final-expense-guy-logo-400.avif 400w, /images/logo/final-expense-guy-logo-800.avif 800w" sizes="300px"><img decoding="async" loading="lazy" width="300" height="37" src="/images/logo/final-expense-guy-logo-400.webp" srcset="/images/logo/final-expense-guy-logo-400.webp 400w, /images/logo/final-expense-guy-logo-800.webp 800w" sizes="300px" alt="About Final Expense Guy"></picture>
 
-<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created the Final Expense Guy brand, previously known as Funeral Funds of America, to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep reading</h2>
 
-<div><a href="/finding-affordable-burial-insurance/">
+<div>
 <h3 class="as-h5">Key to finding affordable burial insurance</h3>
-</a>  <a href="/life-insurance-for-hiv-positive/">
+  <a href="/life-insurance-for-hiv-positive/">
 <h3 class="as-h5">Life insurance for HIV positive [use caution]</h3>
-</a>  <a href="/how-much-does-final-expense-insurance-cost/">
+</a>  
 <h3 class="as-h5">How much does final expense insurance cost?</h3>
-</a>  <a href="/funeral-plan-insurance-policies/">
+  <a href="/funeral-plan-insurance-policies/">
 <h3 class="as-h5">Funeral plan insurance policies</h3>
-</a>  <a href="/final-expense-life-insurance-complete-guide/">
+</a>  
 <h3 class="as-h5">Final expense whole life insurance complete guide</h3>
-</a></div>
+</div>

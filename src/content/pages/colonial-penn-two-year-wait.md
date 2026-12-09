@@ -56,7 +56,7 @@ sidebar: true
 
 <h2 id="colonial-penn-two-year-wait"><strong>Colonial Penn Two Year Wait </strong></h2>
 
-<p><a href="/colonial-penn-burial-insurance-review/" target="_blank" rel="noreferrer noopener">Colonial Penn</a> sells a no-exam whole life policy to people ages 50 to 85 in most states that’s built mainly for funeral costs, not full early protection. Eligibility ages vary by state.</p>
+<p>Colonial Penn sells a no-exam whole life policy to people ages 50 to 85 in most States that’s built mainly for funeral costs, not full early protection. Eligibility ages vary by State.</p>
 
 <p><strong>States available</strong>: All except New York<br></p>
 
@@ -94,11 +94,11 @@ sidebar: true
 
 <p><strong>What is a Unit?</strong></p>
 
-<p>A unit of coverage is the amount of death benefit you can buy depending on your age, gender, and state. You can request a quote on their website to see the death benefit amount you can buy for up to 25 units of coverage.</p>
+<p>A unit of coverage is the amount of death benefit you can buy depending on your age, gender, and State. You can request a quote on their website to see the death benefit amount you can buy for up to 25 units of coverage.</p>
 
 <p><br><strong>How does it work?</strong></p>
 
-<p>Unlike some burial insurance or guaranteed issue life insurance from companies that let you choose a particular face amount or death benefit payout, Colonial Penn gets your age, gender, and state, then they assign you a unit of coverage which you can buy for $9.95.</p>
+<p>Unlike some burial insurance or guaranteed issue life insurance from companies that let you choose a particular face amount or death benefit payout, Colonial Penn gets your age, gender, and State, then they assign you a unit of coverage which you can buy for $9.95.</p>
 
 <p>With Colonial Penn, the amount of coverage that the unit provides. The older you get, the less coverage a unit provides for you. In addition, a unit provides less death benefit for a man than it does for a woman.</p>
 
@@ -108,7 +108,7 @@ sidebar: true
 
 <p>Restriction: Colonial Penn Guaranteed Acceptance Life Insurance Will Not Pay A Death Benefit If Death Occurs During The First 2 Years</p>
 
-<p>A guaranteed acceptance life insurance from Colonial Penn can be purchased between the ages of 50 and 85 in most states (eligibility ages vary by state), and the death benefit is limited for the first 24 months of coverage. Colonial Penn’s two-year wait will not pay out a death benefit if you die from natural causes within the first two years of the policy.</p>
+<p>A guaranteed acceptance life insurance from Colonial Penn can be purchased between the ages of 50 and 85 in most States (eligibility ages vary by State), and the death benefit is limited for the first 24 months of coverage. Colonial Penn’s two-year wait will not pay out a death benefit if you die from natural causes within the first two years of the policy.</p>
 
 <p>Unlike other life insurance providers that do not indicate a two-year limited benefit period, Colonial Penn clearly states on their terms and conditions that life insurance death benefits will not be paid out to the beneficiaries if the insured passes away within the first two years of signing up for coverage.</p>
 
@@ -274,7 +274,7 @@ best value. Who do we recommend instead?</p>
 
 <p id="block-96ec8d44-24c0-423f-a4ca-48e7b571c38f"><br><strong>What is the minimum age to apply for Colonial Penn?</strong></p>
 
-<p id="block-bcc89f25-d7b4-4457-ac43-ecf3ade4c10f">The minimum age to apply for Colonial Penn is 50 years old in most states.</p>
+<p id="block-bcc89f25-d7b4-4457-ac43-ecf3ade4c10f">The minimum age to apply for Colonial Penn is 50 years old in most States.</p>
 
 <p id="block-3d6959c9-a382-4c35-9304-4796c9b10169"><br><strong>What is the payout for a Colonial Penn policy?</strong></p>
 
@@ -332,24 +332,24 @@ best value. Who do we recommend instead?</p>
 <li>Guaranteed acceptance for all applicants = very expensive</li>
 <li>No health questions asked = very expensive</li>
 <li>A low monthly cost of $9.95 = is very expensive once you add multiple units of coverage</li>
-<li>A wide range of ages accepted (50-85 in most states)</li>
+<li>A wide range of ages accepted (50-85 in most States)</li>
 </ul>
 
 <h2 class="as-h5" id="about-final-expense-guy">About Funeral Funds</h2>
 
 <picture><img decoding="async" loading="lazy" width="300" height="65" src="/images/logo/funeral-funds-logo-400.webp" srcset="/images/logo/funeral-funds-logo-400.webp 400w, /images/logo/funeral-funds-logo-800.webp 800w" sizes="300px" alt="Funeral Funds"></picture>
 
-<p>Randy VanderVaate created Funeral Funds brand to give people clear and simple help with life insurance. He’s licensed in most states and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and state licenses at <a href="/about/" target="_blank" rel="noopener">www.funeralfunds.com/about</a>. Here is a link to my <a href="/editorial-guidelines/" target="_blank" rel="noopener">editorial guidelines</a>.&#160;&#160;</p>
+<p>Randy VanderVaate created Funeral Funds brand to give people clear and simple help with life insurance. He’s licensed in most States and works with clients who need whole life, burial, cremation, funeral coverage, term life, disability insurance, or IUL information. Randy uses every modern tool available to help people qualify for the lowest rates. He works with top carriers that offer strong pricing and flexible underwriting. He also teaches through articles and videos that use plain language, accurate details, and practical steps people can follow to make smart financial decisions. Find out more about me and my NPN (National Producer Number) and State licenses at www.funeralfunds.com/about. Here is a link to my editorial guidelines.&#160;&#160;</p>
 
 <h2 class="as-h5">Keep Reading</h2>
 
-<div><a href="/aarp-life-insurance-review/">
+<div>
 <h3 class="as-h5">AARP Life Insurance Review: Is It Worth It?</h3>
-</a>  <a href="/lincoln-heritage-funeral-advantage-review/">
+  
 <h3 class="as-h5">Lincoln Heritage Funeral Advantage Review: Worst Insurance EVER?</h3>
-</a>  <a href="/trustage-life-insurance-review/">
+  
 <h3 class="as-h5">TruStage Burial Insurance Review: Pros &amp; Cons</h3>
-</a>  <a href="/trustage-price-increase/">
+  <a href="/trustage-price-increase/">
 <h3 class="as-h5">TruStage Price Increase</h3>
 </a>  <a href="/lumico-burial-insurance-review/">
 <h3 class="as-h5">Lumico Burial Insurance Review: Pros &amp; Cons</h3>

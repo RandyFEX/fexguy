@@ -56,7 +56,7 @@ sidebar: true
 
 <p>Getting burial insurance is fairly easy. Insurance companies generally offer this kind of policy to people aged 50 to 80 or even 85. They only need to answer a few health questions.</p>
 
-<p>No health questions <strong><a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/" target="_blank" rel="noreferrer noopener">guaranteed acceptance</a>, or guaranteed issue policies are also available.</strong></p>
+<p>No health questions <strong>guaranteed acceptance, or guaranteed issue policies are also available.</strong></p>
 
 <p>The face amount is relatively modest compared with traditional life insurance policies, which make the premiums affordable to applicants. You can choose from $2,000 to $25,000 insurance coverage, although some insurers will offer higher senior death benefits.</p>
 
@@ -70,7 +70,7 @@ sidebar: true
 
 <p><strong>First, you need to think about how much coverage you need.</strong></p>
 
-<p>To determine<a href="/how-much-burial-insurance-do-i-need/" target="_blank" rel="noreferrer noopener"> how much coverage</a> you need, you must decide whether you want to be buried or cremated.&#160;Your decision will significantly affect your funeral budget because of the difference in cost between the two.</p>
+<p>To determine how much coverage you need, you must decide whether you want to be buried or cremated.&#160;Your decision will significantly affect your funeral budget because of the difference in cost between the two.</p>
 
 <p>Other costs you must consider would be the burial location, funeral service, memorial service, casket, vault, flowers, markers, arrangement for the wake, and others. From these expenses, you can see why funerals are expensive and why having funeral insurance for parents is essential.</p>
 
