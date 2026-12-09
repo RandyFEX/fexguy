@@ -268,7 +268,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             <p class="qf-prop__done" role="status" aria-live="polite" tabindex="-1" data-qf-prop-done hidden></p>
           </section>
           ) : (
-          <button class="btn qf-prop__view qf-prop__view--top" type="button" data-qf-prop-view hidden>VIEW MY PROPOSAL</button>
+          <button class="btn qf-prop__view qf-prop__view--top" type="button" data-qf-prop-view hidden><span class="qf-prop__l1">VIEW YOUR PROPOSAL</span><span class="qf-prop__dash"> - </span><span class="qf-prop__l2">$5,000 TO $25,000</span></button>
           )}
           <div class={fb ? 'qf-cards qf-cards--fb' : 'qf-cards'}>
             {!fb && priceCards.map((c, i) => (
@@ -383,7 +383,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             </fieldset>
           </form>
           <p class="qf-ref" data-qf-ref hidden>Representative monthly rates. Actual premiums and availability may vary by state and insurance company.</p>
-          <button class="btn qf-prop__view" type="button" data-qf-prop-view hidden>VIEW MY PROPOSAL</button>
+          <button class="btn qf-prop__view" type="button" data-qf-prop-view hidden><span class="qf-prop__l1">VIEW YOUR PROPOSAL</span><span class="qf-prop__dash"> - </span><span class="qf-prop__l2">$5,000 TO $25,000</span></button>
           <dialog class="qf-prop-dlg" data-qf-prop-dlg aria-label="Proposal">
             <button class="qf-prop-dlg__close" type="button" data-qf-prop-close aria-label="Close">&times;</button>
             <img class="qf-prop-dlg__img" alt="" width="1080" height="1920" data-qf-prop-img />
@@ -956,6 +956,9 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-prop__view { display: block; margin: var(--space-3) auto 0; min-height: 48px; padding-inline: 1.5rem; background: #173f35; border-color: #173f35; color: #fff; font-weight: 800; }
   .qf-prop__view[hidden] { display: none; }
   .qf-prop__view--top { margin: 0 auto var(--space-3); }
+  /* Proposal Button V1.2: one line on desktop; two centered lines without the hyphen on phones. */
+  .qf-prop__view { max-width: 100%; white-space: nowrap; text-align: center; }
+  @media (max-width: 30rem) { .qf-prop__view { white-space: normal; line-height: 1.25; padding-block: 0.5rem; } .qf-prop__l1, .qf-prop__l2 { display: block; } .qf-prop__dash { display: none; } }
   .qf-prop-dlg { width: min(94vw, 30rem); max-height: 94vh; padding: 12px; border: 0; border-radius: 0.5rem; text-align: center; overflow: auto; }
   .qf-prop-dlg::backdrop { background: rgb(0 0 0 / 0.7); }
   .qf-prop-dlg__close { position: sticky; top: 0; float: right; width: 40px; height: 40px; margin: -4px -4px 4px 4px; background: #fff; border: 2px solid #173f35; border-radius: 50%; color: #173f35; font-size: 1.5rem; line-height: 1; cursor: pointer; }
