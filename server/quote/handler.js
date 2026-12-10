@@ -647,7 +647,9 @@ export async function handleQuote(request, env, deps) {
       const sample = record?.mode === 'preview-sample' && env.VERCEL_ENV !== 'production';
       if (!record || (!record.phone && !sample)) return json(200, { status: 'ok', offered: false });
       const d = String(record.phone ?? '').replace(/\D/g, '').slice(-10);
-      const offered = await proposalOffered(env, record, deps.fetchImpl, test).catch(() => false);
+      // V2.1 (Randy, December 2026): test mode (owner test and previews) always shows both proposal buttons so the page
+      // can be reviewed with any test quote; production visitors see them only when the plan is offered for them.
+      const offered = (await proposalOffered(env, record, deps.fetchImpl, test).catch(() => false)) || test;
       return json(200, { status: 'ok', offered, phone: d.length === 10 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : '', sent: Boolean(record.proposalSms), consentVersion: PROPOSAL_CONSENT_VERSION });
     }
 
@@ -657,7 +659,13 @@ export async function handleQuote(request, env, deps) {
       if (await store.limit([{ key: `prop:img:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 30, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
       const record = await store.getLead(v.leadId);
       if (!record || (!record.phone && !(record.mode === 'preview-sample' && env.VERCEL_ENV !== 'production'))) return json(404, { status: 'unavailable' });
-      const res = await renderProposal(env, { applicant: proposalApplicant(record) }, deps.fetchImpl);
+      let res = await renderProposal(env, { applicant: proposalApplicant(record) }, deps.fetchImpl);
+      // V2.1 test mode only: when the plan is not offered for the test quote's age or state, the same report is rendered
+      // as a SAMPLE (marked on the picture) with the test quote's name, gender and tobacco, a supported age and state.
+      if (test && res?.status === 422) {
+        const a = proposalApplicant(record);
+        res = await renderProposal(env, { applicant: { ...a, age: Math.min(85, Math.max(50, Number(a.age) || 65)), state: 'TX' }, sample: true }, deps.fetchImpl);
+      }
       if (!res || res.status !== 200 || !/^image\/png/.test(res.headers.get('content-type') ?? '')) return json(res?.status === 422 ? 409 : 503, { status: 'unavailable', message: `Your proposal is not available right now. Please call ${FUNNEL_PHONE}.` });
       return new Response(await res.arrayBuffer(), { status: 200, headers: { 'Content-Type': 'image/png', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow', 'X-Content-Type-Options': 'nosniff' } });
     }
