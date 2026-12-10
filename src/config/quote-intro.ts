@@ -22,11 +22,15 @@ export const QUOTE_INTRO = {
   // Replaced randy-intro-v3 (24.2 s).
   // V3.1 (Randy, December 2026): the same recording with the phone number and URL burned in
   // (randy-intro-v5; source 19.5 MB, MP4 3.42 MB, WebM 4.20 MB); same audio and captions.
-  id: 'randy-intro-v5',
-  mp4: '/videos/quote-intro/randy-intro-v5.mp4',
-  webm: '/videos/quote-intro/randy-intro-v5.webm',
-  captions: '/videos/quote-intro/randy-intro-v5.vtt',
-  poster: '/videos/quote-intro/randy-intro-v5.jpg',
+  // Quote video V4.0 (Randy, December 2026): "Get Custom Proposal - 5K-25K" (20.5 s, 1080x1920
+  // H.264/AAC, 19.7 MB) encoded with the recipe above: MP4 1.71 MB, WebM 2.13 MB; captions
+  // (line:80%) transcribed from the audio. Replaced randy-intro-v6. The overlay opens five
+  // seconds after the results show (OPEN_DELAY_MS in src/scripts/quote-intro.ts).
+  id: 'randy-intro-v6',
+  mp4: '/videos/quote-intro/randy-intro-v6.mp4',
+  webm: '/videos/quote-intro/randy-intro-v6.webm',
+  captions: '/videos/quote-intro/randy-intro-v6.vtt',
+  poster: '/videos/quote-intro/randy-intro-v6.jpg',
   /** The dialog's accessible name. */
   label: 'Video message from Funeral Funds',
 } as const;

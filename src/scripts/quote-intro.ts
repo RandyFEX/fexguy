@@ -7,7 +7,9 @@
 //              any await): play() then pause() on the same <video>, which
 //              unlocks that element for later playback with sound.
 //   open():    after the lead is accepted and the rates are showing: the
-//              overlay opens and play() is called at once (no timer first).
+//              results stay fully visible for OPEN_DELAY_MS, then the overlay
+//              opens and play() is called (Randy, December 2026: five-second
+//              delay; the video is already downloaded by warm()/prepare()).
 // V1.1 startup (Randy, November 2026): iPhones ignore preload and stream the
 // video only once play() is called, so playback could wait on the network
 // (or stall) after the overlay opened. warm() (from the age question on)
@@ -38,6 +40,8 @@ const START_LIMIT_MS = 12000;
 const AUTO_START_MS = 2500;
 /** How long playback may stall (waiting for data) before the button shows. */
 const STALL_MS = 2500;
+/** Randy (December 2026): the overlay opens this long after the results show. */
+const OPEN_DELAY_MS = 5000;
 
 // v1.3 (Randy, November 2026): `veil(true)` while the overlay is open blurs
 // only the price figures behind it; every way the overlay closes (end, close
@@ -45,7 +49,7 @@ const STALL_MS = 2500;
 export function createIntro(root: HTMLElement, track: Track, visit: () => string, veil: (on: boolean) => void = () => {}) {
   const overlay = root.querySelector<HTMLElement>('[data-qv]');
   const video = overlay?.querySelector<HTMLVideoElement>('video');
-  if (!overlay || !video) return { warm() {}, prepare() {}, prime() {}, open(_after: () => void) {}, openPreview(_after: () => void) {} };
+  if (!overlay || !video) return { warm() {}, prepare() {}, prime() {}, open(_after: () => void, _showing?: () => boolean) {}, openPreview(_after: () => void) {} };
   const closeBtn = overlay.querySelector<HTMLButtonElement>('[data-qv-close]')!;
   const playBtn = overlay.querySelector<HTMLButtonElement>('[data-qv-play]')!;
   const videoId = overlay.dataset.qvId ?? '';
@@ -70,6 +74,7 @@ export function createIntro(root: HTMLElement, track: Track, visit: () => string
   let warming: AbortController | null = null;
   let warmed = false;
   let afterClose: () => void = () => {};
+  let delayTimer = 0;
 
   const fail = () => {
     if (failed) return;
@@ -188,6 +193,26 @@ export function createIntro(root: HTMLElement, track: Track, visit: () => string
     if (!video.paused) video.pause();
     request(false);
   };
+  function openNow(after: () => void) {
+    try {
+      localStorage.setItem(PLAYED_KEY, visit());
+    } catch {}
+    afterClose = after;
+    isOpen = true;
+    started = false;
+    ended = false;
+    blockedSent = false;
+    playBtn.hidden = true;
+    veil(true);
+    overlay!.hidden = false;
+    document.documentElement.classList.add('qv-open');
+    document.addEventListener('keydown', onKey, true);
+    try {
+      video!.currentTime = 0;
+    } catch {}
+    request(true);
+    closeBtn.focus({ preventScroll: true });
+  }
   playBtn.addEventListener('click', tapPlay);
   video.addEventListener('click', tapPlay);
   closeBtn.addEventListener('click', close);
@@ -234,27 +259,15 @@ export function createIntro(root: HTMLElement, track: Track, visit: () => string
         video.pause();
       } catch {}
     },
-    /** The rates are showing: open the overlay and play at once. */
-    open(after: () => void) {
+    /** The rates are showing: open the overlay and play OPEN_DELAY_MS later,
+     *  if the results are still showing then (`showing`). */
+    open(after: () => void, showing: () => boolean = () => true) {
       if (!primed || failed || played() || isOpen) return;
-      try {
-        localStorage.setItem(PLAYED_KEY, visit());
-      } catch {}
-      afterClose = after;
-      isOpen = true;
-      started = false;
-      ended = false;
-      blockedSent = false;
-      playBtn.hidden = true;
-      veil(true);
-      overlay.hidden = false;
-      document.documentElement.classList.add('qv-open');
-      document.addEventListener('keydown', onKey, true);
-      try {
-        video.currentTime = 0;
-      } catch {}
-      request(true);
-      closeBtn.focus({ preventScroll: true });
+      window.clearTimeout(delayTimer);
+      delayTimer = window.setTimeout(() => {
+        if (!primed || failed || played() || isOpen || !showing()) return;
+        openNow(after);
+      }, OPEN_DELAY_MS);
     },
     /** Preview builds only (?preview=video): open on every load, ignoring
      *  once-per-session; Play With Sound starts it (a page load has no tap). */

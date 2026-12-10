@@ -341,7 +341,8 @@ if (root) {
       fillAppSummary({ ...quote, coverage: RESULTS_START_COVERAGE });
       return show(9);
     }
-    intro.open(() => resultsTitle.focus({ preventScroll: true }));
+    // Randy (December 2026): the video opens five seconds after the results show, if they still do.
+    intro.open(() => resultsTitle.focus({ preventScroll: true }), () => current === 7);
   });
 
   function sourceInfo() {
