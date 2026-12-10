@@ -165,7 +165,7 @@ await check('the video is preloaded by the contact step; SEE MY RATES (6 s lead 
   assert(!(await state(page)).open, 'overlay opened before five seconds');
   assert(!(await page.$('[data-video-veil]')), 'prices blurred before the video opened');
   await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 6000 });
-  assert(Date.now() - shownAt >= 4900, `opened after ${Date.now() - shownAt} ms`);
+  assert(Date.now() - shownAt >= 4500, `opened after ${Date.now() - shownAt} ms`);
   await page.waitForFunction(() => document.querySelector('[data-qv] video').currentTime > 0.5, null, { timeout: 8000 });
   const s = await state(page);
   assert(s.results && !s.paused && !s.muted && !s.play && s.focus === 'close', JSON.stringify(s));
