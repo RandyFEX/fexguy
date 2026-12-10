@@ -158,7 +158,14 @@ await check('the video is preloaded by the contact step; SEE MY RATES (6 s lead 
   await page.click('[data-qf-submit]');
   await page.waitForTimeout(1000);
   assert(!(await state(page)).open, 'overlay opened before the rates');
-  await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 10000 });
+  // Randy (December 2026): the results show fully visible (no veil) for five seconds first.
+  await page.waitForSelector('[data-step="7"]:not([hidden])', { timeout: 10000 });
+  const shownAt = Date.now();
+  await page.waitForTimeout(4000);
+  assert(!(await state(page)).open, 'overlay opened before five seconds');
+  assert(!(await page.$('[data-video-veil]')), 'prices blurred before the video opened');
+  await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 6000 });
+  assert(Date.now() - shownAt >= 4900, `opened after ${Date.now() - shownAt} ms`);
   await page.waitForFunction(() => document.querySelector('[data-qv] video').currentTime > 0.5, null, { timeout: 8000 });
   const s = await state(page);
   assert(s.results && !s.paused && !s.muted && !s.play && s.focus === 'close', JSON.stringify(s));
@@ -183,12 +190,12 @@ await check('the video is preloaded by the contact step; SEE MY RATES (6 s lead 
 await check('close button stops playback at once and records quote_video_dismiss with the position (no personal data)', async () => {
   const { ctx, page } = await open({ delay: 500 });
   await page.click('[data-qf-submit]');
-  await page.waitForFunction(() => document.querySelector('[data-qv] video').currentTime > 1, null, { timeout: 10000 });
+  await page.waitForFunction(() => document.querySelector('[data-qv] video').currentTime > 1, null, { timeout: 16000 });
   await page.click('[data-qv-close]');
   const s = await state(page);
   assert(!s.open && s.paused && s.results, JSON.stringify(s));
   const ev = await page.evaluate(() => window.__ev.filter((d) => d.name === 'quote_video_dismiss'));
-  assert(ev.length === 1 && Number.isInteger(ev[0].position) && ev[0].videoId === 'randy-intro-v5', JSON.stringify(ev));
+  assert(ev.length === 1 && Number.isInteger(ev[0].position) && ev[0].videoId === 'randy-intro-v6', JSON.stringify(ev));
   assert(!JSON.stringify(await page.evaluate(() => window.__ev)).match(/Pat|867-?5315/), 'personal data in events');
   await ctx.close();
 });
@@ -196,7 +203,7 @@ await check('close button stops playback at once and records quote_video_dismiss
 await check('Escape closes the overlay', async () => {
   const { ctx, page } = await open({ delay: 300 });
   await page.click('[data-qf-submit]');
-  await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 8000 });
+  await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 14000 });
   await page.keyboard.press('Escape');
   assert(!(await state(page)).open, 'still open');
   await ctx.close();
@@ -205,7 +212,7 @@ await check('Escape closes the overlay', async () => {
 await check('blocked sound: Play With Sound shows and stays until tapped, then plays with sound', async () => {
   const { ctx, page } = await open({ delay: 6000, blockSound: true });
   await page.click('[data-qf-submit]'); // the 6 s lead request outlasts the click's window
-  await page.waitForFunction(() => !document.querySelector('[data-qv-play]').hidden, null, { timeout: 10000 });
+  await page.waitForFunction(() => !document.querySelector('[data-qv-play]').hidden, null, { timeout: 16000 });
   await page.waitForTimeout(13000); // longer than the start limit: blocked is not a failure
   if (OUT) await page.screenshot({ path: `${OUT}/video-blocked.png` });
   let s = await state(page);
@@ -222,7 +229,7 @@ for (const mode of ['pending', 'abort'])
   await check(`iPhone-like start that never begins (play() ${mode}): Play With Sound shows within 3 s, a tap plays with sound, the button hides`, async () => {
     const { ctx, page } = await open({ delay: 6000, stallPlay: mode });
     await page.click('[data-qf-submit]');
-    await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 10000 });
+    await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 16000 });
     const t0 = Date.now();
     await page.waitForFunction(() => !document.querySelector("[data-qv-play]").hidden, null, { timeout: 4000 }).catch(async (e) => { throw new Error(JSON.stringify(await state(page)) + JSON.stringify(await names(page))); });
     assert(Date.now() - t0 < 3500, `button after ${Date.now() - t0} ms`);
@@ -241,7 +248,7 @@ for (const mode of ['pending', 'abort'])
 await check('V1.1: playback that starts then stalls (waiting) shows Play With Sound within 3 s; a tap restarts it with sound', async () => {
   const { ctx, page } = await open({ delay: 6000, stallAfterStart: true });
   await page.click('[data-qf-submit]');
-  await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 10000 });
+  await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 16000 });
   await page.waitForFunction(() => !document.querySelector('[data-qv-play]').hidden, null, { timeout: 4000 });
   await page.click('[data-qv-play]');
   await page.waitForFunction(() => document.querySelector('[data-qv] video').currentTime > 0.5, null, { timeout: 8000 });
@@ -257,7 +264,7 @@ await check('V1.1: the video is downloaded in full during the questions and play
   page.on('request', (r) => { if (opened && /\/videos\/quote-intro\/.+\.mp4/.test(r.url())) late.push(r.url()); });
   await page.waitForFunction(() => document.querySelector('[data-qv] video').getAttribute('src')?.startsWith('blob:'), null, { timeout: 10000 });
   await page.click('[data-qf-submit]');
-  await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 10000 });
+  await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 16000 });
   opened = true;
   await page.waitForFunction(() => document.querySelector('[data-qv] video').currentTime > 0.3, null, { timeout: 5000 });
   assert(late.length === 0, late.join());
@@ -277,7 +284,7 @@ await check('video fails to load: no overlay is left over the results', async ()
 await check('video fails after the overlay opened: it closes and records quote_video_error', async () => {
   const { ctx, page } = await open({ delay: 300 });
   await page.click('[data-qf-submit]');
-  await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 8000 });
+  await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 14000 });
   await page.$eval('[data-qv] video', (v) => v.dispatchEvent(Object.defineProperty(new Event('error'), 'target', { value: v })) || true);
   await page.$eval('[data-qv] video', (v) => { Object.defineProperty(v, 'error', { get: () => ({ code: 3 }) }); v.dispatchEvent(new Event('error')); });
   await page.waitForSelector('[data-qv]', { state: 'hidden', timeout: 3000 });
@@ -289,7 +296,7 @@ await check('an earlier expired quote in this browser: a new SEE MY RATES opens 
   const prices = [];
   const { ctx, page } = await open({ delay: 300, staleOffer: true, prices });
   await page.click('[data-qf-submit]');
-  await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 8000 });
+  await page.waitForSelector('[data-qv]:not([hidden])', { timeout: 14000 });
   await page.click('[data-qv-close]');
   await page.waitForFunction(() => document.querySelector('[data-qf-card]').dataset.state !== 'locked', null, { timeout: 5000 });
   const s = await page.evaluate(() => ({
