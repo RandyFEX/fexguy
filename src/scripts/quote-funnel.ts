@@ -908,7 +908,11 @@ if (root) {
       pageCd.className = 'qf-cd';
       pageCd.setAttribute('role', 'timer');
       // Insurance Options V1.9: the call line moved to Randy's panel above the cards; only the countdown stays here.
-      resultsTitle.replaceChildren('This Page Closes In ', pageCd);
+      // V2.8: follow-up sentence, then "Call Us Within <countdown>" centered beneath it.
+      const follow = document.createElement('span');
+      follow.className = 'qf-follow';
+      follow.textContent = "We Follow Up on Every Request With a Phone Call, But You're Welcome to Call Us First.";
+      resultsTitle.replaceChildren(follow, 'Call Us Within ', pageCd);
     }
     else resultsTitle.replaceChildren('Call ', call, ' for even lower-cost State-specific plans.');
     resultsTitle.classList.remove('visually-hidden');

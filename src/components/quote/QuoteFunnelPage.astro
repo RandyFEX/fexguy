@@ -281,13 +281,13 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
               </picture>
               <div class="qf-top2__text">
                 <p class="qf-top2__name">Randy VanderVaate</p>
-                <p class="qf-top2__msg">Randy will call you within the next 72 HOURS to help with your request and offer guidance. <span class="qf-top2__yellow">No purchase necessary.</span></p>
+                <p class="qf-top2__msg">Randy will call you within the next <span class="qf-top2__yellow">72 HOURS</span> to help with your request and offer guidance. <span class="qf-top2__yellow">No purchase necessary.</span></p>
                 <a class="qf-top2__call" href={phone.href} data-qf-top2-call><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z" /></svg>CALL RANDY NOW</a>
               </div>
             </div>
             <div class="qf-top2__links">
               <button class="qf-top2__box" type="button" data-qf-prop-view hidden><span class="qf-top2__big">VIEW YOUR PROPOSAL</span><span class="qf-top2__big">$5,000 to $25,000</span></button>
-              <a class="qf-top2__box qf-top2__box--hq" href="/apply/" data-qf-hq><span class="qf-top2__big qf-top2__yellow">Pre-Qualify &amp; Apply Online for</span><span class="qf-top2__big qf-top2__yellow">1st-Day Coverage</span></a>
+              <a class="qf-top2__box qf-top2__box--hq" href="/apply/" data-qf-hq><span class="qf-top2__big qf-top2__yellow">Pre-Qualify &amp; Apply Online</span><span class="qf-top2__big qf-top2__yellow">With 10 Easy Questions</span></a>
             </div>
           </div>
           </>
@@ -970,6 +970,9 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-top2__links { display: grid; grid-template-rows: 1fr 1fr; gap: 6px; }
   .qf-top2__box--hq { grid-row: 2; }
   .qf-top2__yellow { color: #ffff00; }
+  /* V2.8: follow-up sentence above "Call Us Within <countdown>" (one line on desktop, two balanced lines on phones). */
+  .qf-results-top :global(.qf-follow) { display: block; margin: 0 0 2px; color: #173f35; font-weight: 800; font-size: 0.875rem; line-height: 1.25; text-wrap: balance; }
+  @media (min-width: 48rem) { .qf-results-top :global(.qf-follow) { font-size: 1rem; white-space: nowrap; } }
   .qf-top2__box { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; margin: 0; padding: 8px 10px; background: #173f35; border: 0; border-radius: 0.5rem; color: #fff; font: inherit; text-align: center; text-decoration: none; cursor: pointer; }
   .qf-top2__box[hidden] { display: none; }
   .qf-top2__box:hover { background: #0f2d25; color: #fff; }
