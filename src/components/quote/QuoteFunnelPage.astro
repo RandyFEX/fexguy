@@ -281,13 +281,13 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
               </picture>
               <div class="qf-top2__text">
                 <p class="qf-top2__name">Randy VanderVaate</p>
-                <p class="qf-top2__msg">Randy will call you within the next 72 HOURS to help with your request and offer guidance. No purchase necessary.</p>
+                <p class="qf-top2__msg">Randy will call you within the next 72 HOURS to help with your request and offer guidance. <span class="qf-top2__yellow">No purchase necessary.</span></p>
                 <a class="qf-top2__call" href={phone.href} data-qf-top2-call><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z" /></svg>CALL RANDY NOW</a>
               </div>
             </div>
             <div class="qf-top2__links">
               <button class="qf-top2__box" type="button" data-qf-prop-view hidden><span class="qf-top2__big">VIEW YOUR PROPOSAL</span><span class="qf-top2__big">$5,000 to $25,000</span></button>
-              <a class="qf-top2__box qf-top2__box--hq" href="/apply/" data-qf-hq><span class="qf-top2__big">Answer a Few Health Questions Right Now to Find Your Best Rates</span></a>
+              <a class="qf-top2__box qf-top2__box--hq" href="/apply/" data-qf-hq><span class="qf-top2__big qf-top2__yellow">Pre-Qualify &amp; Apply Online for</span><span class="qf-top2__big qf-top2__yellow">1st-Day Coverage</span></a>
             </div>
           </div>
           </>
@@ -406,7 +406,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
           </form>
           <p class="qf-ref" data-qf-ref hidden>Representative monthly rates. Actual premiums and availability may vary by State and insurance company.</p>
           <button class="btn qf-prop__view" type="button" data-qf-prop-view hidden><span class="qf-prop__l1">VIEW YOUR PROPOSAL</span><span class="qf-prop__dash"> - </span><span class="qf-prop__l2">$5,000 TO $25,000</span></button>
-          <a class="qf-prop__hq" href="/apply/" data-qf-hq>Answer a Few Health Questions Right Now to Find Your Best Rates</a>
+          <a class="qf-prop__hq" href="/apply/" data-qf-hq>Pre-Qualify &amp; Apply Online for 1st-Day Coverage</a>
           <dialog class="qf-prop-dlg" data-qf-prop-dlg aria-label="Proposal">
             <button class="qf-prop-dlg__close" type="button" data-qf-prop-close aria-label="Close">&times;</button>
             <img class="qf-prop-dlg__img" alt="" width="1080" height="1920" data-qf-prop-img />
@@ -969,6 +969,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-top2__call:hover { filter: brightness(1.08); color: #fff; }
   .qf-top2__links { display: grid; grid-template-rows: 1fr 1fr; gap: 6px; }
   .qf-top2__box--hq { grid-row: 2; }
+  .qf-top2__yellow { color: #ffff00; }
   .qf-top2__box { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; margin: 0; padding: 8px 10px; background: #173f35; border: 0; border-radius: 0.5rem; color: #fff; font: inherit; text-align: center; text-decoration: none; cursor: pointer; }
   .qf-top2__box[hidden] { display: none; }
   .qf-top2__box:hover { background: #0f2d25; color: #fff; }
