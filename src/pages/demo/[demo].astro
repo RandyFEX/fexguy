@@ -22,13 +22,31 @@ export function getStaticPaths() {
 
 const phone = { ...PAGE_PHONES.ctv, href: 'tel:+18886564648' };
 // Mock rates for the demonstration only (no carriers, no real pricing).
-// Mock rates, lowest to highest (no carriers, no real pricing); same coverage on every card.
-const coverage = '$10,000';
-// Monthly premiums for a 60-year-old male, non-tobacco, $10,000, monthly
-// (TX representative rates), from the carriers' own rate tables (Randy's
-// private knowledge base; Colonial Penn from the site's own unit table, the
-// same calculation as the live comparison). Preview demo only.
-// gi = guaranteed issue; cov = coverage when it isn't exactly $10,000.
+// Monthly premiums for a 60-year-old male, non-tobacco, monthly, Texas
+// representative rates, at $5,000 / $10,000 / $15,000 / $20,000 / $25,000.
+// From the carriers' own rate tables in Randy's private knowledge base (Gerber
+// at its monthly ACH rate; Transamerica at Select Nontobacco below $10,000 and
+// Premier from $10,000); Colonial Penn from the site's own unit table, the same
+// calculation as the live comparison (whole $9.95 units, so its coverage is not
+// exactly the amount picked). Preview demo only.
+const COVERAGES = [5000, 10000, 15000, 20000, 25000];
+const START = 1; // $10,000
+const products = [
+  { name: 'Trinity Life / Family Benefit Life', prices: [22.16, 41.74, 61.31, 80.89, 100.47] },
+  { name: 'Aflac', prices: [24.68, 45.16, 65.64, 86.12, 106.6] },
+  { name: 'Transamerica', prices: [42.56, 46.39, 67.78, 89.16, 107.09] },
+  { name: 'American Amicable', prices: [24.85, 47.05, 69.26, 91.47, 113.67] },
+  { name: 'CVS / Aetna', prices: [27.3, 51.1, 74.9, 98.7, 122.5] },
+  { name: 'American Amicable', prices: [30.76, 58.88, 87.0, 115.12, 143.24] },
+  { name: 'Aflac', prices: [31.68, 59.16, 86.64, 114.12, 141.6] },
+  { name: 'Gerber Life', prices: [32.4, 63.89, 95.38, 126.87, 158.36] },
+  { name: 'Trinity Life / Family Benefit Life', prices: [35.15, 67.72, 100.28, 132.85, 165.42] },
+  { name: 'Corebridge Financial', prices: [35.07, 68.14, 101.21, 149.25, 186.07] },
+  { name: 'American Amicable', prices: [35.48, 68.31, 101.15, 133.99, 166.83] },
+  { name: 'Aflac', prices: [39.09, 73.98, 108.87, 143.76, 178.65] },
+  { name: 'Colonial Penn', prices: [49.75, 89.55, 129.35, 179.1, 218.9], cov: [5835, 10503, 15171, 21006, 25674] },
+];
+const usd = (n: number) => n.toLocaleString('en-US');
 // Sample visitor details (demo only; a live version would show the visitor's own answers).
 const customer = [
   ['Name', 'John Smith'],
@@ -37,23 +55,10 @@ const customer = [
   ['Age', '60'],
   ['Tobacco', 'Non-Smoker'],
   ['State', 'TX'],
-  ['Coverage', '$10,000'],
+  ['Coverage', `$${usd(COVERAGES[START])}`],
 ];
-const quotes = [
-  { price: '$41.74', name: 'Trinity Life / Family Benefit Life', plan: 'Golden Eagle Simplified Issue' },
-  { price: '$45.16', name: 'Aflac', plan: 'Final Expense Preferred Level' },
-  { price: '$46.39', name: 'Transamerica', plan: 'FE Express Solution (Premier)' },
-  { price: '$47.05', name: 'American Amicable', plan: 'Senior Choice Immediate' },
-  { price: '$51.10', name: 'CVS / Aetna', plan: 'Accendo Final Expense Preferred' },
-  { price: '$58.88', name: 'American Amicable', plan: 'Senior Choice Graded' },
-  { price: '$59.16', name: 'Aflac', plan: 'Final Expense Standard Level' },
-  { price: '$63.89', name: 'Gerber Life', plan: 'Guaranteed Life', gi: true },
-  { price: '$67.72', name: 'Trinity Life / Family Benefit Life', plan: 'Golden Eagle Graded' },
-  { price: '$68.14', name: 'Corebridge Financial', plan: 'Guaranteed Issue Whole Life', gi: true },
-  { price: '$68.31', name: 'American Amicable', plan: 'Senior Choice Return of Premium' },
-  { price: '$73.98', name: 'Aflac', plan: 'Final Expense Modified' },
-  { price: '$89.55', name: 'Colonial Penn', plan: 'Guaranteed Acceptance, 9 units', gi: true, cov: '$10,503' },
-];
+const slot = (small: boolean) => ({ small });
+const slots = [...Array(3)].map(() => slot(false)).concat([...Array(10)].map(() => slot(true)));
 const steps = ['Calculating your insurance rates', 'Comparing insurance companies', 'Checking agent availability', 'Agent attempting to reach you'];
 // Logos that cycle while "Comparing insurance companies" runs (the funnel's approved logo files).
 const logos = [
@@ -101,7 +106,7 @@ const logos = [
 
   <div class="dq" data-dq data-page-type="sales" data-page-reason="Preview-only demo of a phone-first quote results page (never built on Production).">
     <div class="container">
-      <p class="dq-banner"><strong>DEMO ONLY.</strong> Agent availability, call attempts, call outcomes and progress on this page are simulated. No calls are placed and no information is collected or sent. Rates shown: male, age 60, non-tobacco, $10,000, monthly, Texas representative rates.</p>
+      <p class="dq-banner"><strong>DEMO ONLY.</strong> Agent availability, call attempts, call outcomes and progress on this page are simulated. No calls are placed and no information is collected or sent. Rates shown: male, age 60, non-tobacco, $5,000 to $25,000, monthly, Texas representative rates.</p>
 
       <details class="dq-controls" open>
         <summary>Demo controls</summary>
@@ -174,21 +179,15 @@ const logos = [
           <button type="button" class="btn dq-connect" data-dq-callback>REQUEST A CALLBACK</button>
           <p class="dq-connect__note" data-dq-callback-note>No obligation.</p>
         </div>
-        <!-- Outside business hours -->
+        <!-- Outside business hours: the notice shows first, the rates still calculate, then the callback request -->
         <div class="dq-panel" data-dq-panel="closed" hidden>
-          <h2 class="dq-panel__title">Our Licensed Agents Are Currently Offline</h2>
-          <p>Schedule a call and your agent will review your personalized insurance rates with you at a time that works for you.</p>
-          <form class="dq-schedule" data-dq-schedule>
-            <label for="dq-slot">Choose a time</label>
-            <select id="dq-slot" name="slot">
-              <option>Tomorrow, 9:00 AM</option>
-              <option>Tomorrow, 11:00 AM</option>
-              <option>Tomorrow, 2:00 PM</option>
-              <option>Tomorrow, 4:00 PM</option>
-            </select>
-            <button type="submit" class="btn dq-connect">SCHEDULE A CALL</button>
-          </form>
-          <p class="dq-connect__note" data-dq-schedule-note>No obligation.</p>
+          <h2 class="dq-panel__title">Your Agent Is Out of the Office Right Now</h2>
+          <p>But let's calculate your rates anyway.</p>
+          <div data-dq-closed-cta hidden>
+            <p>Your rates are ready. Request a callback and your agent will call you to review them and give you your access code.</p>
+            <button type="button" class="btn dq-connect" data-dq-callback2>REQUEST A CALLBACK</button>
+            <p class="dq-connect__note" data-dq-callback2-note>No obligation.</p>
+          </div>
         </div>
       </div>
 
@@ -201,27 +200,33 @@ const logos = [
         <p id="dq-code-msg" class="dq-code__msg" role="alert" data-dq-code-msg></p>
       </form>
 
-      <section class="dq-results" aria-labelledby="dq-results-title" data-locked="true" data-dq-results>
+      <section class="dq-results" aria-labelledby="dq-results-title" data-locked="true" data-pending="true" data-dq-results data-rates={JSON.stringify({ coverages: COVERAGES, start: START, products })}>
         <h2 class="visually-hidden" id="dq-results-title">Your quote results</h2>
         <p class="dq-sum__title">Quotes Prepared For</p>
         <dl class="dq-sum" aria-label="Your information">
-          {customer.map(([k, v]) => (<div><dt>{k}</dt><dd>{v}</dd></div>))}
+          {customer.map(([k, v]) => (<div><dt>{k}</dt><dd data-dq-sum={k}>{v}</dd></div>))}
         </dl>
+        <div class="dq-adjust" role="group" aria-labelledby="dq-adjust-title">
+          <p class="dq-adjust__title" id="dq-adjust-title">Adjust Coverage</p>
+          <div class="dq-adjust__btns">
+            {COVERAGES.map((c, i) => <button type="button" class="dq-adjust__btn" data-dq-cov={i} aria-pressed={i === START ? 'true' : 'false'}>${usd(c)}</button>)}
+          </div>
+        </div>
         <div class="dq-cards">
-          {quotes.slice(0, 3).map((q) => (
-            <article class="dq-card">
-              <p class="dq-card__price"><span class="dq-card__amount">$<span class="dq-lock">{q.price.slice(1)}</span></span><span class="dq-card__per">per month</span></p>
-              <p class="dq-card__cov">$<span class="dq-lock">{(q.cov ?? coverage).slice(1)}</span> Coverage</p>
-              <p class="dq-card__logo"><span class="dq-logo dq-lock">{q.name}</span></p>
+          {slots.slice(0, 3).map(() => (
+            <article class="dq-card" data-dq-slot>
+              <p class="dq-card__price"><span class="dq-card__amount">$<span class="dq-lock" data-f="price">000.00</span></span><span class="dq-card__per">per month</span></p>
+              <p class="dq-card__cov">$<span class="dq-lock" data-f="cov">00,000</span> Coverage</p>
+              <p class="dq-card__logo"><span class="dq-logo dq-lock" data-f="name">Insurance Company</span></p>
             </article>
           ))}
         </div>
         <div class="dq-cards dq-cards--small" aria-label="10 more quotes">
-          {quotes.slice(3).map((q) => (
-            <article class="dq-card dq-card--small">
-              <p class="dq-card__price"><span class="dq-card__amount">$<span class="dq-lock">{q.price.slice(1)}</span></span><span class="dq-card__per">per month</span></p>
-              <p class="dq-card__cov">$<span class="dq-lock">{(q.cov ?? coverage).slice(1)}</span> Coverage</p>
-              <p class="dq-card__logo"><span class="dq-logo dq-lock">{q.name}</span></p>
+          {slots.slice(3).map(() => (
+            <article class="dq-card dq-card--small" data-dq-slot>
+              <p class="dq-card__price"><span class="dq-card__amount">$<span class="dq-lock" data-f="price">000.00</span></span><span class="dq-card__per">per month</span></p>
+              <p class="dq-card__cov">$<span class="dq-lock" data-f="cov">00,000</span> Coverage</p>
+              <p class="dq-card__logo"><span class="dq-logo dq-lock" data-f="name">Insurance Company</span></p>
             </article>
           ))}
         </div>
@@ -249,6 +254,37 @@ const logos = [
   const logoBox = root.querySelector<HTMLElement>('[data-dq-logos]')!;
   const logoImgs = [...logoBox.querySelectorAll<HTMLImageElement>('img')];
   let logoTimer = 0;
+  type Product = { name: string; prices: number[]; cov?: number[] };
+  const RATES = JSON.parse(results.dataset.rates!) as { coverages: number[]; start: number; products: Product[] };
+  const slotEls = [...results.querySelectorAll<HTMLElement>('[data-dq-slot]')];
+  const covBtns = [...root.querySelectorAll<HTMLButtonElement>('[data-dq-cov]')];
+  const covSum = root.querySelector<HTMLElement>('[data-dq-sum="Coverage"]')!;
+  let covIdx = RATES.start;
+  const money = (n: number) => n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  // Fill the 13 cards with the real premiums for the chosen coverage, lowest first.
+  function fill() {
+    const sorted = [...RATES.products].sort((a, b) => a.prices[covIdx] - b.prices[covIdx]);
+    slotEls.forEach((el, i) => {
+      const p = sorted[i];
+      el.querySelector<HTMLElement>('[data-f="price"]')!.textContent = money(p.prices[covIdx]);
+      el.querySelector<HTMLElement>('[data-f="cov"]')!.textContent = (p.cov ? p.cov[covIdx] : RATES.coverages[covIdx]).toLocaleString('en-US');
+      el.querySelector<HTMLElement>('[data-f="name"]')!.textContent = p.name;
+    });
+  }
+  function placeholders() {
+    slotEls.forEach((el) => {
+      el.querySelector<HTMLElement>('[data-f="price"]')!.textContent = '000.00';
+      el.querySelector<HTMLElement>('[data-f="cov"]')!.textContent = '00,000';
+      el.querySelector<HTMLElement>('[data-f="name"]')!.textContent = 'Insurance Company';
+    });
+  }
+  function setCoverage(i: number) {
+    covIdx = i;
+    covBtns.forEach((b, j) => b.setAttribute('aria-pressed', String(j === i)));
+    covSum.textContent = `$${RATES.coverages[i].toLocaleString('en-US')}`;
+    if (results.dataset.pending !== 'true') fill();
+  }
+  covBtns.forEach((b, i) => b.addEventListener('click', () => setCoverage(i)));
   function cycleLogos(on: boolean) {
     window.clearInterval(logoTimer);
     logoImgs.forEach((img) => { img.hidden = true; img.classList.remove('is-in', 'is-out'); img.style.order = ''; });
@@ -296,24 +332,33 @@ const logos = [
     codeForm.reset();
     codeMsg.textContent = '';
     root.querySelector<HTMLElement>('[data-dq-callback-note]')!.textContent = 'No obligation.';
-    root.querySelector<HTMLElement>('[data-dq-schedule-note]')!.textContent = 'No obligation.';
+    root.querySelector<HTMLElement>('[data-dq-callback2-note]')!.textContent = 'No obligation.';
+    root.querySelector<HTMLButtonElement>('[data-dq-callback2]')!.disabled = false;
+    root.querySelector<HTMLElement>('[data-dq-closed-cta]')!.hidden = true;
     root.querySelector<HTMLButtonElement>('[data-dq-callback]')!.disabled = false;
     steps.forEach((s) => { s.dataset.state = 'waiting'; s.hidden = false; });
     cycleLogos(false);
+    results.dataset.pending = 'true';
+    placeholders();
     // Step timings: calculating, comparing (logos cycle), checking availability.
     const t1 = STEP_MS, t2 = t1 + COMPARE_MS, t3 = t2 + STEP_MS;
     later(() => (steps[0].dataset.state = 'active'), 0);
-    later(() => { steps[0].dataset.state = 'done'; steps[1].dataset.state = 'active'; cycleLogos(true); }, t1);
+    later(() => { steps[0].dataset.state = 'done'; results.dataset.pending = 'false'; fill(); steps[1].dataset.state = 'active'; cycleLogos(true); }, t1);
+    const after = t3 + 300;
+    if (avail === 'closed') {
+      // Out of the office: say so first, calculate and compare anyway, then offer a callback.
+      // No availability check or call attempt; prices stay locked (no access code field).
+      steps[2].hidden = true;
+      steps[3].hidden = true;
+      show('closed');
+      later(() => { steps[1].dataset.state = 'done'; cycleLogos(false); root.querySelector<HTMLElement>('[data-dq-closed-cta]')!.hidden = false; }, t2);
+      return;
+    }
     later(() => { steps[1].dataset.state = 'done'; cycleLogos(false); steps[2].dataset.state = 'active'; }, t2);
     later(() => (steps[2].dataset.state = 'done'), t3);
-    const after = t3 + 300;
-    if (avail === 'busy' || avail === 'closed') {
-      steps[3].hidden = true; // no call attempt when the agent is busy or offline
-      later(() => {
-        show(avail);
-        // Outside business hours, every price stays locked (no access code).
-        codeForm.hidden = avail === 'closed';
-      }, after);
+    if (avail === 'busy') {
+      steps[3].hidden = true; // no call attempt when the agent is busy
+      later(() => show('busy'), after);
       return;
     }
     later(() => { steps[3].dataset.state = 'active'; show('calling'); }, after);
@@ -343,10 +388,9 @@ const logos = [
     (e.currentTarget as HTMLButtonElement).disabled = true;
     root.querySelector<HTMLElement>('[data-dq-callback-note]')!.textContent = 'Callback requested (demo only: nothing was sent).';
   });
-  root.querySelector<HTMLFormElement>('[data-dq-schedule]')!.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const slot = (root.querySelector('#dq-slot') as HTMLSelectElement).value;
-    root.querySelector<HTMLElement>('[data-dq-schedule-note]')!.textContent = `Call scheduled for ${slot} (demo only: nothing was sent).`;
+  root.querySelector('[data-dq-callback2]')!.addEventListener('click', (e) => {
+    (e.currentTarget as HTMLButtonElement).disabled = true;
+    root.querySelector<HTMLElement>('[data-dq-callback2-note]')!.textContent = 'Callback requested (demo only: nothing was sent).';
   });
   run();
 </script>
@@ -406,9 +450,6 @@ const logos = [
   .dq-connect:hover { filter: brightness(1.15); }
   .dq-connect:disabled { opacity: 0.6; cursor: default; filter: none; }
   .dq-connect__note { font-size: 0.9375rem !important; font-weight: 600; color: #4a524e !important; }
-  .dq-schedule { display: grid; gap: 0.5rem; text-align: left; }
-  .dq-schedule label { font-weight: 700; }
-  .dq-schedule select { min-height: var(--tap-target); padding: 0 0.5rem; border: 1px solid #8a908e; border-radius: 0.375rem; font: inherit; }
 
   .dq-code { max-width: 36rem; margin: 0 auto var(--space-4); display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.375rem; }
   .dq-code .dq-btn-secondary { flex: none; }
@@ -434,6 +475,13 @@ const logos = [
   @media (min-width: 40rem) { .dq-sum > div, .dq-sum > div:nth-child(5), .dq-sum > div:nth-child(7) { order: 0; } }
   @media (min-width: 40rem) and (max-width: 59.99rem) { .dq-sum { grid-template-columns: repeat(5, minmax(0, 1fr)); } .dq-sum dd { font-size: 1.125rem; } .dq-sum > div, .dq-sum > div:nth-child(5), .dq-sum > div:nth-child(7) { grid-column: auto; } .dq-sum > div:first-child, .dq-sum > div:nth-child(2) { grid-column: auto / span 1; } .dq-sum > div:first-child { grid-column: 1 / 4; } .dq-sum > div:nth-child(2) { grid-column: 4 / 6; } }
   @media (min-width: 60rem) { .dq-sum { grid-template-columns: repeat(7, minmax(0, auto)); justify-content: center; } .dq-sum > div, .dq-sum > div:first-child, .dq-sum > div:nth-child(2), .dq-sum > div:nth-child(5), .dq-sum > div:nth-child(7) { grid-column: auto; } .dq-sum dd { white-space: nowrap; } }
+  .dq-adjust { margin: 0 0 var(--space-4); text-align: center; }
+  .dq-adjust__title { margin: 0 0 var(--space-2); font-size: 1.125rem; font-weight: 800; color: #173f35; }
+  .dq-adjust__btns { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-2); max-width: 40rem; margin: 0 auto; }
+  .dq-adjust__btn { min-height: var(--tap-target); padding: 0 0.25rem; border: 2px solid #173f35; border-radius: 0.5rem; background: #fff; color: #173f35; font: inherit; font-size: 1rem; font-weight: 800; cursor: pointer; white-space: nowrap; }
+  .dq-adjust__btn[aria-pressed='true'] { background: #173f35; color: #fff; }
+  @media (max-width: 24rem) { .dq-adjust__btn { font-size: 0.875rem; } }
+  .dq-results[data-pending='true'] [data-f='price'], .dq-results[data-pending='true'] [data-f='cov'] { filter: none !important; color: #9aa19e; }
   .dq-cards { display: grid; gap: var(--space-4); }
   @media (min-width: 52rem) { .dq-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   .dq-card { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); text-align: center; background: #fff; border: 1.5px solid #173f35; border-top: 8px solid #173f35; border-radius: 0.875rem; padding: var(--space-3) var(--space-4); }
