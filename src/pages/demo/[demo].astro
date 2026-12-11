@@ -54,7 +54,15 @@ const quotes = [
   { price: '$73.98', name: 'Aflac', plan: 'Final Expense Modified' },
   { price: '$89.55', name: 'Colonial Penn', plan: 'Guaranteed Acceptance, 9 units', gi: true, cov: '$10,503' },
 ];
-const steps = ['Calculating your insurance rates', 'Comparing insurance companies', 'Checking agent availability'];
+const steps = ['Calculating your insurance rates', 'Comparing insurance companies', 'Checking agent availability', 'Agent attempting to reach you'];
+// Logos that cycle while "Comparing insurance companies" runs (the funnel's approved logo files).
+const logos = [
+  ['wall/mutual-of-omaha.png', 'Mutual of Omaha'], ['cvs-aetna-logo.png', 'CVS/aetna'], ['wall/transamerica.svg', 'Transamerica'],
+  ['wall/aflac.png', 'Aflac'], ['wall/gerber-life.png', 'Gerber Life'], ['wall/colonial-penn.png', 'Colonial Penn'],
+  ['wall/trinity-life.png', 'Trinity Life'], ['wall/family-benefit-life.png', 'Family Benefit Life'], ['wall/foresters.svg', 'Foresters'],
+  ['wall/lincoln-heritage.svg', 'Lincoln Heritage'], ['wall/physicians-mutual.png', 'Physicians Mutual'], ['wall/trustage.svg', 'TruStage'],
+  ['wall/aarp.svg', 'AARP'], ['wall/state-farm.svg', 'State Farm'], ['wall/allstate.svg', 'Allstate'], ['wall/aaa.svg', 'AAA'],
+].map(([f, alt]) => ({ src: `/images/carriers/${f}`, alt }));
 ---
 
 <BaseLayout
@@ -126,6 +134,10 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
           </li>
         ))}
       </ol>
+
+      <div class="dq-logos" data-dq-logos hidden aria-hidden="true">
+        {logos.map((l) => <img src={l.src} alt="" width="120" height="48" loading="eager" decoding="async" data-alt={l.alt} hidden />)}
+      </div>
 
       <div class="dq-status" role="status" aria-live="polite" data-dq-status>
         <!-- Available, calling -->
@@ -200,11 +212,6 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
             <article class="dq-card">
               <p class="dq-card__price"><span class="dq-card__amount">$<span class="dq-lock">{q.price.slice(1)}</span></span><span class="dq-card__per">per month</span></p>
               <p class="dq-card__cov">$<span class="dq-lock">{(q.cov ?? coverage).slice(1)}</span> Coverage</p>
-              <div class="dq-meter">
-                <p class="dq-meter__title">Approval Potential</p>
-                <span class={q.gi ? 'dq-meter__bar dq-meter__bar--full' : 'dq-meter__bar'} aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
-                <p class="dq-meter__level">{q.gi ? '100% Guaranteed' : 'High'}</p>
-              </div>
               <p class="dq-card__logo"><span class="dq-logo dq-lock">{q.name}</span></p>
             </article>
           ))}
@@ -214,11 +221,6 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
             <article class="dq-card dq-card--small">
               <p class="dq-card__price"><span class="dq-card__amount">$<span class="dq-lock">{q.price.slice(1)}</span></span><span class="dq-card__per">per month</span></p>
               <p class="dq-card__cov">$<span class="dq-lock">{(q.cov ?? coverage).slice(1)}</span> Coverage</p>
-              <div class="dq-meter">
-                <p class="dq-meter__title">Approval Potential</p>
-                <span class={q.gi ? 'dq-meter__bar dq-meter__bar--full' : 'dq-meter__bar'} aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
-                <p class="dq-meter__level">{q.gi ? '100% Guaranteed' : 'High'}</p>
-              </div>
               <p class="dq-card__logo"><span class="dq-logo dq-lock">{q.name}</span></p>
             </article>
           ))}
@@ -240,7 +242,38 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
   const lockedNote = root.querySelector<HTMLElement>('[data-dq-locked-note]')!;
   const DEMO_CODE = '111';
   const STEP_MS = 1300;
+  const COMPARE_MS = 5600; // "Comparing insurance companies" runs longer while the logos cycle
   const CALL_MS = 4000;
+  const LOGO_TICK = 420;
+  const WINDOW = 5;
+  const logoBox = root.querySelector<HTMLElement>('[data-dq-logos]')!;
+  const logoImgs = [...logoBox.querySelectorAll<HTMLImageElement>('img')];
+  let logoTimer = 0;
+  function cycleLogos(on: boolean) {
+    window.clearInterval(logoTimer);
+    logoImgs.forEach((img) => { img.hidden = true; img.classList.remove('is-in', 'is-out'); img.style.order = ''; });
+    logoBox.hidden = !on;
+    if (!on) return;
+    let next = 0;
+    const shown: HTMLImageElement[] = [];
+    const tick = () => {
+      if (shown.length >= WINDOW) {
+        const old = shown.shift()!;
+        old.hidden = true;
+        old.classList.remove('is-in');
+      }
+      const img = logoImgs[next % logoImgs.length];
+      next += 1;
+      img.style.order = String(next);
+      img.hidden = false;
+      img.classList.remove('is-in');
+      void img.offsetWidth;
+      img.classList.add('is-in');
+      shown.push(img);
+    };
+    tick();
+    logoTimer = window.setInterval(tick, LOGO_TICK);
+  }
   let timers: number[] = [];
   const later = (fn: () => void, ms: number) => timers.push(window.setTimeout(fn, ms));
 
@@ -265,13 +298,17 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
     root.querySelector<HTMLElement>('[data-dq-callback-note]')!.textContent = 'No obligation.';
     root.querySelector<HTMLElement>('[data-dq-schedule-note]')!.textContent = 'No obligation.';
     root.querySelector<HTMLButtonElement>('[data-dq-callback]')!.disabled = false;
-    steps.forEach((s) => (s.dataset.state = 'waiting'));
-    steps.forEach((s, i) => {
-      later(() => (s.dataset.state = 'active'), i * STEP_MS);
-      later(() => (s.dataset.state = 'done'), (i + 1) * STEP_MS);
-    });
-    const after = steps.length * STEP_MS + 300;
+    steps.forEach((s) => { s.dataset.state = 'waiting'; s.hidden = false; });
+    cycleLogos(false);
+    // Step timings: calculating, comparing (logos cycle), checking availability.
+    const t1 = STEP_MS, t2 = t1 + COMPARE_MS, t3 = t2 + STEP_MS;
+    later(() => (steps[0].dataset.state = 'active'), 0);
+    later(() => { steps[0].dataset.state = 'done'; steps[1].dataset.state = 'active'; cycleLogos(true); }, t1);
+    later(() => { steps[1].dataset.state = 'done'; cycleLogos(false); steps[2].dataset.state = 'active'; }, t2);
+    later(() => (steps[2].dataset.state = 'done'), t3);
+    const after = t3 + 300;
     if (avail === 'busy' || avail === 'closed') {
+      steps[3].hidden = true; // no call attempt when the agent is busy or offline
       later(() => {
         show(avail);
         // Outside business hours, every price stays locked (no access code).
@@ -279,8 +316,9 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
       }, after);
       return;
     }
-    later(() => show('calling'), after);
+    later(() => { steps[3].dataset.state = 'active'; show('calling'); }, after);
     later(() => {
+      steps[3].dataset.state = 'done';
       show(call);
       codeForm.hidden = false;
     }, after + CALL_MS);
@@ -335,6 +373,7 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
 
   .dq-steps { list-style: none; margin: 0 auto var(--space-4); padding: 0; max-width: 24rem; display: grid; gap: 0.5rem; }
   .dq-step { display: flex; align-items: center; gap: 0.625rem; font-size: 1.0625rem; font-weight: 600; color: var(--color-text-muted); }
+  .dq-step[hidden] { display: none; }
   .dq-step__icon { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; border: 2px solid #c9cfcc; color: transparent; transition: background 0.2s, border-color 0.2s, color 0.2s; }
   .dq-step[data-state='active'] { color: #173f35; }
   .dq-step[data-state='active'] .dq-step__icon { border-color: #2e7d32; border-right-color: transparent; animation: dq-spin 0.8s linear infinite; }
@@ -347,6 +386,13 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
   .dq-dots span:nth-child(3) { animation-delay: 0.4s; }
   @keyframes dq-blink { 0%, 80%, 100% { opacity: 0; } 40% { opacity: 1; } }
   @keyframes dq-spin { to { transform: rotate(360deg); } }
+  .dq-logos { display: flex; justify-content: center; align-items: center; gap: var(--space-3); height: 3.5rem; max-width: 40rem; margin: 0 auto var(--space-4); overflow: hidden; }
+  .dq-logos[hidden] { display: none; }
+  .dq-logos img { flex: 0 1 6.5rem; min-width: 0; height: 2.5rem; width: 6.5rem; object-fit: contain; }
+  .dq-logos img[hidden] { display: none; }
+  .dq-logos img.is-in { animation: dq-blip 0.35s ease-out both; }
+  @keyframes dq-blip { from { opacity: 0; transform: scale(0.6); } 60% { opacity: 1; transform: scale(1.12); } to { opacity: 1; transform: scale(1); } }
+  @media (max-width: 39.99rem) { .dq-logos { gap: var(--space-2); } .dq-logos img { height: 2rem; } }
 
   .dq-status { max-width: 36rem; margin: 0 auto; }
   .dq-panel { margin-bottom: var(--space-4); padding: var(--space-4); border: 1.5px solid #173f35; border-top: 8px solid #173f35; border-radius: 0.875rem; background: #f0f7f2; text-align: center; display: grid; gap: 0.625rem; }
@@ -374,21 +420,28 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
   .dq-btn-secondary { min-height: var(--tap-target); padding: 0 1rem; border: 1.5px solid #173f35; border-radius: 0.375rem; background: #fff; color: #173f35; font-weight: 700; cursor: pointer; }
 
   .dq-results { max-width: 60rem; margin: 0 auto; }
-  .dq-sum__title { margin: 0 0 var(--space-2); text-align: center; font-size: 1rem; font-weight: 800; color: #173f35; }
+  .dq-sum__title { margin: 0 0 var(--space-2); text-align: center; font-size: 1.25rem; font-weight: 800; color: #173f35; }
   .dq-sum { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2); margin: 0 0 var(--space-4); padding: 0; }
-  .dq-sum > div { background: var(--color-surface); border-radius: 0.5rem; padding: var(--space-2); text-align: center; min-width: 0; }
-  .dq-sum > div:first-child, .dq-sum > div:nth-child(2) { grid-column: span 3; }
-  .dq-sum dt { font-size: 0.8125rem; font-weight: 700; color: var(--color-text-muted); }
-  .dq-sum dd { margin: 0; font-size: 1.0625rem; font-weight: 800; color: #173f35; overflow-wrap: anywhere; }
-  @media (min-width: 40rem) { .dq-sum { grid-template-columns: repeat(7, minmax(0, auto)); justify-content: center; } .dq-sum > div:first-child, .dq-sum > div:nth-child(2) { grid-column: auto; } .dq-sum dd { white-space: nowrap; } }
+  .dq-sum > div { background: var(--color-surface); border-radius: 0.5rem; padding: var(--space-2) var(--space-3); text-align: center; min-width: 0; }
+  .dq-sum { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .dq-sum > div { grid-column: span 2; }
+  .dq-sum > div:first-child, .dq-sum > div:nth-child(2) { grid-column: span 6; }
+  .dq-sum > div:nth-child(5) { order: 1; grid-column: span 3; }
+  .dq-sum > div:nth-child(7) { order: 2; grid-column: span 3; }
+  .dq-sum dd { white-space: nowrap; }
+  .dq-sum dt { font-size: 1rem; font-weight: 700; color: var(--color-text-muted); }
+  .dq-sum dd { margin: 0; font-size: 1.375rem; font-weight: 800; color: #173f35; overflow-wrap: anywhere; }
+  @media (min-width: 40rem) { .dq-sum > div, .dq-sum > div:nth-child(5), .dq-sum > div:nth-child(7) { order: 0; } }
+  @media (min-width: 40rem) and (max-width: 59.99rem) { .dq-sum { grid-template-columns: repeat(5, minmax(0, 1fr)); } .dq-sum dd { font-size: 1.125rem; } .dq-sum > div, .dq-sum > div:nth-child(5), .dq-sum > div:nth-child(7) { grid-column: auto; } .dq-sum > div:first-child, .dq-sum > div:nth-child(2) { grid-column: auto / span 1; } .dq-sum > div:first-child { grid-column: 1 / 4; } .dq-sum > div:nth-child(2) { grid-column: 4 / 6; } }
+  @media (min-width: 60rem) { .dq-sum { grid-template-columns: repeat(7, minmax(0, auto)); justify-content: center; } .dq-sum > div, .dq-sum > div:first-child, .dq-sum > div:nth-child(2), .dq-sum > div:nth-child(5), .dq-sum > div:nth-child(7) { grid-column: auto; } .dq-sum dd { white-space: nowrap; } }
   .dq-cards { display: grid; gap: var(--space-4); }
   @media (min-width: 52rem) { .dq-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  .dq-card { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); text-align: center; background: #fff; border: 1.5px solid #173f35; border-top: 8px solid #173f35; border-radius: 0.875rem; padding: var(--space-4); }
+  .dq-card { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); text-align: center; background: #fff; border: 1.5px solid #173f35; border-top: 8px solid #173f35; border-radius: 0.875rem; padding: var(--space-3) var(--space-4); }
   .dq-card__price { line-height: 1; }
   .dq-card__amount { display: block; font-size: 3.5rem; font-weight: 800; color: #111; letter-spacing: -0.01em; }
   .dq-card__per { display: block; margin-top: 0.25rem; font-size: 1rem; color: #4a524e; }
   .dq-card__cov { font-size: 1.125rem; font-weight: 800; color: #173f35; }
-  .dq-card__logo { display: flex; align-items: center; justify-content: center; width: 100%; height: 3.5rem; padding-top: var(--space-2); border-top: 1px solid var(--color-border); }
+  .dq-card__logo { display: flex; align-items: center; justify-content: center; width: 100%; height: 3rem; padding-top: var(--space-2); border-top: 1px solid var(--color-border); }
   .dq-logo { display: inline-flex; flex-direction: column; text-align: center; align-items: center; justify-content: center; padding: 0.5rem 1rem; border-radius: 0.375rem; background: #e3ece0; font-size: 1.125rem; font-weight: 800; color: #173f35; }
   .dq-results .dq-logo.dq-lock { filter: blur(6px); }
   .dq-cards--small { margin-top: var(--space-4); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
@@ -398,25 +451,15 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
   .dq-card--small .dq-card__amount { font-size: 1.75rem; }
   .dq-card--small .dq-card__per { font-size: 0.8125rem; margin-top: 0.125rem; }
   .dq-card--small .dq-card__cov { font-size: 0.875rem; }
-  .dq-card--small .dq-meter__title, .dq-card--small .dq-meter__level { font-size: 0.75rem; }
-  .dq-card--small .dq-meter__bar { width: min(100%, 7rem); gap: 2px; }
-  .dq-card--small .dq-meter__bar > span { height: 0.4375rem; }
   .dq-card--small .dq-card__logo { height: 2.5rem; padding-top: 0.375rem; }
   .dq-card--small .dq-logo { padding: 0.25rem 0.5rem; font-size: 0.875rem; }
-  .dq-meter { display: grid; justify-items: center; gap: 0.25rem; }
-  .dq-meter__title, .dq-meter__level { font-weight: 800; color: #2e7d32; line-height: 1.2; }
-  .dq-meter__title { font-size: 0.9375rem; }
-  .dq-meter__bar { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; width: min(100%, 13rem); }
-  .dq-meter__bar > span { height: 0.625rem; border-radius: 3px; background: #2e7d32; }
-  .dq-meter__bar > span:last-child { background: #8a908e; }
-  .dq-meter__bar--full > span:last-child { background: #2e7d32; }
   .dq-locked-note { margin-top: var(--space-3) !important; text-align: center; font-weight: 700; color: #173f35; }
   .dq-results[data-locked='true'] .dq-lock { filter: blur(13px); user-select: none; }
   .dq-lock { display: inline-block; }
   .dq-results[data-locked='true'] .dq-card__cov .dq-lock, .dq-results[data-locked='true'] .dq-card--small .dq-lock { filter: blur(6px); }
 
   @media (prefers-reduced-motion: reduce) {
-    .dq-dots span, .dq-pulse, .dq-step[data-state='active'] .dq-step__icon { animation: none; }
+    .dq-dots span, .dq-pulse, .dq-step[data-state='active'] .dq-step__icon, .dq-logos img.is-in { animation: none; }
     .dq-dots span { opacity: 1; }
   }
 </style>
