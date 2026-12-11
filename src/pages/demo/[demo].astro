@@ -29,6 +29,16 @@ const coverage = '$10,000';
 // private knowledge base; Colonial Penn from the site's own unit table, the
 // same calculation as the live comparison). Preview demo only.
 // gi = guaranteed issue; cov = coverage when it isn't exactly $10,000.
+// Sample visitor details (demo only; a live version would show the visitor's own answers).
+const customer = [
+  ['Name', 'John Smith'],
+  ['Phone', '(555) 555-0123'],
+  ['Gender', 'Male'],
+  ['Age', '60'],
+  ['Tobacco', 'Non-Smoker'],
+  ['State', 'TX'],
+  ['Coverage', '$10,000'],
+];
 const quotes = [
   { price: '$41.74', name: 'Trinity Life / Family Benefit Life', plan: 'Golden Eagle Simplified Issue' },
   { price: '$45.16', name: 'Aflac', plan: 'Final Expense Preferred Level' },
@@ -181,6 +191,10 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
 
       <section class="dq-results" aria-labelledby="dq-results-title" data-locked="true" data-dq-results>
         <h2 class="visually-hidden" id="dq-results-title">Your quote results</h2>
+        <p class="dq-sum__title">Quotes Prepared For</p>
+        <dl class="dq-sum" aria-label="Your information">
+          {customer.map(([k, v]) => (<div><dt>{k}</dt><dd>{v}</dd></div>))}
+        </dl>
         <div class="dq-cards">
           {quotes.slice(0, 3).map((q) => (
             <article class="dq-card">
@@ -360,6 +374,13 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
   .dq-btn-secondary { min-height: var(--tap-target); padding: 0 1rem; border: 1.5px solid #173f35; border-radius: 0.375rem; background: #fff; color: #173f35; font-weight: 700; cursor: pointer; }
 
   .dq-results { max-width: 60rem; margin: 0 auto; }
+  .dq-sum__title { margin: 0 0 var(--space-2); text-align: center; font-size: 1rem; font-weight: 800; color: #173f35; }
+  .dq-sum { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2); margin: 0 0 var(--space-4); padding: 0; }
+  .dq-sum > div { background: var(--color-surface); border-radius: 0.5rem; padding: var(--space-2); text-align: center; min-width: 0; }
+  .dq-sum > div:first-child, .dq-sum > div:nth-child(2) { grid-column: span 3; }
+  .dq-sum dt { font-size: 0.8125rem; font-weight: 700; color: var(--color-text-muted); }
+  .dq-sum dd { margin: 0; font-size: 1.0625rem; font-weight: 800; color: #173f35; overflow-wrap: anywhere; }
+  @media (min-width: 40rem) { .dq-sum { grid-template-columns: repeat(7, minmax(0, auto)); justify-content: center; } .dq-sum > div:first-child, .dq-sum > div:nth-child(2) { grid-column: auto; } .dq-sum dd { white-space: nowrap; } }
   .dq-cards { display: grid; gap: var(--space-4); }
   @media (min-width: 52rem) { .dq-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   .dq-card { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); text-align: center; background: #fff; border: 1.5px solid #173f35; border-top: 8px solid #173f35; border-radius: 0.875rem; padding: var(--space-4); }
