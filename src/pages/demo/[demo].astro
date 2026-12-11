@@ -33,19 +33,22 @@ const COVERAGES = [5000, 10000, 15000, 20000, 25000];
 const START = 1; // $10,000
 const products = [
   { name: 'Trinity Life / Family Benefit Life', prices: [22.16, 41.74, 61.31, 80.89, 100.47] },
-  { name: 'Aflac', prices: [24.68, 45.16, 65.64, 86.12, 106.6] },
-  { name: 'Transamerica', prices: [42.56, 46.39, 67.78, 89.16, 107.09] },
+  { name: 'Aflac', logo: 'wall/aflac.png', prices: [24.68, 45.16, 65.64, 86.12, 106.6] },
+  { name: 'Transamerica', logo: 'wall/transamerica.svg', prices: [42.56, 46.39, 67.78, 89.16, 107.09] },
   { name: 'American Amicable', prices: [24.85, 47.05, 69.26, 91.47, 113.67] },
-  { name: 'CVS / Aetna', prices: [27.3, 51.1, 74.9, 98.7, 122.5] },
+  { name: 'CVS / Aetna', logo: 'cvs-aetna-logo.png', prices: [27.3, 51.1, 74.9, 98.7, 122.5] },
   { name: 'American Amicable', prices: [30.76, 58.88, 87.0, 115.12, 143.24] },
-  { name: 'Aflac', prices: [31.68, 59.16, 86.64, 114.12, 141.6] },
-  { name: 'Gerber Life', prices: [32.4, 63.89, 95.38, 126.87, 158.36] },
+  { name: 'Aflac', logo: 'wall/aflac.png', prices: [31.68, 59.16, 86.64, 114.12, 141.6] },
+  { name: 'Gerber Life', logo: 'wall/gerber-life.png', prices: [32.4, 63.89, 95.38, 126.87, 158.36] },
   { name: 'Trinity Life / Family Benefit Life', prices: [35.15, 67.72, 100.28, 132.85, 165.42] },
   { name: 'Corebridge Financial', prices: [35.07, 68.14, 101.21, 149.25, 186.07] },
   { name: 'American Amicable', prices: [35.48, 68.31, 101.15, 133.99, 166.83] },
-  { name: 'Aflac', prices: [39.09, 73.98, 108.87, 143.76, 178.65] },
-  { name: 'Colonial Penn', prices: [49.75, 89.55, 129.35, 179.1, 218.9], cov: [5835, 10503, 15171, 21006, 25674] },
+  { name: 'Aflac', logo: 'wall/aflac.png', prices: [39.09, 73.98, 108.87, 143.76, 178.65] },
+  { name: 'Colonial Penn', logo: 'wall/colonial-penn.png', prices: [49.75, 89.55, 129.35, 179.1, 218.9], cov: [5835, 10503, 15171, 21006, 25674] },
 ];
+// Other companies listed under the cards ("also compared"): Randy's carrier list on /licenses/,
+// without the companies already on the cards (American General = Corebridge) and without CICA.
+const alsoCompared = ['American National', 'Americo', 'Assurity', 'Christian Fidelity Life', 'Family Life', 'Foresters', 'Guarantee Trust Life', 'Liberty Bankers Life', 'Life Insurance Company of the Southwest', 'Lifeshield National', 'Mutual of Omaha', 'Oxford Life', 'PHL Variable', 'Protective Life', 'Pruco Life', 'Royal Neighbors of America', 'S.USA Life', 'SBLI', 'United Home Life'];
 const usd = (n: number) => n.toLocaleString('en-US');
 // Sample visitor details (demo only; a live version would show the visitor's own answers).
 const customer = [
@@ -159,8 +162,9 @@ const logos = [
         <!-- Voicemail -->
         <div class="dq-panel" data-dq-panel="voicemail" hidden>
           <h2 class="dq-panel__title">We Tried Calling You!</h2>
-          <p>Your agent tried calling you, but the call went to voicemail.</p>
+          <p>Our top agent just tried calling you, but it went to voicemail.</p>
           <p>Click below to connect directly with your agent and unlock your personalized insurance rates.</p>
+          <p class="dq-keep">Keep this page open and connect with your agent for your code now.</p>
           <a class="btn dq-connect" href={phone.href}>CONNECT ME NOW</a>
           <p class="dq-connect__note">Live phone connection. No obligation.</p>
         </div>
@@ -169,6 +173,7 @@ const logos = [
           <h2 class="dq-panel__title">We Tried Calling You!</h2>
           <p>Your agent tried calling you but could not reach you.</p>
           <p>Click below to connect directly with your agent and unlock your personalized insurance rates.</p>
+          <p class="dq-keep">Keep this page open and connect with your agent for your code now.</p>
           <a class="btn dq-connect" href={phone.href}>CONNECT ME NOW</a>
           <p class="dq-connect__note">Live phone connection. No obligation.</p>
         </div>
@@ -192,9 +197,19 @@ const logos = [
       </div>
 
       <form class="dq-code" data-dq-code hidden>
-        <label for="dq-code-input">Have an access code?</label>
+        <div class="dq-text" data-dq-text>
+          <p class="dq-text__title">Get Your Access Code by Text</p>
+          <p>We're going to text you a code right now. Make sure your phone number is correct below.</p>
+          <label for="dq-phone">Mobile phone number</label>
+          <div class="dq-code__row">
+            <input id="dq-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" value="(555) 555-0123" aria-describedby="dq-text-msg" />
+            <button type="button" class="btn dq-connect dq-text__btn" data-dq-send>TEXT ME MY CODE</button>
+          </div>
+          <p id="dq-text-msg" class="dq-code__msg" role="status" data-dq-text-msg></p>
+        </div>
+        <label for="dq-code-input">Access Code: Unlock to View All Rates</label>
         <div class="dq-code__row">
-          <input id="dq-code-input" name="code" inputmode="numeric" autocomplete="off" maxlength="6" aria-describedby="dq-code-msg" />
+          <input id="dq-code-input" name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" aria-describedby="dq-code-msg" />
           <button type="submit" class="btn dq-btn-secondary">Unlock Rates</button>
         </div>
         <p id="dq-code-msg" class="dq-code__msg" role="alert" data-dq-code-msg></p>
@@ -202,6 +217,11 @@ const logos = [
 
       <section class="dq-results" aria-labelledby="dq-results-title" data-locked="true" data-pending="true" data-dq-results data-rates={JSON.stringify({ coverages: COVERAGES, start: START, products })}>
         <h2 class="visually-hidden" id="dq-results-title">Your quote results</h2>
+        <div class="dq-ref">
+          <p class="dq-ref__label">Your Quote Request Number</p>
+          <p class="dq-ref__num" data-dq-ref>0123-0000</p>
+          <p class="dq-ref__note">Write this number down. Call <a href={phone.href}>{phone.display}</a> any time and give it to your agent to unlock your rates.</p>
+        </div>
         <p class="dq-sum__title">Quotes Prepared For</p>
         <dl class="dq-sum" aria-label="Your information">
           {customer.map(([k, v]) => (<div><dt>{k}</dt><dd data-dq-sum={k}>{v}</dd></div>))}
@@ -217,7 +237,7 @@ const logos = [
             <article class="dq-card" data-dq-slot>
               <p class="dq-card__price"><span class="dq-card__amount">$<span class="dq-lock" data-f="price">000.00</span></span><span class="dq-card__per">per month</span></p>
               <p class="dq-card__cov">$<span class="dq-lock" data-f="cov">00,000</span> Coverage</p>
-              <p class="dq-card__logo"><span class="dq-logo dq-lock" data-f="name">Insurance Company</span></p>
+              <p class="dq-card__logo"><img class="dq-card__img" data-f="logo" alt="" hidden /><span class="dq-logo" data-f="name">Insurance Company</span></p>
             </article>
           ))}
         </div>
@@ -226,9 +246,13 @@ const logos = [
             <article class="dq-card dq-card--small" data-dq-slot>
               <p class="dq-card__price"><span class="dq-card__amount">$<span class="dq-lock" data-f="price">000.00</span></span><span class="dq-card__per">per month</span></p>
               <p class="dq-card__cov">$<span class="dq-lock" data-f="cov">00,000</span> Coverage</p>
-              <p class="dq-card__logo"><span class="dq-logo dq-lock" data-f="name">Insurance Company</span></p>
+              <p class="dq-card__logo"><img class="dq-card__img" data-f="logo" alt="" hidden /><span class="dq-logo" data-f="name">Insurance Company</span></p>
             </article>
           ))}
+        </div>
+        <div class="dq-also">
+          <p class="dq-also__title">We Also Compared Rates From</p>
+          <ul class="dq-also__list">{alsoCompared.map((n) => <li>{n}</li>)}</ul>
         </div>
         <p class="dq-locked-note" data-dq-locked-note>Rates are locked until you connect with your agent.</p>
       </section>
@@ -254,7 +278,7 @@ const logos = [
   const logoBox = root.querySelector<HTMLElement>('[data-dq-logos]')!;
   const logoImgs = [...logoBox.querySelectorAll<HTMLImageElement>('img')];
   let logoTimer = 0;
-  type Product = { name: string; prices: number[]; cov?: number[] };
+  type Product = { name: string; logo?: string; prices: number[]; cov?: number[] };
   const RATES = JSON.parse(results.dataset.rates!) as { coverages: number[]; start: number; products: Product[] };
   const slotEls = [...results.querySelectorAll<HTMLElement>('[data-dq-slot]')];
   const covBtns = [...root.querySelectorAll<HTMLButtonElement>('[data-dq-cov]')];
@@ -268,14 +292,20 @@ const logos = [
       const p = sorted[i];
       el.querySelector<HTMLElement>('[data-f="price"]')!.textContent = money(p.prices[covIdx]);
       el.querySelector<HTMLElement>('[data-f="cov"]')!.textContent = (p.cov ? p.cov[covIdx] : RATES.coverages[covIdx]).toLocaleString('en-US');
-      el.querySelector<HTMLElement>('[data-f="name"]')!.textContent = p.name;
+      setName(el, p);
     });
+  }
+  function setName(el: HTMLElement, p: Product | null) {
+    const img = el.querySelector<HTMLImageElement>('[data-f="logo"]')!;
+    const name = el.querySelector<HTMLElement>('[data-f="name"]')!;
+    if (p?.logo) { img.src = `/images/carriers/${p.logo}`; img.alt = p.name; img.hidden = false; name.hidden = true; }
+    else { img.hidden = true; img.removeAttribute('src'); img.alt = ''; name.hidden = false; name.textContent = p ? p.name : 'Insurance Company'; }
   }
   function placeholders() {
     slotEls.forEach((el) => {
       el.querySelector<HTMLElement>('[data-f="price"]')!.textContent = '000.00';
       el.querySelector<HTMLElement>('[data-f="cov"]')!.textContent = '00,000';
-      el.querySelector<HTMLElement>('[data-f="name"]')!.textContent = 'Insurance Company';
+      setName(el, null);
     });
   }
   function setCoverage(i: number) {
@@ -285,6 +315,21 @@ const logos = [
     if (results.dataset.pending !== 'true') fill();
   }
   covBtns.forEach((b, i) => b.addEventListener('click', () => setCoverage(i)));
+  // Quote request number: the last 4 digits of the phone number, then today's month and day.
+  const refEl = root.querySelector<HTMLElement>('[data-dq-ref]')!;
+  const phoneInput = root.querySelector<HTMLInputElement>('#dq-phone')!;
+  const phoneSum = root.querySelector<HTMLElement>('[data-dq-sum="Phone"]')!;
+  function updateRef() {
+    const digits = phoneInput.value.replace(/\D/g, '');
+    const now = new Date();
+    const mmdd = String(now.getMonth() + 1).padStart(2, '0') + String(now.getDate()).padStart(2, '0');
+    refEl.textContent = `${digits.slice(-4).padStart(4, '0')}-${mmdd}`;
+  }
+  phoneInput.addEventListener('input', () => {
+    updateRef();
+    phoneSum.textContent = phoneInput.value.trim() || phoneSum.textContent;
+  });
+  updateRef();
   function cycleLogos(on: boolean) {
     window.clearInterval(logoTimer);
     logoImgs.forEach((img) => { img.hidden = true; img.classList.remove('is-in', 'is-out'); img.style.order = ''; });
@@ -331,6 +376,7 @@ const logos = [
     codeForm.hidden = true;
     codeForm.reset();
     codeMsg.textContent = '';
+    root.querySelector<HTMLElement>('[data-dq-text-msg]')!.textContent = '';
     root.querySelector<HTMLElement>('[data-dq-callback-note]')!.textContent = 'No obligation.';
     root.querySelector<HTMLElement>('[data-dq-callback2-note]')!.textContent = 'No obligation.';
     root.querySelector<HTMLButtonElement>('[data-dq-callback2]')!.disabled = false;
@@ -358,7 +404,7 @@ const logos = [
     later(() => (steps[2].dataset.state = 'done'), t3);
     if (avail === 'busy') {
       steps[3].hidden = true; // no call attempt when the agent is busy
-      later(() => show('busy'), after);
+      later(() => { show('busy'); codeForm.hidden = false; }, after);
       return;
     }
     later(() => { steps[3].dataset.state = 'active'; show('calling'); }, after);
@@ -387,6 +433,14 @@ const logos = [
   root.querySelector('[data-dq-callback]')!.addEventListener('click', (e) => {
     (e.currentTarget as HTMLButtonElement).disabled = true;
     root.querySelector<HTMLElement>('[data-dq-callback-note]')!.textContent = 'Callback requested (demo only: nothing was sent).';
+  });
+  root.querySelector('[data-dq-send]')!.addEventListener('click', () => {
+    const phone = (root.querySelector('#dq-phone') as HTMLInputElement).value.trim();
+    const digits = phone.replace(/\D/g, '');
+    const msg = root.querySelector<HTMLElement>('[data-dq-text-msg]')!;
+    msg.textContent = digits.length === 10 || (digits.length === 11 && digits[0] === '1')
+      ? `Code sent to ${phone} (demo only: no text was sent).`
+      : 'Please enter a 10-digit mobile number.';
   });
   root.querySelector('[data-dq-callback2]')!.addEventListener('click', (e) => {
     (e.currentTarget as HTMLButtonElement).disabled = true;
@@ -461,6 +515,12 @@ const logos = [
   .dq-btn-secondary { min-height: var(--tap-target); padding: 0 1rem; border: 1.5px solid #173f35; border-radius: 0.375rem; background: #fff; color: #173f35; font-weight: 700; cursor: pointer; }
 
   .dq-results { max-width: 60rem; margin: 0 auto; }
+  .dq-ref { margin: 0 auto var(--space-4); max-width: 36rem; padding: var(--space-3); border: 2px dashed #173f35; border-radius: 0.75rem; background: #fffbe6; text-align: center; }
+  .dq-ref p { margin: 0; }
+  .dq-ref__label { font-size: 1rem; font-weight: 700; color: #173f35; }
+  .dq-ref__num { font-size: 2.25rem; font-weight: 800; letter-spacing: 0.06em; color: #111; font-variant-numeric: tabular-nums; }
+  .dq-ref__note { font-size: 0.9375rem; color: #333; }
+  .dq-ref__note a { font-weight: 800; color: #173f35; white-space: nowrap; }
   .dq-sum__title { margin: 0 0 var(--space-2); text-align: center; font-size: 1.25rem; font-weight: 800; color: #173f35; }
   .dq-sum { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2); margin: 0 0 var(--space-4); padding: 0; }
   .dq-sum > div { background: var(--color-surface); border-radius: 0.5rem; padding: var(--space-2) var(--space-3); text-align: center; min-width: 0; }
@@ -491,7 +551,21 @@ const logos = [
   .dq-card__cov { font-size: 1.125rem; font-weight: 800; color: #173f35; }
   .dq-card__logo { display: flex; align-items: center; justify-content: center; width: 100%; height: 3rem; padding-top: var(--space-2); border-top: 1px solid var(--color-border); }
   .dq-logo { display: inline-flex; flex-direction: column; text-align: center; align-items: center; justify-content: center; padding: 0.5rem 1rem; border-radius: 0.375rem; background: #e3ece0; font-size: 1.125rem; font-weight: 800; color: #173f35; }
-  .dq-results .dq-logo.dq-lock { filter: blur(6px); }
+  .dq-card__img { max-width: 80%; max-height: 100%; object-fit: contain; }
+  .dq-card__img[hidden], .dq-logo[hidden] { display: none; }
+  .dq-card--small .dq-card__img { max-height: 2rem; }
+  .dq-also { margin-top: var(--space-4); text-align: center; }
+  .dq-also__title { margin: 0 0 var(--space-2); font-size: 1.125rem; font-weight: 800; color: #173f35; }
+  .dq-also__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.375rem 0.5rem; }
+  .dq-also__list li { padding: 0.25rem 0.625rem; border: 1px solid var(--color-border); border-radius: 999px; background: #fff; font-size: 0.9375rem; font-weight: 600; color: #173f35; }
+  .dq-text { display: grid; gap: 0.375rem; margin-bottom: var(--space-3); padding: var(--space-3); border: 1.5px solid #173f35; border-radius: 0.75rem; background: #f0f7f2; }
+  .dq-text__title { margin: 0; font-size: 1.25rem; font-weight: 800; color: #173f35; text-align: center; }
+  .dq-text p { margin: 0; }
+  .dq-keep { font-weight: 800; color: #173f35; }
+  .dq-text .dq-code__row { flex-wrap: wrap; }
+  .dq-text .dq-code__row input { flex: 1 1 12rem; min-width: 0; }
+  .dq-text .dq-code__row .dq-text__btn { flex: 1 1 auto; }
+  .dq-connect.dq-text__btn { flex: none; width: auto; min-height: var(--tap-target); padding: 0 1rem; font-size: 1rem; }
   .dq-cards--small { margin-top: var(--space-4); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
   @media (min-width: 40rem) { .dq-cards--small { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   @media (min-width: 52rem) { .dq-cards--small { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
