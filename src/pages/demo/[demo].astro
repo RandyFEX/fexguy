@@ -22,12 +22,10 @@ export function getStaticPaths() {
 
 const phone = { ...PAGE_PHONES.ctv, href: 'tel:+18886564648' };
 // Mock rates for the demonstration only (no carriers, no real pricing).
-const cards = [
-  { name: 'Insurance Company A', price: '$38.47' },
-  { name: 'Insurance Company B', price: '$41.12' },
-  { name: 'Insurance Company C', price: '$44.90' },
-];
-const more = ['$46.05', '$47.38', '$49.10', '$51.62', '$52.19', '$54.75', '$57.30', '$59.84', '$63.27', '$71.36'];
+// Mock rates, lowest to highest (no carriers, no real pricing); same coverage on every card.
+const coverage = '$10,000';
+const prices = ['$38.47', '$41.12', '$44.90', '$46.05', '$47.38', '$49.10', '$51.62', '$52.19', '$54.75', '$57.30', '$59.84', '$63.27', '$71.36'];
+const quotes = prices.map((price, i) => ({ price, name: `Insurance Co. ${String.fromCharCode(65 + i)}` }));
 const steps = ['Calculating your insurance rates', 'Comparing insurance companies', 'Checking agent availability'];
 ---
 
@@ -166,25 +164,33 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
       <section class="dq-results" aria-labelledby="dq-results-title" data-locked="true" data-dq-results>
         <h2 class="visually-hidden" id="dq-results-title">Your quote results (simulated)</h2>
         <div class="dq-cards">
-          {cards.map((c) => (
+          {quotes.slice(0, 3).map((q) => (
             <article class="dq-card">
-              <p class="dq-card__zip">Your Quote Expires At Midnight</p>
-              <p class="dq-card__logo"><span class="dq-lock">{c.name}</span></p>
-              <p class="dq-card__verified">Simulated Rate</p>
-              <p class="dq-card__price"><span class="dq-card__amount dq-lock">{c.price}</span><span class="dq-card__per">per month</span></p>
+              <p class="dq-card__price"><span class="dq-card__amount">$<span class="dq-lock">{q.price.slice(1)}</span></span><span class="dq-card__per">per month</span></p>
+              <p class="dq-card__cov">$<span class="dq-lock">{coverage.slice(1)}</span> Coverage</p>
               <div class="dq-meter">
                 <p class="dq-meter__title">Approval Potential</p>
                 <span class="dq-meter__bar" aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
                 <p class="dq-meter__level">High</p>
               </div>
+              <p class="dq-card__logo"><span class="dq-logo dq-lock">{q.name}</span></p>
             </article>
           ))}
         </div>
-        <ul class="dq-more" aria-label="10 more simulated quotes">
-          {more.map((p, i) => (
-            <li><span class="dq-lock">{`Insurance Company ${String.fromCharCode(68 + i)}`}</span><span class="dq-more__price dq-lock">{p}/mo</span></li>
+        <div class="dq-cards dq-cards--small" aria-label="10 more simulated quotes">
+          {quotes.slice(3).map((q) => (
+            <article class="dq-card dq-card--small">
+              <p class="dq-card__price"><span class="dq-card__amount">$<span class="dq-lock">{q.price.slice(1)}</span></span><span class="dq-card__per">per month</span></p>
+              <p class="dq-card__cov">$<span class="dq-lock">{coverage.slice(1)}</span> Coverage</p>
+              <div class="dq-meter">
+                <p class="dq-meter__title">Approval Potential</p>
+                <span class="dq-meter__bar" aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
+                <p class="dq-meter__level">High</p>
+              </div>
+              <p class="dq-card__logo"><span class="dq-logo dq-lock">{q.name}</span></p>
+            </article>
           ))}
-        </ul>
+        </div>
         <p class="dq-locked-note" data-dq-locked-note>Rates are locked until you connect with your agent.</p>
       </section>
     </div>
@@ -338,24 +344,36 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
   .dq-results { max-width: 60rem; margin: 0 auto; }
   .dq-cards { display: grid; gap: var(--space-4); }
   @media (min-width: 52rem) { .dq-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  .dq-card { display: flex; flex-direction: column; gap: var(--space-2); text-align: center; background: #fff; border: 1.5px solid #173f35; border-top: 8px solid #173f35; border-radius: 0.875rem; padding: var(--space-4); }
-  .dq-card__zip { padding: 0.375rem 0.5rem; border-radius: 0.5rem; background: #ffeb3b; color: #173f35; font-size: 0.9375rem; font-weight: 700; }
-  .dq-card__logo { display: flex; align-items: center; justify-content: center; height: 4rem; font-size: 1.25rem; font-weight: 800; color: #4a524e; }
-  .dq-card__verified { font-size: 1rem; font-weight: 800; color: var(--color-cta); }
+  .dq-card { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); text-align: center; background: #fff; border: 1.5px solid #173f35; border-top: 8px solid #173f35; border-radius: 0.875rem; padding: var(--space-4); }
   .dq-card__price { line-height: 1; }
   .dq-card__amount { display: block; font-size: 3.5rem; font-weight: 800; color: #111; letter-spacing: -0.01em; }
   .dq-card__per { display: block; margin-top: 0.25rem; font-size: 1rem; color: #4a524e; }
+  .dq-card__cov { font-size: 1.125rem; font-weight: 800; color: #173f35; }
+  .dq-card__logo { display: flex; align-items: center; justify-content: center; width: 100%; height: 3.5rem; padding-top: var(--space-2); border-top: 1px solid var(--color-border); }
+  .dq-logo { display: inline-flex; align-items: center; justify-content: center; padding: 0.5rem 1rem; border-radius: 0.375rem; background: #e3ece0; font-size: 1.125rem; font-weight: 800; color: #173f35; }
+  .dq-results .dq-logo.dq-lock { filter: blur(6px); }
+  .dq-cards--small { margin-top: var(--space-4); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
+  @media (min-width: 40rem) { .dq-cards--small { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (min-width: 52rem) { .dq-cards--small { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+  .dq-card--small { gap: 0.375rem; padding: var(--space-2); border-top-width: 5px; border-radius: 0.625rem; }
+  .dq-card--small .dq-card__amount { font-size: 1.75rem; }
+  .dq-card--small .dq-card__per { font-size: 0.8125rem; margin-top: 0.125rem; }
+  .dq-card--small .dq-card__cov { font-size: 0.875rem; }
+  .dq-card--small .dq-meter__title, .dq-card--small .dq-meter__level { font-size: 0.75rem; }
+  .dq-card--small .dq-meter__bar { width: min(100%, 7rem); gap: 2px; }
+  .dq-card--small .dq-meter__bar > span { height: 0.4375rem; }
+  .dq-card--small .dq-card__logo { height: 2.5rem; padding-top: 0.375rem; }
+  .dq-card--small .dq-logo { padding: 0.25rem 0.5rem; font-size: 0.875rem; }
   .dq-meter { display: grid; justify-items: center; gap: 0.25rem; }
   .dq-meter__title, .dq-meter__level { font-weight: 800; color: #2e7d32; line-height: 1.2; }
   .dq-meter__title { font-size: 0.9375rem; }
   .dq-meter__bar { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; width: min(100%, 13rem); }
   .dq-meter__bar > span { height: 0.625rem; border-radius: 3px; background: #2e7d32; }
   .dq-meter__bar > span:last-child { background: #8a908e; }
-  .dq-more { list-style: none; margin: var(--space-4) 0 0; padding: 0; display: grid; gap: 0.375rem; }
-  @media (min-width: 40rem) { .dq-more { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-4); } }
-  .dq-more li { display: flex; justify-content: space-between; padding: 0.625rem 0.875rem; border: 1px solid var(--color-border); border-radius: 0.5rem; background: #fff; font-weight: 700; color: #1c2b26; }
   .dq-locked-note { margin-top: var(--space-3) !important; text-align: center; font-weight: 700; color: #173f35; }
-  .dq-results[data-locked='true'] .dq-lock { filter: blur(9px); user-select: none; }
+  .dq-results[data-locked='true'] .dq-lock { filter: blur(13px); user-select: none; }
+  .dq-lock { display: inline-block; }
+  .dq-results[data-locked='true'] .dq-card__cov .dq-lock, .dq-results[data-locked='true'] .dq-card--small .dq-lock { filter: blur(6px); }
 
   @media (prefers-reduced-motion: reduce) {
     .dq-dots span, .dq-pulse, .dq-step[data-state='active'] .dq-step__icon { animation: none; }
