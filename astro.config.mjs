@@ -93,6 +93,8 @@ export default defineConfig({
           path !== '/facebook/' &&
           path !== '/free-quote/' &&
           path !== '/get-rates/' &&
+          // /demo/ pages are preview-only demonstrations (never built on Production).
+          !path.startsWith('/demo/') &&
           // /apply/ is the 10 Easy Questions application page (noindex; Randy, November 2026).
           path !== '/apply/' &&
           path !== '/help/' &&

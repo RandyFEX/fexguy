@@ -1,0 +1,364 @@
+---
+// /demo/live-quote/ (Randy, December 2026): a PREVIEW-ONLY demonstration of an
+// alternative post-submission quote experience that tries to reach the consumer
+// by phone before revealing prices. Everything on this page is simulated: agent
+// availability, the outbound call and its outcome, the progress steps and the
+// rates (mock figures, no carriers). It calls no API, collects nothing and sends
+// nothing. The only real action is CONNECT ME NOW, a plain tel: link the
+// visitor confirms in their own dialer. A production version must use real agent
+// availability and verified call outcomes, never these simulated messages.
+//
+// Never built on Production: getStaticPaths returns no page when VERCEL_ENV is
+// "production", so the URL is a real 404 there even if this branch is merged.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import HeaderLogo from '@/components/HeaderLogo.astro';
+import HeaderPhone from '@/components/HeaderPhone.astro';
+import { PAGE_PHONES } from '@/config/phones';
+
+export function getStaticPaths() {
+  if (process.env.VERCEL_ENV === 'production') return [];
+  return [{ params: { demo: 'live-quote' } }];
+}
+
+const phone = { ...PAGE_PHONES.ctv, href: 'tel:+18886564648' };
+// Mock rates for the demonstration only (no carriers, no real pricing).
+const cards = [
+  { name: 'Insurance Company A', price: '$38.47' },
+  { name: 'Insurance Company B', price: '$41.12' },
+  { name: 'Insurance Company C', price: '$44.90' },
+];
+const more = ['$46.05', '$47.38', '$49.10', '$51.62', '$52.19', '$54.75', '$57.30', '$59.84', '$63.27', '$71.36'];
+const steps = ['Calculating your insurance rates', 'Comparing insurance companies', 'Checking agent availability'];
+---
+
+<BaseLayout
+  title="Live Quote Demo | Funeral Funds"
+  robots="noindex, nofollow"
+  noindex={true}
+  canonical="/demo/live-quote/"
+  layout="landing"
+  preFooter={false}
+  stickyCall={false}
+  bodyClass="page-quote track-page-calls"
+>
+  <div class="qh-top">
+    <div class="container qh-top__inner">
+      <HeaderLogo>
+        <img
+          class="qh-top__logo"
+          src="/images/logo/funeral-funds-wordmark-800.webp"
+          srcset="/images/logo/funeral-funds-wordmark-400.webp 400w, /images/logo/funeral-funds-wordmark-800.webp 800w"
+          sizes="12rem"
+          width="1987"
+          height="285"
+          alt="Funeral Funds"
+          fetchpriority="high"
+        />
+      </HeaderLogo>
+      <div class="qh-top__right">
+        <p class="qh-secure">
+          <svg aria-hidden="true" viewBox="0 0 16 16" width="12" height="12" fill="currentColor"><path d="M8 1a3.5 3.5 0 0 0-3.5 3.5V7H4a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-.5V4.5A3.5 3.5 0 0 0 8 1Zm2 6H6V4.5a2 2 0 1 1 4 0V7Z" /></svg>
+          Secure Form
+        </p>
+        <HeaderPhone phone={phone} showLabel={false} />
+      </div>
+    </div>
+  </div>
+
+  <div class="dq" data-dq>
+    <div class="container">
+      <p class="dq-banner"><strong>DEMO ONLY.</strong> Agent availability, call attempts, call outcomes, progress and rates on this page are simulated. No calls are placed and no information is collected or sent.</p>
+
+      <details class="dq-controls" open>
+        <summary>Demo controls</summary>
+        <form class="dq-controls__form" data-dq-controls>
+          <fieldset>
+            <legend>Agent availability</legend>
+            <label><input type="radio" name="avail" value="available" checked /> Agent available</label>
+            <label><input type="radio" name="avail" value="busy" /> Agent busy</label>
+            <label><input type="radio" name="avail" value="closed" /> Outside business hours</label>
+          </fieldset>
+          <fieldset>
+            <legend>Outbound call outcome</legend>
+            <label><input type="radio" name="call" value="answered" /> Outbound call answered</label>
+            <label><input type="radio" name="call" value="voicemail" checked /> Outbound call went to voicemail</label>
+            <label><input type="radio" name="call" value="unanswered" /> Outbound call unanswered</label>
+          </fieldset>
+          <button type="submit" class="btn dq-btn-secondary">Restart Demo</button>
+        </form>
+      </details>
+
+      <h1 class="dq-title">Your 13 Personalized Quotes Are Ready!</h1>
+
+      <ol class="dq-steps" data-dq-steps>
+        {steps.map((s) => (
+          <li class="dq-step" data-state="waiting">
+            <span class="dq-step__icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5 6.5 12 13 4.5" /></svg>
+            </span>
+            <span class="dq-step__text">{s}<span class="dq-dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span></span>
+          </li>
+        ))}
+      </ol>
+
+      <div class="dq-status" role="status" aria-live="polite" data-dq-status>
+        <!-- Available, calling -->
+        <div class="dq-panel" data-dq-panel="calling" hidden>
+          <h2 class="dq-panel__title">Your Licensed Agent Is Available Now</h2>
+          <p>Your agent has received your information and is calling you now to review your personalized insurance rates.</p>
+          <p class="dq-calling"><span class="dq-pulse" aria-hidden="true"></span> Calling you now<span class="dq-dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span></p>
+        </div>
+        <!-- Answered -->
+        <div class="dq-panel" data-dq-panel="answered" hidden>
+          <h2 class="dq-panel__title">You're Connected With Your Agent</h2>
+          <p>Your agent is on the line and will review your personalized insurance rates with you. Ask your agent for your access code to unlock your rates.</p>
+        </div>
+        <!-- Voicemail -->
+        <div class="dq-panel" data-dq-panel="voicemail" hidden>
+          <h2 class="dq-panel__title">We Tried Calling You!</h2>
+          <p>Your agent tried calling you, but the call went to voicemail.</p>
+          <p>Click below to connect directly with your agent and unlock your personalized insurance rates.</p>
+          <a class="btn dq-connect" href={phone.href}>CONNECT ME NOW</a>
+          <p class="dq-connect__note">Live phone connection. No obligation.</p>
+        </div>
+        <!-- Unanswered -->
+        <div class="dq-panel" data-dq-panel="unanswered" hidden>
+          <h2 class="dq-panel__title">We Tried Calling You!</h2>
+          <p>Your agent tried calling you but could not reach you.</p>
+          <p>Click below to connect directly with your agent and unlock your personalized insurance rates.</p>
+          <a class="btn dq-connect" href={phone.href}>CONNECT ME NOW</a>
+          <p class="dq-connect__note">Live phone connection. No obligation.</p>
+        </div>
+        <!-- Busy -->
+        <div class="dq-panel" data-dq-panel="busy" hidden>
+          <h2 class="dq-panel__title">Your Agent Is Helping Another Family Right Now</h2>
+          <p>Request a callback and your agent will call you as soon as they are available to review your personalized insurance rates.</p>
+          <button type="button" class="btn dq-connect" data-dq-callback>REQUEST A CALLBACK</button>
+          <p class="dq-connect__note" data-dq-callback-note>No obligation.</p>
+        </div>
+        <!-- Outside business hours -->
+        <div class="dq-panel" data-dq-panel="closed" hidden>
+          <h2 class="dq-panel__title">Our Licensed Agents Are Currently Offline</h2>
+          <p>Schedule a call and your agent will review your personalized insurance rates with you at a time that works for you.</p>
+          <form class="dq-schedule" data-dq-schedule>
+            <label for="dq-slot">Choose a time</label>
+            <select id="dq-slot" name="slot">
+              <option>Tomorrow, 9:00 AM</option>
+              <option>Tomorrow, 11:00 AM</option>
+              <option>Tomorrow, 2:00 PM</option>
+              <option>Tomorrow, 4:00 PM</option>
+            </select>
+            <button type="submit" class="btn dq-connect">SCHEDULE A CALL</button>
+          </form>
+          <p class="dq-connect__note" data-dq-schedule-note>No obligation.</p>
+        </div>
+      </div>
+
+      <form class="dq-code" data-dq-code hidden>
+        <label for="dq-code-input">Have an access code?</label>
+        <div class="dq-code__row">
+          <input id="dq-code-input" name="code" inputmode="numeric" autocomplete="off" maxlength="6" aria-describedby="dq-code-msg" />
+          <button type="submit" class="btn dq-btn-secondary">Unlock Rates</button>
+        </div>
+        <p id="dq-code-msg" class="dq-code__msg" role="alert" data-dq-code-msg></p>
+      </form>
+
+      <section class="dq-results" aria-labelledby="dq-results-title" data-locked="true" data-dq-results>
+        <h2 class="visually-hidden" id="dq-results-title">Your quote results (simulated)</h2>
+        <div class="dq-cards">
+          {cards.map((c) => (
+            <article class="dq-card">
+              <p class="dq-card__zip">Your Quote Expires At Midnight</p>
+              <p class="dq-card__logo"><span class="dq-lock">{c.name}</span></p>
+              <p class="dq-card__verified">Simulated Rate</p>
+              <p class="dq-card__price"><span class="dq-card__amount dq-lock">{c.price}</span><span class="dq-card__per">per month</span></p>
+              <div class="dq-meter">
+                <p class="dq-meter__title">Approval Potential</p>
+                <span class="dq-meter__bar" aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
+                <p class="dq-meter__level">High</p>
+              </div>
+            </article>
+          ))}
+        </div>
+        <ul class="dq-more" aria-label="10 more simulated quotes">
+          {more.map((p, i) => (
+            <li><span class="dq-lock">{`Insurance Company ${String.fromCharCode(68 + i)}`}</span><span class="dq-more__price dq-lock">{p}/mo</span></li>
+          ))}
+        </ul>
+        <p class="dq-locked-note" data-dq-locked-note>Rates are locked until you connect with your agent.</p>
+      </section>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-dq]')!;
+  const controls = root.querySelector<HTMLFormElement>('[data-dq-controls]')!;
+  const steps = [...root.querySelectorAll<HTMLElement>('.dq-step')];
+  const panels = new Map([...root.querySelectorAll<HTMLElement>('[data-dq-panel]')].map((p) => [p.dataset.dqPanel!, p]));
+  const codeForm = root.querySelector<HTMLFormElement>('[data-dq-code]')!;
+  const codeMsg = root.querySelector<HTMLElement>('[data-dq-code-msg]')!;
+  const results = root.querySelector<HTMLElement>('[data-dq-results]')!;
+  const lockedNote = root.querySelector<HTMLElement>('[data-dq-locked-note]')!;
+  const DEMO_CODE = '222';
+  const STEP_MS = 1300;
+  const CALL_MS = 4000;
+  let timers: number[] = [];
+  const later = (fn: () => void, ms: number) => timers.push(window.setTimeout(fn, ms));
+
+  function show(name: string | null) {
+    for (const [k, p] of panels) p.hidden = k !== name;
+  }
+  function lock(on: boolean) {
+    results.dataset.locked = String(on);
+    lockedNote.hidden = !on;
+  }
+  function run() {
+    timers.forEach(clearTimeout);
+    timers = [];
+    const data = new FormData(controls);
+    const avail = String(data.get('avail'));
+    const call = String(data.get('call'));
+    show(null);
+    lock(true);
+    codeForm.hidden = true;
+    codeForm.reset();
+    codeMsg.textContent = '';
+    root.querySelector<HTMLElement>('[data-dq-callback-note]')!.textContent = 'No obligation.';
+    root.querySelector<HTMLElement>('[data-dq-schedule-note]')!.textContent = 'No obligation.';
+    root.querySelector<HTMLButtonElement>('[data-dq-callback]')!.disabled = false;
+    steps.forEach((s) => (s.dataset.state = 'waiting'));
+    steps.forEach((s, i) => {
+      later(() => (s.dataset.state = 'active'), i * STEP_MS);
+      later(() => (s.dataset.state = 'done'), (i + 1) * STEP_MS);
+    });
+    const after = steps.length * STEP_MS + 300;
+    if (avail === 'busy' || avail === 'closed') {
+      later(() => {
+        show(avail);
+        // Outside business hours, every price stays locked (no access code).
+        codeForm.hidden = avail === 'closed';
+      }, after);
+      return;
+    }
+    later(() => show('calling'), after);
+    later(() => {
+      show(call);
+      codeForm.hidden = false;
+    }, after + CALL_MS);
+  }
+
+  controls.addEventListener('submit', (e) => {
+    e.preventDefault();
+    run();
+  });
+  controls.addEventListener('change', run);
+  codeForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const v = (codeForm.elements.namedItem('code') as HTMLInputElement).value.trim();
+    if (v === DEMO_CODE) {
+      lock(false);
+      codeMsg.textContent = 'Rates unlocked (simulated).';
+    } else {
+      codeMsg.textContent = 'That code is not correct. Please try again.';
+    }
+  });
+  root.querySelector('[data-dq-callback]')!.addEventListener('click', (e) => {
+    (e.currentTarget as HTMLButtonElement).disabled = true;
+    root.querySelector<HTMLElement>('[data-dq-callback-note]')!.textContent = 'Callback requested (demo only: nothing was sent).';
+  });
+  root.querySelector<HTMLFormElement>('[data-dq-schedule]')!.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const slot = (root.querySelector('#dq-slot') as HTMLSelectElement).value;
+    root.querySelector<HTMLElement>('[data-dq-schedule-note]')!.textContent = `Call scheduled for ${slot} (demo only: nothing was sent).`;
+  });
+  run();
+</script>
+
+<style>
+  .qh-top { background: #fff; border-bottom: 1px solid var(--color-border); }
+  .qh-top__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding-block: var(--space-2); }
+  .qh-top__logo { display: block; width: clamp(8.5rem, 30vw, 12rem); height: auto; }
+  .qh-top__right { display: flex; flex-direction: column; align-items: flex-end; gap: 0.125rem; }
+  .qh-secure { margin: 0; display: inline-flex; align-items: center; gap: 0.25rem; font-size: 0.75rem; font-weight: 700; color: var(--color-text-muted); }
+  .qh-top__right :global(.header-phone) { min-height: 0; font-size: 1rem; }
+
+  .dq { padding-block: var(--space-4) var(--space-6); background: var(--color-bg, #fff); }
+  .dq p { margin: 0; }
+  .dq-banner { max-width: 60rem; margin: 0 auto var(--space-3) !important; padding: 0.5rem 0.75rem; border: 1px dashed #8a908e; border-radius: 0.5rem; font-size: 0.8125rem; line-height: 1.4; color: var(--color-text-muted); background: #f6f7f6; }
+  .dq-controls { max-width: 60rem; margin: 0 auto var(--space-4); border: 1px solid var(--color-border); border-radius: 0.5rem; background: #f6f7f6; font-size: 0.875rem; }
+  .dq-controls summary { padding: 0.5rem 0.75rem; font-weight: 700; cursor: pointer; min-height: var(--tap-target); display: flex; align-items: center; }
+  .dq-controls__form { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: flex-end; padding: 0 0.75rem 0.75rem; }
+  .dq-controls fieldset { margin: 0; padding: 0.25rem 0.5rem 0.5rem; border: 1px solid var(--color-border); border-radius: 0.375rem; display: grid; gap: 0.125rem; }
+  .dq-controls legend { font-weight: 700; padding-inline: 0.25rem; }
+  .dq-controls label { display: flex; align-items: center; gap: 0.375rem; min-height: 2rem; }
+
+  .dq-title { margin: 0 auto var(--space-3); max-width: 40rem; text-align: center; font-size: clamp(1.625rem, 5vw, 2.25rem); line-height: 1.2; color: #173f35; }
+
+  .dq-steps { list-style: none; margin: 0 auto var(--space-4); padding: 0; max-width: 24rem; display: grid; gap: 0.5rem; }
+  .dq-step { display: flex; align-items: center; gap: 0.625rem; font-size: 1.0625rem; font-weight: 600; color: var(--color-text-muted); }
+  .dq-step__icon { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; border: 2px solid #c9cfcc; color: transparent; transition: background 0.2s, border-color 0.2s, color 0.2s; }
+  .dq-step[data-state='active'] { color: #173f35; }
+  .dq-step[data-state='active'] .dq-step__icon { border-color: #2e7d32; border-right-color: transparent; animation: dq-spin 0.8s linear infinite; }
+  .dq-step[data-state='done'] { color: #173f35; }
+  .dq-step[data-state='done'] .dq-step__icon { background: #2e7d32; border-color: #2e7d32; color: #fff; }
+  .dq-dots { display: none; }
+  .dq-step[data-state='active'] .dq-dots, .dq-calling .dq-dots { display: inline; }
+  .dq-dots span { animation: dq-blink 1.2s infinite both; }
+  .dq-dots span:nth-child(2) { animation-delay: 0.2s; }
+  .dq-dots span:nth-child(3) { animation-delay: 0.4s; }
+  @keyframes dq-blink { 0%, 80%, 100% { opacity: 0; } 40% { opacity: 1; } }
+  @keyframes dq-spin { to { transform: rotate(360deg); } }
+
+  .dq-status { max-width: 36rem; margin: 0 auto; }
+  .dq-panel { margin-bottom: var(--space-4); padding: var(--space-4); border: 1.5px solid #173f35; border-top: 8px solid #173f35; border-radius: 0.875rem; background: #f0f7f2; text-align: center; display: grid; gap: 0.625rem; }
+  .dq-panel[hidden] { display: none; }
+  .dq-panel__title { margin: 0; font-size: 1.5rem; line-height: 1.2; color: #173f35; }
+  .dq-panel p { font-size: 1.0625rem; line-height: 1.45; color: #1c2b26; }
+  .dq-calling { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; font-weight: 700; color: #173f35 !important; }
+  .dq-pulse { width: 0.75rem; height: 0.75rem; border-radius: 50%; background: #2e7d32; animation: dq-pulse 1.2s ease-out infinite; }
+  @keyframes dq-pulse { 0% { box-shadow: 0 0 0 0 rgba(46, 125, 50, 0.6); } 100% { box-shadow: 0 0 0 0.75rem rgba(46, 125, 50, 0); } }
+  .dq-connect { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 3.5rem; margin-top: 0.25rem; border: 0; border-radius: 0.5rem; background: #173f35; color: #fff; font-size: 1.375rem; font-weight: 800; letter-spacing: 0.02em; text-decoration: none; cursor: pointer; }
+  .dq-connect:hover { filter: brightness(1.15); }
+  .dq-connect:disabled { opacity: 0.6; cursor: default; filter: none; }
+  .dq-connect__note { font-size: 0.9375rem !important; font-weight: 600; color: #4a524e !important; }
+  .dq-schedule { display: grid; gap: 0.5rem; text-align: left; }
+  .dq-schedule label { font-weight: 700; }
+  .dq-schedule select { min-height: var(--tap-target); padding: 0 0.5rem; border: 1px solid #8a908e; border-radius: 0.375rem; font: inherit; }
+
+  .dq-code { max-width: 36rem; margin: 0 auto var(--space-4); display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.375rem; }
+  .dq-code .dq-btn-secondary { flex: none; }
+  .dq-code[hidden] { display: none; }
+  .dq-code label { font-weight: 700; color: #173f35; }
+  .dq-code__row { display: flex; gap: 0.5rem; }
+  .dq-code input { flex: 1; min-width: 0; width: 100%; min-height: var(--tap-target); padding: 0 0.75rem; border: 1.5px solid #8a908e; border-radius: 0.375rem; font: inherit; font-size: 1.125rem; letter-spacing: 0.15em; }
+  .dq-code__msg { min-height: 1.4em; font-size: 0.9375rem; font-weight: 600; color: #173f35; }
+  .dq-btn-secondary { min-height: var(--tap-target); padding: 0 1rem; border: 1.5px solid #173f35; border-radius: 0.375rem; background: #fff; color: #173f35; font-weight: 700; cursor: pointer; }
+
+  .dq-results { max-width: 60rem; margin: 0 auto; }
+  .dq-cards { display: grid; gap: var(--space-4); }
+  @media (min-width: 52rem) { .dq-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .dq-card { display: flex; flex-direction: column; gap: var(--space-2); text-align: center; background: #fff; border: 1.5px solid #173f35; border-top: 8px solid #173f35; border-radius: 0.875rem; padding: var(--space-4); }
+  .dq-card__zip { padding: 0.375rem 0.5rem; border-radius: 0.5rem; background: #ffeb3b; color: #173f35; font-size: 0.9375rem; font-weight: 700; }
+  .dq-card__logo { display: flex; align-items: center; justify-content: center; height: 4rem; font-size: 1.25rem; font-weight: 800; color: #4a524e; }
+  .dq-card__verified { font-size: 1rem; font-weight: 800; color: var(--color-cta); }
+  .dq-card__price { line-height: 1; }
+  .dq-card__amount { display: block; font-size: 3.5rem; font-weight: 800; color: #111; letter-spacing: -0.01em; }
+  .dq-card__per { display: block; margin-top: 0.25rem; font-size: 1rem; color: #4a524e; }
+  .dq-meter { display: grid; justify-items: center; gap: 0.25rem; }
+  .dq-meter__title, .dq-meter__level { font-weight: 800; color: #2e7d32; line-height: 1.2; }
+  .dq-meter__title { font-size: 0.9375rem; }
+  .dq-meter__bar { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; width: min(100%, 13rem); }
+  .dq-meter__bar > span { height: 0.625rem; border-radius: 3px; background: #2e7d32; }
+  .dq-meter__bar > span:last-child { background: #8a908e; }
+  .dq-more { list-style: none; margin: var(--space-4) 0 0; padding: 0; display: grid; gap: 0.375rem; }
+  @media (min-width: 40rem) { .dq-more { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-4); } }
+  .dq-more li { display: flex; justify-content: space-between; padding: 0.625rem 0.875rem; border: 1px solid var(--color-border); border-radius: 0.5rem; background: #fff; font-weight: 700; color: #1c2b26; }
+  .dq-locked-note { margin-top: var(--space-3) !important; text-align: center; font-weight: 700; color: #173f35; }
+  .dq-results[data-locked='true'] .dq-lock { filter: blur(9px); user-select: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dq-dots span, .dq-pulse, .dq-step[data-state='active'] .dq-step__icon { animation: none; }
+    .dq-dots span { opacity: 1; }
+  }
+</style>
