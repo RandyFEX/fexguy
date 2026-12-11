@@ -26,7 +26,9 @@ const phone = { ...PAGE_PHONES.ctv, href: 'tel:+18886564648' };
 const coverage = '$10,000';
 // Monthly premiums for a 60-year-old male, non-tobacco, $10,000, monthly
 // (TX representative rates), from the carriers' own rate tables (Randy's
-// private knowledge base). Preview demo only. gi = guaranteed issue.
+// private knowledge base; Colonial Penn from the site's own unit table, the
+// same calculation as the live comparison). Preview demo only.
+// gi = guaranteed issue; cov = coverage when it isn't exactly $10,000.
 const quotes = [
   { price: '$41.74', name: 'Trinity Life / Family Benefit Life', plan: 'Golden Eagle Simplified Issue' },
   { price: '$45.16', name: 'Aflac', plan: 'Final Expense Preferred Level' },
@@ -40,7 +42,7 @@ const quotes = [
   { price: '$68.14', name: 'Corebridge Financial', plan: 'Guaranteed Issue Whole Life', gi: true },
   { price: '$68.31', name: 'American Amicable', plan: 'Senior Choice Return of Premium' },
   { price: '$73.98', name: 'Aflac', plan: 'Final Expense Modified' },
-  { price: '$77.83', name: 'Guarantee Trust Life', plan: 'Heritage Plan Graded' },
+  { price: '$89.55', name: 'Colonial Penn', plan: 'Guaranteed Acceptance, 9 units', gi: true, cov: '$10,503' },
 ];
 const steps = ['Calculating your insurance rates', 'Comparing insurance companies', 'Checking agent availability'];
 ---
@@ -183,7 +185,7 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
           {quotes.slice(0, 3).map((q) => (
             <article class="dq-card">
               <p class="dq-card__price"><span class="dq-card__amount">$<span class="dq-lock">{q.price.slice(1)}</span></span><span class="dq-card__per">per month</span></p>
-              <p class="dq-card__cov">$<span class="dq-lock">{coverage.slice(1)}</span> Coverage</p>
+              <p class="dq-card__cov">$<span class="dq-lock">{(q.cov ?? coverage).slice(1)}</span> Coverage</p>
               <div class="dq-meter">
                 <p class="dq-meter__title">Approval Potential</p>
                 <span class={q.gi ? 'dq-meter__bar dq-meter__bar--full' : 'dq-meter__bar'} aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
@@ -197,7 +199,7 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
           {quotes.slice(3).map((q) => (
             <article class="dq-card dq-card--small">
               <p class="dq-card__price"><span class="dq-card__amount">$<span class="dq-lock">{q.price.slice(1)}</span></span><span class="dq-card__per">per month</span></p>
-              <p class="dq-card__cov">$<span class="dq-lock">{coverage.slice(1)}</span> Coverage</p>
+              <p class="dq-card__cov">$<span class="dq-lock">{(q.cov ?? coverage).slice(1)}</span> Coverage</p>
               <div class="dq-meter">
                 <p class="dq-meter__title">Approval Potential</p>
                 <span class={q.gi ? 'dq-meter__bar dq-meter__bar--full' : 'dq-meter__bar'} aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
