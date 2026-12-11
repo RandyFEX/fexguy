@@ -24,8 +24,24 @@ const phone = { ...PAGE_PHONES.ctv, href: 'tel:+18886564648' };
 // Mock rates for the demonstration only (no carriers, no real pricing).
 // Mock rates, lowest to highest (no carriers, no real pricing); same coverage on every card.
 const coverage = '$10,000';
-const prices = ['$38.47', '$41.12', '$44.90', '$46.05', '$47.38', '$49.10', '$51.62', '$52.19', '$54.75', '$57.30', '$59.84', '$63.27', '$71.36'];
-const quotes = prices.map((price, i) => ({ price, name: `Insurance Co. ${String.fromCharCode(65 + i)}` }));
+// Monthly premiums for a 60-year-old male, non-tobacco, $10,000, monthly
+// (TX representative rates), from the carriers' own rate tables (Randy's
+// private knowledge base). Preview demo only. gi = guaranteed issue.
+const quotes = [
+  { price: '$41.74', name: 'Trinity Life / Family Benefit Life', plan: 'Golden Eagle Simplified Issue' },
+  { price: '$45.16', name: 'Aflac', plan: 'Final Expense Preferred Level' },
+  { price: '$46.39', name: 'Transamerica', plan: 'FE Express Solution (Premier)' },
+  { price: '$47.05', name: 'American Amicable', plan: 'Senior Choice Immediate' },
+  { price: '$51.10', name: 'CVS / Aetna', plan: 'Accendo Final Expense Preferred' },
+  { price: '$58.88', name: 'American Amicable', plan: 'Senior Choice Graded' },
+  { price: '$59.16', name: 'Aflac', plan: 'Final Expense Standard Level' },
+  { price: '$63.89', name: 'Gerber Life', plan: 'Guaranteed Life', gi: true },
+  { price: '$67.72', name: 'Trinity Life / Family Benefit Life', plan: 'Golden Eagle Graded' },
+  { price: '$68.14', name: 'Corebridge Financial', plan: 'Guaranteed Issue Whole Life', gi: true },
+  { price: '$68.31', name: 'American Amicable', plan: 'Senior Choice Return of Premium' },
+  { price: '$73.98', name: 'Aflac', plan: 'Final Expense Modified' },
+  { price: '$77.83', name: 'Guarantee Trust Life', plan: 'Heritage Plan Graded' },
+];
 const steps = ['Calculating your insurance rates', 'Comparing insurance companies', 'Checking agent availability'];
 ---
 
@@ -65,7 +81,7 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
 
   <div class="dq" data-dq>
     <div class="container">
-      <p class="dq-banner"><strong>DEMO ONLY.</strong> Agent availability, call attempts, call outcomes, progress and rates on this page are simulated. No calls are placed and no information is collected or sent.</p>
+      <p class="dq-banner"><strong>DEMO ONLY.</strong> Agent availability, call attempts, call outcomes and progress on this page are simulated. No calls are placed and no information is collected or sent. Rates shown: male, age 60, non-tobacco, $10,000, monthly, Texas representative rates.</p>
 
       <details class="dq-controls" open>
         <summary>Demo controls</summary>
@@ -162,7 +178,7 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
       </form>
 
       <section class="dq-results" aria-labelledby="dq-results-title" data-locked="true" data-dq-results>
-        <h2 class="visually-hidden" id="dq-results-title">Your quote results (simulated)</h2>
+        <h2 class="visually-hidden" id="dq-results-title">Your quote results</h2>
         <div class="dq-cards">
           {quotes.slice(0, 3).map((q) => (
             <article class="dq-card">
@@ -170,22 +186,22 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
               <p class="dq-card__cov">$<span class="dq-lock">{coverage.slice(1)}</span> Coverage</p>
               <div class="dq-meter">
                 <p class="dq-meter__title">Approval Potential</p>
-                <span class="dq-meter__bar" aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
-                <p class="dq-meter__level">High</p>
+                <span class={q.gi ? 'dq-meter__bar dq-meter__bar--full' : 'dq-meter__bar'} aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
+                <p class="dq-meter__level">{q.gi ? '100% Guaranteed' : 'High'}</p>
               </div>
               <p class="dq-card__logo"><span class="dq-logo dq-lock">{q.name}</span></p>
             </article>
           ))}
         </div>
-        <div class="dq-cards dq-cards--small" aria-label="10 more simulated quotes">
+        <div class="dq-cards dq-cards--small" aria-label="10 more quotes">
           {quotes.slice(3).map((q) => (
             <article class="dq-card dq-card--small">
               <p class="dq-card__price"><span class="dq-card__amount">$<span class="dq-lock">{q.price.slice(1)}</span></span><span class="dq-card__per">per month</span></p>
               <p class="dq-card__cov">$<span class="dq-lock">{coverage.slice(1)}</span> Coverage</p>
               <div class="dq-meter">
                 <p class="dq-meter__title">Approval Potential</p>
-                <span class="dq-meter__bar" aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
-                <p class="dq-meter__level">High</p>
+                <span class={q.gi ? 'dq-meter__bar dq-meter__bar--full' : 'dq-meter__bar'} aria-hidden="true"><span /><span /><span /><span /><span /><span /></span>
+                <p class="dq-meter__level">{q.gi ? '100% Guaranteed' : 'High'}</p>
               </div>
               <p class="dq-card__logo"><span class="dq-logo dq-lock">{q.name}</span></p>
             </article>
@@ -206,7 +222,7 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
   const codeMsg = root.querySelector<HTMLElement>('[data-dq-code-msg]')!;
   const results = root.querySelector<HTMLElement>('[data-dq-results]')!;
   const lockedNote = root.querySelector<HTMLElement>('[data-dq-locked-note]')!;
-  const DEMO_CODE = '222';
+  const DEMO_CODE = '111';
   const STEP_MS = 1300;
   const CALL_MS = 4000;
   let timers: number[] = [];
@@ -264,7 +280,7 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
     const v = (codeForm.elements.namedItem('code') as HTMLInputElement).value.trim();
     if (v === DEMO_CODE) {
       lock(false);
-      codeMsg.textContent = 'Rates unlocked (simulated).';
+      codeMsg.textContent = 'Rates unlocked.';
     } else {
       codeMsg.textContent = 'That code is not correct. Please try again.';
     }
@@ -350,7 +366,7 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
   .dq-card__per { display: block; margin-top: 0.25rem; font-size: 1rem; color: #4a524e; }
   .dq-card__cov { font-size: 1.125rem; font-weight: 800; color: #173f35; }
   .dq-card__logo { display: flex; align-items: center; justify-content: center; width: 100%; height: 3.5rem; padding-top: var(--space-2); border-top: 1px solid var(--color-border); }
-  .dq-logo { display: inline-flex; align-items: center; justify-content: center; padding: 0.5rem 1rem; border-radius: 0.375rem; background: #e3ece0; font-size: 1.125rem; font-weight: 800; color: #173f35; }
+  .dq-logo { display: inline-flex; flex-direction: column; text-align: center; align-items: center; justify-content: center; padding: 0.5rem 1rem; border-radius: 0.375rem; background: #e3ece0; font-size: 1.125rem; font-weight: 800; color: #173f35; }
   .dq-results .dq-logo.dq-lock { filter: blur(6px); }
   .dq-cards--small { margin-top: var(--space-4); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
   @media (min-width: 40rem) { .dq-cards--small { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -370,6 +386,7 @@ const steps = ['Calculating your insurance rates', 'Comparing insurance companie
   .dq-meter__bar { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; width: min(100%, 13rem); }
   .dq-meter__bar > span { height: 0.625rem; border-radius: 3px; background: #2e7d32; }
   .dq-meter__bar > span:last-child { background: #8a908e; }
+  .dq-meter__bar--full > span:last-child { background: #2e7d32; }
   .dq-locked-note { margin-top: var(--space-3) !important; text-align: center; font-weight: 700; color: #173f35; }
   .dq-results[data-locked='true'] .dq-lock { filter: blur(13px); user-select: none; }
   .dq-lock { display: inline-block; }
