@@ -162,8 +162,8 @@ const logos = [
         </div>
         <!-- Voicemail -->
         <div class="dq-panel" data-dq-panel="voicemail" hidden>
-          <h2 class="dq-panel__title">We tried calling you, but it went to voicemail.</h2>
-          <p class="dq-keep">Keep this page open and connect with a live agent for your code.</p>
+          <h2 class="dq-panel__title">Our System Couldn't Connect With You. Let's Skip Voicemail.</h2>
+          <p class="dq-keep">Connect directly with your agent now to unlock your personalized rates.</p>
           <label class="dq-consent"><input type="checkbox" data-dq-consent /> <span>By checking this box, I agree to receive calls and SMS text messages from Funeral Funds about my insurance request, according to the <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
           <a class="btn dq-connect" href={phone.href} data-dq-connect aria-disabled="true">CONNECT NOW</a>
           <p class="dq-consent__msg" role="alert" data-dq-consent-msg></p>
@@ -203,11 +203,10 @@ const logos = [
 
       <form class="dq-code" data-dq-code hidden>
         <fieldset class="dq-qrn" aria-describedby="dq-code-msg">
-          <legend>Enter Your Quote Request Number</legend>
+          <legend>Enter the Access Code Your Agent Provided</legend>
           <div class="dq-boxes"><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 1 of 8" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 2 of 8" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 3 of 8" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 4 of 8" /><span class="dq-dash" aria-hidden="true">-</span><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 5 of 8" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 6 of 8" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 7 of 8" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 8 of 8" /></div>
         </fieldset>
         <p class="dq-qrn__note">Write this number down: <a href={phone.href}>{phone.display}</a>. Call us in the next 72 hours and we'll unlock those rates for you.</p>
-        <button type="submit" class="btn dq-btn-secondary dq-qrn__btn">Unlock Rates</button>
         <p id="dq-code-msg" class="dq-code__msg" role="alert" data-dq-code-msg></p>
       </form>
 
@@ -316,10 +315,22 @@ const logos = [
   root.querySelector<HTMLElement>('[data-dq-demo-code]')!.textContent = quoteNumber().replace(/^(\d{4})/, '$1-');
   // Digit boxes: one digit each, move forward on entry, back on Backspace, paste fills them all.
   const boxes = [...root.querySelectorAll<HTMLInputElement>('[data-dq-box]')];
+  // Checks the code as soon as all eight digits are in.
+  const checkCode = () => {
+    const v = boxes.map((b) => b.value).join('');
+    if (v.length < 8) { codeMsg.textContent = ''; return; }
+    if (v === quoteNumber()) {
+      lock(false);
+      codeMsg.textContent = 'Rates unlocked.';
+    } else {
+      codeMsg.textContent = 'That quote request number is not correct. Please try again.';
+    }
+  };
   boxes.forEach((box, i) => {
     box.addEventListener('input', () => {
       box.value = box.value.replace(/\D/g, '').slice(-1);
       if (box.value && boxes[i + 1]) boxes[i + 1].focus();
+      checkCode();
     });
     box.addEventListener('keydown', (e) => {
       if (e.key === 'Backspace' && !box.value && boxes[i - 1]) boxes[i - 1].focus();
@@ -330,6 +341,7 @@ const logos = [
       e.preventDefault();
       [...digits].forEach((d, j) => (boxes[i + j].value = d));
       boxes[Math.min(i + digits.length, 7)].focus();
+      checkCode();
     });
   });
   // Connect needs the text-consent box checked; the plain link below it does not.
@@ -445,13 +457,7 @@ const logos = [
   controls.addEventListener('change', run);
   codeForm.addEventListener('submit', (e) => {
     e.preventDefault();
-    const v = boxes.map((b) => b.value).join('');
-    if (v === quoteNumber()) {
-      lock(false);
-      codeMsg.textContent = 'Rates unlocked.';
-    } else {
-      codeMsg.textContent = 'That quote request number is not correct. Please try again.';
-    }
+    checkCode();
   });
   root.querySelector('[data-dq-callback]')!.addEventListener('click', (e) => {
     (e.currentTarget as HTMLButtonElement).disabled = true;
