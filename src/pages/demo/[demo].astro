@@ -67,7 +67,7 @@ const steps = [
   { text: 'Comparing your insurance companies', fail: false },
   { text: 'Preparing your insurance quotes', fail: false, orbs: true },
   { text: 'Voicemail option unavailable', fail: true },
-  { text: 'Preparing a text message solution', fail: false, count: true, gear: true, doneText: 'Solution found!' },
+  { text: 'Preparing a text message solution', fail: false, count: true, gear: true, doneText: 'Solution found! Follow instructions below.' },
 ];
 // Demo master access code (the agent gives it on the call or by text).
 const ACCESS_CODE = '369';
@@ -157,18 +157,25 @@ const logos = [
         ))}
       </ol>
 
+      <div class="dq-sumwrap" data-dq-sumwrap hidden>
+        <p class="dq-sum__title">Quotes Prepared For</p>
+        <dl class="dq-sum" aria-label="Your information">
+          {customer.map(([k, v]) => (<div><dt>{k}</dt><dd data-dq-sum={k}>{v}</dd></div>))}
+        </dl>
+      </div>
+
       <div class="dq-access-wrap" data-dq-access hidden data-code={ACCESS_CODE} data-sms={SMS_NUMBER ?? ''}>
         <div class="dq-access">
           <p class="dq-access__step">Step 1: Write Down These Numbers</p>
           <p class="dq-access__ref"><span data-dq-ref></span><span class="dq-access__sep" aria-hidden="true"></span><a href={phone.href}>{phone.display}</a></p>
           <p class="dq-access__step">Step 2: Text Us For Your Access Code</p>
-          <a class="btn dq-textbtn" href="#" data-dq-text><span class="dq-textbtn__main">TEXT ME MY ACCESS CODE</span><span class="dq-textbtn__sub">Touch this area for a pre-formatted text, then hit Send on your phone.</span></a>
+          <a class="btn dq-textbtn" href="#" data-dq-text><span class="dq-textbtn__main">TEXT ME A CODE TO UNLOCK MY QUOTES</span><span class="dq-textbtn__sub">Tap this button, then tap Send on your cell phone.</span></a>
           <form class="dq-code" data-dq-code>
+            <p class="dq-wait" data-dq-wait>Waiting for your access code...<span class="dq-orbs dq-wait__orbs" aria-hidden="true"><span></span><span></span><span></span></span></p>
             <fieldset class="dq-qrn" aria-describedby="dq-code-msg">
               <legend>Enter Your Access Code</legend>
               <div class="dq-boxes"><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 1 of 3" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 2 of 3" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 3 of 3" /></div>
             </fieldset>
-            <p class="dq-wait" data-dq-wait>Waiting for your access code<span class="dq-wait__dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span></p>
             <p id="dq-code-msg" class="dq-code__msg" role="alert" data-dq-code-msg></p>
           </form>
         </div>
@@ -176,10 +183,6 @@ const logos = [
 
       <section class="dq-results" hidden aria-labelledby="dq-results-title" data-locked="true" data-pending="true" data-dq-results data-rates={JSON.stringify({ coverages: COVERAGES, start: START, products })}>
         <h2 class="visually-hidden" id="dq-results-title">Your quote results</h2>
-        <p class="dq-sum__title">Quotes Prepared For</p>
-        <dl class="dq-sum" aria-label="Your information">
-          {customer.map(([k, v]) => (<div><dt>{k}</dt><dd data-dq-sum={k}>{v}</dd></div>))}
-        </dl>
         <div class="dq-adjust" role="group" aria-labelledby="dq-adjust-title">
           <p class="dq-adjust__title" id="dq-adjust-title">Set Your Coverage Amount</p>
           <div class="dq-adjust__btns">
@@ -207,8 +210,7 @@ const logos = [
         <div class="dq-best-wrap">
           <div class="dq-access" data-dq-best hidden>
             <h2 class="dq-access__still">Still Waiting For Your Access Code?</h2>
-            <p>Let our licensed agent get you your 3-digit access code.</p>
-            <p class="dq-access__step">Call This Number Now</p>
+            <p>Call our licensed agent to get your 3-digit access code.</p>
             <a class="dq-access__phone" href={phone.href}>{phone.display}</a>
           </div>
         </div>
@@ -246,6 +248,7 @@ const logos = [
   const codeForm = root.querySelector<HTMLFormElement>('[data-dq-code]')!;
   const codeMsg = root.querySelector<HTMLElement>('[data-dq-code-msg]')!;
   const results = root.querySelector<HTMLElement>('[data-dq-results]')!;
+  const sumWrap = root.querySelector<HTMLElement>('[data-dq-sumwrap]')!;
   const lockedNote = root.querySelector<HTMLElement>('[data-dq-locked-note]')!;
   const STEP_MS = 1300;
   const COMPARE_MS = 11200; // "Comparing your insurance companies" runs longer while the logos cycle
@@ -397,6 +400,7 @@ const logos = [
     root.querySelectorAll<HTMLElement>('[data-dq-hours-closed]').forEach((el) => (el.hidden = open));
     access.hidden = true;
     results.hidden = true;
+    sumWrap.hidden = true;
     lock(true);
     codeMsg.textContent = '';
     boxes.forEach((b) => (b.value = ''));
@@ -423,7 +427,7 @@ const logos = [
     best.hidden = true;
     accessShownAt = 0;
     window.clearInterval(bestTimer);
-    later(() => { access.hidden = false; results.hidden = false; accessShownAt = Date.now(); bestTimer = window.setInterval(checkBest, 1000); }, t7);
+    later(() => { sumWrap.hidden = false; access.hidden = false; results.hidden = false; accessShownAt = Date.now(); bestTimer = window.setInterval(checkBest, 1000); }, t7);
   }
 
   controls.addEventListener('submit', (e) => {
@@ -463,6 +467,12 @@ const logos = [
   .dq-step[data-gear][data-state='active'] .dq-mark { display: none; }
   .dq-wait { margin: 0.25rem 0 0 !important; font-size: 0.9375rem !important; font-weight: 600; color: #fff; }
   .dq-wait[hidden] { display: none; }
+  .dq-wait { margin: 0 0 0.5rem !important; }
+  .dq-wait .dq-wait__orbs { display: inline-flex; }
+  .dq-wait .dq-wait__orbs span { background: rgba(255, 255, 255, 0.35); animation-name: dq-orb-w; }
+  @keyframes dq-orb-w { 0%, 33.3% { background: #ffff00; transform: scale(1.25); } 33.4%, 100% { background: rgba(255, 255, 255, 0.35); transform: none; } }
+  .dq-sumwrap { max-width: 60rem; margin: 0 auto var(--space-2); }
+  .dq-sumwrap[hidden] { display: none; }
   .dq-wait__dots span { animation: dq-count 1.5s steps(1, end) infinite; }
   .dq-wait__dots span:nth-child(1) { animation: none; }
   .dq-wait__dots span:nth-child(2) { animation-name: dq-count2; }
