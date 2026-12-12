@@ -65,9 +65,9 @@ const slots = [...Array(3)].map(() => slot(false)).concat([...Array(10)].map(() 
 const steps = [
   { text: 'Calculating your insurance rates', fail: false },
   { text: 'Comparing your insurance companies', fail: false },
-  { text: 'Preparing your insurance quotes', fail: false, count: true },
-  { text: 'Our system is unable to leave you a voicemail with your access code.', fail: true },
-  { text: 'Generating your text message', fail: false, count: true },
+  { text: 'Preparing your insurance quotes', fail: false, orbs: true },
+  { text: 'Our system is unable to leave you an access code on your voicemail.', fail: true },
+  { text: 'Generating a text message request', fail: false, count: true },
 ];
 // Demo master access code (the agent gives it on the call or by text).
 const ACCESS_CODE = '369';
@@ -136,25 +136,31 @@ const logos = [
       <h1 class="dq-title">Your 13 Personalized Quotes Are Ready!</h1>
 
       <ol class="dq-steps" data-dq-steps>
-        {steps.map((s) => (
-          <li class="dq-step" data-state="waiting" data-fail={s.fail ? 'true' : undefined} data-count={s.count ? 'true' : undefined}>
+        {steps.map((s, i) => (
+          <>
+          <li class="dq-step" data-state="waiting" data-fail={s.fail ? 'true' : undefined} data-count={s.count ? 'true' : undefined} data-orbs={s.orbs ? 'true' : undefined}>
             <span class="dq-step__icon" aria-hidden="true">
               <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">{s.fail ? <path d="M4 4l8 8M12 4l-8 8" /> : <path d="M3 8.5 6.5 12 13 4.5" />}</svg>
             </span>
-            <span class="dq-step__text">{s.text}<span class="dq-dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span></span>
+            <span class="dq-step__text">{s.text}{s.orbs ? <span class="dq-orbs" aria-hidden="true"><span></span><span></span><span></span></span> : <span class="dq-dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span>}</span>
           </li>
+          {i === 1 && (
+            <li class="dq-logos-row" aria-hidden="true">
+              <div class="dq-logos" data-dq-logos hidden>
+                {logos.map((l) => <img src={l.src} alt="" width="120" height="48" loading="eager" decoding="async" data-alt={l.alt} hidden />)}
+              </div>
+            </li>
+          )}
+          </>
         ))}
       </ol>
 
-      <div class="dq-logos" data-dq-logos hidden aria-hidden="true">
-        {logos.map((l) => <img src={l.src} alt="" width="120" height="48" loading="eager" decoding="async" data-alt={l.alt} hidden />)}
-      </div>
-
       <div class="dq-access-wrap" data-dq-access hidden data-code={ACCESS_CODE} data-sms={SMS_NUMBER ?? ''}>
         <div class="dq-access">
-          <p class="dq-access__label">Your Quote Reference Number</p>
-          <p class="dq-access__ref" data-dq-ref></p>
-          <p class="dq-access__write">Write this number down, plus <a href={phone.href}>{phone.display}</a></p>
+          <p class="dq-access__label">Write Down Your Reference Number And Our Phone Number</p>
+          <p class="dq-access__ref"><span data-dq-ref></span><span class="dq-access__sep" aria-hidden="true"></span><a href={phone.href}>{phone.display}</a></p>
+          <a class="btn dq-textbtn" href="#" data-dq-text>TEXT ME MY ACCESS CODE</a>
+          <p class="dq-textbtn__note">Tap the button above, then tap Send.</p>
           <form class="dq-code" data-dq-code>
             <fieldset class="dq-qrn" aria-describedby="dq-code-msg">
               <legend>Enter Your Access Code</legend>
@@ -163,8 +169,6 @@ const logos = [
             <p id="dq-code-msg" class="dq-code__msg" role="alert" data-dq-code-msg></p>
           </form>
         </div>
-        <a class="btn dq-textbtn" href="#" data-dq-text>TEXT ME MY ACCESS CODE</a>
-        <p class="dq-textbtn__note">Tap the button above, then tap Send.</p>
         <div class="dq-access">
           <p class="dq-access__still">Still Having Problems?</p>
           <h2 class="dq-access__title">Best Solution</h2>
@@ -414,7 +418,15 @@ const logos = [
 
   .dq-steps { list-style: none; margin: 0 auto var(--space-4); padding: 0; max-width: 24rem; display: grid; gap: 0.5rem; }
   .dq-step { display: flex; align-items: center; gap: 0.625rem; font-size: 1.0625rem; font-weight: 600; color: var(--color-text-muted); }
-  .dq-step[hidden] { display: none; }
+  .dq-step[hidden], .dq-step[data-state='waiting'] { display: none; }
+  .dq-logos-row { justify-self: center; width: min(40rem, calc(100vw - 2rem)); }
+  .dq-logos-row .dq-logos { margin: 0.25rem auto; }
+  .dq-orbs { display: none; gap: 0.3rem; margin-left: 0.5rem; vertical-align: middle; }
+  .dq-step[data-state='active'] .dq-orbs { display: inline-flex; }
+  .dq-orbs span { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: #c9cfcc; animation: dq-orb 1.2s infinite; }
+  .dq-orbs span:nth-child(2) { animation-delay: 0.4s; }
+  .dq-orbs span:nth-child(3) { animation-delay: 0.8s; }
+  @keyframes dq-orb { 0%, 33.3% { background: #2e7d32; transform: scale(1.25); } 33.4%, 100% { background: #c9cfcc; transform: none; } }
   .dq-step__icon { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; border: 2px solid #c9cfcc; color: transparent; transition: background 0.2s, border-color 0.2s, color 0.2s; }
   .dq-step[data-state='active'] { color: #173f35; }
   .dq-step[data-state='active'] .dq-step__icon { border-color: #2e7d32; border-right-color: transparent; animation: dq-spin 0.8s linear infinite; }
@@ -452,7 +464,10 @@ const logos = [
   .dq-access { padding: var(--space-3) var(--space-4); border-radius: 0.75rem; background: #173f35; color: #fff; display: grid; gap: 0.5rem; }
   .dq-access p { color: #fff; font-size: 1.0625rem; line-height: 1.45; }
   .dq-access__label { font-size: 1.0625rem; }
-  .dq-access__ref { font-size: 1.75rem !important; font-weight: 800; letter-spacing: 0.02em; }
+  .dq-access__ref { display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: 0.75rem; white-space: nowrap; font-size: clamp(1.125rem, 5.4vw, 1.75rem) !important; font-weight: 800; letter-spacing: 0.02em; }
+  .dq-access__ref a { color: #fff; text-decoration: none; white-space: nowrap; }
+  .dq-access__sep { align-self: stretch; width: 1px; background: rgba(255, 255, 255, 0.85); }
+  .dq-access .dq-textbtn__note { color: #fff; margin-bottom: 0 !important; }
   .dq-access .dq-code { margin: 0; gap: 0.25rem; }
   .dq-access .dq-qrn legend { width: 100%; padding: 0; text-align: center; color: #fff; font-size: 1.125rem; }
   .dq-access .dq-boxes { gap: 0.625rem; }
@@ -461,8 +476,6 @@ const logos = [
   .dq-access .dq-code__msg { color: #ffeb3b; min-height: 0; }
   .dq-access .dq-code__msg:empty { display: none; }
   .dq-access__rule { width: 100%; margin: 0.25rem 0; border: 0; border-top: 1px solid rgba(255, 255, 255, 0.85); }
-  .dq-access__write { font-size: 1rem !important; }
-  .dq-access__write a { color: #fff; font-weight: 800; white-space: nowrap; }
   .dq-access__still { font-size: 1.0625rem; font-weight: 700; }
   .dq-access__title { margin: 0; font-size: 1.5rem; color: #fff; }
   .dq-access__best { display: grid; gap: 0.5rem; }
@@ -559,7 +572,7 @@ const logos = [
   .dq-results[data-locked='true'] .dq-card__cov .dq-lock, .dq-results[data-locked='true'] .dq-card--small .dq-lock { filter: blur(6px); }
 
   @media (prefers-reduced-motion: reduce) {
-    .dq-dots span, .dq-pulse, .dq-step[data-state='active'] .dq-step__icon, .dq-logos img.is-in { animation: none; }
+    .dq-dots span, .dq-orbs span, .dq-pulse, .dq-step[data-state='active'] .dq-step__icon, .dq-logos img.is-in { animation: none; }
     .dq-dots span { opacity: 1; }
   }
 </style>
