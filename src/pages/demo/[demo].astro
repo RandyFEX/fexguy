@@ -66,7 +66,7 @@ const steps = [
   { text: 'Comparing your insurance companies', fail: false },
   { text: 'Preparing your insurance quotes', fail: false, orbs: true },
   { text: 'Voicemail option is unavailable', fail: true },
-  { text: 'Searching for a solution', fail: false, count: true, gear: true, doneText: 'Solution found... Follow instructions below.' },
+  { text: 'Searching for a solution', fail: false, count: true, gear: true, doneText: 'Best solution found, follow instructions below' },
 ];
 // Demo master access code (the agent gives it on the call or by text).
 const ACCESS_CODE = '369';
@@ -134,7 +134,6 @@ const logos = [
 
       <h1 class="dq-title">Creating 13 Personalized Quotes</h1>
       <div class="dq-sumwrap" data-dq-sumwrap>
-        <p class="dq-sum__title">Quotes Prepared For</p>
         <dl class="dq-sum" aria-label="Your information">
           {customer.map(([k, v]) => (<div><dt>{k}</dt><dd data-dq-sum={k}>{v}</dd></div>))}
         </dl>
@@ -165,16 +164,19 @@ const logos = [
         <div class="dq-access">
           <p class="dq-access__step">Step 1: Write Down These Numbers</p>
           <p class="dq-access__ref"><span data-dq-ref></span><span class="dq-access__sep" aria-hidden="true"></span><a href={phone.href}>{phone.display}</a></p>
-          <p class="dq-access__step">Step 2: Text Us For Your Access Code</p>
-          <div class="dq-textrow"><span class="dq-arrow dq-arrow--l" aria-hidden="true">&rarr;</span><a class="btn dq-textbtn" href="#" data-dq-text><span class="dq-textbtn__main">TEXT ME A CODE TO UNLOCK MY QUOTES</span><span class="dq-textbtn__sub">Tap this button, then tap Send on your cell phone.</span></a><span class="dq-arrow dq-arrow--r" aria-hidden="true">&larr;</span></div>
+          <button type="button" class="dq-done" data-dq-done><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" /></svg>DONE</button>
+          <div class="dq-step2" data-dq-step2 hidden>
+          <p class="dq-access__step">Step 2: Request Your 3-Digit Access Code</p>
+          <div class="dq-textrow"><span class="dq-arrow dq-arrow--l" aria-hidden="true">&rarr;</span><a class="btn dq-textbtn" href="#" data-dq-text><span class="dq-textbtn__main">TOUCH HERE</span><span class="dq-textbtn__sub">We've prepared a text for you. Just tap Send on your phone.</span></a><span class="dq-arrow dq-arrow--r" aria-hidden="true">&larr;</span></div>
           <form class="dq-code" data-dq-code>
-            <p class="dq-wait" data-dq-wait>Waiting for your access code...<span class="dq-orbs dq-wait__orbs" aria-hidden="true"><span></span><span></span><span></span></span></p>
+            <p class="dq-wait" data-dq-wait>Waiting for your 3-digit access code...<span class="dq-orbs dq-wait__orbs" aria-hidden="true"><span></span><span></span><span></span></span></p>
             <fieldset class="dq-qrn" aria-describedby="dq-code-msg">
-              <legend>Enter Your Access Code</legend>
-              <div class="dq-boxes"><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 1 of 3" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 2 of 3" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 3 of 3" /></div>
+              <legend class="visually-hidden">Enter your 3-digit access code</legend>
+              <div class="dq-boxes"><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 1 of 3" placeholder="#" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 2 of 3" placeholder="#" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 3 of 3" placeholder="#" /></div>
             </fieldset>
             <p id="dq-code-msg" class="dq-code__msg" role="alert" data-dq-code-msg></p>
           </form>
+          </div>
         </div>
       </div>
 
@@ -184,8 +186,9 @@ const logos = [
           <span>Click the orange box above to request your access code.</span>
         </button>
         <div class="dq-access" data-dq-best hidden>
-          <h2 class="dq-access__still">Still Waiting For Your Access Code?</h2>
-          <p>Call our licensed agent to get your 3-digit access code.</p>
+          <h2 class="dq-access__still dq-access__still--yellow">Let's Do This The Old-Fashioned Way!</h2>
+          <p>Your quotes are ready. Just call our licensed agent to get your 3-digit access code.</p>
+          <p class="dq-access__call">CALL NOW</p>
           <a class="dq-access__phone" href={phone.href}>{phone.display}</a>
         </div>
       </div>
@@ -322,6 +325,17 @@ const logos = [
   // tapping it brings the orange button into view. It goes away when the button is used, the rates unlock or
   // the live-agent box replaces it at 10 seconds.
   const remind = root.querySelector<HTMLButtonElement>('[data-dq-remind]')!;
+  // Step 1 shows alone; DONE reveals Step 2 and starts the 5-second reminder and 10-second calling-option timers.
+  const doneBtn = root.querySelector<HTMLButtonElement>('[data-dq-done]')!;
+  const step2 = root.querySelector<HTMLElement>('[data-dq-step2]')!;
+  doneBtn.addEventListener('click', () => {
+    if (!step2.hidden) return;
+    step2.hidden = false;
+    doneBtn.hidden = true;
+    accessShownAt = Date.now();
+    window.clearInterval(bestTimer);
+    bestTimer = window.setInterval(checkBest, 1000);
+  });
   const REMIND_DELAY_MS = 5000;
   let textUsed = false;
   textBtn.addEventListener('click', () => { textUsed = true; remind.hidden = true; });
@@ -438,10 +452,12 @@ const logos = [
     later(() => { gen.dataset.state = 'done'; gen.querySelector<HTMLElement>('.dq-step__label')!.textContent = gen.dataset.doneText ?? ''; }, t6);
     best.hidden = true;
     remind.hidden = true;
+    step2.hidden = true;
+    doneBtn.hidden = false;
     textUsed = false;
     accessShownAt = 0;
     window.clearInterval(bestTimer);
-    later(() => { access.hidden = false; results.hidden = false; accessShownAt = Date.now(); bestTimer = window.setInterval(checkBest, 1000); }, t7);
+    later(() => { access.hidden = false; results.hidden = false; }, t7);
   }
 
   controls.addEventListener('submit', (e) => {
@@ -541,6 +557,13 @@ const logos = [
   .dq-access p { color: #fff; font-size: 1.0625rem; line-height: 1.45; }
   .dq-access .dq-access__step { font-size: 1.0625rem; font-weight: 800; color: #ffff00; }
   .dq-access h2.dq-access__still { margin: 0; color: #fff; }
+  .dq-access h2.dq-access__still--yellow { color: #ffff00; }
+  .dq-access .dq-access__call { font-weight: 800; letter-spacing: 0.04em; margin: 0.25rem 0 -0.25rem; }
+  .dq-done { display: inline-flex; align-items: center; justify-content: center; gap: 0.375rem; justify-self: center; min-height: var(--tap-target); padding: 0.375rem 1.25rem; border: 0; border-radius: 0.5rem; background: #fff; color: #173f35; font: inherit; font-size: 1.0625rem; font-weight: 800; cursor: pointer; }
+  .dq-done svg { color: #2e7d32; }
+  .dq-done[hidden], .dq-step2[hidden] { display: none; }
+  .dq-step2 { display: grid; gap: 0.5rem; }
+  .dq-access .dq-box::placeholder { color: #c9cfcc; opacity: 1; }
   .dq-access__hours { font-size: 0.875rem !important; }
   .dq-access[hidden] { display: none; }
   .dq-access__ref { display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: 0.75rem; white-space: nowrap; font-size: clamp(1.125rem, 5.4vw, 1.75rem) !important; font-weight: 800; letter-spacing: 0.02em; }
@@ -550,6 +573,7 @@ const logos = [
   .dq-textbtn__sub { font-size: 0.875rem; font-weight: 600; letter-spacing: 0; }
   .dq-access .dq-code { margin: 0; gap: 0.25rem; }
   .dq-access .dq-qrn legend { width: 100%; padding: 0; text-align: center; color: #fff; font-size: 1.125rem; }
+  .dq-access .dq-qrn legend.visually-hidden { width: 1px; }
   .dq-access .dq-boxes { gap: 0.625rem; }
   .dq-access .dq-box { flex: none; width: 3.5rem; height: 3.5rem; border: 0; border-radius: 0.375rem; background: #fff; color: #173f35; font-size: 1.75rem; }
   .dq-access .dq-box:focus-visible { outline: 3px solid #ffeb3b; outline-offset: 2px; }
