@@ -59,15 +59,14 @@ const customer = [
   ['Tobacco', 'Non-Smoker'],
   ['State', 'TX'],
 ];
-const info = Object.fromEntries(customer) as Record<string, string>;
 const slot = (small: boolean) => ({ small });
 const slots = [...Array(3)].map(() => slot(false)).concat([...Array(10)].map(() => slot(true)));
 // The two calculation steps, then the three status lines (the red X only states the system's limitation).
 const steps = [
   { text: 'Comparing your insurance companies', fail: false },
   { text: 'Preparing your insurance quotes', fail: false, orbs: true },
-  { text: 'Voicemail option unavailable', fail: true },
-  { text: 'Preparing a text message solution', fail: false, count: true, gear: true, doneText: 'Solution found! Follow instructions below.' },
+  { text: 'Voicemail option is unavailable', fail: true },
+  { text: 'Searching for a solution', fail: false, count: true, gear: true, doneText: 'Solution found... Follow instructions below.' },
 ];
 // Demo master access code (the agent gives it on the call or by text).
 const ACCESS_CODE = '369';
@@ -134,7 +133,12 @@ const logos = [
       </details>
 
       <h1 class="dq-title">Creating 13 Personalized Quotes</h1>
-      <p class="dq-who">{`${info.Gender} | Age ${info.Age} | ${info.Tobacco}`}</p>
+      <div class="dq-sumwrap" data-dq-sumwrap>
+        <p class="dq-sum__title">Quotes Prepared For</p>
+        <dl class="dq-sum" aria-label="Your information">
+          {customer.map(([k, v]) => (<div><dt>{k}</dt><dd data-dq-sum={k}>{v}</dd></div>))}
+        </dl>
+      </div>
 
       <ol class="dq-steps" data-dq-steps>
         {steps.map((s, i) => (
@@ -157,19 +161,12 @@ const logos = [
         ))}
       </ol>
 
-      <div class="dq-sumwrap" data-dq-sumwrap hidden>
-        <p class="dq-sum__title">Quotes Prepared For</p>
-        <dl class="dq-sum" aria-label="Your information">
-          {customer.map(([k, v]) => (<div><dt>{k}</dt><dd data-dq-sum={k}>{v}</dd></div>))}
-        </dl>
-      </div>
-
       <div class="dq-access-wrap" data-dq-access hidden data-code={ACCESS_CODE} data-sms={SMS_NUMBER ?? ''}>
         <div class="dq-access">
           <p class="dq-access__step">Step 1: Write Down These Numbers</p>
           <p class="dq-access__ref"><span data-dq-ref></span><span class="dq-access__sep" aria-hidden="true"></span><a href={phone.href}>{phone.display}</a></p>
           <p class="dq-access__step">Step 2: Text Us For Your Access Code</p>
-          <a class="btn dq-textbtn" href="#" data-dq-text><span class="dq-textbtn__main">TEXT ME A CODE TO UNLOCK MY QUOTES</span><span class="dq-textbtn__sub">Tap this button, then tap Send on your cell phone.</span></a>
+          <div class="dq-textrow"><span class="dq-arrow dq-arrow--l" aria-hidden="true">&rarr;</span><a class="btn dq-textbtn" href="#" data-dq-text><span class="dq-textbtn__main">TEXT ME A CODE TO UNLOCK MY QUOTES</span><span class="dq-textbtn__sub">Tap this button, then tap Send on your cell phone.</span></a><span class="dq-arrow dq-arrow--r" aria-hidden="true">&larr;</span></div>
           <form class="dq-code" data-dq-code>
             <p class="dq-wait" data-dq-wait>Waiting for your access code...<span class="dq-orbs dq-wait__orbs" aria-hidden="true"><span></span><span></span><span></span></span></p>
             <fieldset class="dq-qrn" aria-describedby="dq-code-msg">
@@ -178,6 +175,18 @@ const logos = [
             </fieldset>
             <p id="dq-code-msg" class="dq-code__msg" role="alert" data-dq-code-msg></p>
           </form>
+        </div>
+      </div>
+
+      <div class="dq-access-wrap dq-after">
+        <button type="button" class="dq-access dq-remind" data-dq-remind hidden>
+          <span class="dq-access__still">We Have A Solution!</span>
+          <span>Click the orange box above to request your access code.</span>
+        </button>
+        <div class="dq-access" data-dq-best hidden>
+          <h2 class="dq-access__still">Still Waiting For Your Access Code?</h2>
+          <p>Call our licensed agent to get your 3-digit access code.</p>
+          <a class="dq-access__phone" href={phone.href}>{phone.display}</a>
         </div>
       </div>
 
@@ -207,13 +216,6 @@ const logos = [
             </article>
           ))}
         </div>
-        <div class="dq-best-wrap">
-          <div class="dq-access" data-dq-best hidden>
-            <h2 class="dq-access__still">Still Waiting For Your Access Code?</h2>
-            <p>Call our licensed agent to get your 3-digit access code.</p>
-            <a class="dq-access__phone" href={phone.href}>{phone.display}</a>
-          </div>
-        </div>
         <div class="dq-also">
           <p class="dq-also__title">We Can Also Compare Rates From</p>
           <ul class="dq-also__list">{alsoCompared.map((n) => <li>{n}</li>)}</ul>
@@ -238,7 +240,10 @@ const logos = [
   let bestTimer = 0;
   function checkBest() {
     if (!accessShownAt || results.dataset.locked !== 'true') return;
-    if (Date.now() - accessShownAt >= BEST_DELAY_MS) {
+    const elapsed = Date.now() - accessShownAt;
+    if (elapsed >= REMIND_DELAY_MS && elapsed < BEST_DELAY_MS && !textUsed) remind.hidden = false;
+    if (elapsed >= BEST_DELAY_MS) {
+      remind.hidden = true;
       best.hidden = false;
       window.clearInterval(bestTimer);
       best.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -248,7 +253,6 @@ const logos = [
   const codeForm = root.querySelector<HTMLFormElement>('[data-dq-code]')!;
   const codeMsg = root.querySelector<HTMLElement>('[data-dq-code-msg]')!;
   const results = root.querySelector<HTMLElement>('[data-dq-results]')!;
-  const sumWrap = root.querySelector<HTMLElement>('[data-dq-sumwrap]')!;
   const lockedNote = root.querySelector<HTMLElement>('[data-dq-locked-note]')!;
   const STEP_MS = 1300;
   const COMPARE_MS = 11200; // "Comparing your insurance companies" runs longer while the logos cycle
@@ -314,6 +318,14 @@ const logos = [
   // was sent or received). Removed when the rates unlock.
   const wait = root.querySelector<HTMLElement>('[data-dq-wait]')!;
   function stopWait() { wait.hidden = true; }
+  // 5 seconds after the access box: a reminder (if the text button wasn't used and the rates are still locked);
+  // tapping it brings the orange button into view. It goes away when the button is used, the rates unlock or
+  // the live-agent box replaces it at 10 seconds.
+  const remind = root.querySelector<HTMLButtonElement>('[data-dq-remind]')!;
+  const REMIND_DELAY_MS = 5000;
+  let textUsed = false;
+  textBtn.addEventListener('click', () => { textUsed = true; remind.hidden = true; });
+  remind.addEventListener('click', () => textBtn.scrollIntoView({ behavior: 'smooth', block: 'center' }));
   // Access code: three boxes, checked as soon as the third digit is in (no button).
   const boxes = [...root.querySelectorAll<HTMLInputElement>('[data-dq-box]')];
   const checkCode = () => {
@@ -322,6 +334,7 @@ const logos = [
     if (v === access.dataset.code) {
       lock(false);
       stopWait();
+      remind.hidden = true;
       codeMsg.textContent = 'Rates unlocked.';
     } else {
       codeMsg.textContent = 'That access code is not correct. Please try again.';
@@ -400,7 +413,6 @@ const logos = [
     root.querySelectorAll<HTMLElement>('[data-dq-hours-closed]').forEach((el) => (el.hidden = open));
     access.hidden = true;
     results.hidden = true;
-    sumWrap.hidden = true;
     lock(true);
     codeMsg.textContent = '';
     boxes.forEach((b) => (b.value = ''));
@@ -419,15 +431,17 @@ const logos = [
     const [prep, vm, gen] = steps.slice(1);
     const t3 = t2 + 3000, t4 = t3 + 1500, t5 = t4 + 2500, t6 = t5 + 4000, t7 = t6 + 1200;
     later(() => (prep.dataset.state = 'active'), t2);
-    later(() => { prep.dataset.state = 'done'; vm.dataset.state = 'active'; }, t3);
-    later(() => (vm.dataset.state = 'failed'), t4);
+    // Voicemail is already known to be unavailable, so it shows the result directly (no simulated check).
+    later(() => { prep.dataset.state = 'done'; vm.dataset.state = 'failed'; }, t3);
     later(() => (gen.dataset.state = 'active'), t5);
     // The SMS link is built at page load; once shown "ready", the gear turns into a green check.
     later(() => { gen.dataset.state = 'done'; gen.querySelector<HTMLElement>('.dq-step__label')!.textContent = gen.dataset.doneText ?? ''; }, t6);
     best.hidden = true;
+    remind.hidden = true;
+    textUsed = false;
     accessShownAt = 0;
     window.clearInterval(bestTimer);
-    later(() => { sumWrap.hidden = false; access.hidden = false; results.hidden = false; accessShownAt = Date.now(); bestTimer = window.setInterval(checkBest, 1000); }, t7);
+    later(() => { access.hidden = false; results.hidden = false; accessShownAt = Date.now(); bestTimer = window.setInterval(checkBest, 1000); }, t7);
   }
 
   controls.addEventListener('submit', (e) => {
@@ -460,7 +474,6 @@ const logos = [
   .dq-controls legend { font-weight: 700; padding-inline: 0.25rem; }
   .dq-controls label { display: flex; align-items: center; gap: 0.375rem; min-height: 2rem; }
 
-  .dq-who { margin: calc(-1 * var(--space-2)) auto var(--space-3) !important; text-align: center; font-size: 1.125rem; font-weight: 700; color: #173f35; white-space: nowrap; }
   .dq-gear { display: none; }
   .dq-step[data-gear][data-state='active'] .dq-step__icon { border: 0; animation: none; color: #e65100; }
   .dq-step[data-gear][data-state='active'] .dq-gear { display: block; animation: dq-spin 1.6s linear infinite; }
@@ -592,7 +605,17 @@ const logos = [
   .dq-cards { display: grid; gap: var(--space-4); }
   @media (min-width: 52rem) { .dq-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   .dq-results[hidden] { display: none; }
-  .dq-best-wrap { max-width: 40rem; margin: var(--space-4) auto 0; text-align: center; }
+  .dq-after { margin-top: calc(-1 * var(--space-4) + 0.5rem); }
+  .dq-after:not(:has(> :not([hidden]))) { display: none; }
+  button.dq-remind { display: grid; gap: 0.25rem; width: 100%; border: 0; font: inherit; color: #fff; cursor: pointer; text-align: center; font-size: 1.0625rem; }
+  button.dq-remind[hidden] { display: none; }
+  .dq-textrow { display: flex; align-items: center; gap: 0.375rem; }
+  .dq-textrow .dq-textbtn { flex: 1; min-width: 0; }
+  .dq-arrow { flex: none; font-size: 1.75rem; font-weight: 800; line-height: 1; color: #ffff00; }
+  .dq-arrow--l { animation: dq-nudge-r 1s ease-in-out infinite alternate; }
+  .dq-arrow--r { animation: dq-nudge-l 1s ease-in-out infinite alternate; }
+  @keyframes dq-nudge-r { from { transform: translateX(-3px); } to { transform: translateX(3px); } }
+  @keyframes dq-nudge-l { from { transform: translateX(3px); } to { transform: translateX(-3px); } }
   .dq-card { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); text-align: center; background: #fff; border: 1.5px solid #173f35; border-top: 8px solid #173f35; border-radius: 0.875rem; padding: var(--space-3) var(--space-4); }
   .dq-card__price { line-height: 1; }
   .dq-card__amount { display: block; font-size: 3.5rem; font-weight: 800; color: #111; letter-spacing: -0.01em; }
@@ -641,7 +664,7 @@ const logos = [
   .dq-results[data-locked='true'] .dq-card__cov .dq-lock, .dq-results[data-locked='true'] .dq-card--small .dq-lock { filter: blur(6px); }
 
   @media (prefers-reduced-motion: reduce) {
-    .dq-dots span, .dq-orbs span, .dq-wait__dots span, .dq-step[data-gear][data-state='active'] .dq-gear, .dq-pulse, .dq-step[data-state='active'] .dq-step__icon, .dq-logos img.is-in { animation: none; }
+    .dq-dots span, .dq-orbs span, .dq-wait__dots span, .dq-arrow, .dq-step[data-gear][data-state='active'] .dq-gear, .dq-pulse, .dq-step[data-state='active'] .dq-step__icon, .dq-logos img.is-in { animation: none; }
     .dq-dots span { opacity: 1; }
   }
 </style>
