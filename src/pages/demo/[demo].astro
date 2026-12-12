@@ -172,23 +172,16 @@ const logos = [
             <p id="dq-code-msg" class="dq-code__msg" role="alert" data-dq-code-msg></p>
           </form>
         </div>
-        <div class="dq-access" data-dq-best hidden>
-          <h2 class="dq-access__still">Still Waiting For Your Access Code?</h2>
-          <p>Let our licensed agent get you your 3-digit access code.</p>
-          <p class="dq-access__step">Call This Number Now</p>
-          <a class="dq-access__phone" href={phone.href}>{phone.display}</a>
-          <p>Your agent often answers calls outside normal business hours. Please leave a message if he is unable to answer.</p>
-        </div>
       </div>
 
-      <section class="dq-results" aria-labelledby="dq-results-title" data-locked="true" data-pending="true" data-dq-results data-rates={JSON.stringify({ coverages: COVERAGES, start: START, products })}>
+      <section class="dq-results" hidden aria-labelledby="dq-results-title" data-locked="true" data-pending="true" data-dq-results data-rates={JSON.stringify({ coverages: COVERAGES, start: START, products })}>
         <h2 class="visually-hidden" id="dq-results-title">Your quote results</h2>
         <p class="dq-sum__title">Quotes Prepared For</p>
         <dl class="dq-sum" aria-label="Your information">
           {customer.map(([k, v]) => (<div><dt>{k}</dt><dd data-dq-sum={k}>{v}</dd></div>))}
         </dl>
         <div class="dq-adjust" role="group" aria-labelledby="dq-adjust-title">
-          <p class="dq-adjust__title" id="dq-adjust-title">Adjust Coverage</p>
+          <p class="dq-adjust__title" id="dq-adjust-title">Set Your Coverage Amount</p>
           <div class="dq-adjust__btns">
             {COVERAGES.map((c, i) => <button type="button" class="dq-adjust__btn" data-dq-cov={i} aria-pressed={i === START ? 'true' : 'false'}>${usd(c)}</button>)}
           </div>
@@ -210,6 +203,14 @@ const logos = [
               <p class="dq-card__logo"><img class="dq-card__img" data-f="logo" alt="" hidden /><span class="dq-logo" data-f="name">Insurance Company</span></p>
             </article>
           ))}
+        </div>
+        <div class="dq-best-wrap">
+          <div class="dq-access" data-dq-best hidden>
+            <h2 class="dq-access__still">Still Waiting For Your Access Code?</h2>
+            <p>Let our licensed agent get you your 3-digit access code.</p>
+            <p class="dq-access__step">Call This Number Now</p>
+            <a class="dq-access__phone" href={phone.href}>{phone.display}</a>
+          </div>
         </div>
         <div class="dq-also">
           <p class="dq-also__title">We Can Also Compare Rates From</p>
@@ -235,7 +236,11 @@ const logos = [
   let bestTimer = 0;
   function checkBest() {
     if (!accessShownAt || results.dataset.locked !== 'true') return;
-    if (Date.now() - accessShownAt >= BEST_DELAY_MS) { best.hidden = false; window.clearInterval(bestTimer); }
+    if (Date.now() - accessShownAt >= BEST_DELAY_MS) {
+      best.hidden = false;
+      window.clearInterval(bestTimer);
+      best.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
   }
   document.addEventListener('visibilitychange', checkBest);
   const codeForm = root.querySelector<HTMLFormElement>('[data-dq-code]')!;
@@ -257,7 +262,7 @@ const logos = [
   const money = (n: number) => n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   // Fill the 13 cards with the real premiums for the chosen coverage, lowest first.
   // While the rates are locked the cards rotate through the same priced options (each logo moves with its own
-  // product and figures, all still blurred); unlocking stops it and restores the lowest-first order.
+  // product and figures, all still blurred, swapped instantly); unlocking stops it and restores the lowest-first order.
   let rot = 0;
   let rotTimer = 0;
   const ROTATE_MS = 2500;
@@ -376,12 +381,11 @@ const logos = [
     lockedNote.hidden = !on;
     window.clearInterval(rotTimer);
     rot = 0;
-    results.classList.remove('is-rotating');
     if (on) {
       rotTimer = window.setInterval(() => {
         if (results.dataset.pending === 'true') return;
-        results.classList.add('is-rotating');
-        window.setTimeout(() => { rot += 1; fill(); results.classList.remove('is-rotating'); }, 300);
+        rot += 1;
+        fill();
       }, ROTATE_MS);
     } else if (results.dataset.pending !== 'true') fill();
   }
@@ -392,6 +396,7 @@ const logos = [
     const open = hours === 'auto' ? openNow() : hours === 'open';
     root.querySelectorAll<HTMLElement>('[data-dq-hours-closed]').forEach((el) => (el.hidden = open));
     access.hidden = true;
+    results.hidden = true;
     lock(true);
     codeMsg.textContent = '';
     boxes.forEach((b) => (b.value = ''));
@@ -418,7 +423,7 @@ const logos = [
     best.hidden = true;
     accessShownAt = 0;
     window.clearInterval(bestTimer);
-    later(() => { access.hidden = false; accessShownAt = Date.now(); bestTimer = window.setInterval(checkBest, 1000); }, t7);
+    later(() => { access.hidden = false; results.hidden = false; accessShownAt = Date.now(); bestTimer = window.setInterval(checkBest, 1000); }, t7);
   }
 
   controls.addEventListener('submit', (e) => {
@@ -576,8 +581,8 @@ const logos = [
   .dq-results[data-pending='true'] [data-f='price'], .dq-results[data-pending='true'] [data-f='cov'] { filter: none !important; color: #9aa19e; }
   .dq-cards { display: grid; gap: var(--space-4); }
   @media (min-width: 52rem) { .dq-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  .dq-results [data-dq-slot] { transition: opacity 0.3s; }
-  .dq-results.is-rotating [data-dq-slot] { opacity: 0; }
+  .dq-results[hidden] { display: none; }
+  .dq-best-wrap { max-width: 40rem; margin: var(--space-4) auto 0; text-align: center; }
   .dq-card { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); text-align: center; background: #fff; border: 1.5px solid #173f35; border-top: 8px solid #173f35; border-radius: 0.875rem; padding: var(--space-3) var(--space-4); }
   .dq-card__price { line-height: 1; }
   .dq-card__amount { display: block; font-size: 3.5rem; font-weight: 800; color: #111; letter-spacing: -0.01em; }
