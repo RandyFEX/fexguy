@@ -126,6 +126,7 @@ const logos = [
             <label><input type="radio" name="call" value="voicemail" checked /> Outbound call went to voicemail</label>
             <label><input type="radio" name="call" value="unanswered" /> Outbound call unanswered</label>
           </fieldset>
+          <p class="dq-demo-code">Demo quote request number: <strong data-dq-demo-code></strong></p>
           <button type="submit" class="btn dq-btn-secondary">Restart Demo</button>
         </form>
       </details>
@@ -157,14 +158,17 @@ const logos = [
         <!-- Answered -->
         <div class="dq-panel" data-dq-panel="answered" hidden>
           <h2 class="dq-panel__title">You're Connected With Your Agent</h2>
-          <p>Your agent is on the line and will review your personalized insurance rates with you. Ask your agent for your access code to unlock your rates.</p>
+          <p>Your agent is on the line and will review your personalized insurance rates with you. Ask your agent for your quote request number to unlock your rates.</p>
         </div>
         <!-- Voicemail -->
         <div class="dq-panel" data-dq-panel="voicemail" hidden>
           <h2 class="dq-panel__title">We tried calling you, but it went to voicemail.</h2>
           <p class="dq-keep">Keep this page open and connect with a live agent for your code.</p>
-          <a class="btn dq-connect" href={phone.href}>CONNECT NOW</a>
+          <label class="dq-consent"><input type="checkbox" data-dq-consent /> <span>By checking this box, I agree to receive calls and SMS text messages from Funeral Funds about my insurance request, according to the <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+          <a class="btn dq-connect" href={phone.href} data-dq-connect aria-disabled="true">CONNECT NOW</a>
+          <p class="dq-consent__msg" role="alert" data-dq-consent-msg></p>
           <p class="dq-connect__note">Live phone connection. No obligation.</p>
+          <p class="dq-nolink">Prefer not to get texts? <a href={phone.href}>Call {phone.display}</a></p>
         </div>
         <!-- Unanswered -->
         <div class="dq-panel" data-dq-panel="unanswered" hidden>
@@ -172,8 +176,11 @@ const logos = [
           <p>Your agent tried calling you but could not reach you.</p>
           <p>Click below to connect directly with your agent and unlock your personalized insurance rates.</p>
           <p class="dq-keep">Keep this page open and connect with your agent for your code now.</p>
-          <a class="btn dq-connect" href={phone.href}>CONNECT ME NOW</a>
+          <label class="dq-consent"><input type="checkbox" data-dq-consent /> <span>By checking this box, I agree to receive calls and SMS text messages from Funeral Funds about my insurance request, according to the <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+          <a class="btn dq-connect" href={phone.href} data-dq-connect aria-disabled="true">CONNECT ME NOW</a>
+          <p class="dq-consent__msg" role="alert" data-dq-consent-msg></p>
           <p class="dq-connect__note">Live phone connection. No obligation.</p>
+          <p class="dq-nolink">Prefer not to get texts? <a href={phone.href}>Call {phone.display}</a></p>
         </div>
         <!-- Busy -->
         <div class="dq-panel" data-dq-panel="busy" hidden>
@@ -187,7 +194,7 @@ const logos = [
           <h2 class="dq-panel__title">Your Agent Is Out of the Office Right Now</h2>
           <p>But let's calculate your rates anyway.</p>
           <div data-dq-closed-cta hidden>
-            <p>Your rates are ready. Request a callback and your agent will call you to review them and give you your access code.</p>
+            <p>Your rates are ready. Request a callback and your agent will call you to review them and give you your quote request number.</p>
             <button type="button" class="btn dq-connect" data-dq-callback2>REQUEST A CALLBACK</button>
             <p class="dq-connect__note" data-dq-callback2-note>No obligation.</p>
           </div>
@@ -195,31 +202,17 @@ const logos = [
       </div>
 
       <form class="dq-code" data-dq-code hidden>
-        <div class="dq-text" data-dq-text>
-          <p class="dq-text__title">Get Your Access Code by Text</p>
-          <p>We're going to text you a code right now. Make sure your phone number is correct below.</p>
-          <label for="dq-phone">Mobile phone number</label>
-          <div class="dq-code__row">
-            <input id="dq-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" value="(555) 555-0123" aria-describedby="dq-text-msg" />
-            <button type="button" class="btn dq-connect dq-text__btn" data-dq-send>TEXT ME MY CODE</button>
-          </div>
-          <p id="dq-text-msg" class="dq-code__msg" role="status" data-dq-text-msg></p>
-        </div>
-        <label for="dq-code-input">Access Code: Unlock to View All Rates</label>
-        <div class="dq-code__row">
-          <input id="dq-code-input" name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" aria-describedby="dq-code-msg" />
-          <button type="submit" class="btn dq-btn-secondary">Unlock Rates</button>
-        </div>
+        <fieldset class="dq-qrn" aria-describedby="dq-code-msg">
+          <legend>Enter Your Quote Request Number</legend>
+          <div class="dq-boxes"><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 1 of 8" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 2 of 8" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 3 of 8" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 4 of 8" /><span class="dq-dash" aria-hidden="true">-</span><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 5 of 8" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 6 of 8" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 7 of 8" /><input class="dq-box" data-dq-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 8 of 8" /></div>
+        </fieldset>
+        <p class="dq-qrn__note">Write this number down: <a href={phone.href}>{phone.display}</a>. Call us in the next 72 hours and we'll unlock those rates for you.</p>
+        <button type="submit" class="btn dq-btn-secondary dq-qrn__btn">Unlock Rates</button>
         <p id="dq-code-msg" class="dq-code__msg" role="alert" data-dq-code-msg></p>
       </form>
 
       <section class="dq-results" aria-labelledby="dq-results-title" data-locked="true" data-pending="true" data-dq-results data-rates={JSON.stringify({ coverages: COVERAGES, start: START, products })}>
         <h2 class="visually-hidden" id="dq-results-title">Your quote results</h2>
-        <div class="dq-ref">
-          <p class="dq-ref__label">Your Quote Request Number</p>
-          <p class="dq-ref__num" data-dq-ref>0000-0123</p>
-          <p class="dq-ref__note">Write this number down. Call <a href={phone.href}>{phone.display}</a> any time and give it to your agent to unlock your rates.</p>
-        </div>
         <p class="dq-sum__title">Quotes Prepared For</p>
         <dl class="dq-sum" aria-label="Your information">
           {customer.map(([k, v]) => (<div><dt>{k}</dt><dd data-dq-sum={k}>{v}</dd></div>))}
@@ -267,7 +260,6 @@ const logos = [
   const codeMsg = root.querySelector<HTMLElement>('[data-dq-code-msg]')!;
   const results = root.querySelector<HTMLElement>('[data-dq-results]')!;
   const lockedNote = root.querySelector<HTMLElement>('[data-dq-locked-note]')!;
-  const DEMO_CODE = '111';
   const STEP_MS = 1300;
   const COMPARE_MS = 5600; // "Comparing insurance companies" runs longer while the logos cycle
   const CALL_MS = 4000;
@@ -313,21 +305,51 @@ const logos = [
     if (results.dataset.pending !== 'true') fill();
   }
   covBtns.forEach((b, i) => b.addEventListener('click', () => setCoverage(i)));
-  // Quote request number: today's month and day, then the last 4 digits of the phone number.
-  const refEl = root.querySelector<HTMLElement>('[data-dq-ref]')!;
-  const phoneInput = root.querySelector<HTMLInputElement>('#dq-phone')!;
+  // Quote request number (the unlock code): today's month and day, then the last 4 digits of
+  // the phone number on file. Never shown on the page; the agent gives it on the call.
   const phoneSum = root.querySelector<HTMLElement>('[data-dq-sum="Phone"]')!;
-  function updateRef() {
-    const digits = phoneInput.value.replace(/\D/g, '');
+  function quoteNumber() {
     const now = new Date();
     const mmdd = String(now.getMonth() + 1).padStart(2, '0') + String(now.getDate()).padStart(2, '0');
-    refEl.textContent = `${mmdd}-${digits.slice(-4).padStart(4, '0')}`;
+    return mmdd + (phoneSum.textContent ?? '').replace(/\D/g, '').slice(-4).padStart(4, '0');
   }
-  phoneInput.addEventListener('input', () => {
-    updateRef();
-    phoneSum.textContent = phoneInput.value.trim() || phoneSum.textContent;
+  root.querySelector<HTMLElement>('[data-dq-demo-code]')!.textContent = quoteNumber().replace(/^(\d{4})/, '$1-');
+  // Digit boxes: one digit each, move forward on entry, back on Backspace, paste fills them all.
+  const boxes = [...root.querySelectorAll<HTMLInputElement>('[data-dq-box]')];
+  boxes.forEach((box, i) => {
+    box.addEventListener('input', () => {
+      box.value = box.value.replace(/\D/g, '').slice(-1);
+      if (box.value && boxes[i + 1]) boxes[i + 1].focus();
+    });
+    box.addEventListener('keydown', (e) => {
+      if (e.key === 'Backspace' && !box.value && boxes[i - 1]) boxes[i - 1].focus();
+    });
+    box.addEventListener('paste', (e) => {
+      const digits = (e.clipboardData?.getData('text') ?? '').replace(/\D/g, '').slice(0, 8 - i);
+      if (!digits) return;
+      e.preventDefault();
+      [...digits].forEach((d, j) => (boxes[i + j].value = d));
+      boxes[Math.min(i + digits.length, 7)].focus();
+    });
   });
-  updateRef();
+  // Connect needs the text-consent box checked; the plain link below it does not.
+  root.querySelectorAll<HTMLElement>('[data-dq-panel]').forEach((panel) => {
+    const box = panel.querySelector<HTMLInputElement>('[data-dq-consent]');
+    const btn = panel.querySelector<HTMLAnchorElement>('[data-dq-connect]');
+    const msg = panel.querySelector<HTMLElement>('[data-dq-consent-msg]');
+    if (!box || !btn || !msg) return;
+    box.addEventListener('change', () => {
+      btn.setAttribute('aria-disabled', String(!box.checked));
+      if (box.checked) msg.textContent = '';
+    });
+    btn.addEventListener('click', (e) => {
+      if (!box.checked) {
+        e.preventDefault();
+        msg.textContent = 'Please check the box to continue.';
+        box.focus();
+      }
+    });
+  });
   function cycleLogos(on: boolean) {
     window.clearInterval(logoTimer);
     logoImgs.forEach((img) => { img.hidden = true; img.classList.remove('is-in', 'is-out'); img.style.order = ''; });
@@ -374,7 +396,10 @@ const logos = [
     codeForm.hidden = true;
     codeForm.reset();
     codeMsg.textContent = '';
-    root.querySelector<HTMLElement>('[data-dq-text-msg]')!.textContent = '';
+    boxes.forEach((b) => (b.value = ''));
+    root.querySelectorAll<HTMLInputElement>('[data-dq-consent]').forEach((c) => (c.checked = false));
+    root.querySelectorAll<HTMLElement>('[data-dq-connect]').forEach((c) => c.setAttribute('aria-disabled', 'true'));
+    root.querySelectorAll<HTMLElement>('[data-dq-consent-msg]').forEach((m) => (m.textContent = ''));
     root.querySelector<HTMLElement>('[data-dq-callback-note]')!.textContent = 'No obligation.';
     root.querySelector<HTMLElement>('[data-dq-callback2-note]')!.textContent = 'No obligation.';
     root.querySelector<HTMLButtonElement>('[data-dq-callback2]')!.disabled = false;
@@ -391,7 +416,7 @@ const logos = [
     const after = t3 + 300;
     if (avail === 'closed') {
       // Out of the office: say so first, calculate and compare anyway, then offer a callback.
-      // No availability check or call attempt; prices stay locked (no access code field).
+      // No availability check or call attempt; prices stay locked (no quote request number field).
       steps[2].hidden = true;
       steps[3].hidden = true;
       show('closed');
@@ -420,25 +445,17 @@ const logos = [
   controls.addEventListener('change', run);
   codeForm.addEventListener('submit', (e) => {
     e.preventDefault();
-    const v = (codeForm.elements.namedItem('code') as HTMLInputElement).value.trim();
-    if (v === DEMO_CODE) {
+    const v = boxes.map((b) => b.value).join('');
+    if (v === quoteNumber()) {
       lock(false);
       codeMsg.textContent = 'Rates unlocked.';
     } else {
-      codeMsg.textContent = 'That code is not correct. Please try again.';
+      codeMsg.textContent = 'That quote request number is not correct. Please try again.';
     }
   });
   root.querySelector('[data-dq-callback]')!.addEventListener('click', (e) => {
     (e.currentTarget as HTMLButtonElement).disabled = true;
     root.querySelector<HTMLElement>('[data-dq-callback-note]')!.textContent = 'Callback requested (demo only: nothing was sent).';
-  });
-  root.querySelector('[data-dq-send]')!.addEventListener('click', () => {
-    const phone = (root.querySelector('#dq-phone') as HTMLInputElement).value.trim();
-    const digits = phone.replace(/\D/g, '');
-    const msg = root.querySelector<HTMLElement>('[data-dq-text-msg]')!;
-    msg.textContent = digits.length === 10 || (digits.length === 11 && digits[0] === '1')
-      ? `Code sent to ${phone} (demo only: no text was sent).`
-      : 'Please enter a 10-digit mobile number.';
   });
   root.querySelector('[data-dq-callback2]')!.addEventListener('click', (e) => {
     (e.currentTarget as HTMLButtonElement).disabled = true;
@@ -513,12 +530,6 @@ const logos = [
   .dq-btn-secondary { min-height: var(--tap-target); padding: 0 1rem; border: 1.5px solid #173f35; border-radius: 0.375rem; background: #fff; color: #173f35; font-weight: 700; cursor: pointer; }
 
   .dq-results { max-width: 60rem; margin: 0 auto; }
-  .dq-ref { margin: 0 auto var(--space-4); max-width: 36rem; padding: var(--space-3); border: 2px dashed #173f35; border-radius: 0.75rem; background: #fffbe6; text-align: center; }
-  .dq-ref p { margin: 0; }
-  .dq-ref__label { font-size: 1rem; font-weight: 700; color: #173f35; }
-  .dq-ref__num { font-size: 2.25rem; font-weight: 800; letter-spacing: 0.06em; color: #111; font-variant-numeric: tabular-nums; }
-  .dq-ref__note { font-size: 0.9375rem; color: #333; }
-  .dq-ref__note a { font-weight: 800; color: #173f35; white-space: nowrap; }
   .dq-sum__title { margin: 0 0 var(--space-2); text-align: center; font-size: 1.25rem; font-weight: 800; color: #173f35; }
   .dq-sum { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2); margin: 0 0 var(--space-4); padding: 0; }
   .dq-sum > div { background: var(--color-surface); border-radius: 0.5rem; padding: var(--space-2) var(--space-3); text-align: center; min-width: 0; }
@@ -556,14 +567,25 @@ const logos = [
   .dq-also__title { margin: 0 0 var(--space-2); font-size: 1.125rem; font-weight: 800; color: #173f35; }
   .dq-also__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.375rem 0.5rem; }
   .dq-also__list li { padding: 0.25rem 0.625rem; border: 1px solid var(--color-border); border-radius: 999px; background: #fff; font-size: 0.9375rem; font-weight: 600; color: #173f35; }
-  .dq-text { display: grid; gap: 0.375rem; margin-bottom: var(--space-3); padding: var(--space-3); border: 1.5px solid #173f35; border-radius: 0.75rem; background: #f0f7f2; }
-  .dq-text__title { margin: 0; font-size: 1.25rem; font-weight: 800; color: #173f35; text-align: center; }
-  .dq-text p { margin: 0; }
   .dq-keep { font-weight: 800; color: #173f35; }
-  .dq-text .dq-code__row { flex-wrap: wrap; }
-  .dq-text .dq-code__row input { flex: 1 1 12rem; min-width: 0; }
-  .dq-text .dq-code__row .dq-text__btn { flex: 1 1 auto; }
-  .dq-connect.dq-text__btn { flex: none; width: auto; min-height: var(--tap-target); padding: 0 1rem; font-size: 1rem; }
+  .dq-consent { display: flex; gap: 0.625rem; align-items: flex-start; text-align: left; font-size: 0.9375rem; line-height: 1.4; cursor: pointer; }
+  .dq-consent input { flex: none; width: 1.375rem; height: 1.375rem; margin-top: 0.0625rem; accent-color: #173f35; }
+  .dq-consent a { color: #173f35; font-weight: 700; }
+  .dq-connect[aria-disabled='true'] { opacity: 0.55; }
+  .dq-consent__msg { margin: 0; min-height: 0; color: #b3261e; font-weight: 700; }
+  .dq-consent__msg:empty { display: none; }
+  .dq-nolink { margin: 0; font-size: 0.8125rem; color: #4a524e; }
+  .dq-nolink a { color: #4a524e; white-space: nowrap; }
+  .dq-qrn { margin: 0; padding: 0; border: 0; min-width: 0; text-align: center; }
+  .dq-qrn legend { margin: 0 auto 0.5rem; font-size: 1.25rem; font-weight: 800; color: #173f35; }
+  .dq-boxes { display: flex; justify-content: center; align-items: center; gap: 0.3rem; }
+  .dq-box { width: 2.5rem; height: 3rem; padding: 0; border: 2px solid #8a908e; border-radius: 0.5rem; text-align: center; font: inherit; font-size: 1.5rem; font-weight: 800; color: #111; min-width: 0; flex: 0 1 2.5rem; }
+  .dq-box:focus { border-color: #173f35; }
+  .dq-dash { font-size: 1.5rem; font-weight: 800; color: #173f35; }
+  .dq-qrn__note { margin: 0; text-align: center; font-size: 1rem; color: #333; }
+  .dq-qrn__note a { font-weight: 800; color: #173f35; white-space: nowrap; }
+  .dq-qrn__btn { justify-self: center; min-width: 12rem; }
+  .dq-demo-code { margin: 0; align-self: center; font-size: 0.875rem; }
   .dq-cards--small { margin-top: var(--space-4); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
   @media (min-width: 40rem) { .dq-cards--small { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   @media (min-width: 52rem) { .dq-cards--small { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
