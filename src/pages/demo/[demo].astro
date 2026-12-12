@@ -32,23 +32,25 @@ const phone = { ...PAGE_PHONES.ctv, href: 'tel:+18886564648' };
 const COVERAGES = [5000, 10000, 15000, 20000, 25000];
 const START = 1; // $10,000
 const products = [
+  // Same 13 options, prices and order as the quote page's comparison (server/rates/comparison.js with the
+  // published rate engine and comparison tables), male 60, non-tobacco, TX. null = not offered at that amount.
   { name: 'Trinity Life', logo: 'wall/trinity-life.png', prices: [22.16, 41.74, 61.31, 80.89, 100.47] },
+  { name: 'Mutual of Omaha', logo: 'wall/mutual-of-omaha.png', prices: [23.48, 43.76, 64.04, 84.32, 104.6] },
   { name: 'Aflac', logo: 'wall/aflac.png', prices: [24.68, 45.16, 65.64, 86.12, 106.6] },
-  { name: 'Transamerica', logo: 'wall/transamerica.svg', prices: [42.56, 46.39, 67.78, 89.16, 107.09] },
   { name: 'American Amicable', prices: [24.85, 47.05, 69.26, 91.47, 113.67] },
   { name: 'CVS / Aetna', logo: 'cvs-aetna-logo.png', prices: [27.3, 51.1, 74.9, 98.7, 122.5] },
-  { name: 'American Amicable', prices: [30.76, 58.88, 87.0, 115.12, 143.24] },
-  { name: 'Aflac', logo: 'wall/aflac.png', prices: [31.68, 59.16, 86.64, 114.12, 141.6] },
+  { name: 'Lincoln Heritage', logo: 'wall/lincoln-heritage.svg', prices: [31.65, 60.3, 88.95, 117.6, 146.25] },
   { name: 'Gerber Life', logo: 'wall/gerber-life.png', prices: [32.4, 63.89, 95.38, 126.87, 158.36] },
-  { name: 'Trinity Life', logo: 'wall/trinity-life.png', prices: [35.15, 67.72, 100.28, 132.85, 165.42] },
+  { name: 'CVS / Aetna', logo: 'cvs-aetna-logo.png', prices: [32.59, 61.69, 90.78, 119.88, 148.97] },
   { name: 'Corebridge Financial', prices: [35.07, 68.14, 101.21, 149.25, 186.07] },
-  { name: 'American Amicable', prices: [35.48, 68.31, 101.15, 133.99, 166.83] },
-  { name: 'Aflac', logo: 'wall/aflac.png', prices: [39.09, 73.98, 108.87, 143.76, 178.65] },
+  { name: 'American Amicable', prices: [35.48, 68.31, 101.15, 133.99, null] },
+  { name: 'Guarantee Trust Life', prices: [41.17, 77.83, 114.5, 151.16, null] },
+  { name: 'Transamerica', logo: 'wall/transamerica.svg', prices: [42.56, 46.39, 67.78, 89.16, 107.09] },
   { name: 'Colonial Penn', logo: 'wall/colonial-penn.png', prices: [49.75, 89.55, 129.35, 179.1, 218.9], cov: [5835, 10503, 15171, 21006, 25674] },
 ];
 // Other companies listed under the cards ("also compared"): Randy's carrier list on /licenses/,
 // without the companies already on the cards (American General = Corebridge) and without CICA.
-const alsoCompared = ['American National', 'Americo', 'Assurity', 'Christian Fidelity Life', 'Family Life', 'Foresters', 'Guarantee Trust Life', 'Liberty Bankers Life', 'Life Insurance Company of the Southwest', 'Lifeshield National', 'Mutual of Omaha', 'Oxford Life', 'PHL Variable', 'Protective Life', 'Pruco Life', 'Royal Neighbors of America', 'S.USA Life', 'SBLI', 'United Home Life'];
+const alsoCompared = ['American National', 'Americo', 'Assurity', 'Christian Fidelity Life', 'Family Life', 'Foresters', 'Liberty Bankers Life', 'Life Insurance Company of the Southwest', 'Lifeshield National', 'Oxford Life', 'PHL Variable', 'Protective Life', 'Pruco Life', 'Royal Neighbors of America', 'S.USA Life', 'SBLI', 'United Home Life'];
 const usd = (n: number) => n.toLocaleString('en-US');
 // Sample visitor details (demo only; a live version would show the visitor's own answers).
 const customer = [
@@ -267,7 +269,7 @@ const logos = [
   const logoBox = root.querySelector<HTMLElement>('[data-dq-logos]')!;
   const logoImgs = [...logoBox.querySelectorAll<HTMLImageElement>('img')];
   let logoTimer = 0;
-  type Product = { name: string; logo?: string; prices: number[]; cov?: number[] };
+  type Product = { name: string; logo?: string; prices: (number | null)[]; cov?: number[] };
   const RATES = JSON.parse(results.dataset.rates!) as { coverages: number[]; start: number; products: Product[] };
   const slotEls = [...results.querySelectorAll<HTMLElement>('[data-dq-slot]')];
   const covBtns = [...root.querySelectorAll<HTMLButtonElement>('[data-dq-cov]')];
@@ -276,10 +278,12 @@ const logos = [
   const money = (n: number) => n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   // Fill the 13 cards with the real premiums for the chosen coverage, lowest first.
   function fill() {
-    const sorted = [...RATES.products].sort((a, b) => a.prices[covIdx] - b.prices[covIdx]);
+    const sorted = RATES.products.filter((p) => p.prices[covIdx] != null).sort((a, b) => a.prices[covIdx]! - b.prices[covIdx]!);
     slotEls.forEach((el, i) => {
       const p = sorted[i];
-      el.querySelector<HTMLElement>('[data-f="price"]')!.textContent = money(p.prices[covIdx]);
+      el.hidden = !p;
+      if (!p) return;
+      el.querySelector<HTMLElement>('[data-f="price"]')!.textContent = money(p.prices[covIdx]!);
       el.querySelector<HTMLElement>('[data-f="cov"]')!.textContent = (p.cov ? p.cov[covIdx] : RATES.coverages[covIdx]).toLocaleString('en-US');
       setName(el, p);
     });
@@ -292,6 +296,7 @@ const logos = [
   }
   function placeholders() {
     slotEls.forEach((el) => {
+      el.hidden = false;
       el.querySelector<HTMLElement>('[data-f="price"]')!.textContent = '000.00';
       el.querySelector<HTMLElement>('[data-f="cov"]')!.textContent = '00,000';
       setName(el, null);
@@ -509,6 +514,7 @@ const logos = [
   .dq-logos[hidden] { display: none; }
   .dq-logos img { flex: 0 1 6.5rem; min-width: 0; height: 2.5rem; width: 6.5rem; object-fit: contain; }
   .dq-logos img[hidden] { display: none; }
+  .dq-card[hidden] { display: none; }
   .dq-logos img.is-in { animation: dq-blip 0.35s ease-out both; }
   @keyframes dq-blip { from { opacity: 0; transform: scale(0.6); } 60% { opacity: 1; transform: scale(1.12); } to { opacity: 1; transform: scale(1); } }
   @media (max-width: 39.99rem) { .dq-logos { gap: var(--space-2); } .dq-logos img { height: 2rem; } }
