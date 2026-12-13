@@ -187,7 +187,9 @@ const logos = [
         </button>
         <div class="dq-access" data-dq-best hidden>
           <h2 class="dq-access__still dq-access__still--yellow">Let's Do This The Old-Fashioned Way!</h2>
-          <p>Your quotes are ready. Just call our customer service for your 3-digit access code.</p>
+          <p>Your quotes are ready! Just call our customer service with your Quote Reference Number to get your 3-digit access code.</p>
+          <p class="dq-access__reflabel">Your Quote Reference Number</p>
+          <p class="dq-access__bestref" data-dq-ref2></p>
           <p class="dq-access__call">CALL NOW</p>
           <a class="dq-access__phone" href={phone.href}>{phone.display}</a>
         </div>
@@ -313,10 +315,11 @@ const logos = [
   const sumText = (k: string) => root.querySelector<HTMLElement>(`[data-dq-sum="${k}"]`)!.textContent ?? '';
   const refNumber = () => `FF-${sumText('Age').replace(/\D/g, '').padStart(2, '0').slice(-2)}${sumText('Phone').replace(/\D/g, '').slice(-4).padStart(4, '0')}`;
   root.querySelector<HTMLElement>('[data-dq-ref]')!.textContent = refNumber();
+  root.querySelector<HTMLElement>('[data-dq-ref2]')!.textContent = refNumber();
   // TEXT ME MY ACCESS CODE: opens the visitor's own messaging app with the message filled in (the existing
   // native SMS link; iPhone and Android formats). Nothing is sent from the page.
   const textBtn = root.querySelector<HTMLAnchorElement>('[data-dq-text]')!;
-  textBtn.href = smsHref(access.dataset.sms, `Please send me my access code for Quote Reference Number ${refNumber()}.`, isIOS(navigator)) || '#';
+  textBtn.href = smsHref(access.dataset.sms, `Please text me my 3-digit access code and help me with my insurance quotes. My Quote Reference Number is ${refNumber()}.`, isIOS(navigator)) || '#';
   // Waiting indicator: animated dots under the code boxes while the rates are locked (it never says a text
   // was sent or received). Removed when the rates unlock.
   const wait = root.querySelector<HTMLElement>('[data-dq-wait]')!;
@@ -559,6 +562,8 @@ const logos = [
   .dq-access .dq-access__step { font-size: 1.0625rem; font-weight: 800; color: #ffff00; }
   .dq-access h2.dq-access__still { margin: 0; color: #fff; }
   .dq-access h2.dq-access__still--yellow { color: #ffff00; }
+  .dq-access .dq-access__reflabel { margin: 0.25rem 0 -0.5rem; font-weight: 700; }
+  .dq-access .dq-access__bestref { color: #ffff00; font-size: 1.875rem; font-weight: 800; line-height: 1.2; }
   .dq-access .dq-access__call { font-weight: 800; letter-spacing: 0.04em; margin: 0.25rem 0 -0.25rem; }
   .dq-done { display: inline-flex; align-items: center; justify-content: center; gap: 0.375rem; justify-self: center; min-height: var(--tap-target); padding: 0.375rem 1.25rem; border: 0; border-radius: 0.5rem; background: #fff; color: #173f35; font: inherit; font-size: 1.0625rem; font-weight: 800; cursor: pointer; }
   .dq-done svg { color: #2e7d32; }
