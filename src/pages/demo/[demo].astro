@@ -62,13 +62,15 @@ const customer = [
 const slot = (small: boolean) => ({ small });
 const slots = [...Array(3)].map(() => slot(false)).concat([...Array(10)].map(() => slot(true)));
 // The two calculation steps, then the three status lines (the red X only states the system's limitation).
+// Each line shows its processing text with its animation, then its outcome on the same line (kind: the outcome icon).
+// The preliminary-rate count is the number of products actually priced at the starting coverage.
+const preliminary = products.filter((p) => p.prices[START] != null).length;
 const steps = [
-  { text: 'Comparing your insurance options', fail: false },
-  { text: 'Preparing your insurance quotes', fail: false, orbs: true },
-  { text: 'Health information not yet provided', fail: false, warn: true },
-  { text: 'Proceeding with preliminary rates', fail: false },
-  { text: 'Voicemail option being explored...', fail: true, orbs: true, doneText: 'Voicemail option is unavailable' },
-  { text: 'Searching for a solution', fail: false, count: true, gear: true, doneText: 'Solution found, follow instructions below' },
+  { text: 'Comparing Your Insurance Options...', doneText: 'Insurance Rates Sorted From Low To High', kind: 'done' },
+  { text: 'Reviewing Your Health And Underwriting Information...', doneText: 'Health Information Not Yet Provided', kind: 'warn' },
+  { text: 'Preparing Your Insurance Quotes...', doneText: `Proceeding With ${preliminary} Preliminary Rates`, kind: 'done' },
+  { text: 'Checking Voicemail Availability...', doneText: 'Voicemail Option Is Unavailable', kind: 'failed' },
+  { text: 'Searching For A Voicemail Solution...', doneText: 'Solution Found - Follow Instructions Below', kind: 'done', gear: true },
 ];
 // Demo master access code (the agent gives it on the call or by text).
 const ACCESS_CODE = '369';
@@ -144,12 +146,12 @@ const logos = [
       <ol class="dq-steps" data-dq-steps>
         {steps.map((s, i) => (
           <>
-          <li class="dq-step" data-state="waiting" data-fail={s.fail ? 'true' : undefined} data-count={s.count ? 'true' : undefined} data-orbs={s.orbs ? 'true' : undefined} data-gear={s.gear ? 'true' : undefined} data-done-text={s.doneText}>
+          <li class="dq-step" data-state="waiting" data-kind={s.kind} data-orbs={s.gear ? undefined : 'true'} data-gear={s.gear ? 'true' : undefined} data-done-text={s.doneText}>
             <span class="dq-step__icon" aria-hidden="true">
               {s.gear && <svg class="dq-gear" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3h-4l-.4 2.9a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1L11 21h4l.4-2.9a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.5ZM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z" transform="translate(-1 0)" /></svg>}
-              <svg class="dq-mark" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">{s.warn ? <path d="M8 3.5v5.2M8 12v.2" /> : s.fail ? <path d="M4 4l8 8M12 4l-8 8" /> : <path d="M3 8.5 6.5 12 13 4.5" />}</svg>
+              <svg class="dq-mark" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">{s.kind === 'warn' ? <path d="M8 3.5v5.2M8 12v.2" /> : s.kind === 'failed' ? <path d="M4 4l8 8M12 4l-8 8" /> : <path d="M3 8.5 6.5 12 13 4.5" />}</svg>
             </span>
-            <span class="dq-step__text"><span class="dq-step__label">{s.text}</span>{s.orbs ? <span class="dq-orbs" aria-hidden="true"><span></span><span></span><span></span></span> : <span class="dq-dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span>}</span>
+            <span class="dq-step__text"><span class="dq-step__label">{s.text}</span>{!s.gear && <span class="dq-orbs" aria-hidden="true"><span></span><span></span><span></span></span>}</span>
           </li>
           {i === 0 && (
             <li class="dq-logos-row" aria-hidden="true">
@@ -441,24 +443,25 @@ const logos = [
     placeholders();
     wait.hidden = true;
     steps.forEach((st) => { const l = st.querySelector<HTMLElement>('.dq-step__label')!; l.dataset.text ??= l.textContent ?? ''; l.textContent = l.dataset.text; });
-    // Comparing (logos cycle under it), then the three status lines one after another.
-    const t2 = COMPARE_MS;
+    // Each line: processing text and animation, then its outcome replaces it on the same line and stays.
+    // The outcomes are the real results: the rates are sorted low to high, no health information is collected,
+    // the rate count comes from the priced products, voicemail is configured as unavailable (nothing is sent)
+    // and the SMS link is built at page load.
+    const finish = (st: HTMLElement) => { st.dataset.state = st.dataset.kind ?? 'done'; st.querySelector<HTMLElement>('.dq-step__label')!.textContent = st.dataset.doneText ?? ''; };
     later(() => { steps[0].dataset.state = 'active'; cycleLogos(true); }, 0);
     later(() => { results.dataset.pending = 'false'; fill(); }, STEP_MS);
-    later(() => { steps[0].dataset.state = 'done'; cycleLogos(false); }, t2);
-    // Each status stays long enough to read: preparing (circles), the red X (then a pause), the alternative (gear, dots).
-    const [prep, health, proc, vm, gen] = steps.slice(1);
-    // Health information isn't collected in this funnel, so that line shows its orange warning (no underwriting is simulated).
-    const t3 = t2 + 3000, tP = t3 + 1500, tV = tP + 2500, t4 = tV + 3000, t5 = t4 + 2500, t6 = t5 + 4000, t7 = t6 + 1200;
-    later(() => (prep.dataset.state = 'active'), t2);
-    // Voicemail: the configured result (unavailable) is shown after 3 seconds on the same line; no delivery is attempted.
-    later(() => { prep.dataset.state = 'done'; health.dataset.state = 'warn'; }, t3);
-    later(() => (proc.dataset.state = 'active'), tP);
-    later(() => { proc.dataset.state = 'done'; vm.dataset.state = 'active'; }, tV);
-    later(() => { vm.dataset.state = 'failed'; vm.querySelector<HTMLElement>('.dq-step__label')!.textContent = vm.dataset.doneText ?? ''; }, t4);
-    later(() => (gen.dataset.state = 'active'), t5);
-    // The SMS link is built at page load; once shown "ready", the gear turns into a green check.
-    later(() => { gen.dataset.state = 'done'; gen.querySelector<HTMLElement>('.dq-step__label')!.textContent = gen.dataset.doneText ?? ''; }, t6);
+    later(() => { finish(steps[0]); cycleLogos(false); }, COMPARE_MS);
+    const RUN_MS = [COMPARE_MS, 3000, 3000, 3000, 4000];
+    const PAUSE_MS = 1500;
+    let t = COMPARE_MS;
+    for (let i = 1; i < steps.length; i++) {
+      const st = steps[i];
+      t += PAUSE_MS;
+      later(() => (st.dataset.state = 'active'), t);
+      t += RUN_MS[i];
+      later(() => finish(st), t);
+    }
+    const t7 = t + 1200;
     best.hidden = true;
     remind.hidden = true;
     step2.hidden = true;
