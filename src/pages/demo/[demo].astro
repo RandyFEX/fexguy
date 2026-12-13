@@ -63,8 +63,10 @@ const slot = (small: boolean) => ({ small });
 const slots = [...Array(3)].map(() => slot(false)).concat([...Array(10)].map(() => slot(true)));
 // The two calculation steps, then the three status lines (the red X only states the system's limitation).
 const steps = [
-  { text: 'Comparing insurance company options', fail: false },
+  { text: 'Comparing your insurance options', fail: false },
   { text: 'Preparing your insurance quotes', fail: false, orbs: true },
+  { text: 'Health information not yet provided', fail: false, warn: true },
+  { text: 'Proceeding with preliminary rates', fail: false },
   { text: 'Voicemail option being explored...', fail: true, orbs: true, doneText: 'Voicemail option is unavailable' },
   { text: 'Searching for a solution', fail: false, count: true, gear: true, doneText: 'Solution found, follow instructions below' },
 ];
@@ -145,7 +147,7 @@ const logos = [
           <li class="dq-step" data-state="waiting" data-fail={s.fail ? 'true' : undefined} data-count={s.count ? 'true' : undefined} data-orbs={s.orbs ? 'true' : undefined} data-gear={s.gear ? 'true' : undefined} data-done-text={s.doneText}>
             <span class="dq-step__icon" aria-hidden="true">
               {s.gear && <svg class="dq-gear" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3h-4l-.4 2.9a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1L11 21h4l.4-2.9a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.5ZM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z" transform="translate(-1 0)" /></svg>}
-              <svg class="dq-mark" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">{s.fail ? <path d="M4 4l8 8M12 4l-8 8" /> : <path d="M3 8.5 6.5 12 13 4.5" />}</svg>
+              <svg class="dq-mark" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">{s.warn ? <path d="M8 3.5v5.2M8 12v.2" /> : s.fail ? <path d="M4 4l8 8M12 4l-8 8" /> : <path d="M3 8.5 6.5 12 13 4.5" />}</svg>
             </span>
             <span class="dq-step__text"><span class="dq-step__label">{s.text}</span>{s.orbs ? <span class="dq-orbs" aria-hidden="true"><span></span><span></span><span></span></span> : <span class="dq-dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span>}</span>
           </li>
@@ -445,11 +447,14 @@ const logos = [
     later(() => { results.dataset.pending = 'false'; fill(); }, STEP_MS);
     later(() => { steps[0].dataset.state = 'done'; cycleLogos(false); }, t2);
     // Each status stays long enough to read: preparing (circles), the red X (then a pause), the alternative (gear, dots).
-    const [prep, vm, gen] = steps.slice(1);
-    const t3 = t2 + 3000, t4 = t3 + 3000, t5 = t4 + 2500, t6 = t5 + 4000, t7 = t6 + 1200;
+    const [prep, health, proc, vm, gen] = steps.slice(1);
+    // Health information isn't collected in this funnel, so that line shows its orange warning (no underwriting is simulated).
+    const t3 = t2 + 3000, tP = t3 + 1500, tV = tP + 2500, t4 = tV + 3000, t5 = t4 + 2500, t6 = t5 + 4000, t7 = t6 + 1200;
     later(() => (prep.dataset.state = 'active'), t2);
     // Voicemail: the configured result (unavailable) is shown after 3 seconds on the same line; no delivery is attempted.
-    later(() => { prep.dataset.state = 'done'; vm.dataset.state = 'active'; }, t3);
+    later(() => { prep.dataset.state = 'done'; health.dataset.state = 'warn'; }, t3);
+    later(() => (proc.dataset.state = 'active'), tP);
+    later(() => { proc.dataset.state = 'done'; vm.dataset.state = 'active'; }, tV);
     later(() => { vm.dataset.state = 'failed'; vm.querySelector<HTMLElement>('.dq-step__label')!.textContent = vm.dataset.doneText ?? ''; }, t4);
     later(() => (gen.dataset.state = 'active'), t5);
     // The SMS link is built at page load; once shown "ready", the gear turns into a green check.
@@ -552,6 +557,8 @@ const logos = [
 
   .dq-step[data-state='failed'] { color: #173f35; }
   .dq-step[data-state='failed'] .dq-step__icon { background: #c62828; border-color: #c62828; color: #fff; }
+  .dq-step[data-state='warn'] { color: #173f35; }
+  .dq-step[data-state='warn'] .dq-step__icon { background: #e65100; border-color: #e65100; color: #fff; }
   .dq-access-wrap { max-width: 40rem; margin: 0 auto var(--space-4); display: grid; gap: 0.5rem; text-align: center; }
   .dq-access-wrap[hidden] { display: none; }
   .dq-textbtn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 3.5rem; border-radius: 0.5rem; background: var(--color-cta); color: var(--color-on-cta, #fff); font-size: 1.375rem; font-weight: 800; letter-spacing: 0.02em; text-decoration: none; }
