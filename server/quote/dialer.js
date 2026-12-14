@@ -165,6 +165,33 @@ export async function deliverLeadToDialer(env, store, record, displayed, iso, te
   return r;
 }
 
+/**
+ * V3.4 Split Button: a lead submitted with the SMS box unchecked is held in the durable outbox for the consent window
+ * (delivered by the recovery run after `delayMs`, or as soon as the visitor's decision arrives, releaseDeferredLead), so
+ * the dialer receives the actual SMS consent decision with the original lead: one lead, one Idempotency-Key.
+ * Falls back to immediate delivery when the outbox is unavailable.
+ * @param {Record<string, string | undefined>} env @param {any} store @param {any} record @param {any} displayed @param {string} iso @param {boolean} test @param {number} delayMs @param {typeof fetch} [fetchImpl]
+ */
+export async function deferLeadToDialer(env, store, record, displayed, iso, test, delayMs, fetchImpl = fetch) {
+  if (!dialerConfigured(env) || !dialerEligible(record, test) || EXCLUDED_LEAD_IDS.has(String(record.leadId)) || record.dialer?.queued || ['delivered', 'duplicate'].includes(record.dialer?.status))
+    return deliverLeadToDialer(env, store, record, displayed, iso, test, fetchImpl);
+  const item = { id: record.leadId, kind: 'lead', leadId: record.leadId, key: record.leadId, payload: dialerPayload(record, displayed), createdAt: iso, attempts: 0, status: 'pending', nextAt: Date.parse(iso) + delayMs, deferred: 'sms-consent-window' };
+  if (!(await store.outboxAdd(item).catch(() => false))) return deliverLeadToDialer(env, store, record, displayed, iso, test, fetchImpl);
+  record.dialer = { status: 'deferred', at: iso, attempts: 0, auto: true, queued: true };
+  await store.event(record.leadId, { at: iso, type: 'dialer-deferred', reason: 'sms-consent-window' }).catch(() => {});
+  return { status: 'deferred' };
+}
+
+/** V3.4: rebuilds a held lead with the record's current consent and makes it due now. @param {any} store @param {any} record */
+export async function releaseDeferredLead(store, record) {
+  const item = await store.outboxGet(record.leadId).catch(() => null);
+  if (!item || item.kind !== 'lead' || !item.deferred || (item.attempts ?? 0) > 0) return false;
+  const p = item.payload ?? {};
+  const displayed = p.coverageAmount ? { coverage: p.coverageAmount, monthlyPremium: String(p.monthlyPremium ?? '') } : null;
+  await store.outboxSave({ ...item, payload: dialerPayload(record, displayed), nextAt: 0 }, 'pending');
+  return true;
+}
+
 /** The 10 Easy Questions answers as question/answer pairs (the questionnaire's exact prompts and option labels). @param {any} ans */
 export function applicationHealth(ans) {
   return [

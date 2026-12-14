@@ -20,7 +20,7 @@
 // it is. Personal data never goes into logs, URLs or analytics.
 
 import { createHmac, randomUUID } from 'node:crypto';
-import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSIONS, QUESTIONNAIRE_CONSENT_TEXT, QUESTIONNAIRE_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS } from './consent.js';
+import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSIONS, QUESTIONNAIRE_CONSENT_TEXT, QUESTIONNAIRE_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS, SMS_CONSENT_WINDOW_SECONDS } from './consent.js';
 import { firstNameOf, isValidName } from './name.js';
 import { toE164US } from './phone.js';
 import { APPLICATION_TAG, COVERAGE_FIELD_KEY, FUNNEL_URL_FIELD_KEY, PREMIUM_FIELD_KEY, RATE_FIELD_COVERAGE, crmContact, crmSource, displayedCoverage, funnelSource, funnelUrl, sendApplicationToCrm, sendCoverageToCrm, sendLeadToCrm } from './crm.js';
@@ -34,10 +34,12 @@ import { applicationLines, parseApplication } from './application.js';
 import { STATE_ABBR, commentRates, commentsSummary } from './comments.js';
 import { deliverLeadToDbga } from './dbga.js';
 import { PROPOSAL_TEXTING, proposalApplicant, proposalOffered, renderProposal } from './proposal.js';
-import { applicationHealth, deliverLeadToDialer, dialerConfigured, dialerEligible, queueDialerUpdate } from './dialer.js';
+import { applicationHealth, deferLeadToDialer, deliverLeadToDialer, dialerConfigured, dialerEligible, queueDialerUpdate, releaseDeferredLead } from './dialer.js';
 
 /** Direct preview access (preview/local only): the one fixed sample record and its quote. */
 export const PREVIEW_SAMPLE_LEAD = '00000000-0000-4000-8000-000000000000';
+/** V3.4: how long a lead submitted with the SMS box unchecked is held for the visitor's decision (window plus margin). */
+const SMS_DEFER_MS = (SMS_CONSENT_WINDOW_SECONDS + 120) * 1000;
 export const PREVIEW_SAMPLE_QUOTE = Object.freeze({ age: 60, gender: 'male', tobacco: false, coverage: 10000 });
 const HOUR = 60 * 60 * 1000;
 // v1.3 session recovery (action `resume`): requests per IP per hour.
@@ -194,6 +196,8 @@ export async function handleQuote(request, env, deps) {
       if (body.consentVersion !== CONSENT_VERSION) return bad('Please reload the page and try again.');
       // V13.4: SMS consent only from the optional checkbox, and only with the wording this page showed.
       const smsGiven = body.smsConsent === true;
+      // V3.4: the visitor clicked CALCULATE 13 PRICES INSTANTLY with the SMS box unchecked (the consent window follows).
+      const smsWindow = !smsGiven && body.smsWindow === true;
       // V13.5.4: which checkbox treatment this page showed (cached older pages report theirs).
       const smsPresentation = SMS_PRESENTATION_VERSIONS.includes(body.smsPresentation) ? body.smsPresentation : SMS_PRESENTATION_VERSION;
       if (smsGiven && body.smsConsentVersion !== SMS_CONSENT_VERSION) return bad('Please reload the page and try again.');
@@ -303,7 +307,9 @@ export async function handleQuote(request, env, deps) {
         // DBGA CRM: every genuine production lead, once, at this lead creation event (server/quote/dbga.js).
         await deliverLeadToDbga(env, store, record, rates, iso, deps.fetchImpl).catch(() => null);
         // Funeral Funds Dialer (server/quote/dialer.js): once, same Idempotency-Key on any re-send; never blocks the visitor.
-        await deliverLeadToDialer(env, store, record, displayed, iso, false, deps.fetchImpl).catch(() => null);
+        // V3.4: SMS box unchecked at CALCULATE 13 PRICES INSTANTLY: held for the consent window so the dialer gets the actual decision.
+        if (smsWindow) await deferLeadToDialer(env, store, record, displayed, iso, false, SMS_DEFER_MS, deps.fetchImpl).catch(() => null);
+        else await deliverLeadToDialer(env, store, record, displayed, iso, false, deps.fetchImpl).catch(() => null);
         // Dialer independence (December 2026): a lead the dialer accepted, or that is held in the durable dialer
         // outbox for automatic retry, is accepted even if GoHighLevel failed, so GoHighLevel is never required.
         const dialerHas = ['delivered', 'duplicate'].includes(record.dialer?.status) || record.dialer?.queued === true;
@@ -318,7 +324,8 @@ export async function handleQuote(request, env, deps) {
         /** @type {{ coverage: number, monthlyPremium: string } | null} */
         let shown = null;
         try { shown = loaded ? displayedCoverage(quote, priceCategories(loaded.engine, quote, record.funnel)) : null; } catch {}
-        await deliverLeadToDialer(env, store, record, shown, iso, true, deps.fetchImpl).catch(() => null);
+        if (smsWindow) await deferLeadToDialer(env, store, record, shown, iso, true, SMS_DEFER_MS, deps.fetchImpl).catch(() => null);
+        else await deliverLeadToDialer(env, store, record, shown, iso, true, deps.fetchImpl).catch(() => null);
         await store.putLead(leadId, record);
       }
 
@@ -579,6 +586,23 @@ export async function handleQuote(request, env, deps) {
     // V12.1 coverage selection history: one deliberate coverage choice (client-generated selectionId, page order n).
     // Priced here with the same engine as the page (no premium when pricing is unavailable). Stored and queued for
     // the dialer once per selectionId (a retried request adds nothing); genuine repeats have new ids.
+    // V3.4 Split Button: the visitor's decision during the consent window after CALCULATE 13 PRICES INSTANTLY (box unchecked
+    // at the click). given:true records affirmative consent on the original lead (never inferred: only the checkbox
+    // sends it); either way the held dialer delivery is released with the actual decision. No new lead or conversion.
+    case 'sms-consent': {
+      const v = await verifiedLead(request, env, store, now);
+      if (!v) return json(401, { status: 'verify-required' });
+      if (typeof body.given !== 'boolean') return bad();
+      const record = await store.getLead(v.leadId);
+      if (!record?.consent?.sms) return json(401, { status: 'verify-required' });
+      if (body.given && record.consent.sms.given !== true) {
+        record.consent.sms = { ...record.consent.sms, given: true, at: iso, presentation: SMS_PRESENTATION_VERSION, timing: `checked within the ${SMS_CONSENT_WINDOW_SECONDS}-second consent window after CALCULATE 13 PRICES INSTANTLY` };
+        await store.putLead(v.leadId, record);
+        await store.event(v.leadId, { at: iso, type: 'sms-consent-given', window: true }).catch(() => {});
+      }
+      const released = await releaseDeferredLead(store, record).catch(() => false);
+      return json(200, { status: 'ok', given: record.consent.sms.given === true, released });
+    }
     case 'coverage-select': {
       const v = await verifiedLead(request, env, store, now);
       if (!v) return json(401, { status: 'verify-required' });

@@ -248,8 +248,57 @@ if (root) {
   // A delivery that failed: the retry re-sends the same saved lead (no duplicate).
   let retryLead = '';
   let submitting = false;
+  // V3.4 Split Button: after CALCULATE 13 PRICES INSTANTLY with the SMS box unchecked, the lead is saved at once, then the
+  // curved arrow invites the optional consent for data-sms-window seconds (server/quote/consent.js). The results open
+  // when the box is checked (consent recorded on the same lead), the button is clicked again, or the time runs out.
+  // The box is never checked automatically and inactivity is never consent.
+  const smsBox = root.querySelector<HTMLInputElement>('[data-qf-sms-consent]');
+  const cgroup = root.querySelector<HTMLElement>('[data-qf-cgroup]');
+  const arrowSvg = root.querySelector<SVGSVGElement>('[data-qf-arrow]');
+  const arrowPath = root.querySelector<SVGPathElement>('[data-qf-arrow-path]');
+  const smsPara = root.querySelector<HTMLElement>('[data-qf-sms-para]');
+  const WINDOW_MS = Math.max(0, Number(root.dataset.smsWindow ?? 5)) * 1000;
+  /** The curved arrow: from the start of the SMS disclosure, curving up to the checkbox (redrawn on resize). */
+  function drawArrow() {
+    if (!cgroup || !arrowSvg || !arrowPath || !smsBox || !smsPara || !cgroup.offsetParent) return;
+    const g = cgroup.getBoundingClientRect();
+    const b = smsBox.getBoundingClientRect();
+    const t = smsPara.getBoundingClientRect();
+    const sx = t.left - g.left + 18, sy = t.top - g.top + 14;
+    const ex = b.left - g.left + b.width / 2, ey = b.bottom - g.top + 10;
+    const c1x = sx - 26, c1y = sy - 6;
+    const c2x = ex - 6, c2y = ey + Math.max(18, (sy - ey) * 0.6);
+    arrowPath.setAttribute('d', `M ${sx} ${sy} C ${c1x} ${c1y}, ${c2x} ${c2y}, ${ex} ${ey}`);
+    const dx = ex - c2x, dy = ey - c2y, len = Math.hypot(dx, dy) || 1;
+    cgroup.style.setProperty('--qf-ax', `${((dx / len) * 9).toFixed(1)}px`);
+    cgroup.style.setProperty('--qf-ay', `${((dy / len) * 9).toFixed(1)}px`);
+  }
+  window.addEventListener('resize', drawArrow);
+  new ResizeObserver(drawArrow).observe(root);
+  let windowDone: ((given: boolean) => void) | null = null;
+  function consentWindow(): Promise<boolean> {
+    return new Promise((resolve) => {
+      let timer = 0;
+      const end = (given: boolean) => {
+        if (!windowDone) return;
+        windowDone = null;
+        window.clearTimeout(timer);
+        smsBox?.removeEventListener('change', onChange);
+        if (cgroup) cgroup.dataset.window = 'off';
+        resolve(given);
+      };
+      const onChange = () => { if (smsBox?.checked) end(true); };
+      windowDone = end;
+      smsBox?.addEventListener('change', onChange);
+      if (cgroup) cgroup.dataset.window = 'on';
+      drawArrow();
+      timer = window.setTimeout(() => end(false), WINDOW_MS);
+    });
+  }
   contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
+    // V3.4: CALCULATE 13 PRICES INSTANTLY again during the consent window opens the results now.
+    if (windowDone) return windowDone(smsBox?.checked === true);
     if (submitting) return;
     // Contact form V1.1: separate first and last names (each required); the full name keeps
     // travelling as `firstName` for everything downstream that uses it.
@@ -278,8 +327,9 @@ if (root) {
     submitting = true;
     submitBtn.disabled = true;
     setStatus(contactStatus, 'Getting your rates…');
+    const smsWindow = smsBox?.checked !== true && WINDOW_MS > 0;
     const { http, body } = await api({
-      action: 'start', firstName, givenName, lastName, phone: phoneInput.value.trim(), email, state: answers.state, quote,
+      action: 'start', ...(smsWindow ? { smsWindow: true } : {}), firstName, givenName, lastName, phone: phoneInput.value.trim(), email, state: answers.state, quote,
       consentVersion: root!.dataset.consentVersion,
       // V13.4: the optional SMS checkbox exactly as the visitor left it (false when unchecked).
       smsConsent: root!.querySelector<HTMLInputElement>('[data-qf-sms-consent]')?.checked === true,
@@ -321,6 +371,12 @@ if (root) {
     // Agent CRM on the production deployment (never on previews, for a name
     // labeled TEST, a resumed session, Apply Now or /facebook/).
     if (body.leadConversion === true) window.dispatchEvent(new CustomEvent('ff:lead', { detail: { id: leadId } }));
+    // V3.4: the consent window (the lead is already saved); the decision updates the same lead.
+    if (smsWindow) {
+      const given = await consentWindow();
+      const rec = api({ action: 'sms-consent', given }).catch(() => null);
+      if (given) await Promise.race([rec, new Promise((r) => setTimeout(r, 2500))]);
+    }
     complete(6);
     visitorName = firstName;
     // Randy (November 2026): the results always open at RESULTS_START_COVERAGE for everyone

@@ -23,7 +23,7 @@ import { PAGE_PHONES } from '@/config/phones';
 import { US_STATES } from '@/lib/lead/lead-form';
 import { AGES, COVERAGE } from '../../../server/rates/pricing-categories.js';
 import { PROPOSAL_TEXTING } from '../../../server/quote/proposal.js';
-import { CONSENT_DISCLOSURE, CONSENT_VERSION, PROPOSAL_BUTTON, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_DISCLOSURE_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION } from '../../../server/quote/consent.js';
+import { CONSENT_DISCLOSURE, CONSENT_VERSION, PROPOSAL_BUTTON, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_DISCLOSURE_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_CONSENT_WINDOW_SECONDS } from '../../../server/quote/consent.js';
 // V21.7: the label's two desktop lines (wording unchanged; split before "Funeral Funds").
 // V1.3 proposal consent: the same label in two balanced lines (break before "from Funeral Funds").
 const PROP_LABEL_LINES = [SMS_CONSENT_LABEL.slice(0, SMS_CONSENT_LABEL.indexOf(' from Funeral Funds')), SMS_CONSENT_LABEL.slice(SMS_CONSENT_LABEL.indexOf(' from Funeral Funds') + 1)];
@@ -118,6 +118,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
     data-consent-version={CONSENT_VERSION}
     data-sms-consent-version={SMS_CONSENT_VERSION}
     data-sms-presentation={SMS_PRESENTATION_VERSION}
+    data-sms-window={SMS_CONSENT_WINDOW_SECONDS}
     data-funnel-phone={phone.display}
   >
     {apply && (
@@ -211,11 +212,23 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                 <p class="qf-error" id="qf-phone-error" hidden></p>
               </div>
             </div>
-            <button class="btn qf-continue qf-btn-cta" type="submit" aria-describedby="qf-disclosure" data-qf-submit>SEE 13 PRICES INSTANTLY</button>
-            <!-- Contact form V1.2 (Randy, November 2026): directly under the button, above the consent text. -->
-            <p class="qf-reassure qf-reassure--tight">No Spam Calls, No Junk Mail, Just Affordable Prices.</p>
-            <!-- V13.5.8: one consolidated disclosure: phone-call consent (clicking the button) and the optional SMS checkbox. -->
-            <p class="qf-disclosure" id="qf-disclosure" data-qf-disclosure>{CONSENT_DISCLOSURE} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+            {/* V3.4 Split Button (Randy, December 2026): STEP 1 (OPTIMUM) TEXT ME with the one optional SMS checkbox (unchecked
+                 by default, never required) | STEP 2 CALCULATE 13 PRICES INSTANTLY (the submit button), then the complete SMS
+                 disclosure with the curved arrow to the checkbox, then the telephone consent and links. */}
+            <div class="qf-cgroup" data-qf-cgroup>
+              <div class="qf-split">
+                <label class="qf-split__left" for="qf-sms-consent">
+                  <span class="qf-split__step">STEP 1 <span class="qf-split__opt">(OPTIMUM)</span></span>
+                  <span class="qf-split__row"><input type="checkbox" id="qf-sms-consent" name="smsConsent" aria-describedby="qf-sms-label qf-sms-disclosure" data-qf-sms-consent /><span class="qf-split__main">TEXT ME</span></span>
+                </label>
+                <button class="btn qf-btn-cta qf-split__right" type="submit" aria-describedby="qf-disclosure" data-qf-submit><span class="qf-split__step">STEP 2</span><span class="qf-split__main">CALCULATE 13 PRICES INSTANTLY</span></button>
+              </div>
+              <p class="qf-sms-disclosure qf-sms-para qf-sms-para--split" data-qf-sms-para><span id="qf-sms-label">{SMS_CONSENT_LABEL}</span> <span id="qf-sms-disclosure">{SMS_DISCLOSURE_TEXT}</span></p>
+              <svg class="qf-arrow" data-qf-arrow aria-hidden="true" focusable="false"><defs><marker id="qf-arrow-head" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#e65100" /></marker></defs><path class="qf-arrow__path" data-qf-arrow-path d="" fill="none" stroke="#e65100" stroke-width="6" stroke-linecap="round" marker-end="url(#qf-arrow-head)" /></svg>
+              <!-- V13.5.8: phone-call consent (clicking the button). -->
+              <p class="qf-disclosure" id="qf-disclosure" data-qf-disclosure>{CONSENT_DISCLOSURE} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+            </div>
+            <p class="qf-reassure qf-reassure--tight">Real Companies. Real Coverage. Real Affordable Prices.</p>
             <p class="qf-status" role="status" aria-live="polite" tabindex="-1" data-qf-contact-status></p>
           </form>
           <!-- Form order V1.0 (Randy, November 2026): the form first, then Randy's credibility section (Why Choose Funeral Funds removed). -->
@@ -237,11 +250,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
               </div>
             </div>
           </div>
-          <!-- SMS Consent Placement V1.0 (Randy, December 2026): below Randy's photo and bio at the bottom of the page;
-               still part of the contact form (form attribute), wording and unchecked default unchanged.
-               V13.5.2 (Telnyx campaign C171S87): optional SMS consent, unchecked by default, never required for quotes.
-                 Final Quote Form Layout V1.3: one continuous paragraph (box, label, disclosure) under the links. -->
-          <p class="qf-sms-disclosure qf-sms-para qf-sms-para--bottom"><label class="qf-sms__choice" for="qf-sms-consent"><input type="checkbox" id="qf-sms-consent" name="smsConsent" form="qf-contact-form" aria-describedby="qf-sms-disclosure" data-qf-sms-consent /> {SMS_CONSENT_LABEL}</label> <span id="qf-sms-disclosure">{SMS_DISCLOSURE_TEXT}</span></p>
+          <!-- V3.4: the SMS consent checkbox and disclosure moved into the contact form (split button). -->
         </section>
 
         <!-- Step 7: the pricing screen (shown once the lead is accepted; the cards load in place) -->
@@ -672,6 +681,27 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-summary dt { font-size: 0.8125rem; font-weight: 700; color: var(--color-text-muted); }
   .qf-summary dd { margin: 0; font-size: 1.0625rem; font-weight: 800; color: #173f35; white-space: nowrap; }
   @media (max-width: 29.99rem) { .qf-summary > div { padding-inline: 0.25rem; } .qf-summary dd { font-size: 0.875rem; } }
+  /* V3.4 Split Button: one orange bar, STEP 1 one third (checkbox) | STEP 2 two thirds (submit), equal height. */
+  .qf-cgroup { position: relative; display: grid; gap: 4px; }
+  .qf-split { display: grid; grid-template-columns: 1fr 2fr; gap: 3px; }
+  .qf-split__left, .qf-split__right { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 4.25rem; margin: 0; padding: 0.375rem 0.5rem; border: 0; background: #ff9900; color: #111; font-weight: 800; text-align: center; line-height: 1.1; cursor: pointer; }
+  .qf-split__left { border-radius: 0.5rem 0 0 0.5rem; }
+  .qf-split__right { width: 100%; border-radius: 0 0.5rem 0.5rem 0; }
+  .qf-split__left:hover, .qf-split__right:hover { filter: brightness(0.93); }
+  .qf-split__step { font-size: clamp(0.75rem, 3vw, 0.9375rem); font-weight: 800; letter-spacing: 0.02em; }
+  .qf-split__opt { white-space: nowrap; }
+  .qf-split__main { font-size: clamp(1.0625rem, 4.6vw, 1.5rem); font-weight: 900; letter-spacing: 0.01em; }
+  .qf-split__row { display: inline-flex; align-items: center; gap: 0.375rem; }
+  .qf-split__row input { flex: none; width: 1.75rem; height: 1.75rem; margin: 0; appearance: none; -webkit-appearance: none; border: 3px solid #111; border-radius: 0.3rem; background: #fff; cursor: pointer; display: grid; place-content: center; }
+  .qf-split__row input:checked::after { content: ''; width: 0.95rem; height: 0.5rem; border: solid #173f35; border-width: 0 0 4px 4px; transform: translateY(-2px) rotate(-45deg); }
+  .qf-split__row input:focus-visible { outline: 3px solid #173f35; outline-offset: 2px; }
+  .qf-sms-para--split { margin: 0; padding-left: 2.75rem; text-align: left; }
+  .qf-form--contact .qf-cgroup .qf-disclosure { margin: 0; }
+  .qf-arrow { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+  .qf-arrow__path { transform-box: fill-box; }
+  .qf-cgroup[data-window='on'] .qf-arrow { animation: qf-arrow-bounce 0.7s ease-in-out infinite alternate; }
+  @keyframes qf-arrow-bounce { from { transform: translate(0, 0); filter: none; } to { transform: translate(var(--qf-ax, 0px), var(--qf-ay, -10px)); filter: drop-shadow(0 0 6px rgba(230, 81, 0, 0.7)); } }
+  @media (prefers-reduced-motion: reduce) { .qf-cgroup[data-window='on'] .qf-arrow { animation-duration: 1.4s; } }
   .qf-reassure { margin: 0; text-align: center; font-weight: 700; font-size: 1.0625rem; line-height: 1.3; color: #173f35; }
   .qf-form--contact .qf-reassure--tight { margin-top: calc(-1 * var(--space-2)); margin-bottom: calc(-1 * var(--space-2)); }
   /* Primary orange conversion buttons (v4.1): exactly the homepage GET A
