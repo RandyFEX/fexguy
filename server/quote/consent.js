@@ -135,7 +135,13 @@ export const SMS_CONSENT_VERSIONS = { 'ff-sms-consent-v1-2026-12': SMS_CONSENT_V
 // V3.4 Split Button (December 2026): the checkbox beside TEXT ME in the STEP 1 (OPTIMUM) half of the orange button,
 // the complete disclosure directly under it with a curved arrow to the checkbox.
 export const SMS_PRESENTATION_VERSION = 'sms-split-button-v5';
-export const SMS_PRESENTATION_VERSIONS = ['sms-checkbox-green-v1', 'sms-checkbox-orange-v2', 'sms-checkbox-recommended-v3', 'sms-checkbox-inline-v4', SMS_PRESENTATION_VERSION];
+/** V4.0.1: the second opt-in location, on the results page at the 3-digit access code step (only for visitors without
+ *  SMS consent): YES, TEXT ME MY ACCESS CODE expands an unchecked checkbox, this disclosure, the Privacy Policy | Terms
+ *  of Use links and YES, AUTHORIZE TEXT MESSAGES; consent is recorded only with the box checked and that button pressed. */
+export const SMS_ACCESS_PRESENTATION_VERSION = 'sms-access-step-v1';
+export const SMS_ACCESS_CONSENT_SOURCE = 'Quote results page, 3-digit access code step (/get-rates/ or /free-quote/): checkbox + YES, AUTHORIZE TEXT MESSAGES';
+export const SMS_ACCESS_CONSENT_TEXT = `Prompt: "We don't have your permission to text you. Would you like to authorize text messages?" Checkbox: "${SMS_CONSENT_LABEL}" Disclosure: ${SMS_DISCLOSURE_TEXT} Privacy Policy | Terms of Use Button: "YES, AUTHORIZE TEXT MESSAGES"`;
+export const SMS_PRESENTATION_VERSIONS = ['sms-checkbox-green-v1', 'sms-checkbox-orange-v2', 'sms-checkbox-recommended-v3', 'sms-checkbox-inline-v4', SMS_PRESENTATION_VERSION, SMS_ACCESS_PRESENTATION_VERSION];
 /** V3.4: seconds the curved arrow invites the optional SMS consent after CALCULATE 13 PRICES INSTANTLY with the box unchecked
  *  (the one setting; the lead is saved first, the results open when this ends, the box is checked or the button is
  *  clicked again; inactivity is never consent). */

@@ -20,7 +20,7 @@
 // it is. Personal data never goes into logs, URLs or analytics.
 
 import { createHmac, randomUUID } from 'node:crypto';
-import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSIONS, QUESTIONNAIRE_CONSENT_TEXT, QUESTIONNAIRE_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS, SMS_CONSENT_WINDOW_SECONDS } from './consent.js';
+import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSIONS, QUESTIONNAIRE_CONSENT_TEXT, QUESTIONNAIRE_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS, SMS_CONSENT_WINDOW_SECONDS, SMS_ACCESS_CONSENT_SOURCE, SMS_ACCESS_CONSENT_TEXT, SMS_ACCESS_PRESENTATION_VERSION } from './consent.js';
 import { firstNameOf, isValidName } from './name.js';
 import { toE164US } from './phone.js';
 import { APPLICATION_TAG, COVERAGE_FIELD_KEY, FUNNEL_URL_FIELD_KEY, PREMIUM_FIELD_KEY, RATE_FIELD_COVERAGE, crmContact, crmSource, displayedCoverage, funnelSource, funnelUrl, sendApplicationToCrm, sendCoverageToCrm, sendLeadToCrm } from './crm.js';
@@ -40,6 +40,8 @@ import { applicationHealth, deferLeadToDialer, deliverLeadToDialer, dialerConfig
 export const PREVIEW_SAMPLE_LEAD = '00000000-0000-4000-8000-000000000000';
 /** V3.4: how long a lead submitted with the SMS box unchecked is held for the visitor's decision (window plus margin). */
 const SMS_DEFER_MS = (SMS_CONSENT_WINDOW_SECONDS + 120) * 1000;
+/** V4.0: the default quote access code (QUOTE_ACCESS_CODE overrides it). */
+const QUOTE_ACCESS_CODE_DEFAULT = '333';
 export const PREVIEW_SAMPLE_QUOTE = Object.freeze({ age: 60, gender: 'male', tobacco: false, coverage: 10000 });
 const HOUR = 60 * 60 * 1000;
 // v1.3 session recovery (action `resume`): requests per IP per hour.
@@ -352,7 +354,7 @@ export async function handleQuote(request, env, deps) {
       // name, phone and state above the questions (this verified browser only; no-store).
       const d = String(record.phone ?? '').replace(/\D/g, '').slice(-10);
       const contact = { name: String(record.firstName ?? '').trim(), phone: d.length === 10 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : '', state: String(record.state ?? '') };
-      return json(200, { status: 'verified', lead: v.leadId, quote: record.lastQuote ?? record.quoteAtSubmission, testMode: record.mode === 'test' || record.mode === 'preview-sample', expiresAt: v.exp, firstName, contact });
+      return json(200, { status: 'verified', lead: v.leadId, quote: record.lastQuote ?? record.quoteAtSubmission, testMode: record.mode === 'test' || record.mode === 'preview-sample', expiresAt: v.exp, firstName, contact, smsConsent: record.consent?.sms?.given === true });
     }
 
     // Pricing reliability v1.3 (Randy, November 2026): the page that received
@@ -602,6 +604,37 @@ export async function handleQuote(request, env, deps) {
       }
       const released = await releaseDeferredLead(store, record).catch(() => false);
       return json(200, { status: 'ok', given: record.consent.sms.given === true, released });
+    }
+    // V4.0.1 Second texting authorization: at the access code step, a visitor without SMS consent can check the box and
+    // press YES, AUTHORIZE TEXT MESSAGES. Updates the original lead (no new lead or conversion) with the timestamp, IP,
+    // exact disclosure and source. Nothing is sent from here: the access code text goes out only through the authorized
+    // messaging integration once outbound messaging is approved and operational (codeSent is always false today).
+    case 'sms-consent-access': {
+      const v = await verifiedLead(request, env, store, now);
+      if (!v) return json(401, { status: 'verify-required' });
+      if (body.checked !== true || body.confirmed !== true || body.version !== SMS_CONSENT_VERSION) return bad();
+      if (await store.limit([{ key: `smsacc:h:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 10, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
+      const record = await store.getLead(v.leadId);
+      if (!record?.consent?.sms) return json(401, { status: 'verify-required' });
+      if (record.consent.sms.given !== true) {
+        record.consent.sms = { ...record.consent.sms, given: true, method: 'checkbox-and-button', at: iso, version: SMS_CONSENT_VERSION, text: SMS_ACCESS_CONSENT_TEXT, presentation: SMS_ACCESS_PRESENTATION_VERSION, source: SMS_ACCESS_CONSENT_SOURCE, ip: clientIp(request), userAgent: clean(request.headers.get('user-agent'), 400), initial: { given: false, at: record.consent.sms.at ?? null, presentation: record.consent.sms.presentation ?? null } };
+        await store.putLead(v.leadId, record);
+        await store.event(v.leadId, { at: iso, type: 'sms-consent-given', source: 'access-code-step' }).catch(() => {});
+        await releaseDeferredLead(store, record).catch(() => false);
+      }
+      return json(200, { status: 'ok', given: true, codeSent: false });
+    }
+    // V4.0 Quote access: the 3-digit access code that unlocks the displayed quotes (a display gate, not identity
+    // verification). QUOTE_ACCESS_CODE overrides the default; checked here so the code is never in the page.
+    case 'access-code': {
+      const v = await verifiedLead(request, env, store, now);
+      if (!v) return json(401, { status: 'verify-required' });
+      const code = typeof body.code === 'string' ? body.code.replace(/\D/g, '') : '';
+      if (code.length !== 3) return bad();
+      if (await store.limit([{ key: `acc:h:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 30, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
+      const ok = code === (String(env.QUOTE_ACCESS_CODE ?? '').replace(/\D/g, '').slice(0, 3) || QUOTE_ACCESS_CODE_DEFAULT);
+      await store.event(v.leadId, { at: iso, type: ok ? 'access-code-accepted' : 'access-code-rejected' }).catch(() => {});
+      return json(200, { status: ok ? 'ok' : 'wrong-code' });
     }
     case 'coverage-select': {
       const v = await verifiedLead(request, env, store, now);

@@ -24,7 +24,7 @@ import { isValidName } from '../../server/quote/name.js';
 import { createIntro } from '@/scripts/quote-intro';
 import { initProposal } from '@/scripts/quote-proposal';
 import { createApplication } from '@/scripts/quote-application';
-import { createAccessGate, quoteRef } from '@/scripts/quote-access';
+import { createAccessGate, quoteRef, type QxQuote } from '@/scripts/quote-access';
 
 // Direct preview access (preview and local builds only): ?preview=results
 // opens the real results with the fixed sample (src/scripts/quote-preview.ts).
@@ -386,7 +386,8 @@ if (root) {
       const given = await windowP!;
       const rec = api({ action: 'sms-consent', given }).catch(() => null);
       if (given) await Promise.race([rec, new Promise((r) => setTimeout(r, 2500))]);
-    }
+      gate?.setSmsConsent(given);
+    } else gate?.setSmsConsent(smsBox?.checked === true);
     complete(6);
     visitorName = firstName;
     // Randy (November 2026): the results always open at RESULTS_START_COVERAGE for everyone
@@ -411,7 +412,7 @@ if (root) {
     // Randy (December 2026): the video opens five seconds after the results show, if they still do.
     // Quote Access Funnel V1.0: on /get-rates/ and /free-quote/ only after the access code unlocks the rates.
     const openIntro = () => intro.open(() => resultsTitle.focus({ preventScroll: true }), () => current === 7);
-    if (gate) gate.start(leadId, quoteRef(quote.age, phoneInput.value), openIntro);
+    if (gate) gate.start(leadId, quoteRef(quote.age, phoneInput.value), openIntro, gateInfo(phoneInput.value, quote));
     else openIntro();
   });
 
@@ -441,7 +442,27 @@ if (root) {
   const applyStatus = $('[data-qf-apply-status]');
   const pricing = steps.get(7)!;
   // Quote Access Funnel V1.0 (src/scripts/quote-access.ts): /get-rates/ and /free-quote/ only (the component is not on /apply/).
-  const gate = createAccessGate(pricing);
+  // V4.0: the access code is checked by the server (action access-code; QUOTE_ACCESS_CODE, default 333).
+  const gate = createAccessGate(pricing, async (code) => {
+    const r = await api({ action: 'access-code', code });
+    return r.http === 200 && r.body.status === 'ok' ? 'ok' : r.http === 200 && r.body.status === 'wrong-code' ? 'wrong' : 'error';
+  }, async (version) => {
+    // V4.0.1: the second texting authorization (checkbox checked + YES, AUTHORIZE TEXT MESSAGES) on the same lead.
+    const r = await api({ action: 'sms-consent-access', checked: true, confirmed: true, version });
+    return r.http === 200 && r.body.status === 'ok';
+  });
+  /** V4.0: the visitor's summary for the "Creating 13 Personalized Quotes" heading. */
+  const gateInfo = (phone: unknown, q: Partial<PriceQuote> = answers, state: string = answers.state ?? ''): Record<string, string> => {
+    const d = String(phone ?? '').replace(/\D/g, '').slice(-10);
+    return {
+      Name: visitorName,
+      Phone: d.length === 10 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : '',
+      Gender: q.gender === 'female' ? 'Female' : q.gender === 'male' ? 'Male' : '',
+      Age: q.age ? String(q.age) : '',
+      Tobacco: q.tobacco === true ? 'Tobacco' : q.tobacco === false ? 'Non-Smoker' : '',
+      State: state,
+    };
+  };
   const cards = new Map(Array.from(root.querySelectorAll<HTMLElement>('[data-qf-card]')).map((el) => [el.dataset.qfCard!, el]));
   const cache = new Map<string, { categories: Category[]; comparison?: CmpRow[] }>();
   // Three-column pricing comparison V1.0 (Randy, December 2026; preview).
@@ -734,6 +755,17 @@ if (root) {
   }
   function render(quote: PriceQuote, categories: Category[], comparison?: CmpRow[]) {
     shown = { quote, categories };
+    // V4.0: every real quote (the categories' plans and the comparison rows) for the live-demo cards.
+    if (gate) {
+      const list: QxQuote[] = [];
+      for (const c of categories) {
+        if (c.status !== 'ok') continue;
+        const car = (c.carriers ?? []).find(Boolean) as Carrier | undefined;
+        list.push({ name: car?.carrier ?? c.label, logo: car?.logo ?? null, price: Number(c.monthlyPremium ?? c.premium), coverage: c.coverage ?? quote.coverage ?? 0 });
+      }
+      for (const r of comparison ?? []) list.push({ name: r.carrier || r.name, price: Number(r.monthlyPremium), coverage: r.coverage });
+      gate.setQuotes(list);
+    }
     renderComparison(comparison);
     // The first quote shown is already on the contact; the server skips an unchanged one without an Agent CRM call.
     scheduleCoverageSync(quote);
@@ -1091,7 +1123,8 @@ if (root) {
         visitorName = String(r.body.firstName ?? '');
         unlock(r.body.quote as PriceQuote, true, r.body.expiresAt);
         const openPreview = () => { if (previewKind === 'video') intro.openPreview(() => resultsTitle.focus({ preventScroll: true })); };
-        if (gate) gate.start(`preview-${previewKind}`, quoteRef((r.body.quote as PriceQuote).age, r.body.contact?.phone), openPreview);
+        gate?.setSmsConsent(r.body.smsConsent === true);
+        if (gate) gate.start(`preview-${previewKind}`, quoteRef((r.body.quote as PriceQuote).age, r.body.contact?.phone), openPreview, gateInfo(r.body.contact?.phone, r.body.quote as PriceQuote, String(r.body.contact?.state ?? r.body.state ?? '')));
         else openPreview();
         return;
       }
@@ -1126,7 +1159,8 @@ if (root) {
       }
       const q = quoteReady() ?? (body.quote as PriceQuote);
       unlock(q, body.testMode, body.expiresAt);
-      gate?.start(leadId, quoteRef(q.age, body.contact?.phone), () => {});
+      gate?.setSmsConsent(body.smsConsent === true);
+      gate?.start(leadId, quoteRef(q.age, body.contact?.phone), () => {}, gateInfo(body.contact?.phone, q, String(body.contact?.state ?? body.state ?? '')));
       return;
     }
     // Only if the visitor hasn't already answered (an answer given while this
