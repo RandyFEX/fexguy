@@ -186,7 +186,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             <div><dt>Tobacco</dt><dd data-qf-sum="tobacco"></dd></div>
             <div><dt>Coverage</dt><dd data-qf-sum="coverage"></dd></div>
           </dl>
-          <form class="qf-form qf-form--contact" data-qf-contact novalidate>
+          <form class="qf-form qf-form--contact" id="qf-contact-form" data-qf-contact novalidate>
             <!-- Contact form V1.1 (Randy, November 2026): First Name | Last Name, then Email Address | Mobile Number. -->
             <div class="qf-grid">
               <div class="qf-field">
@@ -215,9 +215,6 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
             <p class="qf-reassure qf-reassure--tight">No Spam Calls, No Junk Mail, Just Affordable Prices.</p>
             <!-- V13.5.8: one consolidated disclosure: phone-call consent (clicking the button) and the optional SMS checkbox. -->
             <p class="qf-disclosure" id="qf-disclosure" data-qf-disclosure>{CONSENT_DISCLOSURE} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
-            <!-- V13.5.2 (Telnyx campaign C171S87): optional SMS consent, unchecked by default, never required for quotes.
-                 Final Quote Form Layout V1.3: one continuous paragraph (box, label, disclosure) under the links. -->
-            <p class="qf-sms-disclosure qf-sms-para"><label class="qf-sms__choice" for="qf-sms-consent"><input type="checkbox" id="qf-sms-consent" name="smsConsent" aria-describedby="qf-sms-disclosure" data-qf-sms-consent /> {SMS_CONSENT_LABEL}</label> <span id="qf-sms-disclosure">{SMS_DISCLOSURE_TEXT}</span></p>
             <p class="qf-status" role="status" aria-live="polite" tabindex="-1" data-qf-contact-status></p>
           </form>
           <!-- Form order V1.0 (Randy, November 2026): the form first, then Randy's credibility section (Why Choose Funeral Funds removed). -->
@@ -239,6 +236,11 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
               </div>
             </div>
           </div>
+          <!-- SMS Consent Placement V1.0 (Randy, December 2026): below Randy's photo and bio at the bottom of the page;
+               still part of the contact form (form attribute), wording and unchecked default unchanged.
+               V13.5.2 (Telnyx campaign C171S87): optional SMS consent, unchecked by default, never required for quotes.
+                 Final Quote Form Layout V1.3: one continuous paragraph (box, label, disclosure) under the links. -->
+          <p class="qf-sms-disclosure qf-sms-para qf-sms-para--bottom"><label class="qf-sms__choice" for="qf-sms-consent"><input type="checkbox" id="qf-sms-consent" name="smsConsent" form="qf-contact-form" aria-describedby="qf-sms-disclosure" data-qf-sms-consent /> {SMS_CONSENT_LABEL}</label> <span id="qf-sms-disclosure">{SMS_DISCLOSURE_TEXT}</span></p>
         </section>
 
         <!-- Step 7: the pricing screen (shown once the lead is accepted; the cards load in place) -->
@@ -640,6 +642,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   /* Final Quote Form Layout V1.3: the consent sentence and the disclosure as ONE paragraph in the disclosure's own
      style; a small neutral gray box inline at its start; the whole sentence is the clickable label. */
   .qf-sms-para { margin: 6px 0 0; }
+  .qf-sms-para--bottom { max-width: 32rem; margin: var(--space-4) auto 0; }
   .qf-sms__choice { cursor: pointer; }
   .qf-sms__choice input { width: 14px; height: 14px; margin: 0 2px 0 0; vertical-align: -2px; accent-color: #5b6560; cursor: pointer; }
   .qf-sms__choice input:focus-visible { outline: 2px solid #5b6560; outline-offset: 2px; }
