@@ -264,11 +264,14 @@ if (root) {
     const g = cgroup.getBoundingClientRect();
     const b = smsBox.getBoundingClientRect();
     const t = smsPara.getBoundingClientRect();
-    const sx = t.left - g.left + 18, sy = t.top - g.top + 14;
-    const ex = b.left - g.left + b.width / 2, ey = b.bottom - g.top + 10;
-    const c1x = sx - 26, c1y = sy - 6;
-    const c2x = ex - 6, c2y = ey + Math.max(18, (sy - ey) * 0.6);
-    arrowPath.setAttribute('d', `M ${sx} ${sy} C ${c1x} ${c1y}, ${c2x} ${c2y}, ${ex} ${ey}`);
+    // Tail beside the first lines of the disclosure (its left padding), a wide arc out to the left, head up into the checkbox.
+    const sx = t.left - g.left + 26, sy = t.top - g.top + Math.min(44, t.height / 2);
+    const ex = b.left - g.left + b.width / 2, ey = b.bottom - g.top + 13;
+    const c1x = sx - 44, c1y = sy + 4;
+    const c2x = ex - 30, c2y = ey + 34;
+    const d = `M ${sx} ${sy} C ${c1x} ${c1y}, ${c2x} ${c2y}, ${ex} ${ey}`;
+    arrowPath.setAttribute('d', d);
+    root!.querySelector('[data-qf-arrow-halo]')?.setAttribute('d', d);
     const dx = ex - c2x, dy = ey - c2y, len = Math.hypot(dx, dy) || 1;
     cgroup.style.setProperty('--qf-ax', `${((dx / len) * 9).toFixed(1)}px`);
     cgroup.style.setProperty('--qf-ay', `${((dy / len) * 9).toFixed(1)}px`);
