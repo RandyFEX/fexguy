@@ -179,11 +179,17 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
     checking = true;
     const r = await checkCodeOnServer(v).catch(() => 'error' as const);
     checking = false;
+    // The visitor changed a digit while the check was running: check the current code instead.
+    if (boxes.map((b) => b.value).join('') !== v) return void checkCode();
     if (r === 'ok') {
       codeMsg.textContent = 'Quotes unlocked.';
       open();
       qResults.scrollIntoView({ block: 'start', behavior: 'smooth' });
-    } else codeMsg.textContent = r === 'wrong' ? 'That access code is not correct. Please try again.' : 'We could not check the code just now. Please try again.';
+    } else {
+      codeMsg.textContent = r === 'wrong' ? 'That access code is not correct. Please try again.' : 'We could not check the code just now. Please try again.';
+      // A wrong code clears the boxes so the next three digits are a fresh entry.
+      if (r === 'wrong') { boxes.forEach((b) => (b.value = '')); boxes[0].focus(); }
+    }
   };
   boxes.forEach((box, i) => {
     box.addEventListener('input', () => {
