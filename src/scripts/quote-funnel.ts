@@ -1156,7 +1156,8 @@ if (root) {
         return;
       }
     }
-    if (ownerFresh) {
+    // Previews only: ?preview=journey always starts a fresh quote at the first question (never resumes the earlier one).
+    if (ownerFresh || previewJourney) {
       if (!preselect && current === 1) show(1, false);
       return;
     }
