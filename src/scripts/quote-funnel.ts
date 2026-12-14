@@ -263,13 +263,13 @@ if (root) {
     if (!cgroup || !arrowSvg || !arrowPath || !smsBox || !smsPara || !cgroup.offsetParent) return;
     const g = cgroup.getBoundingClientRect();
     const b = smsBox.getBoundingClientRect();
-    const t = smsPara.getBoundingClientRect();
-    // V3.5: tail at the right edge, in the lane above the SMS disclosure, sweeping left and up, head aimed at the checkbox centre.
+    // V3.5.1: tail at the horizontal centre under the buttons (the lane above the telephone consent), curving up and
+    // right, head aimed at the checkbox centre.
+    const btns = smsBox.closest('.qf-split')!.querySelector('.qf-split__left')!.getBoundingClientRect();
     const tx = b.left - g.left + b.width / 2, ty = b.top - g.top + b.height / 2;
-    const maxX = document.documentElement.clientWidth - g.left - 8; // never past the screen edge (no sideways scroll)
-    const sx = Math.min(t.right - g.left + 6, maxX), sy = t.top - g.top + 20;
-    const c1x = Math.min(sx + 4, maxX), c1y = sy + 14;
-    const c2x = tx + 40, c2y = t.top - g.top + 30;
+    const sx = g.width / 2 - 40, sy = btns.bottom - g.top + 26;
+    const c1x = g.width / 2 + 40, c1y = sy + 10;
+    const c2x = tx - 30, c2y = ty + 56;
     const ux0 = tx - c2x, uy0 = ty - c2y, ul = Math.hypot(ux0, uy0) || 1, ux = ux0 / ul, uy = uy0 / ul;
     const back = b.height / 2 + 14;
     const ex = tx - ux * back, ey = ty - uy * back;
