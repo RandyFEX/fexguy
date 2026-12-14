@@ -25,8 +25,8 @@ const logos = [
 ].map(([f, alt]) => ({ src: `/images/carriers/${f}`, alt }));
 ---
 
-<div class="dq" data-qa hidden data-sms={ACCESS_SMS}>
-  <ol class="dq-steps" data-qa-steps>
+<div class="dq" data-qx hidden data-sms={ACCESS_SMS}>
+  <ol class="dq-steps" data-qx-steps>
     {steps.map((s, i) => (
       <>
       <li class="dq-step" data-state="waiting" data-kind={s.kind} data-gear={s.gear ? 'true' : undefined} data-done-text={s.doneText}>
@@ -38,7 +38,7 @@ const logos = [
       </li>
       {i === 0 && (
         <li class="dq-logos-row" aria-hidden="true">
-          <div class="dq-logos" data-qa-logos hidden>
+          <div class="dq-logos" data-qx-logos hidden>
             {logos.map((l) => <img src={l.src} alt="" width="120" height="48" loading="lazy" decoding="async" hidden />)}
           </div>
         </li>
@@ -47,36 +47,36 @@ const logos = [
     ))}
   </ol>
 
-  <div class="dq-access-wrap" data-qa-access hidden>
+  <div class="dq-access-wrap" data-qx-access hidden>
     <div class="dq-access">
       <p class="dq-access__step">Step 1: Write Down These Numbers</p>
-      <p class="dq-access__ref"><span data-qa-ref></span><span class="dq-access__sep" aria-hidden="true"></span><a href={phone.href}>{phone.display}</a></p>
-      <button type="button" class="dq-done" data-qa-done><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" /></svg>DONE</button>
-      <div class="dq-step2" data-qa-step2 hidden>
+      <p class="dq-access__ref"><span data-qx-ref></span><span class="dq-access__sep" aria-hidden="true"></span><a href={phone.href}>{phone.display}</a></p>
+      <button type="button" class="dq-done" data-qx-done><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" /></svg>DONE</button>
+      <div class="dq-step2" data-qx-step2 hidden>
         <p class="dq-access__step">Step 2: Request Your 3-Digit Access Code</p>
-        <div class="dq-textrow"><span class="dq-arrow dq-arrow--l" aria-hidden="true">&rarr;</span><a class="btn dq-textbtn" href="#" data-qa-text><span class="dq-textbtn__main">TOUCH HERE FOR YOUR 3-DIGIT CODE</span><span class="dq-textbtn__sub">A message will open up on your phone. Just tap Send for relevant information.</span></a><span class="dq-arrow dq-arrow--r" aria-hidden="true">&larr;</span></div>
-        <form class="dq-code" data-qa-code novalidate>
-          <p class="dq-wait" data-qa-wait hidden>Waiting for your 3-digit access code...<span class="dq-orbs dq-wait__orbs" aria-hidden="true"><span></span><span></span><span></span></span></p>
-          <fieldset class="dq-qrn" aria-describedby="qa-code-msg">
+        <div class="dq-textrow"><span class="dq-arrow dq-arrow--l" aria-hidden="true">&rarr;</span><a class="btn dq-textbtn" href="#" data-qx-text><span class="dq-textbtn__main">TOUCH HERE FOR YOUR 3-DIGIT CODE</span><span class="dq-textbtn__sub">A message will open up on your phone. Just tap Send for relevant information.</span></a><span class="dq-arrow dq-arrow--r" aria-hidden="true">&larr;</span></div>
+        <form class="dq-code" data-qx-code novalidate>
+          <p class="dq-wait" data-qx-wait hidden>Waiting for your 3-digit access code...<span class="dq-orbs dq-wait__orbs" aria-hidden="true"><span></span><span></span><span></span></span></p>
+          <fieldset class="dq-qrn" aria-describedby="qx-code-msg">
             <legend>Enter your 3-digit access code here</legend>
-            <div class="dq-boxes"><input class="dq-box" data-qa-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 1 of 3" placeholder="#" /><input class="dq-box" data-qa-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 2 of 3" placeholder="#" /><input class="dq-box" data-qa-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 3 of 3" placeholder="#" /></div>
+            <div class="dq-boxes"><input class="dq-box" data-qx-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 1 of 3" placeholder="#" /><input class="dq-box" data-qx-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 2 of 3" placeholder="#" /><input class="dq-box" data-qx-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 3 of 3" placeholder="#" /></div>
           </fieldset>
-          <p id="qa-code-msg" class="dq-code__msg" role="alert" data-qa-code-msg></p>
+          <p id="qx-code-msg" class="dq-code__msg" role="alert" data-qx-code-msg></p>
         </form>
       </div>
     </div>
   </div>
 
   <div class="dq-access-wrap dq-after">
-    <button type="button" class="dq-access dq-remind" data-qa-remind hidden>
+    <button type="button" class="dq-access dq-remind" data-qx-remind hidden>
       <span class="dq-access__still">We Have A Solution!</span>
       <span>Click the orange box above to request your access code.</span>
     </button>
-    <div class="dq-access" data-qa-best hidden>
+    <div class="dq-access" data-qx-best hidden>
       <h2 class="dq-access__still dq-access__still--yellow">Get Help With Your 3-Digit Access Code</h2>
       <p>Our customer service team will provide you with the 3-digit code and/or relevant information.</p>
       <p class="dq-access__reflabel">Your Quote Reference Number</p>
-      <p class="dq-access__bestref" data-qa-ref2></p>
+      <p class="dq-access__bestref" data-qx-ref2></p>
       <p class="dq-access__call">CALL NOW</p>
       <a class="dq-access__phone" href={phone.href}>{phone.display}</a>
     </div>

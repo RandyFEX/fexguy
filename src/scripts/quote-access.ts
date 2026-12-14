@@ -18,21 +18,21 @@ async function sha256(text: string) {
 }
 
 export function createAccessGate(results: HTMLElement) {
-  const root = results.querySelector<HTMLElement>('[data-qa]');
+  const root = results.querySelector<HTMLElement>('[data-qx]');
   if (!root) return null;
   const $ = <T extends HTMLElement = HTMLElement>(s: string) => root.querySelector<T>(s)!;
   const steps = [...root.querySelectorAll<HTMLElement>('.dq-step')];
-  const access = $('[data-qa-access]');
-  const best = $('[data-qa-best]');
-  const remind = $<HTMLButtonElement>('[data-qa-remind]');
-  const doneBtn = $<HTMLButtonElement>('[data-qa-done]');
-  const step2 = $('[data-qa-step2]');
-  const textBtn = $<HTMLAnchorElement>('[data-qa-text]');
-  const wait = $('[data-qa-wait]');
-  const codeForm = $<HTMLFormElement>('[data-qa-code]');
-  const codeMsg = $('[data-qa-code-msg]');
-  const boxes = [...root.querySelectorAll<HTMLInputElement>('[data-qa-box]')];
-  const logoBox = $('[data-qa-logos]');
+  const access = $('[data-qx-access]');
+  const best = $('[data-qx-best]');
+  const remind = $<HTMLButtonElement>('[data-qx-remind]');
+  const doneBtn = $<HTMLButtonElement>('[data-qx-done]');
+  const step2 = $('[data-qx-step2]');
+  const textBtn = $<HTMLAnchorElement>('[data-qx-text]');
+  const wait = $('[data-qx-wait]');
+  const codeForm = $<HTMLFormElement>('[data-qx-code]');
+  const codeMsg = $('[data-qx-code-msg]');
+  const boxes = [...root.querySelectorAll<HTMLInputElement>('[data-qx-box]')];
+  const logoBox = $('[data-qx-logos]');
   const logoImgs = [...logoBox.querySelectorAll<HTMLImageElement>('img')];
   const BEST_DELAY_MS = 10000;
   const REMIND_DELAY_MS = 5000;
@@ -148,8 +148,8 @@ export function createAccessGate(results: HTMLElement) {
       root!.hidden = false;
       timers.forEach(clearTimeout);
       timers = [];
-      $('[data-qa-ref]').textContent = ref;
-      $('[data-qa-ref2]').textContent = ref;
+      $('[data-qx-ref]').textContent = ref;
+      $('[data-qx-ref2]').textContent = ref;
       textBtn.href = smsHref(root!.dataset.sms, `Please text me my 3-digit access code and help me with my insurance quotes. My Quote Reference Number is ${ref}.`, isIOS(navigator)) || '#';
       access.hidden = true; best.hidden = true; remind.hidden = true; step2.hidden = true; wait.hidden = true;
       doneBtn.hidden = false; textUsed = false; accessShownAt = 0; codeMsg.textContent = '';
