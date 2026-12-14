@@ -27,8 +27,6 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
   const $ = <T extends HTMLElement = HTMLElement>(s: string) => root.querySelector<T>(s)!;
   const steps = [...root.querySelectorAll<HTMLElement>('.dq-step')];
   const access = $('[data-qx-access]');
-  const best = $('[data-qx-best]');
-  const remind = $<HTMLButtonElement>('[data-qx-remind]');
   const doneBtn = $<HTMLButtonElement>('[data-qx-done]');
   const step2 = $('[data-qx-step2]');
   const textBtn = $<HTMLAnchorElement>('[data-qx-text]');
@@ -43,17 +41,18 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
   const qResults = $('[data-qx-results]');
   const lockedNote = $('[data-qx-locked-note]');
   const slotEls = [...root.querySelectorAll<HTMLElement>('[data-qx-slot]')];
-  const optin = $('[data-qx-optin]');
-  const optinOpen = $<HTMLButtonElement>('[data-qx-optin-open]');
-  const optinForm = $<HTMLFormElement>('[data-qx-optin-form]');
+  const optin = $<HTMLFormElement>('[data-qx-optin]');
+  const optinRow = $('[data-qx-optin-row]');
   const optinBox = $<HTMLInputElement>('[data-qx-optin-box]');
   const optinMsg = $('[data-qx-optin-msg]');
   let smsConsent = false;
-  // V4.0.1: the orange button only expands the authorization; nothing is recorded until the box is checked and confirmed.
-  optinOpen.addEventListener('click', () => { optinForm.hidden = false; optinOpen.setAttribute('aria-expanded', 'true'); optinBox.focus(); });
-  optinForm.addEventListener('submit', async (e) => {
+  /** V4.1: one request per state: without SMS consent the checkbox + YES, TEXT ME MY ACCESS CODE; with it, the
+   *  TEXT ME MY 3-DIGIT ACCESS CODE button (the visitor's own message to the access line). */
+  const showConsentState = () => { optin.hidden = smsConsent; textBtn.hidden = !smsConsent; };
+  optinBox.addEventListener('change', () => { optinRow.dataset.window = optinBox.checked ? 'off' : 'on'; if (optinBox.checked) optinMsg.textContent = ''; });
+  optin.addEventListener('submit', async (e) => {
     e.preventDefault();
-    if (!optinBox.checked) { optinMsg.textContent = 'Please check the box to authorize text messages.'; optinBox.focus(); return; }
+    if (!optinBox.checked) { optinMsg.textContent = 'Please check the box above to authorize text messages.'; optinBox.focus(); return; }
     const btn = $<HTMLButtonElement>('[data-qx-optin-confirm]');
     btn.disabled = true;
     optinMsg.textContent = 'Saving...';
@@ -61,8 +60,9 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
     btn.disabled = false;
     if (!ok) { optinMsg.textContent = 'We could not save your authorization. Please try again, or call us for your access code.'; return; }
     smsConsent = true;
-    optinForm.hidden = true; optinOpen.hidden = true;
-    optinMsg.textContent = 'Thank you. Text messages are authorized. We will text your access code as soon as our text messaging is active. For your code right now, use the orange button below or call us.';
+    showConsentState();
+    // Never claims a text was sent: outbound texting starts only once it is approved and active.
+    optinMsg.textContent = 'Text messages are authorized. Tap the button below to text us for your code, or call us now.';
   });
   let quotes: QxQuote[] = [];
   let rot = 0;
@@ -76,7 +76,8 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
     slotEls.forEach((el, i) => {
       const q = sorted[i];
       el.hidden = !q && quotes.length > 0;
-      el.querySelector<HTMLElement>('[data-f="price"]')!.textContent = q ? money(q.price) : '000.00';
+      // V4.1: placeholder prices while locked; the real premiums only after the access code.
+      el.querySelector<HTMLElement>('[data-f="price"]')!.textContent = q && qResults.dataset.locked !== 'true' ? money(q.price) : '00.00';
       el.querySelector<HTMLElement>('[data-f="cov"]')!.textContent = q ? q.coverage.toLocaleString('en-US') : '00,000';
       const img = el.querySelector<HTMLImageElement>('[data-f="logo"]')!;
       const name = el.querySelector<HTMLElement>('[data-f="name"]')!;
@@ -93,8 +94,6 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
     if (on) rotTimer = window.setInterval(() => { if (quotes.length) { rot += 1; fill(); } }, 2500);
     fill();
   }
-  const BEST_DELAY_MS = 10000;
-  const REMIND_DELAY_MS = 5000;
   const COMPARE_MS = 11200;
   const RUN_MS = [COMPARE_MS, 3000, 3000, 3000, 4000];
   const PAUSE_MS = 1500;
@@ -102,9 +101,6 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
   let onGrant: (() => void) | null = null;
   let timers: number[] = [];
   let logoTimer = 0;
-  let bestTimer = 0;
-  let accessShownAt = 0;
-  let textUsed = false;
   const later = (fn: () => void, ms: number) => timers.push(window.setTimeout(fn, ms));
   const locked = () => results.dataset.gate === 'locked';
 
@@ -133,28 +129,12 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
     tick();
     logoTimer = window.setInterval(tick, 420);
   }
-  function checkBest() {
-    if (!accessShownAt || !locked()) return;
-    const elapsed = Date.now() - accessShownAt;
-    if (elapsed >= REMIND_DELAY_MS && elapsed < BEST_DELAY_MS && !textUsed) remind.hidden = false;
-    if (elapsed >= BEST_DELAY_MS) {
-      remind.hidden = true;
-      best.hidden = false;
-      window.clearInterval(bestTimer);
-      best.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
-  }
-  document.addEventListener('visibilitychange', checkBest);
   doneBtn.addEventListener('click', () => {
     if (!step2.hidden) return;
     step2.hidden = false;
     doneBtn.hidden = true;
-    accessShownAt = Date.now();
-    window.clearInterval(bestTimer);
-    bestTimer = window.setInterval(checkBest, 1000);
   });
-  textBtn.addEventListener('click', () => { textUsed = true; remind.hidden = true; if (locked()) wait.hidden = false; });
-  remind.addEventListener('click', () => textBtn.scrollIntoView({ behavior: 'smooth', block: 'center' }));
+  textBtn.addEventListener('click', () => { if (locked()) wait.hidden = false; });
 
   function open() {
     results.dataset.gate = 'open';
@@ -165,7 +145,6 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
     timers.forEach(clearTimeout);
     timers = [];
     cycleLogos(false);
-    window.clearInterval(bestTimer);
     try { sessionStorage.setItem(KEY, lead); } catch {}
     const cb = onGrant;
     onGrant = null;
@@ -213,27 +192,28 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
     /** Gate this lead's results (no-op once this browser session entered the code for it). Returns true when gated. */
     /** V4.0: the visitor's real quotes (called on every price update). */
     /** V4.0.1: whether this lead already gave affirmative texting consent (hides the second authorization). */
-    setSmsConsent(given: boolean) { smsConsent = given; if (given) optin.hidden = true; },
+    setSmsConsent(given: boolean) { smsConsent = given; showConsentState(); },
     setQuotes(list: QxQuote[]) { quotes = list.filter((q) => Number.isFinite(q.price) && q.price > 0); fill(); },
     start(leadId: string, ref: string, then: () => void, info: Record<string, string> = {}): boolean {
       lead = leadId;
       for (const [k, v] of Object.entries(info)) { const el = root!.querySelector<HTMLElement>(`[data-qx-sum="${k}"]`); if (el) el.textContent = v; }
       root!.hidden = false;
-      if (granted(leadId)) { results.dataset.gate = 'open'; stepsList.hidden = true; accessWraps.forEach((w) => (w.hidden = true)); lockCards(false); then(); return false; }
+      if (granted(leadId)) { results.dataset.gate = 'open'; qResults.hidden = false; stepsList.hidden = true; accessWraps.forEach((w) => (w.hidden = true)); lockCards(false); then(); return false; }
       stepsList.hidden = false;
       accessWraps.forEach((w) => (w.hidden = false));
       lockCards(true);
       onGrant = then;
-      results.dataset.gate = 'locked';
+      // V4.1: nothing priced shows during the calculation sequence (results section and coverage controls hidden).
+      results.dataset.gate = 'calc';
+      qResults.hidden = true;
       root!.hidden = false;
       timers.forEach(clearTimeout);
       timers = [];
       $('[data-qx-ref]').textContent = ref;
-      $('[data-qx-ref2]').textContent = ref;
       textBtn.href = smsHref(root!.dataset.sms, `Please text me my 3-digit access code and help me with my insurance quotes. My Quote Reference Number is ${ref}.`, isIOS(navigator)) || '#';
-      access.hidden = true; best.hidden = true; remind.hidden = true; step2.hidden = true; wait.hidden = true;
-      doneBtn.hidden = false; textUsed = false; accessShownAt = 0; codeMsg.textContent = '';
-      optin.hidden = smsConsent; optinForm.hidden = true; optinOpen.hidden = false; optinOpen.setAttribute('aria-expanded', 'false'); optinBox.checked = false; optinMsg.textContent = '';
+      access.hidden = true; step2.hidden = true; wait.hidden = true;
+      doneBtn.hidden = false; codeMsg.textContent = '';
+      optinBox.checked = false; optinRow.dataset.window = 'on'; optinMsg.textContent = ''; showConsentState();
       boxes.forEach((b) => (b.value = ''));
       steps.forEach((st) => {
         st.dataset.state = 'waiting';
@@ -255,7 +235,8 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
         t += RUN_MS[i];
         later(() => finish(st), t);
       }
-      later(() => { access.hidden = false; }, t + 1200);
+      // After Solution Found: the green box and the locked pricing ($00.00 placeholders) appear together.
+      later(() => { access.hidden = false; qResults.hidden = false; results.dataset.gate = 'locked'; }, t + 1200);
       return true;
     },
   };
