@@ -223,9 +223,10 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                   <span class="qf-split__step">STEP 2: CHECK HERE</span>
                   <span class="qf-split__main qf-split__row"><input type="checkbox" id="qf-sms-consent" name="smsConsent" aria-describedby="qf-sms-label qf-sms-disclosure" data-qf-sms-consent /><span>TEXT ME</span></span>
                 </label>
-                <!-- V13.5.8: phone-call consent (clicking the button). -->
-                <p class="qf-disclosure qf-split__disc" id="qf-disclosure" data-qf-disclosure>{CONSENT_DISCLOSURE} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
-                <p class="qf-sms-disclosure qf-split__disc qf-split__disc--sms" data-qf-sms-para><span id="qf-sms-label">{SMS_CONSENT_LABEL}</span> <span id="qf-sms-disclosure">{SMS_DISCLOSURE_TEXT}</span></p>
+                <!-- V3.5.2: one continuous disclosure: the SMS consent (described by the checkbox) | the telephone consent
+                     (described by the button), then the links on their own line. -->
+                <p class="qf-sms-disclosure qf-split__disc" data-qf-sms-para><span id="qf-sms-label">{SMS_CONSENT_LABEL}</span> <span id="qf-sms-disclosure">{SMS_DISCLOSURE_TEXT}</span> | <span id="qf-disclosure" data-qf-disclosure>{CONSENT_DISCLOSURE}</span></p>
+                <p class="qf-disclosure qf-split__disc qf-split__links"><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a></p>
               </div>
               <svg class="qf-arrow" data-qf-arrow aria-hidden="true" focusable="false"><defs><marker id="qf-arrow-head" viewBox="0 0 12 12" refX="7" refY="6" markerWidth="4" markerHeight="4" markerUnits="strokeWidth" orient="auto"><path d="M0 0 12 6 0 12 3 6z" fill="#d32f2f" stroke="#fff" stroke-width="1" /></marker></defs><path class="qf-arrow__halo" data-qf-arrow-halo d="" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" /><path class="qf-arrow__path" data-qf-arrow-path d="" fill="none" stroke="#d32f2f" stroke-width="7" stroke-linecap="round" marker-end="url(#qf-arrow-head)" /></svg>
             </div>
@@ -699,8 +700,8 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   /* V3.5.1: both disclosures span the full width of the two buttons, telephone consent first, then SMS (centered). */
   .qf-form--contact .qf-split__disc { grid-column: 1 / -1; margin: 0; padding: 2px 4px 0; font-size: 12px; line-height: 1.3; color: #5b6560; text-align: center; text-wrap: pretty; }
   /* The arrow's lane: a short band under the buttons, so the arrow never covers disclosure text. */
-  .qf-form--contact .qf-split__disc:not(.qf-split__disc--sms) { grid-row: 3; padding-top: 2.5rem; }
-  .qf-form--contact .qf-split__disc--sms { grid-row: 4; }
+  .qf-form--contact .qf-split__disc[data-qf-sms-para] { grid-row: 3; padding-top: 2.5rem; }
+  .qf-form--contact .qf-split__links { grid-row: 4; }
   .qf-arrow { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 1; }
   .qf-arrow__path { transform-box: fill-box; }
   .qf-cgroup[data-window='on'] .qf-arrow { animation: qf-arrow-bounce 0.7s ease-in-out infinite alternate; }
