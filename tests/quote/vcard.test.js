@@ -71,7 +71,7 @@ const note = (vcf) => unfold(vcf).match(/^NOTE:(.*)$/m)[1].replace(/\\n/g, '\n')
 // The built master card (dist/, after `npm run build`); CI's quote job doesn't
 // build, so there an equivalent card V1.1 fixture stands in (never the live site).
 const BUILT_MASTER = new URL('../../dist/randy/randy-vandervaate.vcf', import.meta.url);
-const MASTER_FIXTURE = ['BEGIN:VCARD', 'VERSION:3.0', 'N:VanderVaate;Randy;;;', 'FN:Randy VanderVaate', 'ORG:Funeral Funds;Burial\\, Cremation & Final Expense Insurance', 'TITLE:Owner & Licensed Life Insurance Agent', 'TEL;TYPE=WORK,VOICE,PREF:+18888629456', 'URL:https://funeralfunds.com', 'NOTE:Life insurance\\nBurial insurance\\nCremation insurance\\nFinal expense insurance\\nFuneral insurance\\nDigital card: https://funeralfunds.com/randy/', 'PHOTO;ENCODING=b;TYPE=JPEG:/9j/AAAA', 'END:VCARD', ''].join('\r\n');
+const MASTER_FIXTURE = ['BEGIN:VCARD', 'VERSION:3.0', 'N:VanderVaate;Randy;;;', 'FN:Randy VanderVaate', 'ORG:FuneralFunds.com;Burial\\, Cremation\\, Funeral\\, and Final Expense Insurance', 'TITLE:Owner and Licensed Agent', 'TEL;TYPE=WORK,VOICE,PREF:+18888629456', 'URL:https://funeralfunds.com', 'NOTE:Life insurance\\nBurial insurance\\nCremation insurance\\nFinal expense insurance\\nFuneral insurance\\nDigital card: https://funeralfunds.com/randy/', 'PHOTO;ENCODING=b;TYPE=JPEG:/9j/AAAA', 'END:VCARD', ''].join('\r\n');
 
 /** The master the download uses: the built card (undefined = the handler reads dist/), else the fixture. */
 const testMaster = () => (existsSync(BUILT_MASTER) ? undefined : MASTER_FIXTURE);
@@ -81,7 +81,7 @@ test('the master card: same identity, photo and format; only NOTE is personalize
   const out = personalizeVcard(master, 'Line one\nCoverage: $10,000; ok');
   assert.ok(out.startsWith('BEGIN:VCARD\r\nVERSION:3.0\r\n') && out.endsWith('END:VCARD\r\n'));
   assert.ok(out.split('\r\n').every((l) => l.length <= 75), 'folded at 75');
-  for (const l of ['FN:Randy VanderVaate', 'ORG:Funeral Funds;Burial\\, Cremation & Final Expense Insurance', 'TITLE:Owner & Licensed Life Insurance Agent', 'TEL;TYPE=WORK,VOICE,PREF:+18888629456', 'URL:https://funeralfunds.com']) assert.ok(unfold(out).includes(l), l);
+  for (const l of ['FN:Randy VanderVaate', 'ORG:FuneralFunds.com;Burial\\, Cremation\\, Funeral\\, and Final Expense Insurance', 'TITLE:Owner and Licensed Agent', 'TEL;TYPE=WORK,VOICE,PREF:+18888629456', 'URL:https://funeralfunds.com']) assert.ok(unfold(out).includes(l), l);
   assert.match(unfold(out), /^PHOTO;ENCODING=b;TYPE=JPEG:\/9j\//m);
   assert.doesNotMatch(out, /EMAIL|@funeralfunds|sms:/i, 'card V1.1: no email address or text-message line');
   assert.match(unfold(master), /^NOTE:Life insurance\\nBurial insurance\\nCremation insurance\\nFinal expense insurance\\nFuneral insurance\\nDigital card: /m);

@@ -13,10 +13,12 @@ export const card = {
   firstName: 'Randy',
   lastName: 'VanderVaate',
   fullName: 'Randy VanderVaate',
-  // Card V1.1 (Randy, November 2026): title, organization and department, exact wording.
-  title: 'Owner & Licensed Life Insurance Agent',
-  org: 'Funeral Funds',
-  department: 'Burial, Cremation & Final Expense Insurance',
+  // Card V2.0 (Randy, December 2026): exact wording, in order: FuneralFunds.com
+  // (organization), Owner and Licensed Agent (title), then the department.
+  // No separate "Funeral Funds" organization line.
+  title: 'Owner and Licensed Agent',
+  org: 'FuneralFunds.com',
+  department: 'Burial, Cremation, Funeral, and Final Expense Insurance',
   /** Saved in the contact's notes so customers can find Randy by searching these words. */
   searchTerms: ['Life insurance', 'Burial insurance', 'Cremation insurance', 'Final expense insurance', 'Funeral insurance'],
   phone: { display: lead.phone.display, href: lead.phone.href, e164: site.phoneE164 },
