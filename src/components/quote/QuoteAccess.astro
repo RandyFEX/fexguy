@@ -1,0 +1,179 @@
+---
+// Quote Access Funnel V1.0 (Randy, December 2026): the approved /demo/live-quote/ status sequence and 3-digit access
+// code steps, on the real /get-rates/ and /free-quote/ results (not /apply/). The rates load and stay blurred until the
+// visitor enters the access code (src/scripts/quote-access.ts). Nothing is sent from the page: the orange button only
+// opens the visitor's own messaging app with the message filled in, and the visitor taps Send.
+interface Props { phone: { display: string; href: string } }
+const { phone } = Astro.props;
+/** Dedicated SMS recipient for access code requests (incoming texts reach the Funeral Funds Dialer). */
+const ACCESS_SMS = '+14699680782';
+const steps = [
+  { text: 'Comparing Your Insurance Options...', doneText: 'Insurance Rates Sorted From Low To High', kind: 'done' },
+  { text: 'Reviewing Your Health And Underwriting Information...', doneText: 'Health Information Not Yet Provided', kind: 'warn' },
+  // {n} is replaced by the number of rates actually generated for this visitor.
+  { text: 'Preparing Your Insurance Quotes...', doneText: 'Proceeding With {n} Preliminary Rates', kind: 'done' },
+  // Voicemail is not offered on the funnel (configured unavailable).
+  { text: 'Checking Voicemail Availability...', doneText: 'Voicemail Option Is Unavailable', kind: 'failed' },
+  { text: 'Searching For A Voicemail Solution...', doneText: 'Solution Found - Follow Instructions Below', kind: 'done', gear: true },
+];
+const logos = [
+  ['wall/mutual-of-omaha.png', 'Mutual of Omaha'], ['cvs-aetna-logo.png', 'CVS/aetna'], ['wall/transamerica.svg', 'Transamerica'],
+  ['wall/aflac.png', 'Aflac'], ['wall/gerber-life.png', 'Gerber Life'], ['wall/colonial-penn.png', 'Colonial Penn'],
+  ['wall/trinity-life.png', 'Trinity Life'], ['wall/family-benefit-life.png', 'Family Benefit Life'], ['wall/foresters.svg', 'Foresters'],
+  ['wall/lincoln-heritage.svg', 'Lincoln Heritage'], ['wall/physicians-mutual.png', 'Physicians Mutual'], ['wall/trustage.svg', 'TruStage'],
+  ['wall/aarp.svg', 'AARP'], ['wall/state-farm.svg', 'State Farm'], ['wall/allstate.svg', 'Allstate'], ['wall/aaa.svg', 'AAA'],
+].map(([f, alt]) => ({ src: `/images/carriers/${f}`, alt }));
+---
+
+<div class="dq" data-qa hidden data-sms={ACCESS_SMS}>
+  <ol class="dq-steps" data-qa-steps>
+    {steps.map((s, i) => (
+      <>
+      <li class="dq-step" data-state="waiting" data-kind={s.kind} data-gear={s.gear ? 'true' : undefined} data-done-text={s.doneText}>
+        <span class="dq-step__icon" aria-hidden="true">
+          {s.gear && <svg class="dq-gear" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3h-4l-.4 2.9a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1L11 21h4l.4-2.9a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.5ZM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z" transform="translate(-1 0)" /></svg>}
+          <svg class="dq-mark" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">{s.kind === 'warn' ? <path d="M8 3.5v5.2M8 12v.2" /> : s.kind === 'failed' ? <path d="M4 4l8 8M12 4l-8 8" /> : <path d="M3 8.5 6.5 12 13 4.5" />}</svg>
+        </span>
+        <span class="dq-step__text"><span class="dq-step__label">{s.text}</span>{!s.gear && <span class="dq-orbs" aria-hidden="true"><span></span><span></span><span></span></span>}</span>
+      </li>
+      {i === 0 && (
+        <li class="dq-logos-row" aria-hidden="true">
+          <div class="dq-logos" data-qa-logos hidden>
+            {logos.map((l) => <img src={l.src} alt="" width="120" height="48" loading="lazy" decoding="async" hidden />)}
+          </div>
+        </li>
+      )}
+      </>
+    ))}
+  </ol>
+
+  <div class="dq-access-wrap" data-qa-access hidden>
+    <div class="dq-access">
+      <p class="dq-access__step">Step 1: Write Down These Numbers</p>
+      <p class="dq-access__ref"><span data-qa-ref></span><span class="dq-access__sep" aria-hidden="true"></span><a href={phone.href}>{phone.display}</a></p>
+      <button type="button" class="dq-done" data-qa-done><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" /></svg>DONE</button>
+      <div class="dq-step2" data-qa-step2 hidden>
+        <p class="dq-access__step">Step 2: Request Your 3-Digit Access Code</p>
+        <div class="dq-textrow"><span class="dq-arrow dq-arrow--l" aria-hidden="true">&rarr;</span><a class="btn dq-textbtn" href="#" data-qa-text><span class="dq-textbtn__main">TOUCH HERE FOR YOUR 3-DIGIT CODE</span><span class="dq-textbtn__sub">A message will open up on your phone. Just tap Send for relevant information.</span></a><span class="dq-arrow dq-arrow--r" aria-hidden="true">&larr;</span></div>
+        <form class="dq-code" data-qa-code novalidate>
+          <p class="dq-wait" data-qa-wait hidden>Waiting for your 3-digit access code...<span class="dq-orbs dq-wait__orbs" aria-hidden="true"><span></span><span></span><span></span></span></p>
+          <fieldset class="dq-qrn" aria-describedby="qa-code-msg">
+            <legend>Enter your 3-digit access code here</legend>
+            <div class="dq-boxes"><input class="dq-box" data-qa-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 1 of 3" placeholder="#" /><input class="dq-box" data-qa-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 2 of 3" placeholder="#" /><input class="dq-box" data-qa-box inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 3 of 3" placeholder="#" /></div>
+          </fieldset>
+          <p id="qa-code-msg" class="dq-code__msg" role="alert" data-qa-code-msg></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="dq-access-wrap dq-after">
+    <button type="button" class="dq-access dq-remind" data-qa-remind hidden>
+      <span class="dq-access__still">We Have A Solution!</span>
+      <span>Click the orange box above to request your access code.</span>
+    </button>
+    <div class="dq-access" data-qa-best hidden>
+      <h2 class="dq-access__still dq-access__still--yellow">Get Help With Your 3-Digit Access Code</h2>
+      <p>Our customer service team will provide you with the 3-digit code and/or relevant information.</p>
+      <p class="dq-access__reflabel">Your Quote Reference Number</p>
+      <p class="dq-access__bestref" data-qa-ref2></p>
+      <p class="dq-access__call">CALL NOW</p>
+      <a class="dq-access__phone" href={phone.href}>{phone.display}</a>
+    </div>
+  </div>
+</div>
+
+<style>
+  .dq { padding-block: var(--space-2) 0; }
+  .dq[hidden] { display: none; }
+  .dq p { margin: 0; }
+  .dq-steps { list-style: none; margin: 0 auto var(--space-4); padding: 0; max-width: 24rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
+  .dq-step { display: flex; align-items: center; gap: 0.625rem; font-size: 1.0625rem; font-weight: 600; color: var(--color-text-muted); text-align: left; }
+  .dq-step[data-state='waiting'] { display: none; }
+  .dq-logos-row { position: relative; left: 50%; transform: translateX(-50%); width: min(40rem, calc(100vw - 2rem)); overflow: hidden; }
+  .dq-logos { display: flex; justify-content: center; align-items: center; gap: var(--space-3); height: 3.5rem; max-width: 40rem; margin: 0.25rem auto; overflow: hidden; }
+  .dq-logos[hidden], .dq-logos img[hidden] { display: none; }
+  .dq-logos img { flex: 0 1 6.5rem; min-width: 0; height: 2.5rem; width: 6.5rem; object-fit: contain; }
+  .dq-logos img.is-in { animation: dq-blip 0.35s ease-out both; }
+  @keyframes dq-blip { from { opacity: 0; transform: scale(0.6); } 60% { opacity: 1; transform: scale(1.12); } to { opacity: 1; transform: scale(1); } }
+  @media (max-width: 39.99rem) { .dq-logos { gap: var(--space-2); } .dq-logos img { height: 2rem; } }
+  .dq-orbs { display: none; gap: 0.3rem; margin-left: 0.5rem; vertical-align: middle; }
+  .dq-step[data-state='active'] .dq-orbs { display: inline-flex; }
+  .dq-orbs span { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: #c9cfcc; animation: dq-orb 1.2s infinite; }
+  .dq-orbs span:nth-child(2) { animation-delay: 0.4s; }
+  .dq-orbs span:nth-child(3) { animation-delay: 0.8s; }
+  @keyframes dq-orb { 0%, 33.3% { background: #2e7d32; transform: scale(1.25); } 33.4%, 100% { background: #c9cfcc; transform: none; } }
+  .dq-step__icon { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; border: 2px solid #c9cfcc; color: transparent; transition: background 0.2s, border-color 0.2s, color 0.2s; }
+  .dq-step[data-state='active'], .dq-step[data-state='done'], .dq-step[data-state='failed'], .dq-step[data-state='warn'] { color: #173f35; }
+  .dq-step[data-state='active'] .dq-step__icon { border-color: #2e7d32; border-right-color: transparent; animation: dq-spin 0.8s linear infinite; }
+  .dq-step[data-state='done'] .dq-step__icon { background: #2e7d32; border-color: #2e7d32; color: #fff; }
+  .dq-step[data-state='failed'] .dq-step__icon { background: #c62828; border-color: #c62828; color: #fff; }
+  .dq-step[data-state='warn'] .dq-step__icon { background: #e65100; border-color: #e65100; color: #fff; }
+  .dq-gear { display: none; }
+  .dq-step[data-gear][data-state='active'] .dq-step__icon { border: 0; animation: none; color: #e65100; }
+  .dq-step[data-gear][data-state='active'] .dq-gear { display: block; animation: dq-spin 1.6s linear infinite; }
+  .dq-step[data-gear][data-state='active'] .dq-mark { display: none; }
+  @keyframes dq-spin { to { transform: rotate(360deg); } }
+
+  .dq-access-wrap { max-width: 40rem; margin: 0 auto var(--space-4); display: grid; gap: 0.5rem; text-align: center; }
+  .dq-access-wrap[hidden] { display: none; }
+  .dq-after { margin-top: calc(-1 * var(--space-4) + 0.5rem); }
+  .dq-after:not(:has(> :not([hidden]))) { display: none; }
+  .dq-access { padding: var(--space-3) var(--space-4); border-radius: 0.75rem; background: #173f35; color: #fff; display: grid; gap: 0.5rem; }
+  .dq-access[hidden] { display: none; }
+  .dq-access p { color: #fff; font-size: 1.0625rem; line-height: 1.45; }
+  .dq-access .dq-access__step { font-size: 1.0625rem; font-weight: 800; color: #ffff00; }
+  .dq-access__ref { display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: 0.75rem; white-space: nowrap; font-size: clamp(1.125rem, 5.4vw, 1.75rem) !important; font-weight: 800; letter-spacing: 0.02em; }
+  .dq-access__ref a { color: #fff; text-decoration: none; white-space: nowrap; }
+  .dq-access__sep { align-self: stretch; width: 1px; background: rgba(255, 255, 255, 0.85); }
+  .dq-done { display: inline-flex; align-items: center; justify-content: center; gap: 0.375rem; justify-self: center; min-height: var(--tap-target); padding: 0.375rem 1.25rem; border: 0; border-radius: 0.5rem; background: #fff; color: #173f35; font: inherit; font-size: 1.0625rem; font-weight: 800; cursor: pointer; }
+  .dq-done svg { color: #2e7d32; }
+  .dq-done[hidden], .dq-step2[hidden] { display: none; }
+  .dq-step2 { display: grid; gap: 0.5rem; }
+  .dq-textrow { display: flex; align-items: center; gap: 0.375rem; }
+  .dq-textbtn { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.25rem; min-height: 3.5rem; padding: 0.625rem 0.75rem; border-radius: 0.5rem; background: var(--color-cta); color: var(--color-on-cta, #fff); font-size: 1.375rem; font-weight: 800; letter-spacing: 0.02em; line-height: 1.2; text-align: center; text-decoration: none; }
+  .dq-textbtn:hover { filter: brightness(0.9); }
+  .dq-textbtn__sub { font-size: 0.875rem; font-weight: 600; letter-spacing: 0; }
+  .dq-arrow { flex: none; font-size: 1.75rem; font-weight: 800; line-height: 1; color: #ffff00; }
+  .dq-arrow--l { animation: dq-nudge-r 1s ease-in-out infinite alternate; }
+  .dq-arrow--r { animation: dq-nudge-l 1s ease-in-out infinite alternate; }
+  @keyframes dq-nudge-r { from { transform: translateX(-3px); } to { transform: translateX(3px); } }
+  @keyframes dq-nudge-l { from { transform: translateX(3px); } to { transform: translateX(-3px); } }
+  .dq-code { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
+  .dq-wait { margin: 0 0 0.5rem !important; font-size: 0.9375rem !important; font-weight: 600; color: #fff; }
+  .dq-wait[hidden] { display: none; }
+  .dq-wait .dq-wait__orbs { display: inline-flex; }
+  .dq-wait .dq-wait__orbs span { background: rgba(255, 255, 255, 0.35); animation-name: dq-orb-w; }
+  @keyframes dq-orb-w { 0%, 33.3% { background: #ffff00; transform: scale(1.25); } 33.4%, 100% { background: rgba(255, 255, 255, 0.35); transform: none; } }
+  .dq-qrn { margin: 0; padding: 0; border: 0; min-width: 0; text-align: center; }
+  .dq-qrn legend { width: 100%; margin: 0 auto 0.5rem; padding: 0; text-align: center; color: #fff; font-size: 1.125rem; font-weight: 800; }
+  .dq-boxes { display: flex; justify-content: center; align-items: center; gap: 0.625rem; }
+  .dq-box { flex: none; width: 3.5rem; height: 3.5rem; padding: 0; border: 0; border-radius: 0.375rem; background: #fff; color: #173f35; text-align: center; font: inherit; font-size: 1.75rem; font-weight: 800; }
+  .dq-box::placeholder { color: #c9cfcc; opacity: 1; }
+  .dq-box:focus-visible { outline: 3px solid #ffeb3b; outline-offset: 2px; }
+  .dq-code__msg { color: #ffeb3b !important; font-weight: 600; }
+  .dq-code__msg:empty { display: none; }
+  button.dq-remind { display: grid; gap: 0.25rem; width: 100%; border: 0; font: inherit; color: #fff; cursor: pointer; text-align: center; font-size: 1.0625rem; }
+  button.dq-remind[hidden] { display: none; }
+  .dq-access__still { font-size: 1.0625rem; font-weight: 700; }
+  .dq-access h2.dq-access__still { margin: 0; color: #fff; }
+  .dq-access h2.dq-access__still--yellow { color: #ffff00; }
+  .dq-access .dq-access__reflabel { margin: 0.25rem 0 -0.5rem; font-weight: 700; }
+  .dq-access .dq-access__bestref { color: #ffff00; font-size: 1.875rem; font-weight: 800; line-height: 1.2; }
+  .dq-access .dq-access__call { font-weight: 800; letter-spacing: 0.04em; margin: 0.25rem 0 -0.25rem; }
+  .dq-access__phone { justify-self: center; font-size: 1.875rem; font-weight: 800; color: #fff; text-decoration: none; white-space: nowrap; }
+  .dq-access__phone:hover { text-decoration: underline; }
+
+  /* While the access code is required, the real rates load behind the gate, blurred and not usable. */
+  :global(.qf-results[data-gate='locked']) :global(.qf-card__amount),
+  :global(.qf-results[data-gate='locked']) :global(.qf-card__logo),
+  :global(.qf-results[data-gate='locked']) :global(.qf-card__plan),
+  :global(.qf-results[data-gate='locked']) :global(.qf-cmp__co),
+  :global(.qf-results[data-gate='locked']) :global(.qf-cmp__price) { filter: blur(10px); user-select: none; }
+  :global(.qf-results[data-gate='locked']) :global(.qf-card button),
+  :global(.qf-results[data-gate='locked']) :global(.qf-card a) { pointer-events: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dq-orbs span, .dq-arrow, .dq-step[data-gear][data-state='active'] .dq-gear, .dq-step[data-state='active'] .dq-step__icon, .dq-logos img.is-in { animation: none; }
+  }
+</style>

@@ -245,6 +245,9 @@ export async function handleQuote(request, env, deps) {
         // V3.3: the phone number is never verified (no SMS, no code).
         verification: { status: 'not-required', phoneVerified: false, provider: 'none', verifiedAt: null },
         quoteAtSubmission: quote,
+        // Quote Access Funnel V1.0: the Quote Reference Number shown on the results (FF-, two-digit age, last 4 of the
+        // phone), the number visitors text or say to get their access code; sent to the dialer for matching.
+        quoteRef: `FF-${String(quote.age).replace(/\D/g, '').padStart(2, '0').slice(-2)}${String(phone).replace(/\D/g, '').slice(-4).padStart(4, '0')}`,
         source: parseSource(body.source),
         // V4.42: which quote page (validated; anything else is the website funnel).
         funnel: parseFunnel(body.funnel),

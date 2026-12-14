@@ -87,6 +87,7 @@ export function dialerPayload(record, displayed = null) {
     submittedAt: record.submittedAt,
     // Kept by the dialer as original-submission evidence (not mapped to contact fields).
     websiteLeadId: record.leadId,
+    quoteReferenceNumber: record.quoteRef,
     funnel: record.funnel,
     age: q.age,
     gender: q.gender,

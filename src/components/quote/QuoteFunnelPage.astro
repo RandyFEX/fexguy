@@ -18,6 +18,7 @@ import HeaderLogo from '@/components/HeaderLogo.astro';
 import HeaderPhone from '@/components/HeaderPhone.astro';
 import GenderChoice from '@/components/quote/GenderChoice.astro';
 import ApplicationQuestions from '@/components/quote/ApplicationQuestions.astro';
+import QuoteAccess from '@/components/quote/QuoteAccess.astro';
 import { PAGE_PHONES } from '@/config/phones';
 import { US_STATES } from '@/lib/lead/lead-form';
 import { AGES, COVERAGE } from '../../../server/rates/pricing-categories.js';
@@ -245,6 +246,8 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
 
         <!-- Step 7: the pricing screen (shown once the lead is accepted; the cards load in place) -->
         <section class="qf-step qf-results" data-step="7" data-locked="true" aria-labelledby="qf-s7" hidden>
+          {/* Quote Access Funnel V1.0 (Randy, December 2026): status sequence and 3-digit access code, /get-rates/ and /free-quote/ only. */}
+          {fb && <QuoteAccess phone={phone} />}
           <!-- Layout V1.1 (Randy, November 2026): the call line and the countdown share one compact row. -->
           <div class="qf-results-top">
             <h2 class="qf-q visually-hidden" id="qf-s7" tabindex="-1" data-qf-results-title>Your quote results</h2>

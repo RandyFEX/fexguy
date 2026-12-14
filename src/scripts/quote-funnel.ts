@@ -24,6 +24,7 @@ import { isValidName } from '../../server/quote/name.js';
 import { createIntro } from '@/scripts/quote-intro';
 import { initProposal } from '@/scripts/quote-proposal';
 import { createApplication } from '@/scripts/quote-application';
+import { createAccessGate, quoteRef } from '@/scripts/quote-access';
 
 // Direct preview access (preview and local builds only): ?preview=results
 // opens the real results with the fixed sample (src/scripts/quote-preview.ts).
@@ -342,7 +343,10 @@ if (root) {
       return show(9);
     }
     // Randy (December 2026): the video opens five seconds after the results show, if they still do.
-    intro.open(() => resultsTitle.focus({ preventScroll: true }), () => current === 7);
+    // Quote Access Funnel V1.0: on /get-rates/ and /free-quote/ only after the access code unlocks the rates.
+    const openIntro = () => intro.open(() => resultsTitle.focus({ preventScroll: true }), () => current === 7);
+    if (gate) gate.start(leadId, quoteRef(quote.age, phoneInput.value), openIntro);
+    else openIntro();
   });
 
   function sourceInfo() {
@@ -370,6 +374,8 @@ if (root) {
   const live = $('[data-qf-live]');
   const applyStatus = $('[data-qf-apply-status]');
   const pricing = steps.get(7)!;
+  // Quote Access Funnel V1.0 (src/scripts/quote-access.ts): /get-rates/ and /free-quote/ only (the component is not on /apply/).
+  const gate = createAccessGate(pricing);
   const cards = new Map(Array.from(root.querySelectorAll<HTMLElement>('[data-qf-card]')).map((el) => [el.dataset.qfCard!, el]));
   const cache = new Map<string, { categories: Category[]; comparison?: CmpRow[] }>();
   // Three-column pricing comparison V1.0 (Randy, December 2026; preview).
@@ -1018,7 +1024,9 @@ if (root) {
       if (r?.http === 200 && r.body.status === 'verified' && r.body.quote) {
         visitorName = String(r.body.firstName ?? '');
         unlock(r.body.quote as PriceQuote, true, r.body.expiresAt);
-        if (previewKind === 'video') intro.openPreview(() => resultsTitle.focus({ preventScroll: true }));
+        const openPreview = () => { if (previewKind === 'video') intro.openPreview(() => resultsTitle.focus({ preventScroll: true })); };
+        if (gate) gate.start(`preview-${previewKind}`, quoteRef((r.body.quote as PriceQuote).age, r.body.contact?.phone), openPreview);
+        else openPreview();
         return;
       }
     }
@@ -1050,7 +1058,10 @@ if (root) {
         if (!open) show(9);
         return;
       }
-      return unlock(quoteReady() ?? (body.quote as PriceQuote), body.testMode, body.expiresAt);
+      const q = quoteReady() ?? (body.quote as PriceQuote);
+      unlock(q, body.testMode, body.expiresAt);
+      gate?.start(leadId, quoteRef(q.age, body.contact?.phone), () => {});
+      return;
     }
     // Only if the visitor hasn't already answered (an answer given while this
     // check was loading must not send them back to the first question).
