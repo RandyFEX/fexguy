@@ -259,9 +259,31 @@ if (root) {
   const smsPara = root.querySelector<HTMLElement>('[data-qf-sms-para]');
   const WINDOW_MS = Math.max(0, Number(root.dataset.smsWindow ?? 5)) * 1000;
   /** The curved arrow: from the start of the SMS disclosure, curving up to the checkbox (redrawn on resize). */
+  /** V4.2 two-stage arrow: hidden until the contact fields are valid, then at CALCULATE 13 PRICES ('cta'); at the click
+   *  (no SMS consent) it moves to the TEXT ME checkbox for the consent window ('sms'). */
+  let arrowAt: 'none' | 'cta' | 'sms' = 'none';
+  function setArrow(at: 'none' | 'cta' | 'sms') {
+    arrowAt = at;
+    if (!cgroup) return;
+    cgroup.dataset.arrow = at;
+    cgroup.dataset.window = at === 'none' ? 'off' : 'on';
+    drawArrow();
+  }
   function drawArrow() {
-    if (!cgroup || !arrowSvg || !arrowPath || !smsBox || !smsPara || !cgroup.offsetParent) return;
+    if (!cgroup || !arrowSvg || !arrowPath || !smsBox || !smsPara || !cgroup.offsetParent || arrowAt === 'none') return;
     const g = cgroup.getBoundingClientRect();
+    if (arrowAt === 'cta') {
+      // From the lane under the buttons, curving up into the bottom centre of CALCULATE 13 PRICES.
+      const btn = cgroup.querySelector('.qf-split__left')!.getBoundingClientRect();
+      const cx = btn.left - g.left + btn.width / 2, by = btn.bottom - g.top;
+      const sx = cx - 90, sy = by + 32, ex = cx, ey = by + 9;
+      const d = `M ${sx} ${sy} C ${cx - 40} ${sy + 4}, ${cx} ${sy}, ${ex} ${ey}`;
+      arrowPath.setAttribute('d', d);
+      root!.querySelector('[data-qf-arrow-halo]')?.setAttribute('d', d);
+      cgroup.style.setProperty('--qf-ax', '0px');
+      cgroup.style.setProperty('--qf-ay', '-9px');
+      return;
+    }
     const b = smsBox.getBoundingClientRect();
     // V3.5.1: tail at the horizontal centre under the buttons (the lane above the telephone consent), curving up and
     // right, head aimed at the checkbox centre.
@@ -291,17 +313,21 @@ if (root) {
         windowDone = null;
         window.clearTimeout(timer);
         smsBox?.removeEventListener('change', onChange);
-        if (cgroup) cgroup.dataset.window = 'off';
+        setArrow('none');
         resolve(given);
       };
       const onChange = () => { if (smsBox?.checked) end(true); };
       windowDone = end;
       smsBox?.addEventListener('change', onChange);
-      if (cgroup) cgroup.dataset.window = 'on';
-      drawArrow();
+      setArrow('sms');
       timer = window.setTimeout(() => end(false), WINDOW_MS);
     });
   }
+  // V4.2: the first stage appears as soon as every required contact field is valid (no error messages shown here).
+  const contactValid = () => isValidName(firstInput.value.trim().replace(/\s+/g, ' ')) && isValidName(lastInput.value.trim().replace(/\s+/g, ' ')) && phoneOk(phoneInput.value) && emailInput.value.trim() !== '' && emailInput.checkValidity();
+  const updateCtaArrow = () => { if (!windowDone && !submitting) setArrow(contactValid() ? 'cta' : 'none'); };
+  contactForm.addEventListener('input', updateCtaArrow);
+  contactForm.addEventListener('change', updateCtaArrow);
   contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
     // V3.4: CALCULATE 13 PRICES INSTANTLY again during the consent window opens the results now.
@@ -337,6 +363,7 @@ if (root) {
     const smsWindow = smsBox?.checked !== true && WINDOW_MS > 0;
     // V3.5: the arrow starts at the click (the lead is saved meanwhile); the window's time counts from the click.
     const windowP = smsWindow ? consentWindow() : null;
+    if (!smsWindow) setArrow('none');
     const { http, body } = await api({
       action: 'start', ...(smsWindow ? { smsWindow: true } : {}), firstName, givenName, lastName, phone: phoneInput.value.trim(), email, state: answers.state, quote,
       consentVersion: root!.dataset.consentVersion,
@@ -1017,10 +1044,10 @@ if (root) {
       const follow = document.createElement('span');
       follow.className = 'qf-follow';
       follow.textContent = "We Follow Up on Every Request With a Phone Call, But You're Welcome to Call Us First.";
-      resultsTitle.replaceChildren(follow, 'Call Us Within ', pageCd);
+      // V4.2: the "Call Us Within" countdown heading is not shown with the quote access experience (the timer still runs).
+      if (!gate) { resultsTitle.replaceChildren(follow, 'Call Us Within ', pageCd); resultsTitle.classList.remove('visually-hidden'); }
     }
-    else resultsTitle.replaceChildren('Call ', call, ' for even lower-cost State-specific plans.');
-    resultsTitle.classList.remove('visually-hidden');
+    else { resultsTitle.replaceChildren('Call ', call, ' for even lower-cost State-specific plans.'); resultsTitle.classList.remove('visually-hidden'); }
     // The 10-minute viewing timer keeps running unchanged but is never shown on these pages.
     resultsLead.hidden = fbResults;
     stopCountdown?.();
