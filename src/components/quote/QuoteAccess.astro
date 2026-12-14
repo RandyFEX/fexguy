@@ -186,6 +186,8 @@ const logos = [
   .dq-call__phone { justify-self: center; color: #fff; font-size: clamp(1.5rem, 7vw, 2rem); font-weight: 800; text-decoration: underline; }
   .dq-results[hidden] { display: none; }
   :global(.qf-results[data-gate='calc']) :global(.qf-adjust) { display: none !important; }
+  /* The "Representative monthly rates" note: never during the calculation or while locked; after the code it sits below the premiums. */
+  :global(.qf-results[data-gate='calc']) :global(.qf-ref), :global(.qf-results[data-gate='locked']) :global(.qf-ref) { display: none !important; }
   .dq-code { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
   .dq-wait { margin: 0 0 0.5rem !important; font-size: 0.9375rem !important; font-weight: 600; color: #fff; }
   .dq-wait[hidden] { display: none; }
