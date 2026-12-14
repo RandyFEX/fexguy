@@ -264,11 +264,15 @@ if (root) {
     const g = cgroup.getBoundingClientRect();
     const b = smsBox.getBoundingClientRect();
     const t = smsPara.getBoundingClientRect();
-    // Tail beside the first lines of the disclosure (its left padding), a wide arc out to the left, head up into the checkbox.
-    const sx = t.left - g.left + 26, sy = t.top - g.top + Math.min(44, t.height / 2);
-    const ex = b.left - g.left + b.width / 2, ey = b.bottom - g.top + 13;
-    const c1x = sx - 44, c1y = sy + 4;
-    const c2x = ex - 30, c2y = ey + 34;
+    // V3.5: tail at the right edge, in the lane above the SMS disclosure, sweeping left and up, head aimed at the checkbox centre.
+    const tx = b.left - g.left + b.width / 2, ty = b.top - g.top + b.height / 2;
+    const maxX = document.documentElement.clientWidth - g.left - 8; // never past the screen edge (no sideways scroll)
+    const sx = Math.min(t.right - g.left + 6, maxX), sy = t.top - g.top + 20;
+    const c1x = Math.min(sx + 4, maxX), c1y = sy + 14;
+    const c2x = tx + 40, c2y = t.top - g.top + 30;
+    const ux0 = tx - c2x, uy0 = ty - c2y, ul = Math.hypot(ux0, uy0) || 1, ux = ux0 / ul, uy = uy0 / ul;
+    const back = b.height / 2 + 14;
+    const ex = tx - ux * back, ey = ty - uy * back;
     const d = `M ${sx} ${sy} C ${c1x} ${c1y}, ${c2x} ${c2y}, ${ex} ${ey}`;
     arrowPath.setAttribute('d', d);
     root!.querySelector('[data-qf-arrow-halo]')?.setAttribute('d', d);
@@ -331,6 +335,8 @@ if (root) {
     submitBtn.disabled = true;
     setStatus(contactStatus, 'Getting your rates…');
     const smsWindow = smsBox?.checked !== true && WINDOW_MS > 0;
+    // V3.5: the arrow starts at the click (the lead is saved meanwhile); the window's time counts from the click.
+    const windowP = smsWindow ? consentWindow() : null;
     const { http, body } = await api({
       action: 'start', ...(smsWindow ? { smsWindow: true } : {}), firstName, givenName, lastName, phone: phoneInput.value.trim(), email, state: answers.state, quote,
       consentVersion: root!.dataset.consentVersion,
@@ -348,6 +354,7 @@ if (root) {
     submitting = false;
     submitBtn.disabled = false;
     if (http !== 200 || body.status !== 'verified') {
+      windowDone?.(false);
       // Nothing is lost: the answers and both fields stay as typed.
       if (body.field === 'email') {
         setStatus(contactStatus, '');
@@ -376,7 +383,7 @@ if (root) {
     if (body.leadConversion === true) window.dispatchEvent(new CustomEvent('ff:lead', { detail: { id: leadId } }));
     // V3.4: the consent window (the lead is already saved); the decision updates the same lead.
     if (smsWindow) {
-      const given = await consentWindow();
+      const given = await windowP!;
       const rec = api({ action: 'sms-consent', given }).catch(() => null);
       if (given) await Promise.race([rec, new Promise((r) => setTimeout(r, 2500))]);
     }
