@@ -205,7 +205,7 @@ export function applicationHealth(ans) {
  * the Idempotency-Key, so every retry carries the same key. Nothing is sent here (no waiting in the quote handler):
  * the recovery run delivers it, normally within a minute.
  * @param {Record<string, string | undefined>} env @param {any} store @param {any} record @param {boolean} test
- * @param {{ type: 'coverage' | 'application' | 'proposal', event: string | number, at: string, coverageAmount?: number, monthlyPremium?: number, health?: { question: string, answer: string }[], selection?: unknown, phone?: string, consent?: Record<string, unknown>, applicant?: Record<string, unknown> }} u
+ * @param {{ type: 'coverage' | 'application' | 'proposal' | 'access-code', event: string | number, accessCode?: string, at: string, coverageAmount?: number, monthlyPremium?: number, health?: { question: string, answer: string }[], selection?: unknown, phone?: string, consent?: Record<string, unknown>, applicant?: Record<string, unknown> }} u
  */
 export async function queueDialerUpdate(env, store, record, test, u) {
   if (!dialerConfigured(env) || !dialerEligible(record, test)) return false;
@@ -223,6 +223,8 @@ export async function queueDialerUpdate(env, store, record, test, u) {
   // Standalone Health Questionnaire V1.0: the prospect's own details (the dialer matches them by phone and email).
   if (u.contact) payload.contact = u.contact;
   if (u.pageUrl) payload.pageUrl = u.pageUrl;
+  // V4.3 quote access: the 3-digit code the Funeral Funds Dialer texts back (consent, when given at the access step, rides along).
+  if (u.accessCode) payload.accessCode = u.accessCode;
   const added = await store.outboxAdd({ id, kind: 'update', leadId: record.leadId, key: id, payload, createdAt: u.at, attempts: 0, status: 'pending', nextAt: 0 });
   if (added) await store.event(record.leadId, { at: u.at, type: 'dialer-update-queued', update: u.type, event: String(u.event) }).catch(() => {});
   return added;

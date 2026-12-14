@@ -42,6 +42,8 @@ export const PREVIEW_SAMPLE_LEAD = '00000000-0000-4000-8000-000000000000';
 const SMS_DEFER_MS = (SMS_CONSENT_WINDOW_SECONDS + 120) * 1000;
 /** V4.0: the default quote access code (QUOTE_ACCESS_CODE overrides it). */
 const QUOTE_ACCESS_CODE_DEFAULT = '333';
+/** The current access code: QUOTE_ACCESS_CODE (3 digits) or 333. */
+const accessCode = (env) => { const c = String(env.QUOTE_ACCESS_CODE ?? '').replace(/\D/g, ''); return c.length === 3 ? c : QUOTE_ACCESS_CODE_DEFAULT; };
 export const PREVIEW_SAMPLE_QUOTE = Object.freeze({ age: 60, gender: 'male', tobacco: false, coverage: 10000 });
 const HOUR = 60 * 60 * 1000;
 // v1.3 session recovery (action `resume`): requests per IP per hour.
@@ -622,7 +624,24 @@ export async function handleQuote(request, env, deps) {
         await store.event(v.leadId, { at: iso, type: 'sms-consent-given', source: 'access-code-step' }).catch(() => {});
         await releaseDeferredLead(store, record).catch(() => false);
       }
-      return json(200, { status: 'ok', given: true, codeSent: false });
+      // V4.3: the Funeral Funds Dialer records this consent on the same contact and texts the access code (Telnyx,
+      // +14699680782), once per lead for this step (the Idempotency-Key is lead:access-code:consent).
+      const s = record.consent.sms;
+      const queued = await queueDialerUpdate(env, store, record, test, { type: 'access-code', event: 'consent', at: iso, accessCode: accessCode(env), consent: { text: s.text, version: s.version, at: s.at, method: s.method, ip: s.ip, userAgent: s.userAgent, source: s.source } }).catch(() => false);
+      return json(200, { status: 'ok', given: true, codeQueued: queued === true });
+    }
+    // V4.3: TEXT ME MY 3-DIGIT ACCESS CODE (visitors with SMS consent): the Dialer texts the code. At most one request a
+    // minute (the minute is in the Idempotency-Key) and five an hour per lead.
+    case 'access-code-text': {
+      const v = await verifiedLead(request, env, store, now);
+      if (!v) return json(401, { status: 'verify-required' });
+      const record = await store.getLead(v.leadId);
+      if (!record) return json(401, { status: 'verify-required' });
+      if (record.consent?.sms?.given !== true) return json(403, { status: 'no-sms-consent' });
+      if (await store.limit([{ key: `acctxt:h:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 5, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
+      const queued = await queueDialerUpdate(env, store, record, test, { type: 'access-code', event: `request-${Math.floor(now / 60_000)}`, at: iso, accessCode: accessCode(env) }).catch(() => false);
+      await store.event(v.leadId, { at: iso, type: 'access-code-text-requested', queued: queued === true }).catch(() => {});
+      return json(200, { status: 'ok', codeQueued: queued === true });
     }
     // V4.0 Quote access: the 3-digit access code that unlocks the displayed quotes (a display gate, not identity
     // verification). QUOTE_ACCESS_CODE overrides the default; checked here so the code is never in the page.
@@ -632,7 +651,7 @@ export async function handleQuote(request, env, deps) {
       const code = typeof body.code === 'string' ? body.code.replace(/\D/g, '') : '';
       if (code.length !== 3) return bad();
       if (await store.limit([{ key: `acc:h:${v.leadId}:${Math.floor(now / HOUR)}`, limit: 30, windowMs: HOUR }])) return json(429, { status: 'rate-limited' });
-      const ok = code === (String(env.QUOTE_ACCESS_CODE ?? '').replace(/\D/g, '').slice(0, 3) || QUOTE_ACCESS_CODE_DEFAULT);
+      const ok = code === accessCode(env);
       await store.event(v.leadId, { at: iso, type: ok ? 'access-code-accepted' : 'access-code-rejected' }).catch(() => {});
       return json(200, { status: ok ? 'ok' : 'wrong-code' });
     }

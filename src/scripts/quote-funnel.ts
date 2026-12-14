@@ -476,7 +476,11 @@ if (root) {
   }, async (version) => {
     // V4.0.1: the second texting authorization (checkbox checked + YES, AUTHORIZE TEXT MESSAGES) on the same lead.
     const r = await api({ action: 'sms-consent-access', checked: true, confirmed: true, version });
-    return r.http === 200 && r.body.status === 'ok';
+    return { ok: r.http === 200 && r.body.status === 'ok', queued: r.http === 200 && r.body.codeQueued === true };
+  }, async () => {
+    // V4.3: TEXT ME MY 3-DIGIT ACCESS CODE: the Funeral Funds Dialer texts the code.
+    const r = await api({ action: 'access-code-text' });
+    return r.http === 200 && r.body.codeQueued === true;
   });
   /** V4.0: the visitor's summary for the "Creating 13 Personalized Quotes" heading. */
   const gateInfo = (phone: unknown, q: Partial<PriceQuote> = answers, state: string = answers.state ?? ''): Record<string, string> => {

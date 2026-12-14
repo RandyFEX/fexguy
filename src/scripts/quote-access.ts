@@ -2,7 +2,6 @@
 // /get-rates/ and /free-quote/ results (src/components/quote/QuoteAccess.astro). The rates load behind the gate,
 // blurred; the 3-digit access code unlocks them for this lead (kept for the browser session). Nothing is sent from
 // the page: the orange button opens the visitor's own messaging app with the message filled in.
-import { smsHref, isIOS } from '@/scripts/sms-link.js';
 
 const KEY = 'ff-access-granted';
 
@@ -21,7 +20,7 @@ const LOGOS: Record<string, string> = {
 };
 export const logoFor = (name: string) => { const f = LOGOS[name.trim().toLowerCase()]; return f ? `/images/carriers/${f}` : null; };
 
-export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code: string) => Promise<'ok' | 'wrong' | 'error'>, authorizeSms: (version: string) => Promise<boolean>) {
+export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code: string) => Promise<'ok' | 'wrong' | 'error'>, authorizeSms: (version: string) => Promise<{ ok: boolean; queued: boolean }>, requestCodeText: () => Promise<boolean>) {
   const root = results.querySelector<HTMLElement>('[data-qx]');
   if (!root) return null;
   const $ = <T extends HTMLElement = HTMLElement>(s: string) => root.querySelector<T>(s)!;
@@ -29,7 +28,8 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
   const access = $('[data-qx-access]');
   const doneBtn = $<HTMLButtonElement>('[data-qx-done]');
   const step2 = $('[data-qx-step2]');
-  const textBtn = $<HTMLAnchorElement>('[data-qx-text]');
+  const textBtn = $<HTMLButtonElement>('[data-qx-text]');
+  let phoneShown = '';
   const wait = $('[data-qx-wait]');
   const codeForm = $<HTMLFormElement>('[data-qx-code]');
   const codeMsg = $('[data-qx-code-msg]');
@@ -56,13 +56,14 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
     const btn = $<HTMLButtonElement>('[data-qx-optin-confirm]');
     btn.disabled = true;
     optinMsg.textContent = 'Saving...';
-    const ok = await authorizeSms(optin.dataset.version ?? '').catch(() => false);
+    const r = await authorizeSms(optin.dataset.version ?? '').catch(() => ({ ok: false, queued: false }));
+    const ok = r.ok;
     btn.disabled = false;
     if (!ok) { optinMsg.textContent = 'We could not save your authorization. Please try again, or call us for your access code.'; return; }
     smsConsent = true;
     showConsentState();
     // Never claims a text was sent: outbound texting starts only once it is approved and active.
-    optinMsg.textContent = 'Text messages are authorized. Tap the button below to text us for your code, or call us now.';
+    codeStatus(r.queued, true);
   });
   let quotes: QxQuote[] = [];
   let rot = 0;
@@ -134,7 +135,20 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
     step2.hidden = false;
     doneBtn.hidden = true;
   });
-  textBtn.addEventListener('click', () => { if (locked()) wait.hidden = false; });
+  /** V4.3: what the visitor sees after a code text request. Never claims delivery: the Dialer sends it (Telnyx). */
+  function codeStatus(queued: boolean, authorized = false) {
+    optinMsg.textContent = queued
+      ? `${authorized ? 'Text messages are authorized. ' : ''}We are texting your access code${phoneShown ? ` to ${phoneShown}` : ''} from (469) 968-0782. It normally arrives within a few minutes. No text? Call us below.`
+      : `${authorized ? 'Text messages are authorized. ' : ''}We could not text your code just now. Please call us below for your access code.`;
+    if (queued && locked()) wait.hidden = false;
+  }
+  textBtn.addEventListener('click', async () => {
+    textBtn.disabled = true;
+    optinMsg.textContent = 'Requesting your access code...';
+    const queued = await requestCodeText().catch(() => false);
+    codeStatus(queued);
+    window.setTimeout(() => { textBtn.disabled = false; }, 60_000); // one request a minute
+  });
 
   function open() {
     results.dataset.gate = 'open';
@@ -210,7 +224,7 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
       timers.forEach(clearTimeout);
       timers = [];
       $('[data-qx-ref]').textContent = ref;
-      textBtn.href = smsHref(root!.dataset.sms, `Please text me my 3-digit access code and help me with my insurance quotes. My Quote Reference Number is ${ref}.`, isIOS(navigator)) || '#';
+      phoneShown = info.Phone ?? '';
       access.hidden = true; step2.hidden = true; wait.hidden = true;
       doneBtn.hidden = false; codeMsg.textContent = '';
       optinBox.checked = false; optinRow.dataset.window = 'on'; optinMsg.textContent = ''; showConsentState();
