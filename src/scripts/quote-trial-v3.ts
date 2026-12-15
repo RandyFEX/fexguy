@@ -106,14 +106,9 @@ export function startTrialV3(callback: string, visitorPhone?: string) {
     <div class="ff-lc-card qt-why" tabindex="-1" data-qt-why>
       <h2 class="qt-why-title" id="qt-why-title">Why Choose Funeral Funds?</h2>
       <img class="qt-why-photo" src="/images/randy/randy-vandervaate-240.jpg" width="96" height="96" alt="Randy VanderVaate" />
-      <p class="qt-why-p">At 62 years old, Randy is a senior just like you. He understands what it's like to live on a budget and make every dollar count.</p>
-      <p class="qt-why-p">With over 11 years of life insurance experience, Randy sees you as a person who needs help, not just another commission check.</p>
-      <p class="qt-why-p qt-why-last">You deserve an agent who understands that family comes first, but it's just got to fit in your budget.</p>
-      <div class="qt-lc-qa">
-        <p><strong>Can I get approved if I don't have money now?</strong> <span>Yes, with our delayed payment program.</span></p>
-        <p><strong>Should I choose the cheapest plan?</strong> <span>Yes, if I can get you qualified for it.</span></p>
-        <p><strong>Do I have to sign up today?</strong> <span>No, let's find out what you qualify for first.</span></p>
-      </div>
+      <p class="qt-why-p">At 62 years old, a senior just like you, Randy understands what it's like to live on a budget and make every dollar count.</p>
+      <p class="qt-why-p">With over 11 years of insurance experience, Randy sees you as a person, not a paycheck.</p>
+      <p class="qt-why-p qt-why-last">You deserve an agent who understands that your family comes first, but it just has to fit your budget.</p>
       <button class="qt-why-btn" type="button" data-qt-why-next>Connect With Randy to Qualify</button>
     </div>
     <div class="ff-lc-card qt-conn" tabindex="-1" data-qt-stage2 hidden>
