@@ -262,7 +262,7 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
       }
       if (opts.v3) {
         // V3.0 trial: the rates open by themselves, unblurred (no access code, no instructions).
-        later(() => { if (attn) attn.hidden = true; open(); qResults.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, t + 2200);
+        later(() => { if (attn) attn.hidden = true; qResults.hidden = false; open(); qResults.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, t + 2200);
         return true;
       }
       // After Solution Found: the green box and the locked pricing ($00.00 placeholders) appear together.
