@@ -47,11 +47,12 @@ export function startTrialV3(callback: string) {
 
   let modalOpen = false;
   // ---- 7 seconds of rate viewing, then exactly one window ----
-  setTimeout(() => {
+  // V3.2: the 7 seconds start only once all 13 unblurred cards are rendered and on screen (scroll settled).
+  whenRatesVisible(() => { log('All 13 unblurred rates visible: 7-second viewing timer started.'); setTimeout(() => {
     if (modalOpen) return;
     if (s.agent === 'unavailable') { log('Agent unavailable: invitation skipped, confirmation window shown.'); openConfirm(false); }
     else { log('Agent available: Live Connect invitation shown.'); openInvite(); }
-  }, VIEW_MS);
+  }, VIEW_MS); });
 
   // ---- Live Connect invitation (the approved Live Connect modal and styles; V3.0 wording) ----
   const invite = document.createElement('div');
@@ -67,9 +68,8 @@ export function startTrialV3(callback: string) {
       <span class="ff-lc-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg>
       </span>
-      <p class="ff-lc-avail"><span class="ff-lc-dot" aria-hidden="true"></span>Live Agent Available Right Now</p>
-      <h2 class="ff-lc-title" id="qt-lc-title">Which of These Plans Is Best for You?</h2>
-      <p class="ff-lc-sub">Let's get you connected with a live agent to find out which of these plans you actually qualify for.</p>
+      <p class="ff-lc-avail" id="qt-lc-title"><span class="ff-lc-dot" aria-hidden="true"></span>Live Agent Available Right Now</p>
+      <p class="ff-lc-sub">Let's connect you with a live agent to find out which of these plans you actually qualify for.</p>
       <button class="ff-lc-cta" type="button" data-lc-talk>
         <span class="ff-lc-cta__main">Connect With a Live Agent Now</span>
         <span class="ff-lc-cta__small">No dialing required, just click here and talk.</span>
@@ -189,4 +189,18 @@ export function startTrialV3(callback: string) {
     log(`SIMULATED TEXT to ${phone}: "Your Funeral Funds quote confirmation number is ${ref}. We'll follow up with you during business hours, but you're welcome to call us between 9 a.m. and 6 p.m. Central Time at ${callback}."`);
  
   }
+}
+
+function whenRatesVisible(cb: () => void) {
+  let lastY = -1, still = 0;
+  const tick = () => {
+    const results = document.querySelector<HTMLElement>('[data-qx-results]');
+    const prices = [...document.querySelectorAll<HTMLElement>('[data-qx-slot]:not([hidden]) [data-f="price"]')].filter((e) => /\d/.test(e.textContent || '') && e.getClientRects().length);
+    const unblurred = results?.dataset.locked !== 'true' && document.querySelector('.qf-results')?.getAttribute('data-gate') === 'open';
+    const r = results?.getBoundingClientRect();
+    const onScreen = !!r && r.top < innerHeight && r.bottom > 0;
+    still = scrollY === lastY ? still + 1 : 0; lastY = scrollY;
+    if (prices.length >= 13 && unblurred && onScreen && still >= 10) cb(); else requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
 }
