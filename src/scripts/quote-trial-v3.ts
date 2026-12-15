@@ -195,7 +195,7 @@ function whenRatesVisible(cb: () => void) {
   let lastY = -1, still = 0;
   const tick = () => {
     const results = document.querySelector<HTMLElement>('[data-qx-results]');
-    const prices = [...document.querySelectorAll<HTMLElement>('[data-qx-slot]:not([hidden]) [data-f="price"]')].filter((e) => /\d/.test(e.textContent || '') && e.getClientRects().length);
+    const prices = [...document.querySelectorAll<HTMLElement>('[data-qx-slot]:not([hidden]) [data-f="price"]')].filter((e) => /[1-9]/.test(e.textContent || '') && e.getClientRects().length);
     const unblurred = results?.dataset.locked !== 'true' && document.querySelector('.qf-results')?.getAttribute('data-gate') === 'open';
     const r = results?.getBoundingClientRect();
     const onScreen = !!r && r.top < innerHeight && r.bottom > 0;
