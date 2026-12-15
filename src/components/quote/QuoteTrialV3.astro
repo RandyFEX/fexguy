@@ -18,7 +18,7 @@ const { phone } = Astro.props;
     <p class="qt-ref" data-qt-ref></p>
     <p class="qt-guarantee">We guarantee you the lowest pricing from each insurance company.</p>
     <p class="qt-text">So you don't have to write it down, let us text you your quote confirmation number.</p>
-    <form class="qt-form" data-qt-form novalidate>
+    <div class="qt-form" data-qt-form>
       <p class="qt-q">Is this your correct phone number?</p>
       <p class="qt-phone-row" data-qt-view><span class="qt-phone" data-qt-phone></span> <button type="button" class="qt-edit" data-qt-edit>Edit</button></p>
       <p class="qt-phone-row" data-qt-editor hidden>
@@ -28,9 +28,9 @@ const { phone } = Astro.props;
       <p class="qt-have" data-qt-have hidden>✓ You've already authorized text messages to this number.</p>
       <label class="qt-check" data-qt-checkrow><input type="checkbox" data-qt-sms aria-describedby="qt-disc" /> <span>Text me my confirmation number.</span></label>
       <p class="qt-disc" id="qt-disc" data-qt-disc>{SMS_CONSENT_LABEL} {SMS_DISCLOSURE_TEXT} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a></p>
-      <button type="submit" class="qt-cta">CONFIRM PHONE NUMBER</button>
+      <button type="button" class="qt-cta" data-qt-submit>CONFIRM PHONE NUMBER</button>
       <p class="qt-status" role="status" data-qt-status></p>
-    </form>
+    </div>
     <p class="qt-follow">We'll follow up with you during business hours, but you're welcome to call us between 9 a.m. and 6 p.m. Central Time.</p>
     <a class="qt-call" href={phone.href} data-qt-call>{phone.display}</a>
     <button class="ff-lc-continue" type="button" data-qt-continue>Continue Viewing Rates</button>

@@ -170,8 +170,9 @@ export function startTrialV3(callback: string) {
   document.addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; if (!confirm.hidden) closeConfirm(); else if (invite.isConnected) dismiss(); });
   $('[data-qt-edit]').addEventListener('click', () => { editing = true; input.value = phone; sms.checked = false; status.textContent = ''; paint(); input.focus(); });
   input.addEventListener('input', paint);
-  $<HTMLFormElement>('[data-qt-form]').addEventListener('submit', (e) => {
-    e.preventDefault();
+  input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); submit(); } });
+  $('[data-qt-submit]').addEventListener('click', submit);
+  function submit() {
     if (editing) {
       if (!toE164US(input.value)) { err.textContent = 'Please enter a 10-digit US mobile number.'; err.hidden = false; input.focus(); return; }
       err.hidden = true;
@@ -186,5 +187,6 @@ export function startTrialV3(callback: string) {
     status.textContent = `Thank you. Your quote confirmation number is on its way to ${phone}.`;
     if (consent === 'new') { log(`Fresh SMS authorization recorded for ${phone} (trial: not saved).`); $('[data-qt-checkrow]').hidden = true; }
     log(`SIMULATED TEXT to ${phone}: "Your Funeral Funds quote confirmation number is ${ref}. We'll follow up with you during business hours, but you're welcome to call us between 9 a.m. and 6 p.m. Central Time at ${callback}."`);
-  });
+ 
+  }
 }
