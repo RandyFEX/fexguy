@@ -128,9 +128,10 @@ const logos = [
   .dq { padding-block: var(--space-2) 0; }
   .dq[hidden] { display: none; }
   .dq p { margin: 0; }
-  .dq-attn { max-width: 24rem; margin: calc(-1 * var(--space-2)) auto var(--space-4); justify-self: center; align-self: center; padding: 0.625rem 0.875rem; border-radius: 0.5rem; background: #FF9900; color: #111111; font-size: 1.125rem; font-weight: 800; text-align: center; }
+  .dq .dq-attn { max-width: 24rem; margin: calc(-1 * var(--space-2)) auto var(--space-4); justify-self: center; align-self: center; padding: 0.625rem 0.875rem; border-radius: 0.5rem; background: #FF9900; color: #111111; font-size: 1.125rem; font-weight: 800; text-align: center; }
   .dq-attn[hidden] { display: none; }
-  .dq-cred { margin: 0 auto var(--space-3); max-width: 32rem; color: #173F35; font-weight: 700; text-align: center; }
+  /* V4.4: `.dq p { margin: 0 }` outranked a plain .dq-cred rule and pinned the line left; centered across the full results width. */
+  .dq .dq-cred { width: 100%; margin: 0 auto var(--space-3); max-width: 60rem; color: #173F35; font-weight: 700; text-align: center; }
   .dq-cred[hidden] { display: none; }
   :global(.dq-step__sub) { display: block; font-size: 0.9375rem; font-weight: 600; }
   .dq-sum { max-width: min(100%, 30rem); margin: 0 auto var(--space-3); padding: 0.375rem 0.75rem; border-radius: 0.5rem; background: var(--color-surface); text-align: center; font-size: 0.875rem; font-weight: 400; line-height: 1.45; color: var(--color-text-muted); }

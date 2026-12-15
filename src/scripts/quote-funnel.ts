@@ -230,6 +230,10 @@ if (root) {
   const funnelPhone = root.dataset.funnelPhone || lead.phone.display;
   /** V4.3 (preview builds only): the approved V4.x sequence on the real journey: no access code, rates open by themselves, then the trial modals. */
   function startTrialFlow(id: string, age: number, phone: string, info: Parameters<NonNullable<typeof gate>['start']>[3]) {
+    // V4.4: a returning visit whose results already expired (the hidden 10-minute viewing timer or the midnight quote
+    // expiry) loads no prices, so the calculation could never finish. It shows the existing expired-results state
+    // (Start New Quote, which runs a fresh quote) instead of a calculation with placeholder cards.
+    if (expired) return;
     gate?.start(id, quoteRef(age, phone), () => { void import('@/scripts/quote-trial-v3').then((m) => m.startTrialV3(funnelPhone, phone)); }, info, { v3: true });
   }
   const contactForm = $<HTMLFormElement>('[data-qf-contact]');

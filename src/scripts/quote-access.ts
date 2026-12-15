@@ -240,36 +240,59 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
         l.textContent = l.dataset.text;
       });
       const finish = (st: HTMLElement) => {
-        // V4.3 trial: never show a finished count of 0 quotes; wait for the visitor's rates to load.
-        if (opts.v3 && (st.dataset.doneText ?? '').includes('{n}') && rateCount() === 0) { timers.push(window.setTimeout(() => finish(st), 300)); return; }
         st.dataset.state = st.dataset.kind ?? 'done';
         st.querySelector<HTMLElement>('.dq-step__label')!.textContent = (st.dataset.doneText ?? '').replace('{n}', String(rateCount()));
       };
       // V4.3 trial: the retired voicemail check is not part of the approved sequence.
       steps.forEach((st) => { st.hidden = !!opts.v3 && st.dataset.kind === 'failed'; });
+      if (opts.v3) {
+        // V4.4 trial: one chained sequence. Each step starts only after the one before it has finished, and
+        // "Preparing Your Insurance Quotes..." finishes only once the visitor's real quotes have loaded (a slow or
+        // failed price request shows the funnel's existing "Still loading" / Try Again message meanwhile). The
+        // attention line, Solution Found and the rates therefore never appear before the quotes exist.
+        const shown = steps.filter((st) => !st.hidden);
+        const lastStep = shown[shown.length - 1];
+        const run = (i: number) => {
+          const st = shown[i];
+          if (st === lastStep) {
+            later(() => {
+              if (attn) attn.hidden = false;
+              later(() => {
+                st.dataset.state = 'done';
+                const l = st.querySelector<HTMLElement>('.dq-step__label')!;
+                l.replaceChildren('Solution Found', Object.assign(document.createElement('span'), { className: 'dq-step__sub', textContent: 'Recommend speaking with a live agent.' }));
+                // V3.0 trial: the rates open by themselves, unblurred (no access code, no instructions).
+                later(() => { if (attn) attn.hidden = true; const cred = root.querySelector<HTMLElement>('[data-qx-cred]'); if (cred) cred.hidden = false; qResults.hidden = false; open(); qResults.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 2200);
+              }, RUN_MS[RUN_MS.length - 1]);
+            }, PAUSE_MS);
+            return;
+          }
+          const needsQuotes = (st.dataset.doneText ?? '').includes('{n}');
+          const done = () => {
+            if (needsQuotes && rateCount() === 0) { later(done, 300); return; }
+            st.dataset.state = st.dataset.kind ?? 'done';
+            st.querySelector<HTMLElement>('.dq-step__label')!.textContent = (st.dataset.doneText ?? '').replace('{n}', String(rateCount()));
+            if (i === 0) cycleLogos(false);
+            run(i + 1);
+          };
+          later(() => {
+            st.dataset.state = 'active';
+            if (i === 0) cycleLogos(true);
+            later(done, i === 0 ? COMPARE_MS : RUN_MS[steps.indexOf(st)]);
+          }, i === 0 ? 0 : PAUSE_MS);
+        };
+        run(0);
+        return true;
+      }
       later(() => { steps[0].dataset.state = 'active'; cycleLogos(true); }, 0);
       later(() => { finish(steps[0]); cycleLogos(false); }, COMPARE_MS);
       let t = COMPARE_MS;
       for (let i = 1; i < steps.length; i++) {
         const st = steps[i];
-        const last = i === steps.length - 1;
         t += PAUSE_MS;
-        if (opts.v3 && last && attn) later(() => (attn.hidden = false), t);
-        if (opts.v3 && st.dataset.kind === 'failed') continue; // hidden above: no time spent on it
-        // V4.3 trial: the last step shows only its approved result (no retired "voicemail solution" running text).
-        if (!(opts.v3 && last)) later(() => (st.dataset.state = 'active'), t);
+        later(() => (st.dataset.state = 'active'), t);
         t += RUN_MS[i];
-        if (opts.v3 && last) later(() => {
-          st.dataset.state = 'done';
-          const l = st.querySelector<HTMLElement>('.dq-step__label')!;
-          l.replaceChildren('Solution Found', Object.assign(document.createElement('span'), { className: 'dq-step__sub', textContent: 'Recommend speaking with a live agent.' }));
-        }, t);
-        else later(() => finish(st), t);
-      }
-      if (opts.v3) {
-        // V3.0 trial: the rates open by themselves, unblurred (no access code, no instructions).
-        later(() => { if (attn) attn.hidden = true; const cred = root.querySelector<HTMLElement>('[data-qx-cred]'); if (cred) cred.hidden = false; qResults.hidden = false; open(); qResults.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, t + 2200);
-        return true;
+        later(() => finish(st), t);
       }
       // After Solution Found: the green box and the locked pricing ($00.00 placeholders) appear together.
       later(() => { access.hidden = false; qResults.hidden = false; results.dataset.gate = 'locked'; }, t + 1200);
