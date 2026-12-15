@@ -34,7 +34,7 @@ import { applicationLines, parseApplication } from './application.js';
 import { STATE_ABBR, commentRates, commentsSummary } from './comments.js';
 import { deliverLeadToDbga } from './dbga.js';
 import { PROPOSAL_TEXTING, proposalApplicant, proposalOffered, renderProposal } from './proposal.js';
-import { applicationHealth, deferLeadToDialer, deliverLeadToDialer, dialerConfigured, dialerEligible, queueDialerUpdate, releaseDeferredLead } from './dialer.js';
+import { applicationHealth, deferLeadToDialer, deliverLeadToDialer, dialerConfigured, dialerEligible, queueDialerUpdate, queueSmsConsent, releaseDeferredLead } from './dialer.js';
 
 /** Direct preview access (preview/local only): the one fixed sample record and its quote. */
 export const PREVIEW_SAMPLE_LEAD = '00000000-0000-4000-8000-000000000000';
@@ -605,6 +605,8 @@ export async function handleQuote(request, env, deps) {
         await store.event(v.leadId, { at: iso, type: 'sms-consent-given', window: true }).catch(() => {});
       }
       const released = await releaseDeferredLead(store, record).catch(() => false);
+      // V4.6: the consent also goes to the Dialer on its own, so it is recorded even if the lead was already delivered.
+      if (body.given) await queueSmsConsent(env, store, record, test).catch(() => false);
       return json(200, { status: 'ok', given: record.consent.sms.given === true, released });
     }
     // V4.0.1 Second texting authorization: at the access code step, a visitor without SMS consent can check the box and

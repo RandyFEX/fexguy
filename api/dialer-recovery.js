@@ -12,5 +12,5 @@ const raw = cfg ? upstashStore(cfg) : null;
 const stores = raw ? [quoteStore(raw, process.env), quoteStore(raw, process.env, { ns: TEST_NAMESPACE, leadTtlMs: TEST_LEAD_TTL_MS })] : [];
 
 export async function POST(request) {
-  return handleDialerRecovery(request, process.env, { stores });
+  return handleDialerRecovery(request, process.env, { stores, raw });
 }

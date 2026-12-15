@@ -231,6 +231,50 @@ export async function queueDialerUpdate(env, store, record, test, u) {
 }
 
 /**
+ * V4.6 SMS consent sync: the lead's documented affirmative SMS consent (Step 5 checkbox, the 5-second window or the
+ * access code step) sent to the Funeral Funds Dialer as its own update, with the original evidence (time, wording,
+ * version, method, IP, user agent, page). It reaches the contact even when the lead itself was delivered before the
+ * box was checked. Never queued without given === true and a consent time; the Dialer never texts because of it.
+ * @param {any} record
+ */
+export function smsConsentUpdate(record) {
+  const s = record?.consent?.sms;
+  if (!s || s.given !== true || !s.at || !s.text || !s.version) return null;
+  return {
+    type: 'sms-consent', event: s.at, at: s.at, phone: record.phone, pageUrl: record.entryUrl ?? record.source?.page,
+    consent: { given: true, text: s.text, version: s.version, at: s.at, method: s.method ?? 'checkbox', ip: s.ip ?? record.client?.ip, userAgent: s.userAgent ?? record.client?.userAgent, source: s.source ?? [s.presentation, s.timing].filter(Boolean).join(' · ') },
+  };
+}
+/** @param {Record<string, string | undefined>} env @param {any} store @param {any} record @param {boolean} test */
+export async function queueSmsConsent(env, store, record, test) {
+  const u = smsConsentUpdate(record);
+  return u ? queueDialerUpdate(env, store, record, test, u) : false;
+}
+
+/** Lua: every key matching ARGV[1] (bounded SCAN loop). */
+const SCAN_ALL = "local r={} local cur='0' repeat local x=redis.call('SCAN',cur,'MATCH',ARGV[1],'COUNT',1000) cur=x[1] for _,k in ipairs(x[2]) do r[#r+1]=k end until cur=='0' return r";
+/**
+ * V4.6 one-time historical repair: queues the SMS consent update for every stored production lead with documented
+ * affirmative SMS consent (once; flag qf:<ns>:sms-consent-backfill-v1). The Dialer records the original evidence on
+ * the matching contact, or confirms it was already there. Leads without consent are never touched.
+ * @param {Record<string, string | undefined>} env @param {any} store @param {any} raw
+ */
+export async function backfillSmsConsent(env, store, raw) {
+  if (!dialerConfigured(env) || !raw || env.VERCEL_ENV !== 'production') return null;
+  if (!(await store.once('sms-consent-backfill', 'v1'))) return null;
+  const keys = /** @type {string[]} */ ((await raw.eval(SCAN_ALL, [], [store.keys.lead('*')])) ?? []);
+  let queued = 0, consented = 0;
+  for (const k of keys) {
+    const record = await store.getLead(k.slice(k.lastIndexOf(':') + 1)).catch(() => null);
+    if (!smsConsentUpdate(record)) continue;
+    consented++;
+    if (await queueSmsConsent(env, store, record, false).catch(() => false)) queued++;
+  }
+  console.log(JSON.stringify({ event: 'quote-sms-consent-backfill', leads: keys.length, consented, queued }));
+  return { leads: keys.length, consented, queued };
+}
+
+/**
  * V11 automatic recovery: sends due outbox items (initial leads first, then updates, oldest first), in a bounded batch
  * under a lock, with backoff. Delivered/duplicate items leave the outbox; rejected (400/401/422) and exhausted items
  * move to the attention list for manual recovery (scripts/dialer-deliver.mjs); temporary failures are retried.
@@ -286,6 +330,8 @@ export async function handleDialerRecovery(request, env, deps) {
   try { body = JSON.parse(raw); } catch {}
   if (body?.purpose !== 'ffd-delivery-recovery' || !(Math.abs(now - Date.parse(body.ts)) <= 5 * 60_000)) return json(401, { error: 'unauthorized' });
   const total = { ok: true, delivered: 0, retrying: 0, needsAttention: 0, pending: 0, skipped: /** @type {string[]} */ ([]) };
+  // V4.6: one-time historical SMS consent sync (production store only; flagged so it runs once).
+  if (deps.raw && deps.stores[0]) await backfillSmsConsent(env, deps.stores[0], deps.raw).catch((e) => console.log(JSON.stringify({ event: 'quote-sms-consent-backfill-error', error: String(e?.message ?? e).slice(0, 200) })));
   for (const store of deps.stores.filter(Boolean)) {
     const r = await runDialerRecovery(env, store, now, deps.fetchImpl).catch(() => ({ delivered: 0, retrying: 0, needsAttention: 0, pending: 0, skipped: 'error' }));
     total.delivered += r.delivered; total.retrying += r.retrying; total.needsAttention += r.needsAttention; total.pending += r.pending;
