@@ -233,7 +233,8 @@ if (root) {
     // V4.4: a returning visit whose results already expired (the hidden 10-minute viewing timer or the midnight quote
     // expiry) loads no prices, so the calculation could never finish. It shows the existing expired-results state
     // (Start New Quote, which runs a fresh quote) instead of a calculation with placeholder cards.
-    if (expired) return;
+    // The obsolete three-column cards stay hidden (existing `.qf-results[data-gate] .qf-cards` rule); Start New Quote remains.
+    if (expired) { pricing.dataset.gate = 'expired'; return; }
     gate?.start(id, quoteRef(age, phone), () => { void import('@/scripts/quote-trial-v3').then((m) => m.startTrialV3(funnelPhone, phone)); }, info, { v3: true });
   }
   const contactForm = $<HTMLFormElement>('[data-qf-contact]');
