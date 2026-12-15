@@ -55,6 +55,13 @@ export function startTrialV3(callback: string) {
     .qt-lc .qt-why-p { margin: 0.75rem 0 0; font-size: 1rem; line-height: 1.45; font-weight: 400; color: #111111; }
     .qt-lc .qt-why-last { font-weight: 700; color: #173F35; }
     .qt-lc .qt-why-btn { display: block; width: 100%; margin-top: 1.125rem; padding: 0.875rem 1rem; border: 0; border-radius: 0.625rem; background: #173F35; color: #fff; font-size: 1.125rem; font-weight: 800; text-align: center; cursor: pointer; }
+    .qt-lc .qt-conn-title { margin: 0.875rem 0 0; font-size: 1.375rem; line-height: 1.2; font-weight: 800; color: #173F35; text-align: center; }
+    .qt-lc .qt-conn-status { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0.5rem 0 0; font-size: 1rem; color: #111111; }
+    .qt-lc .qt-conn-spin { flex: none; width: 1.125rem; height: 1.125rem; border: 3px solid #D1E7DD; border-top-color: #173F35; border-radius: 50%; animation: qt-spin 0.9s linear infinite; }
+    @keyframes qt-spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .qt-lc .qt-conn-spin { animation-duration: 2.4s; } }
+    .qt-lc .qt-conn-mic { margin: 0.375rem 0 0; font-size: 0.9375rem; line-height: 1.4; font-weight: 700; color: #111111; text-align: center; }
+    .qt-lc .qt-conn-mic[hidden] { display: none; }
     .qt-lc .ff-lc-continue { margin-top: 0.5rem; font-size: 0.875rem; font-weight: 400; color: #777777; }
   ` }));
   document.body.append(confirm, panel); // outside the results (no stacking or blur from the page)
@@ -68,7 +75,7 @@ export function startTrialV3(callback: string) {
     sessionStorage.setItem(KEY, JSON.stringify({ agent: v('qt-agent'), sms: v('qt-sms') }));
     location.assign(`${location.pathname}?preview=v3`);
   });
-  panel.querySelector('[data-qt-open]')!.addEventListener('click', () => { closeInvite(); openConfirm(false); });
+  panel.querySelector('[data-qt-open]')!.addEventListener('click', () => { if (invite.isConnected) dismiss(); openConfirm(false); });
   log(`Rates visible (13 unblurred). Agent: ${s.agent}; SMS: ${s.sms === 'yes' ? 'previously opted in' : 'not opted in'}.`);
 
   let modalOpen = false;
@@ -93,7 +100,7 @@ export function startTrialV3(callback: string) {
       <p class="qt-why-p">At 62 years old, Randy is a senior just like you. He understands what it's like to live on a budget and make every dollar count.</p>
       <p class="qt-why-p">With over 11 years of life insurance experience, Randy sees you as a person who needs help, not just another commission check.</p>
       <p class="qt-why-p qt-why-last">You deserve an agent who understands that family comes first, but it's just got to fit in your budget.</p>
-      <button class="qt-why-btn" type="button" data-qt-why-next>Continue</button>
+      <button class="qt-why-btn" type="button" data-qt-why-next>Continue and Connect With Randy</button>
     </div>
     <div class="ff-lc-card" tabindex="-1" data-qt-stage2 hidden>
       <button class="ff-lc-close" type="button" aria-label="Close" data-lc-close>
@@ -106,17 +113,16 @@ export function startTrialV3(callback: string) {
           <p class="ff-lc-avail qt-lc-avail"><span class="ff-lc-dot" aria-hidden="true"></span>Live Licensed Agent Helpline</p>
         </div>
       </div>
+      <h2 class="qt-conn-title">Connecting You With Randy</h2>
+      <p class="qt-conn-status" role="status" aria-live="polite"><span class="qt-conn-spin" aria-hidden="true"></span>Connecting to a live agent...</p>
+      <p class="qt-conn-mic" data-qt-conn-mic hidden>Please allow microphone access so we can speak with you directly.</p>
       <p class="ff-lc-sub qt-lc-sub">Get answers in minutes, not days.</p>
-      <button class="ff-lc-cta qt-lc-cta" type="button" data-lc-talk>
-        <span class="ff-lc-cta__main qt-lc-main"><svg class="qt-lc-phone" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Click Here to Connect With Randy in Under 60 Seconds</span><svg class="qt-lc-phone" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
-        <span class="ff-lc-cta__small">(You'll need to allow microphone access to talk with me.)</span>
-      </button>
       <div class="qt-lc-qa">
         <p><strong>Can I get approved if I don't have money now?</strong> <span>Yes, with our delayed payment program.</span></p>
         <p><strong>Should I choose the cheapest plan?</strong> <span>Yes, if I can get you qualified for it.</span></p>
         <p><strong>Do I have to sign up today?</strong> <span>No, let's find out what you qualify for first.</span></p>
       </div>
-      <button class="ff-lc-continue" type="button" data-lc-continue>Continue Viewing Rates</button>
+      <button class="ff-lc-continue" type="button" data-lc-continue>Cancel Connection &amp; Continue Viewing Rates</button>
     </div>`;
   // V3.8: one overlay, two stages. Stage One (trust) has no dismissal; Continue swaps to Stage Two inside the same blurred overlay.
   const why = invite.querySelector<HTMLElement>('[data-qt-why]')!;
@@ -124,15 +130,20 @@ export function startTrialV3(callback: string) {
   const inStageOne = () => !why.hidden;
   const openInvite = () => { modalOpen = true; why.hidden = false; stage2.hidden = true; invite.setAttribute('aria-labelledby', 'qt-why-title'); document.body.appendChild(invite); why.focus({ preventScroll: true }); };
   invite.querySelector('[data-qt-why-next]')!.addEventListener('click', () => {
+    // V3.9: this click is the call request. The microphone request and ringback start inside it (user gesture); no second button.
     why.hidden = true; stage2.hidden = false; invite.setAttribute('aria-labelledby', 'qt-lc-title'); stage2.focus({ preventScroll: true });
-    log('Stage One Continue: Live Connect invitation (Stage Two) shown.');
+    log('Continue and Connect With Randy: connecting screen shown; connection started.');
+    void talk();
   });
   function closeInvite() { if (invite.isConnected) { invite.remove(); modalOpen = false; } }
-  const dismiss = () => { closeInvite(); log('Invitation dismissed: rates stay unblurred.'); };
+  const dismiss = () => {
+    const pending = attempt > 0 && !settled;
+    attempt++; settled = true; stopCall(); bar.remove(); closeInvite();
+    log(pending ? 'Connection cancelled by prospect: no call will connect; rates unblurred.' : 'Window dismissed: rates stay unblurred.');
+  };
   invite.addEventListener('click', (e) => { if (e.target === invite && !inStageOne()) dismiss(); });
   invite.querySelector('[data-lc-close]')!.addEventListener('click', dismiss);
   invite.querySelector('[data-lc-continue]')!.addEventListener('click', dismiss);
-  invite.querySelector('[data-lc-talk]')!.addEventListener('click', () => { closeInvite(); void talk(); });
 
   // ---- Call (the existing Live Connect status bar; the ringing outcome is SIMULATED) ----
   const bar = document.createElement('div');
@@ -150,24 +161,33 @@ export function startTrialV3(callback: string) {
     if (t.closest('[data-lc-hide]')) bar.remove();
   });
   function stopCall() { ring?.stop(); timers.forEach(clearTimeout); timers = []; }
+  let attempt = 0, settled = true;
+  const micLine = invite.querySelector<HTMLElement>('[data-qt-conn-mic]')!;
   async function talk() {
+    const my = ++attempt; settled = false;
+    const live = () => my === attempt;
     const mic = askMicrophone(); // the real browser microphone request, from the click
     try { ring ??= tone(); } catch { ring = null; }
-    setBar('Please allow microphone access so you can talk with customer service.');
+    let done = false;
+    // Already granted: resolves at once and the line never shows. Otherwise the native prompt is up: ask for it.
+    timers.push(window.setTimeout(() => { if (!done && live()) micLine.hidden = false; }, 300));
     const m = await mic;
+    done = true; micLine.hidden = true;
+    if (!live()) { log(`Microphone answer (${m}) arrived after cancellation: ignored.`); return; }
     log(`Microphone: ${m}.`);
     if (m !== 'ok') {
+      settled = true; stopCall(); closeInvite();
       setBar(m === 'denied' ? `Microphone access is blocked. Allow it in your browser settings, or call us at ${PHONE}.` : `We could not connect the call. Please call us at ${PHONE}.`, `<a class="ff-lc-bar__btn" href="${TEL}">Call ${PHONE}</a><button type="button" class="ff-lc-bar__btn" data-lc-hide>Close</button>`);
       return;
     }
-    setBar('Connecting you with customer service...', endBtn);
     timers.push(window.setTimeout(() => {
-      setBar('Ringing customer service...', endBtn);
+      if (!live()) return;
       ring?.start();
       log(`Simulated: agent desktop + cell ringing (${s.agent === 'answers' ? 'will answer' : `no answer after ~${RING_MS / 1000} s`}).`);
       if (s.agent === 'answers') {
         timers.push(window.setTimeout(() => {
-          ring?.stop();
+          if (!live()) return;
+          settled = true; ring?.stop(); closeInvite();
           const t0 = Date.now();
           const tick = () => { const n = Math.floor((Date.now() - t0) / 1000); setBar(`Connected with customer service · ${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`, endBtn); bar.querySelector('.ff-lc-bar__dot')?.classList.add('is-on'); };
           tick();
@@ -175,7 +195,7 @@ export function startTrialV3(callback: string) {
           log('Simulated: agent answered (no real audio in the trial).');
         }, ANSWER_MS));
       } else {
-        timers.push(window.setTimeout(() => { stopCall(); bar.remove(); log('Simulated: unanswered. Confirmation window with the intro line.'); openConfirm(true); }, RING_MS));
+        timers.push(window.setTimeout(() => { if (!live()) return; settled = true; stopCall(); closeInvite(); log('Simulated: unanswered. Confirmation window with the intro line.'); openConfirm(true); }, RING_MS));
       }
     }, 1500));
   }
