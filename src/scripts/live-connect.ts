@@ -1,4 +1,4 @@
-// Live Connect V2.3 (Randy, December 2026, PREVIEW ONLY): on /get-rates/ and /free-quote/, 10 seconds after the
+// Live Connect V2.3–V2.6 (Randy, December 2026; production approved in V2.6): on /get-rates/ and /free-quote/, 7 seconds after the
 // visitor's real rates are unlocked and on screen, and only while a customer service agent is available, a centered
 // invitation offers a live talk straight from the browser (Telnyx WebRTC through the Funeral Funds Dialer, which
 // rings the agent's desktop and cell at once; first answer wins). The rates stay on screen during the call.
@@ -11,9 +11,9 @@ type Phase = 'idle' | 'mic' | 'mic-denied' | 'connecting' | 'ringing' | 'connect
 type RtcCall = { id: string; state: string; direction: 'inbound' | 'outbound'; answer: () => unknown; hangup: () => unknown; muteAudio: () => void; unmuteAudio: () => void };
 type QxQuote = { name: string; price: number; coverage?: number };
 
-const PHONE = '(469) 968-0782';
-const TEL = 'tel:+14699680782';
-const DELAY_MS = 10_000;
+const PHONE = '888-862-9456';
+const TEL = 'tel:+18888629456';
+const DELAY_MS = 7_000;
 const ACTIVE: Phase[] = ['mic', 'connecting', 'ringing', 'connected'];
 const DONE: Phase[] = ['declined', 'unanswered', 'failed', 'ended'];
 
@@ -60,8 +60,8 @@ function init(results: HTMLElement) {
     void beat(true);
     setInterval(() => { if (!disabled && !ACTIVE.includes(phase)) void beat(); }, 8000);
     setInterval(() => { if (!disabled && ACTIVE.includes(phase)) void beat(); }, 2000);
-    // The invitation is checked again right at 10 seconds (not only on the next heartbeat).
-    setTimeout(() => { if (!disabled) void beat(); }, DELAY_MS + 50);
+    // At 7 seconds the latest availability answer decides at once (no wait for another request); a fresh check follows.
+    setTimeout(() => { if (disabled) return; maybeInvite(); void beat(); }, DELAY_MS);
     setInterval(() => { if (phase === 'connected') render(); }, 1000);
     window.addEventListener('pagehide', () => {
       if (callId) fetch('/api/live-connect/', { method: 'POST', headers: jsonHeaders(), credentials: 'same-origin', keepalive: true, body: JSON.stringify({ action: 'hangup', callId }) }).catch(() => {});
@@ -145,7 +145,7 @@ function init(results: HTMLElement) {
     const msg: Record<Phase, string> = {
       idle: '',
       mic: 'Please allow microphone access so you can talk with customer service.',
-      'mic-denied': `Microphone access is blocked. Allow it in your browser settings, or call us at ${PHONE}.`,
+      'mic-denied': `Microphone access is blocked. Allow it in your browser settings, or call us at ${PHONE}.`, // V2.6 exact copy
       connecting: 'Connecting you with customer service...',
       ringing: 'Ringing customer service...',
       connected: `Connected with customer service · ${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`,
@@ -180,12 +180,14 @@ function init(results: HTMLElement) {
   }
 
   async function talkNow() {
+    // V2.6: the browser's own microphone request starts first, directly from the click.
+    const mic = askMicrophone();
     void api('event', { event: 'click' }).catch(() => null);
     try { ring ??= tone(); } catch { ring = null; } // created inside the click (browser audio rules)
     setPhase('mic');
-    const ok = await askMicrophone();
-    void api('event', { event: ok ? 'mic_granted' : 'mic_denied' }).catch(() => null);
-    if (!ok) { setPhase('mic-denied'); return; }
+    const m = await mic;
+    void api('event', { event: m === 'ok' ? 'mic_granted' : 'mic_denied' }).catch(() => null);
+    if (m !== 'ok') { setPhase(m === 'denied' ? 'mic-denied' : 'failed'); return; }
     setPhase('connecting');
     const t = await api('token').catch(() => null);
     if (!t?.ok || !t.j.token) { setPhase(t?.status === 409 ? 'unanswered' : 'failed'); return; }
@@ -228,8 +230,15 @@ function init(results: HTMLElement) {
 function el(tag: string, cls: string) { const e = document.createElement(tag); e.className = cls; return e; }
 
 /** Microphone permission, asked from the click itself (tracks released at once; the call opens its own). */
-async function askMicrophone(): Promise<boolean> {
-  try { const s = await navigator.mediaDevices.getUserMedia({ audio: true }); s.getTracks().forEach((t) => t.stop()); return true; } catch { return false; }
+async function askMicrophone(): Promise<'ok' | 'denied' | 'error'> {
+  try {
+    const s = await navigator.mediaDevices.getUserMedia({ audio: true });
+    s.getTracks().forEach((t) => t.stop());
+    return 'ok';
+  } catch (e) {
+    const n = (e as { name?: string })?.name;
+    return n === 'NotAllowedError' || n === 'SecurityError' || n === 'PermissionDeniedError' ? 'denied' : 'error';
+  }
 }
 
 /** US ringback (440+480 Hz, 2 s on / 4 s off), Web Audio (no files). Created from the click. */

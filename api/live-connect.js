@@ -1,4 +1,4 @@
-// Vercel Function: POST /api/live-connect/ (Live Connect V2.3, Randy, December 2026, PREVIEW ONLY).
+// Vercel Function: POST /api/live-connect/ (Live Connect V2.3–V2.6, Randy, December 2026; production approved in V2.6).
 // The /get-rates/ and /free-quote/ results page offers a live talk with customer service once the real rates are
 // unlocked. This function forwards the page's requests to the Funeral Funds Dialer's Live Connect API (which owns
 // availability, Telnyx WebRTC credentials and the agent ringing), server to server, with the dialer deployment's
@@ -6,11 +6,14 @@
 //
 // Only a verified quote session can use it: the dialer session id is derived from that session (HMAC), and the
 // visitor's name, phone and state come from the stored lead record, never from the browser.
-// Disabled in production unless LIVE_CONNECT_ENABLED=1 (owner approval required).
+// Every request is signed (x-ffd-signature, HMAC-SHA256 of the body with FFD_LEAD_INTAKE_SIGNING_SECRET, the same
+// scheme as lead delivery); the production dialer refuses unsigned requests.
 //
 // Server-side environment variables:
-//   LIVE_CONNECT_DIALER_URL (optional)   the dialer deployment hosting /api/live-connect/p (default: the dialer preview)
-//   FFD_VERCEL_BYPASS_SECRET             the dialer deployment's protection bypass
+//   LIVE_CONNECT_DIALER_URL (optional)   the dialer hosting /api/live-connect/p (default: dialer.funeralfunds.com in
+//                                        production, the dialer preview elsewhere)
+//   FFD_LEAD_INTAKE_SIGNING_SECRET       request signature
+//   FFD_VERCEL_BYPASS_SECRET (previews)  the dialer preview's protection bypass
 //   QUOTE_SESSION_SECRET                 session verification (server/quote/session.js)
 
 import { createHmac } from 'node:crypto';
@@ -19,7 +22,8 @@ import { TEST_LEAD_TTL_MS, TEST_NAMESPACE } from '../server/quote/owner-test.js'
 import { sessionKey, verifiedLead } from '../server/quote/session.js';
 import { redisConfig, upstashStore } from '../server/health-search/stores.js';
 
-const DIALER = 'https://funeral-funds-dialer-git-cla-0eb032-final-expense-guys-projects.vercel.app';
+const DIALER_PREVIEW = 'https://funeral-funds-dialer-git-cla-0eb032-final-expense-guys-projects.vercel.app';
+const DIALER_PRODUCTION = 'https://dialer.funeralfunds.com';
 const ACTIONS = new Set(['presence', 'event', 'token', 'call', 'hangup']);
 const cfg = redisConfig(process.env);
 const raw = cfg ? upstashStore(cfg) : null;
@@ -29,7 +33,6 @@ const testStore = raw ? quoteStore(raw, process.env, { ns: TEST_NAMESPACE, leadT
 const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
 const str = (v, n) => (typeof v === 'string' ? v.slice(0, n) : undefined);
 
-const enabled = (env) => env.VERCEL_ENV !== 'production' || env.LIVE_CONNECT_ENABLED === '1';
 
 async function lead(request) {
   for (const s of [store, testStore]) {
@@ -62,25 +65,28 @@ function profile(record, client) {
 
 export async function POST(request) {
   const env = process.env;
-  if (!enabled(env)) return json(200, { available: false, disabled: true });
   const key = sessionKey(env);
-  if (!key || !env.FFD_VERCEL_BYPASS_SECRET) return json(200, { available: false, disabled: true });
+  const signing = String(env.FFD_LEAD_INTAKE_SIGNING_SECRET ?? '').trim();
+  if (!key || !signing) return json(200, { available: false, disabled: true });
   const body = await request.json().catch(() => ({}));
   if (!ACTIONS.has(body?.action)) return json(422, { error: 'unknown action' });
   const l = await lead(request);
   if (!l) return json(401, { error: 'verify-required' });
   // The dialer session id: this verified quote session's, never chosen by the browser.
   const sid = createHmac('sha256', key).update(`ff-live-connect:${l.v.sid}`).digest('base64url').slice(0, 32);
-  const out = { action: body.action, sid };
+  const out = { action: body.action, sid, ts: Date.now() };
   if (body.action === 'presence') out.profile = profile(l.record, body.profile);
   if (body.action === 'event') out.event = str(body.event, 20);
   if (body.action === 'hangup') out.callId = str(body.callId, 120);
-  const base = (env.LIVE_CONNECT_DIALER_URL || DIALER).replace(/\/$/, '');
+  const base = (env.LIVE_CONNECT_DIALER_URL || (env.VERCEL_ENV === 'production' ? DIALER_PRODUCTION : DIALER_PREVIEW)).replace(/\/$/, '');
+  const payload = JSON.stringify(out);
+  const headers = { 'Content-Type': 'application/json', 'x-ffd-signature': createHmac('sha256', signing).update(payload).digest('hex') };
+  if (env.FFD_VERCEL_BYPASS_SECRET && env.VERCEL_ENV !== 'production') headers['x-vercel-protection-bypass'] = env.FFD_VERCEL_BYPASS_SECRET;
   try {
     const r = await fetch(`${base}/api/live-connect/p`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-vercel-protection-bypass': env.FFD_VERCEL_BYPASS_SECRET },
-      body: JSON.stringify(out),
+      headers,
+      body: payload,
       signal: AbortSignal.timeout(12000),
     });
     const text = await r.text();
