@@ -33,7 +33,7 @@ export function startTrialV3(callback: string) {
   injectStyles();
   // V3.3 trial-only overrides of the approved Live Connect modal (the production modal is untouched).
   if (!document.getElementById('qt-lc-styles')) document.head.appendChild(Object.assign(document.createElement('style'), { id: 'qt-lc-styles', textContent: `
-    .qt-lc.ff-lc-overlay { -webkit-backdrop-filter: blur(9px); backdrop-filter: blur(9px); }
+    .qt-lc.ff-lc-overlay { -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
     .qt-lc .qt-lc-sub { font-size: 1.25rem; font-weight: 800; color: #111111; text-align: center; }
     .qt-lc .qt-lc-cta { background: #FF9900; color: #111111; }
     .qt-lc .qt-lc-main { display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
