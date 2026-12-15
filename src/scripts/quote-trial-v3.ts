@@ -1,0 +1,190 @@
+// Quote Funnel V3.0 TRIAL (Randy, December 2026): PREVIEW BUILDS ONLY, /get-rates/?preview=v3 (or /free-quote/?preview=v3).
+// After the "Creating 13 Personalized Quotes" sequence the 13 rates open unblurred (quote-access.ts, opts.v3). Seven
+// seconds later: the Live Connect invitation (agent available) or the quote confirmation window (agent unavailable).
+// SIMULATED: agent availability, ringing outcome and the confirmation text (trial controls, bottom left). The browser's
+// real microphone permission request is used; no call is placed, no text is sent and no lead is created or changed.
+import { quoteRef } from '@/scripts/quote-access';
+import { askMicrophone, tone, injectStyles } from '@/scripts/live-connect';
+import { toE164US } from '../../server/quote/phone.js';
+
+type Agent = 'answers' | 'noanswer' | 'unavailable';
+type Settings = { agent: Agent; sms: 'yes' | 'no' };
+const KEY = 'ff:trial-v3';
+const VIEW_MS = 7_000;
+/** About four US ring cycles (2 s on / 4 s off). The dialer's real mechanism is Telnyx timeout_secs per ring leg. */
+const RING_MS = 24_000;
+const ANSWER_MS = 7_000;
+const SAMPLE_PHONE = '(214) 555-0148'; // fictional (555-01xx is reserved for fiction)
+
+const settings = (): Settings => {
+  try { return { agent: 'answers', sms: 'no', ...JSON.parse(sessionStorage.getItem(KEY) ?? '{}') }; } catch { return { agent: 'answers', sms: 'no' }; }
+};
+const fmt = (raw: string) => { const d = raw.replace(/\D/g, '').slice(-10); return d.length === 10 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : raw; };
+
+/** The sample prospect shown in the trial (the server's preview sample quote supplies age, gender and tobacco). */
+export function trialProspect(_age: number) { return { name: 'Sample Prospect', phone: SAMPLE_PHONE, state: 'Texas' }; }
+
+export function startTrialV3(callback: string) {
+  const s = settings();
+  const age = Number((document.querySelector('[data-qx-sum="Age"]')?.textContent ?? '').replace(/\D/g, '')) || 0;
+  const confirm = document.querySelector<HTMLElement>('[data-qt-confirm]')!;
+  const panel = document.querySelector<HTMLElement>('[data-qt-panel]')!;
+  const log = (t: string) => { const li = document.createElement('li'); li.textContent = t; panel.querySelector('[data-qt-log]')!.appendChild(li); };
+  injectStyles();
+  document.body.append(confirm, panel); // outside the results (no stacking or blur from the page)
+
+  // ---- Trial controls (outside the customer design) ----
+  panel.hidden = false;
+  panel.querySelector<HTMLInputElement>(`input[name="qt-agent"][value="${s.agent}"]`)!.checked = true;
+  panel.querySelector<HTMLInputElement>(`input[name="qt-sms"][value="${s.sms}"]`)!.checked = true;
+  panel.querySelector('[data-qt-restart]')!.addEventListener('click', () => {
+    const v = (n: string) => panel.querySelector<HTMLInputElement>(`input[name="${n}"]:checked`)!.value;
+    sessionStorage.setItem(KEY, JSON.stringify({ agent: v('qt-agent'), sms: v('qt-sms') }));
+    location.assign(`${location.pathname}?preview=v3`);
+  });
+  panel.querySelector('[data-qt-open]')!.addEventListener('click', () => { closeInvite(); openConfirm(false); });
+  log(`Rates visible (13 unblurred). Agent: ${s.agent}; SMS: ${s.sms === 'yes' ? 'previously opted in' : 'not opted in'}.`);
+
+  let modalOpen = false;
+  // ---- 7 seconds of rate viewing, then exactly one window ----
+  setTimeout(() => {
+    if (modalOpen) return;
+    if (s.agent === 'unavailable') { log('Agent unavailable: invitation skipped, confirmation window shown.'); openConfirm(false); }
+    else { log('Agent available: Live Connect invitation shown.'); openInvite(); }
+  }, VIEW_MS);
+
+  // ---- Live Connect invitation (the approved Live Connect modal and styles; V3.0 wording) ----
+  const invite = document.createElement('div');
+  invite.className = 'ff-lc-overlay';
+  invite.setAttribute('role', 'dialog');
+  invite.setAttribute('aria-modal', 'true');
+  invite.setAttribute('aria-labelledby', 'qt-lc-title');
+  invite.innerHTML = `
+    <div class="ff-lc-card" tabindex="-1">
+      <button class="ff-lc-close" type="button" aria-label="Close" data-lc-close>
+        <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none" /></svg>
+      </button>
+      <span class="ff-lc-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg>
+      </span>
+      <p class="ff-lc-avail"><span class="ff-lc-dot" aria-hidden="true"></span>Live Agent Available Right Now</p>
+      <h2 class="ff-lc-title" id="qt-lc-title">Which of These Plans Is Best for You?</h2>
+      <p class="ff-lc-sub">Let's get you connected with a live agent to find out which of these plans you actually qualify for.</p>
+      <button class="ff-lc-cta" type="button" data-lc-talk>
+        <span class="ff-lc-cta__main">Connect With a Live Agent Now</span>
+        <span class="ff-lc-cta__small">No dialing required, just click here and talk.</span>
+      </button>
+      <button class="ff-lc-continue" type="button" data-lc-continue>Continue Viewing Rates</button>
+    </div>`;
+  const openInvite = () => { modalOpen = true; document.body.appendChild(invite); invite.querySelector<HTMLElement>('.ff-lc-card')?.focus({ preventScroll: true }); };
+  function closeInvite() { if (invite.isConnected) { invite.remove(); modalOpen = false; } }
+  const dismiss = () => { closeInvite(); log('Invitation dismissed: rates stay unblurred.'); };
+  invite.addEventListener('click', (e) => { if (e.target === invite) dismiss(); });
+  invite.querySelector('[data-lc-close]')!.addEventListener('click', dismiss);
+  invite.querySelector('[data-lc-continue]')!.addEventListener('click', dismiss);
+  invite.querySelector('[data-lc-talk]')!.addEventListener('click', () => { closeInvite(); void talk(); });
+
+  // ---- Call (the existing Live Connect status bar; the ringing outcome is SIMULATED) ----
+  const bar = document.createElement('div');
+  bar.className = 'ff-lc-bar';
+  bar.setAttribute('role', 'status');
+  bar.setAttribute('aria-live', 'polite');
+  const PHONE = '888-862-9456', TEL = 'tel:+18888629456'; // live-connect.ts fallback (unchanged)
+  let ring: ReturnType<typeof tone> | null = null;
+  let timers: number[] = [];
+  const setBar = (msg: string, btns = '') => { bar.innerHTML = `<span class="ff-lc-bar__dot" aria-hidden="true"></span><span class="ff-lc-bar__msg">${msg}</span><span class="ff-lc-bar__btns">${btns}</span>`; if (!bar.isConnected) document.body.appendChild(bar); };
+  const endBtn = '<button type="button" class="ff-lc-bar__btn ff-lc-bar__end" data-lc-end>End Call</button>';
+  bar.addEventListener('click', (e) => {
+    const t = e.target as HTMLElement;
+    if (t.closest('[data-lc-end]')) { stopCall(); setBar('Your call has ended. Thank you!', '<button type="button" class="ff-lc-bar__btn" data-lc-hide>Close</button>'); log('Call ended by prospect.'); }
+    if (t.closest('[data-lc-hide]')) bar.remove();
+  });
+  function stopCall() { ring?.stop(); timers.forEach(clearTimeout); timers = []; }
+  async function talk() {
+    const mic = askMicrophone(); // the real browser microphone request, from the click
+    try { ring ??= tone(); } catch { ring = null; }
+    setBar('Please allow microphone access so you can talk with customer service.');
+    const m = await mic;
+    log(`Microphone: ${m}.`);
+    if (m !== 'ok') {
+      setBar(m === 'denied' ? `Microphone access is blocked. Allow it in your browser settings, or call us at ${PHONE}.` : `We could not connect the call. Please call us at ${PHONE}.`, `<a class="ff-lc-bar__btn" href="${TEL}">Call ${PHONE}</a><button type="button" class="ff-lc-bar__btn" data-lc-hide>Close</button>`);
+      return;
+    }
+    setBar('Connecting you with customer service...', endBtn);
+    timers.push(window.setTimeout(() => {
+      setBar('Ringing customer service...', endBtn);
+      ring?.start();
+      log(`Simulated: agent desktop + cell ringing (${s.agent === 'answers' ? 'will answer' : `no answer after ~${RING_MS / 1000} s`}).`);
+      if (s.agent === 'answers') {
+        timers.push(window.setTimeout(() => {
+          ring?.stop();
+          const t0 = Date.now();
+          const tick = () => { const n = Math.floor((Date.now() - t0) / 1000); setBar(`Connected with customer service · ${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`, endBtn); bar.querySelector('.ff-lc-bar__dot')?.classList.add('is-on'); };
+          tick();
+          timers.push(window.setInterval(tick, 1000));
+          log('Simulated: agent answered (no real audio in the trial).');
+        }, ANSWER_MS));
+      } else {
+        timers.push(window.setTimeout(() => { stopCall(); bar.remove(); log('Simulated: unanswered. Confirmation window with the intro line.'); openConfirm(true); }, RING_MS));
+      }
+    }, 1500));
+  }
+
+  // ---- Quote confirmation window ----
+  const $ = <T extends HTMLElement = HTMLElement>(q: string) => confirm.querySelector<T>(q)!;
+  const original = SAMPLE_PHONE;
+  let phone = original;
+  let editing = false;
+  const sms = $<HTMLInputElement>('[data-qt-sms]');
+  const input = $<HTMLInputElement>('[data-qt-input]');
+  const err = $('[data-qt-error]');
+  const status = $('[data-qt-status]');
+  const call = $<HTMLAnchorElement>('[data-qt-call]');
+  call.textContent = callback;
+  call.href = `tel:+1${callback.replace(/\D/g, '').slice(-10)}`;
+  const priorConsent = () => s.sms === 'yes' && !editing && phone === original;
+  function paint() {
+    const shownPhone = editing ? input.value : phone;
+    const d = shownPhone.replace(/\D/g, '');
+    $('[data-qt-ref]').textContent = quoteRef(age, d.length >= 4 ? d : phone);
+    $('[data-qt-phone]').textContent = phone;
+    $('[data-qt-view]').hidden = editing;
+    $('[data-qt-editor]').hidden = !editing;
+    const have = priorConsent();
+    $('[data-qt-have]').hidden = !have;
+    $('[data-qt-checkrow]').hidden = have;
+  }
+  function openConfirm(unanswered: boolean) {
+    if (!confirm.hidden) return;
+    modalOpen = true;
+    $('[data-qt-intro]').hidden = !unanswered;
+    editing = false; err.hidden = true; status.textContent = ''; sms.checked = false;
+    paint();
+    confirm.hidden = false;
+    $('.qt-card').focus({ preventScroll: true });
+  }
+  const closeConfirm = () => { confirm.hidden = true; modalOpen = false; log('Confirmation window closed: rates stay unblurred.'); };
+  $('[data-qt-close]').addEventListener('click', closeConfirm);
+  $('[data-qt-continue]').addEventListener('click', closeConfirm);
+  confirm.addEventListener('click', (e) => { if (e.target === confirm) closeConfirm(); });
+  document.addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; if (!confirm.hidden) closeConfirm(); else if (invite.isConnected) dismiss(); });
+  $('[data-qt-edit]').addEventListener('click', () => { editing = true; input.value = phone; sms.checked = false; status.textContent = ''; paint(); input.focus(); });
+  input.addEventListener('input', paint);
+  $<HTMLFormElement>('[data-qt-form]').addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (editing) {
+      if (!toE164US(input.value)) { err.textContent = 'Please enter a 10-digit US mobile number.'; err.hidden = false; input.focus(); return; }
+      err.hidden = true;
+      const next = fmt(input.value);
+      if (next !== phone) log(`Phone corrected: ${phone} → ${next} (trial only; production would update the same lead).`);
+      phone = next; editing = false;
+    }
+    const consent = priorConsent() ? 'existing' : sms.checked ? 'new' : null;
+    const ref = quoteRef(age, phone);
+    paint();
+    if (!consent) { status.textContent = 'Thank you. Your phone number is confirmed.'; log(`Phone confirmed ${phone}. No SMS consent: no text.`); return; }
+    status.textContent = `Thank you. Your quote confirmation number is on its way to ${phone}.`;
+    if (consent === 'new') { log(`Fresh SMS authorization recorded for ${phone} (trial: not saved).`); $('[data-qt-checkrow]').hidden = true; }
+    log(`SIMULATED TEXT to ${phone}: "Your Funeral Funds quote confirmation number is ${ref}. We'll follow up with you during business hours, but you're welcome to call us between 9 a.m. and 6 p.m. Central Time at ${callback}."`);
+  });
+}

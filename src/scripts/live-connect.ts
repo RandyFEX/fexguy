@@ -18,7 +18,8 @@ const ACTIVE: Phase[] = ['mic', 'connecting', 'ringing', 'connected'];
 const DONE: Phase[] = ['declined', 'unanswered', 'failed', 'ended'];
 
 // Only the quote pages (not /apply/); the server refuses it in production unless the owner turns it on.
-const results = document.querySelector('[data-live-connect]') ? document.querySelector<HTMLElement>('.qf-results') : null;
+// Quote Funnel V3.0 trial (preview, ?preview=v3): the trial runs its own simulated invitation; no real presence or calls.
+const results = document.querySelector('[data-live-connect]') && document.documentElement.dataset.ffTrial !== 'v3' ? document.querySelector<HTMLElement>('.qf-results') : null;
 if (results) init(results);
 
 function init(results: HTMLElement) {
@@ -230,7 +231,7 @@ function init(results: HTMLElement) {
 function el(tag: string, cls: string) { const e = document.createElement(tag); e.className = cls; return e; }
 
 /** Microphone permission, asked from the click itself (tracks released at once; the call opens its own). */
-async function askMicrophone(): Promise<'ok' | 'denied' | 'error'> {
+export async function askMicrophone(): Promise<'ok' | 'denied' | 'error'> {
   try {
     const s = await navigator.mediaDevices.getUserMedia({ audio: true });
     s.getTracks().forEach((t) => t.stop());
@@ -242,7 +243,7 @@ async function askMicrophone(): Promise<'ok' | 'denied' | 'error'> {
 }
 
 /** US ringback (440+480 Hz, 2 s on / 4 s off), Web Audio (no files). Created from the click. */
-function tone() {
+export function tone() {
   const Ctx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
   const ctx = new Ctx();
   const gain = ctx.createGain(); gain.gain.value = 0; gain.connect(ctx.destination);
@@ -255,7 +256,7 @@ function tone() {
   };
 }
 
-function injectStyles() {
+export function injectStyles() {
   const s = document.createElement('style');
   s.textContent = `
   @keyframes ff-lc-fade { from { opacity: 0; } to { opacity: 1; } }

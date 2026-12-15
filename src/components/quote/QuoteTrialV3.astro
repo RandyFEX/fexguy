@@ -1,0 +1,96 @@
+---
+// Quote Funnel V3.0 TRIAL (Randy, December 2026): PREVIEW BUILDS ONLY (rendered when __FF_PREVIEW_TOOLS__; production
+// builds never contain it). The quote confirmation window and the trial-only controls for /get-rates/?preview=v3
+// (src/scripts/quote-trial-v3.ts). Nothing here sends a text, places a call or changes a lead: outcomes are simulated.
+import { SMS_CONSENT_LABEL, SMS_DISCLOSURE_TEXT } from '../../../server/quote/consent.js';
+interface Props { phone: { display: string; href: string } }
+const { phone } = Astro.props;
+---
+
+<div class="ff-lc-overlay qt-overlay" data-qt-confirm role="dialog" aria-modal="true" aria-labelledby="qt-title" hidden>
+  <div class="ff-lc-card qt-card" tabindex="-1">
+    <button class="ff-lc-close" type="button" aria-label="Close" data-qt-close>
+      <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none" /></svg>
+    </button>
+    <p class="qt-intro" data-qt-intro hidden>Your agent may be helping another customer right now.</p>
+    <h2 class="qt-title" id="qt-title">Save Your 13 Personalized Quotes</h2>
+    <p class="qt-label">Your Quote Confirmation Number</p>
+    <p class="qt-ref" data-qt-ref></p>
+    <p class="qt-guarantee">We guarantee you the lowest pricing from each insurance company.</p>
+    <p class="qt-text">So you don't have to write it down, let us text you your quote confirmation number.</p>
+    <form class="qt-form" data-qt-form novalidate>
+      <p class="qt-q">Is this your correct phone number?</p>
+      <p class="qt-phone-row" data-qt-view><span class="qt-phone" data-qt-phone></span> <button type="button" class="qt-edit" data-qt-edit>Edit</button></p>
+      <p class="qt-phone-row" data-qt-editor hidden>
+        <input class="qt-input" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="20" aria-label="Your phone number" aria-describedby="qt-phone-error" data-qt-input />
+      </p>
+      <p class="qt-error" id="qt-phone-error" role="alert" data-qt-error hidden></p>
+      <p class="qt-have" data-qt-have hidden>✓ You've already authorized text messages to this number.</p>
+      <label class="qt-check" data-qt-checkrow><input type="checkbox" data-qt-sms aria-describedby="qt-disc" /> <span>Text me my confirmation number.</span></label>
+      <p class="qt-disc" id="qt-disc" data-qt-disc>{SMS_CONSENT_LABEL} {SMS_DISCLOSURE_TEXT} <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      <button type="submit" class="qt-cta">CONFIRM PHONE NUMBER</button>
+      <p class="qt-status" role="status" data-qt-status></p>
+    </form>
+    <p class="qt-follow">We'll follow up with you during business hours, but you're welcome to call us between 9 a.m. and 6 p.m. Central Time.</p>
+    <a class="qt-call" href={phone.href} data-qt-call>{phone.display}</a>
+    <button class="ff-lc-continue" type="button" data-qt-continue>Continue Viewing Rates</button>
+  </div>
+</div>
+
+<aside class="qt-panel" data-qt-panel hidden aria-label="Trial controls (not part of the customer page)">
+  <p class="qt-panel__h">V3.0 TRIAL CONTROLS <span>(not customer-facing)</span></p>
+  <fieldset><legend>Agent</legend>
+    <label><input type="radio" name="qt-agent" value="answers" /> Available, answers</label>
+    <label><input type="radio" name="qt-agent" value="noanswer" /> Available, does not answer</label>
+    <label><input type="radio" name="qt-agent" value="unavailable" /> Unavailable</label>
+  </fieldset>
+  <fieldset><legend>Prospect SMS</legend>
+    <label><input type="radio" name="qt-sms" value="yes" /> Previously opted in</label>
+    <label><input type="radio" name="qt-sms" value="no" /> Did not opt in</label>
+  </fieldset>
+  <button type="button" data-qt-restart>Restart trial with these settings</button>
+  <button type="button" data-qt-open>Open confirmation window now</button>
+  <p class="qt-panel__note">Phone correction: use Edit in the confirmation window.</p>
+  <ol class="qt-log" data-qt-log aria-live="polite"></ol>
+</aside>
+
+<style>
+  .qt-overlay[hidden], .qt-panel[hidden] { display: none; }
+  .qt-card { max-width: 27rem; max-height: calc(100dvh - 2rem); overflow-y: auto; padding: 1.75rem 1.25rem 1rem; }
+  .qt-card p { margin: 0; }
+  .qt-intro { margin-bottom: 0.625rem !important; font-size: 0.9375rem; font-weight: 600; color: #4b5563; }
+  .qt-title { margin: 0; font-size: 1.375rem; line-height: 1.2; font-weight: 800; color: #111827; }
+  .qt-label { margin-top: 0.75rem !important; font-size: 0.9375rem; font-weight: 600; color: #374151; }
+  .qt-ref { font-size: 2rem; line-height: 1.15; font-weight: 800; letter-spacing: 0.02em; color: #173F35; }
+  .qt-guarantee { margin-top: 0.5rem !important; font-size: 1rem; font-weight: 800; color: #111827; }
+  .qt-text { margin-top: 0.625rem !important; font-size: 0.9375rem; line-height: 1.4; color: #374151; }
+  .qt-form { margin-top: 0.75rem; }
+  .qt-q { font-size: 1rem; font-weight: 700; color: #111827; }
+  .qt-phone-row { display: flex; align-items: center; justify-content: center; gap: 0.75rem; margin-top: 0.375rem !important; }
+  .qt-phone-row[hidden] { display: none; }
+  .qt-phone { font-size: 1.5rem; font-weight: 800; color: #111827; }
+  .qt-edit { min-height: 2.75rem; padding: 0 1rem; border: 1px solid #173F35; border-radius: 0.5rem; background: #fff; color: #173F35; font: inherit; font-weight: 700; cursor: pointer; }
+  .qt-input { width: 100%; max-width: 15rem; min-height: 2.75rem; padding: 0.375rem 0.625rem; border: 2px solid #173F35; border-radius: 0.5rem; font: inherit; font-size: 1.25rem; font-weight: 700; text-align: center; }
+  .qt-error { margin-top: 0.25rem !important; font-size: 0.875rem; font-weight: 600; color: #B91C1C; }
+  .qt-error[hidden], .qt-have[hidden], .qt-check[hidden], .qt-disc[hidden], .qt-intro[hidden] { display: none; }
+  .qt-have { margin-top: 0.625rem !important; font-size: 0.9375rem; font-weight: 700; color: #173F35; }
+  .qt-check { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-top: 0.75rem; font-size: 1rem; font-weight: 700; color: #111827; cursor: pointer; }
+  .qt-check input { width: 1.375rem; height: 1.375rem; accent-color: #173F35; }
+  .qt-disc { margin-top: 0.375rem !important; font-size: 0.75rem; line-height: 1.4; color: #4b5563; }
+  .qt-cta { width: 100%; margin-top: 0.875rem; min-height: 3rem; padding: 0.75rem 1rem; border: 0; border-radius: 0.625rem; background: #173F35; color: #fff; font: inherit; font-size: 1.125rem; font-weight: 800; letter-spacing: 0.02em; cursor: pointer; }
+  .qt-cta:hover { filter: brightness(1.15); }
+  .qt-status { margin-top: 0.5rem !important; font-size: 0.9375rem; font-weight: 600; color: #173F35; }
+  .qt-status:empty { display: none; }
+  .qt-follow { margin-top: 0.875rem !important; font-size: 0.875rem; line-height: 1.4; color: #4b5563; }
+  .qt-call { display: inline-block; margin-top: 0.25rem; font-size: 1.375rem; font-weight: 800; color: #173F35; text-decoration: underline; }
+  .qt-panel { position: fixed; left: 0.5rem; bottom: 0.5rem; z-index: 2000; width: 15.5rem; max-height: 70dvh; overflow-y: auto; padding: 0.5rem 0.625rem; border: 2px dashed #6b21a8; border-radius: 0.5rem; background: #faf5ff; color: #1f2937; font: 12px/1.35 system-ui, sans-serif; box-shadow: 0 4px 14px rgb(0 0 0 / 0.15); }
+  .qt-panel__h { margin: 0 0 0.25rem; font-weight: 800; color: #6b21a8; }
+  .qt-panel__h span { font-weight: 400; }
+  .qt-panel fieldset { margin: 0 0 0.375rem; padding: 0.25rem 0.375rem; border: 1px solid #d8b4fe; border-radius: 0.25rem; }
+  .qt-panel legend { font-weight: 700; }
+  .qt-panel label { display: block; }
+  .qt-panel button { display: block; width: 100%; margin-top: 0.25rem; padding: 0.25rem; border: 1px solid #6b21a8; border-radius: 0.25rem; background: #fff; color: #6b21a8; font: inherit; font-weight: 700; cursor: pointer; }
+  .qt-panel__note { margin: 0.25rem 0 0; color: #6b7280; }
+  .qt-log { margin: 0.375rem 0 0; padding-left: 1.1rem; color: #4b5563; }
+  .qt-log li { margin-top: 0.125rem; }
+</style>

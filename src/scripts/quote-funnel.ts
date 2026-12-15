@@ -30,7 +30,9 @@ import { createAccessGate, quoteRef, type QxQuote } from '@/scripts/quote-access
 // opens the real results with the fixed sample (src/scripts/quote-preview.ts).
 // ?preview=video: the same sample, with the video overlay opened on every load.
 const previewKind = previewRequest();
-const preview = previewKind === 'results' || previewKind === 'video' ? startPreviewVisit() : null;
+// ?preview=v3: Quote Funnel V3.0 trial (preview builds only; src/scripts/quote-trial-v3.ts). Live Connect stays off.
+if (previewKind === 'v3') document.documentElement.dataset.ffTrial = 'v3';
+const preview = previewKind === 'results' || previewKind === 'video' || previewKind === 'v3' ? startPreviewVisit() : null;
 // ?preview=journey: a fresh visit (this browser's quote storage cleared) at the first question.
 const previewJourney = previewKind === 'journey' ? (startPreviewVisit(), true) : false;
 // Owner test fresh start (Randy, November 2026): in owner test mode (signed in at /test/),
@@ -1158,6 +1160,14 @@ if (root) {
         unlock(r.body.quote as PriceQuote, true, r.body.expiresAt);
         const openPreview = () => { if (previewKind === 'video') intro.openPreview(() => resultsTitle.focus({ preventScroll: true })); };
         gate?.setSmsConsent(r.body.smsConsent === true);
+        if (gate && previewKind === 'v3') {
+          const q = r.body.quote as PriceQuote;
+          const { trialProspect, startTrialV3 } = await import('@/scripts/quote-trial-v3');
+          const p = trialProspect(q.age);
+          visitorName = p.name;
+          gate.start('preview-v3', quoteRef(q.age, p.phone), () => startTrialV3(funnelPhone), gateInfo(p.phone, q, p.state), { v3: true });
+          return;
+        }
         if (gate) gate.start(`preview-${previewKind}`, quoteRef((r.body.quote as PriceQuote).age, r.body.contact?.phone), openPreview, gateInfo(r.body.contact?.phone, r.body.quote as PriceQuote, String(r.body.contact?.state ?? r.body.state ?? '')));
         else openPreview();
         return;

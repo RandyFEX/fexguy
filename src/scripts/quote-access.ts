@@ -208,11 +208,15 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
     /** V4.0.1: whether this lead already gave affirmative texting consent (hides the second authorization). */
     setSmsConsent(given: boolean) { smsConsent = given; showConsentState(); },
     setQuotes(list: QxQuote[]) { quotes = list.filter((q) => Number.isFinite(q.price) && q.price > 0); fill(); },
-    start(leadId: string, ref: string, then: () => void, info: Record<string, string> = {}): boolean {
+    /** Quote Funnel V3.0 trial (opts.v3, preview only): no access code; an orange attention line before the final step,
+     *  the final step reads Solution Found / Recommend speaking with a live agent., then the rates open unblurred. */
+    start(leadId: string, ref: string, then: () => void, info: Record<string, string> = {}, opts: { v3?: boolean } = {}): boolean {
       lead = leadId;
+      const attn = root!.querySelector<HTMLElement>('[data-qx-attn]');
+      if (attn) attn.hidden = true;
       for (const [k, v] of Object.entries(info)) { const el = root!.querySelector<HTMLElement>(`[data-qx-sum="${k}"]`); if (el) el.textContent = v; }
       root!.hidden = false;
-      if (granted(leadId)) { results.dataset.gate = 'open'; qResults.hidden = false; stepsList.hidden = true; accessWraps.forEach((w) => (w.hidden = true)); lockCards(false); then(); return false; }
+      if (!opts.v3 && granted(leadId)) { results.dataset.gate = 'open'; qResults.hidden = false; stepsList.hidden = true; accessWraps.forEach((w) => (w.hidden = true)); lockCards(false); then(); return false; }
       stepsList.hidden = false;
       accessWraps.forEach((w) => (w.hidden = false));
       lockCards(true);
@@ -244,10 +248,22 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
       let t = COMPARE_MS;
       for (let i = 1; i < steps.length; i++) {
         const st = steps[i];
+        const last = i === steps.length - 1;
         t += PAUSE_MS;
+        if (opts.v3 && last && attn) later(() => (attn.hidden = false), t);
         later(() => (st.dataset.state = 'active'), t);
         t += RUN_MS[i];
-        later(() => finish(st), t);
+        if (opts.v3 && last) later(() => {
+          st.dataset.state = 'done';
+          const l = st.querySelector<HTMLElement>('.dq-step__label')!;
+          l.replaceChildren('Solution Found', Object.assign(document.createElement('span'), { className: 'dq-step__sub', textContent: 'Recommend speaking with a live agent.' }));
+        }, t);
+        else later(() => finish(st), t);
+      }
+      if (opts.v3) {
+        // V3.0 trial: the rates open by themselves, unblurred (no access code, no instructions).
+        later(() => { if (attn) attn.hidden = true; open(); qResults.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, t + 2200);
+        return true;
       }
       // After Solution Found: the green box and the locked pricing ($00.00 placeholders) appear together.
       later(() => { access.hidden = false; qResults.hidden = false; results.dataset.gate = 'locked'; }, t + 1200);
