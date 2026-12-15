@@ -31,6 +31,15 @@ export function startTrialV3(callback: string) {
   const panel = document.querySelector<HTMLElement>('[data-qt-panel]')!;
   const log = (t: string) => { const li = document.createElement('li'); li.textContent = t; panel.querySelector('[data-qt-log]')!.appendChild(li); };
   injectStyles();
+  // V3.3 trial-only overrides of the approved Live Connect modal (the production modal is untouched).
+  if (!document.getElementById('qt-lc-styles')) document.head.appendChild(Object.assign(document.createElement('style'), { id: 'qt-lc-styles', textContent: `
+    .qt-lc.ff-lc-overlay { -webkit-backdrop-filter: blur(9px); backdrop-filter: blur(9px); }
+    .qt-lc .qt-lc-sub { font-size: 1.25rem; font-weight: 800; color: #111111; text-align: center; }
+    .qt-lc .qt-lc-cta { background: #FF9900; color: #111111; }
+    .qt-lc .qt-lc-main { display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
+    .qt-lc .qt-lc-phone { flex: none; color: #111111; }
+    .qt-lc .qt-lc-cta .ff-lc-cta__small { color: #111111; opacity: 1; }
+  ` }));
   document.body.append(confirm, panel); // outside the results (no stacking or blur from the page)
 
   // ---- Trial controls (outside the customer design) ----
@@ -56,7 +65,7 @@ export function startTrialV3(callback: string) {
 
   // ---- Live Connect invitation (the approved Live Connect modal and styles; V3.0 wording) ----
   const invite = document.createElement('div');
-  invite.className = 'ff-lc-overlay';
+  invite.className = 'ff-lc-overlay qt-lc';
   invite.setAttribute('role', 'dialog');
   invite.setAttribute('aria-modal', 'true');
   invite.setAttribute('aria-labelledby', 'qt-lc-title');
@@ -68,11 +77,11 @@ export function startTrialV3(callback: string) {
       <span class="ff-lc-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg>
       </span>
-      <p class="ff-lc-avail" id="qt-lc-title"><span class="ff-lc-dot" aria-hidden="true"></span>Live Agent Available Right Now</p>
-      <p class="ff-lc-sub">Let's connect you with a live agent to find out which of these plans you actually qualify for.</p>
-      <button class="ff-lc-cta" type="button" data-lc-talk>
-        <span class="ff-lc-cta__main">Connect With a Live Agent Now</span>
-        <span class="ff-lc-cta__small">No dialing required, just click here and talk.</span>
+      <p class="ff-lc-avail" id="qt-lc-title"><span class="ff-lc-dot" aria-hidden="true"></span>Live Agent Helpline</p>
+      <p class="ff-lc-sub qt-lc-sub">Get answers in minutes, not days.</p>
+      <button class="ff-lc-cta qt-lc-cta" type="button" data-lc-talk>
+        <span class="ff-lc-cta__main qt-lc-main"><svg class="qt-lc-phone" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Click Here to Connect With a Live Agent Now</span><svg class="qt-lc-phone" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
+        <span class="ff-lc-cta__small">(Ask about our Future Buyer Rate Lock Program)</span>
       </button>
       <button class="ff-lc-continue" type="button" data-lc-continue>Continue Viewing Rates</button>
     </div>`;
