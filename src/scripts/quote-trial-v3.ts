@@ -63,6 +63,7 @@ export function startTrialV3(callback: string, visitorPhone?: string) {
     .qt-lc .qt-conn-mic p { margin: 0.25rem 0 0; }
     .qt-lc .qt-conn-arrow { display: block; margin: 0.75rem auto 0; animation: qt-arrow-pulse 0.7s ease-in-out infinite alternate; }
     @keyframes qt-arrow-pulse { from { transform: translateY(4px) scale(0.92); opacity: 0.75; } to { transform: translateY(-6px) scale(1.08); opacity: 1; } }
+    html[data-ff-trial='v3'] .ff-lc-bar__end { background: #456B60; border-color: #456B60; }
     @media (prefers-reduced-motion: reduce) { .qt-lc .qt-conn-arrow { animation-duration: 1.6s; } }
     .qt-lc .qt-conn-status { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0.5rem 0 0; font-size: 1rem; color: #111111; }
     .qt-lc .qt-conn-spin { flex: none; width: 1.125rem; height: 1.125rem; border: 3px solid #D1E7DD; border-top-color: #173F35; border-radius: 50%; animation: qt-spin 0.9s linear infinite; }

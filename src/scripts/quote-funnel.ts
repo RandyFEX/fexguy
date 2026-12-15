@@ -278,10 +278,8 @@ if (root) {
   /** V4.2 two-stage arrow: hidden until the contact fields are valid, then at CALCULATE 13 PRICES ('cta'); at the click
    *  (no SMS consent) it moves to the TEXT ME checkbox for the consent window ('sms'). */
   let arrowAt: 'none' | 'cta' | 'sms' = 'none';
-  // V4.2 trial (preview builds only): the pulsing arrow always points at the Step 2 checkbox while it is unchecked.
-  const trialArrow = TRIAL_ARROW;
+  // V4.9: the trial uses the approved two-stage arrow above (CALCULATE 13 PRICES, then the TEXT ME checkbox).
   function setArrow(at: 'none' | 'cta' | 'sms') {
-    if (trialArrow) at = smsBox?.checked ? 'none' : 'sms';
     arrowAt = at;
     if (!cgroup) return;
     cgroup.dataset.arrow = at;
@@ -323,7 +321,6 @@ if (root) {
   }
   window.addEventListener('resize', drawArrow);
   new ResizeObserver(drawArrow).observe(root);
-  if (trialArrow) { smsBox?.addEventListener('change', () => setArrow(arrowAt)); setArrow('none'); }
   let windowDone: ((given: boolean) => void) | null = null;
   function consentWindow(): Promise<boolean> {
     return new Promise((resolve) => {
