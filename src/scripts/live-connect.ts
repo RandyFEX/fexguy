@@ -5,6 +5,8 @@
 // Server side: api/live-connect.js (verified quote session only; disabled in production without owner approval).
 // Nothing in the funnel waits on this script; every failure leaves the page exactly as it was.
 
+import { jsonHeaders } from '@/scripts/quote-funnel';
+
 type Phase = 'idle' | 'mic' | 'mic-denied' | 'connecting' | 'ringing' | 'connected' | 'declined' | 'unanswered' | 'failed' | 'ended';
 type RtcCall = { id: string; state: string; direction: 'inbound' | 'outbound'; answer: () => unknown; hangup: () => unknown; muteAudio: () => void; unmuteAudio: () => void };
 type QxQuote = { name: string; price: number; coverage?: number };
@@ -48,7 +50,7 @@ function init(results: HTMLElement) {
   check();
 
   async function api(action: string, extra: Record<string, unknown> = {}) {
-    const r = await fetch('/api/live-connect/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'same-origin', cache: 'no-store', body: JSON.stringify({ action, ...extra }) });
+    const r = await fetch('/api/live-connect/', { method: 'POST', headers: jsonHeaders(), credentials: 'same-origin', cache: 'no-store', body: JSON.stringify({ action, ...extra }) });
     return { ok: r.ok, status: r.status, j: (await r.json().catch(() => ({}))) as Record<string, any> };
   }
 
@@ -62,13 +64,13 @@ function init(results: HTMLElement) {
     setTimeout(() => { if (!disabled) void beat(); }, DELAY_MS + 50);
     setInterval(() => { if (phase === 'connected') render(); }, 1000);
     window.addEventListener('pagehide', () => {
-      if (callId) navigator.sendBeacon?.('/api/live-connect/', new Blob([JSON.stringify({ action: 'hangup', callId })], { type: 'application/json' }));
+      if (callId) fetch('/api/live-connect/', { method: 'POST', headers: jsonHeaders(), credentials: 'same-origin', keepalive: true, body: JSON.stringify({ action: 'hangup', callId }) }).catch(() => {});
     });
   }
 
   async function beat(first = false) {
     const r = await api('presence', { profile }).catch(() => null);
-    if (!r?.ok) { if (r && (r.status === 401 || r.j.disabled)) disabled = true; return; }
+    if (!r?.ok) return; // retried on the next heartbeat
     if (r.j.disabled) { disabled = true; return; }
     if (first) void api('event', { event: 'quote' }).catch(() => null);
     available = !!r.j.available;

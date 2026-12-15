@@ -98,7 +98,8 @@ function visitId() {
 // Owner test mode (V1.1): a browser signed in at /test/ asks for test mode on
 // every request; the server decides from its signed HttpOnly cookie and
 // refuses the request if that cookie is no longer valid (server/quote/owner-test.js).
-const jsonHeaders = () => ({ 'Content-Type': 'application/json', Accept: 'application/json', 'X-Quote-Visit': visitId(), ...ownerTestHeader() });
+/** Live Connect V2.4: the same visit and owner-test headers on its requests (the verified session is visit-bound). */
+export const jsonHeaders = () => ({ 'Content-Type': 'application/json', Accept: 'application/json', 'X-Quote-Visit': visitId(), ...ownerTestHeader() });
 
 function ownerTestHeader(): Record<string, string> {
   return /(?:^|;\s*)ff_tm_ui=1(?:;|$)/.test(document.cookie) ? { 'X-Owner-Test': '1' } : {};
@@ -489,7 +490,7 @@ if (root) {
       Name: visitorName,
       Phone: d.length === 10 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : '',
       Gender: q.gender === 'female' ? 'Female' : q.gender === 'male' ? 'Male' : '',
-      Age: q.age ? String(q.age) : '',
+      Age: q.age ? `Age ${q.age}` : '',
       Tobacco: q.tobacco === true ? 'Tobacco' : q.tobacco === false ? 'Non-Smoker' : '',
       State: state,
     };
