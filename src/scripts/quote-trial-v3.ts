@@ -56,11 +56,19 @@ export function startTrialV3(callback: string) {
     .qt-lc .qt-why-last { font-weight: 700; color: #173F35; }
     .qt-lc .qt-why-btn { display: block; width: 100%; margin-top: 1.125rem; padding: 0.875rem 1rem; border: 0; border-radius: 0.625rem; background: #173F35; color: #fff; font-size: 1.125rem; font-weight: 800; text-align: center; cursor: pointer; }
     .qt-lc .qt-conn-title { margin: 0.875rem 0 0; font-size: 1.375rem; line-height: 1.2; font-weight: 800; color: #173F35; text-align: center; }
+    .qt-lc .ff-lc-card { max-height: calc(100dvh - 2rem); overflow-y: auto; }
+    .qt-lc .qt-why .qt-lc-qa { margin-top: 0.875rem; }
+    .qt-lc .qt-conn .qt-conn-title { margin-top: 0.5rem; }
+    .qt-lc .qt-conn .qt-conn-spin { display: block; width: 2.25rem; height: 2.25rem; margin: 1rem auto 0; border-width: 4px; }
+    .qt-lc .qt-conn-mic p { margin: 0.25rem 0 0; }
+    .qt-lc .qt-conn-arrow { display: block; margin: 0.75rem auto 0; animation: qt-arrow-pulse 0.7s ease-in-out infinite alternate; }
+    @keyframes qt-arrow-pulse { from { transform: translateY(4px) scale(0.92); opacity: 0.75; } to { transform: translateY(-6px) scale(1.08); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .qt-lc .qt-conn-arrow { animation-duration: 1.6s; } }
     .qt-lc .qt-conn-status { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0.5rem 0 0; font-size: 1rem; color: #111111; }
     .qt-lc .qt-conn-spin { flex: none; width: 1.125rem; height: 1.125rem; border: 3px solid #D1E7DD; border-top-color: #173F35; border-radius: 50%; animation: qt-spin 0.9s linear infinite; }
     @keyframes qt-spin { to { transform: rotate(360deg); } }
     @media (prefers-reduced-motion: reduce) { .qt-lc .qt-conn-spin { animation-duration: 2.4s; } }
-    .qt-lc .qt-conn-mic { margin: 0.375rem 0 0; font-size: 0.9375rem; line-height: 1.4; font-weight: 700; color: #111111; text-align: center; }
+    .qt-lc .qt-conn-mic { margin: 0; font-size: 1.0625rem; line-height: 1.4; font-weight: 700; color: #111111; text-align: center; }
     .qt-lc .qt-conn-mic[hidden] { display: none; }
     .qt-lc .ff-lc-continue { margin-top: 0.5rem; font-size: 0.875rem; font-weight: 400; color: #777777; }
   ` }));
@@ -100,29 +108,24 @@ export function startTrialV3(callback: string) {
       <p class="qt-why-p">At 62 years old, Randy is a senior just like you. He understands what it's like to live on a budget and make every dollar count.</p>
       <p class="qt-why-p">With over 11 years of life insurance experience, Randy sees you as a person who needs help, not just another commission check.</p>
       <p class="qt-why-p qt-why-last">You deserve an agent who understands that family comes first, but it's just got to fit in your budget.</p>
-      <button class="qt-why-btn" type="button" data-qt-why-next>Continue and Connect With Randy</button>
-    </div>
-    <div class="ff-lc-card" tabindex="-1" data-qt-stage2 hidden>
-      <button class="ff-lc-close" type="button" aria-label="Close" data-lc-close>
-        <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none" /></svg>
-      </button>
-      <div class="qt-lc-head">
-        <img class="qt-lc-photo" src="/images/randy/randy-vandervaate-96.jpg" srcset="/images/randy/randy-vandervaate-96.jpg 1x, /images/randy/randy-vandervaate-240.jpg 2x" width="56" height="56" alt="Randy VanderVaate" />
-        <div class="qt-lc-who">
-          <p class="qt-lc-name" id="qt-lc-title">Randy VanderVaate</p>
-          <p class="ff-lc-avail qt-lc-avail"><span class="ff-lc-dot" aria-hidden="true"></span>Live Licensed Agent Helpline</p>
-        </div>
-      </div>
-      <h2 class="qt-conn-title">Connecting You With Randy</h2>
-      <p class="qt-conn-status" role="status" aria-live="polite"><span class="qt-conn-spin" aria-hidden="true"></span>Connecting to a live agent...</p>
-      <p class="qt-conn-mic" data-qt-conn-mic hidden>Please allow microphone access so we can speak with you directly.</p>
-      <p class="ff-lc-sub qt-lc-sub">Get answers in minutes, not days.</p>
       <div class="qt-lc-qa">
         <p><strong>Can I get approved if I don't have money now?</strong> <span>Yes, with our delayed payment program.</span></p>
         <p><strong>Should I choose the cheapest plan?</strong> <span>Yes, if I can get you qualified for it.</span></p>
         <p><strong>Do I have to sign up today?</strong> <span>No, let's find out what you qualify for first.</span></p>
       </div>
-      <button class="ff-lc-continue" type="button" data-lc-continue>Cancel Connection &amp; Continue Viewing Rates</button>
+      <button class="qt-why-btn" type="button" data-qt-why-next>Connect With Randy to Qualify</button>
+    </div>
+    <div class="ff-lc-card qt-conn" tabindex="-1" data-qt-stage2 hidden>
+      <button class="ff-lc-close" type="button" aria-label="Close" data-lc-close>
+        <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none" /></svg>
+      </button>
+      <h2 class="qt-conn-title" id="qt-lc-title">Connecting With Randy</h2>
+      <span class="qt-conn-spin" role="status" aria-label="Connecting"></span>
+      <div class="qt-conn-mic" data-qt-conn-mic hidden>
+        <svg class="qt-conn-arrow" viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" focusable="false"><path fill="#FF9900" stroke="#111111" stroke-width="1" stroke-linejoin="round" d="M12 2 3 12h5.5v10h7V12H21z"/></svg>
+        <p>Please allow microphone access so we can speak with you directly.</p>
+      </div>
+      <button class="ff-lc-continue" type="button" data-lc-continue>Cancel Connection</button>
     </div>`;
   // V3.8: one overlay, two stages. Stage One (trust) has no dismissal; Continue swaps to Stage Two inside the same blurred overlay.
   const why = invite.querySelector<HTMLElement>('[data-qt-why]')!;
@@ -132,7 +135,7 @@ export function startTrialV3(callback: string) {
   invite.querySelector('[data-qt-why-next]')!.addEventListener('click', () => {
     // V3.9: this click is the call request. The microphone request and ringback start inside it (user gesture); no second button.
     why.hidden = true; stage2.hidden = false; invite.setAttribute('aria-labelledby', 'qt-lc-title'); stage2.focus({ preventScroll: true });
-    log('Continue and Connect With Randy: connecting screen shown; connection started.');
+    log('Connect With Randy to Qualify: connecting screen shown; connection started.');
     void talk();
   });
   function closeInvite() { if (invite.isConnected) { invite.remove(); modalOpen = false; } }

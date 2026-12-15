@@ -29,6 +29,9 @@ import { createAccessGate, quoteRef, type QxQuote } from '@/scripts/quote-access
 // Direct preview access (preview and local builds only): ?preview=results
 // opens the real results with the fixed sample (src/scripts/quote-preview.ts).
 // ?preview=video: the same sample, with the video overlay opened on every load.
+declare const __FF_PREVIEW_TOOLS__: boolean;
+/** V4.2 trial: false in production builds, so the live funnel keeps its approved arrow sequence. */
+const TRIAL_ARROW = typeof __FF_PREVIEW_TOOLS__ !== 'undefined' && __FF_PREVIEW_TOOLS__;
 const previewKind = previewRequest();
 // ?preview=v3: Quote Funnel V3.0 trial (preview builds only; src/scripts/quote-trial-v3.ts). Live Connect stays off.
 if (previewKind === 'v3') document.documentElement.dataset.ffTrial = 'v3';
@@ -265,7 +268,10 @@ if (root) {
   /** V4.2 two-stage arrow: hidden until the contact fields are valid, then at CALCULATE 13 PRICES ('cta'); at the click
    *  (no SMS consent) it moves to the TEXT ME checkbox for the consent window ('sms'). */
   let arrowAt: 'none' | 'cta' | 'sms' = 'none';
+  // V4.2 trial (preview builds only): the pulsing arrow always points at the Step 2 checkbox while it is unchecked.
+  const trialArrow = TRIAL_ARROW;
   function setArrow(at: 'none' | 'cta' | 'sms') {
+    if (trialArrow) at = smsBox?.checked ? 'none' : 'sms';
     arrowAt = at;
     if (!cgroup) return;
     cgroup.dataset.arrow = at;
@@ -307,6 +313,7 @@ if (root) {
   }
   window.addEventListener('resize', drawArrow);
   new ResizeObserver(drawArrow).observe(root);
+  if (trialArrow) { smsBox?.addEventListener('change', () => setArrow(arrowAt)); setArrow('none'); }
   let windowDone: ((given: boolean) => void) | null = null;
   function consentWindow(): Promise<boolean> {
     return new Promise((resolve) => {
