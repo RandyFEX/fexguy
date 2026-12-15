@@ -240,9 +240,13 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
         l.textContent = l.dataset.text;
       });
       const finish = (st: HTMLElement) => {
+        // V4.3 trial: never show a finished count of 0 quotes; wait for the visitor's rates to load.
+        if (opts.v3 && (st.dataset.doneText ?? '').includes('{n}') && rateCount() === 0) { timers.push(window.setTimeout(() => finish(st), 300)); return; }
         st.dataset.state = st.dataset.kind ?? 'done';
         st.querySelector<HTMLElement>('.dq-step__label')!.textContent = (st.dataset.doneText ?? '').replace('{n}', String(rateCount()));
       };
+      // V4.3 trial: the retired voicemail check is not part of the approved sequence.
+      steps.forEach((st) => { st.hidden = !!opts.v3 && st.dataset.kind === 'failed'; });
       later(() => { steps[0].dataset.state = 'active'; cycleLogos(true); }, 0);
       later(() => { finish(steps[0]); cycleLogos(false); }, COMPARE_MS);
       let t = COMPARE_MS;
@@ -251,7 +255,9 @@ export function createAccessGate(results: HTMLElement, checkCodeOnServer: (code:
         const last = i === steps.length - 1;
         t += PAUSE_MS;
         if (opts.v3 && last && attn) later(() => (attn.hidden = false), t);
-        later(() => (st.dataset.state = 'active'), t);
+        if (opts.v3 && st.dataset.kind === 'failed') continue; // hidden above: no time spent on it
+        // V4.3 trial: the last step shows only its approved result (no retired "voicemail solution" running text).
+        if (!(opts.v3 && last)) later(() => (st.dataset.state = 'active'), t);
         t += RUN_MS[i];
         if (opts.v3 && last) later(() => {
           st.dataset.state = 'done';

@@ -34,7 +34,8 @@ declare const __FF_PREVIEW_TOOLS__: boolean;
 const TRIAL_ARROW = typeof __FF_PREVIEW_TOOLS__ !== 'undefined' && __FF_PREVIEW_TOOLS__;
 const previewKind = previewRequest();
 // ?preview=v3: Quote Funnel V3.0 trial (preview builds only; src/scripts/quote-trial-v3.ts). Live Connect stays off.
-if (previewKind === 'v3') document.documentElement.dataset.ffTrial = 'v3';
+// V4.3: in preview builds the real contact-form journey runs the approved V4.x trial flow too (never in production).
+if (previewKind === 'v3' || TRIAL_ARROW) document.documentElement.dataset.ffTrial = 'v3';
 const preview = previewKind === 'results' || previewKind === 'video' || previewKind === 'v3' ? startPreviewVisit() : null;
 // ?preview=journey: a fresh visit (this browser's quote storage cleared) at the first question.
 const previewJourney = previewKind === 'journey' ? (startPreviewVisit(), true) : false;
@@ -227,6 +228,10 @@ if (root) {
   // Step 6: the visitor's full name and mobile number (V3.8: no consent checkbox).
   // The funnel's phone number (888-656-4648 on /free-quote/) comes from the page HTML.
   const funnelPhone = root.dataset.funnelPhone || lead.phone.display;
+  /** V4.3 (preview builds only): the approved V4.x sequence on the real journey: no access code, rates open by themselves, then the trial modals. */
+  function startTrialFlow(id: string, age: number, phone: string, info: Parameters<NonNullable<typeof gate>['start']>[3]) {
+    gate?.start(id, quoteRef(age, phone), () => { void import('@/scripts/quote-trial-v3').then((m) => m.startTrialV3(funnelPhone, phone)); }, info, { v3: true });
+  }
   const contactForm = $<HTMLFormElement>('[data-qf-contact]');
   const firstInput = $<HTMLInputElement>('#qf-first');
   const lastInput = $<HTMLInputElement>('#qf-last');
@@ -449,7 +454,8 @@ if (root) {
     // Randy (December 2026): the video opens five seconds after the results show, if they still do.
     // Quote Access Funnel V1.0: on /get-rates/ and /free-quote/ only after the access code unlocks the rates.
     const openIntro = () => intro.open(() => resultsTitle.focus({ preventScroll: true }), () => current === 7);
-    if (gate) gate.start(leadId, quoteRef(quote.age, phoneInput.value), openIntro, gateInfo(phoneInput.value, quote));
+    if (gate && TRIAL_ARROW) startTrialFlow(leadId, quote.age, phoneInput.value, gateInfo(phoneInput.value, quote));
+    else if (gate) gate.start(leadId, quoteRef(quote.age, phoneInput.value), openIntro, gateInfo(phoneInput.value, quote));
     else openIntro();
   });
 
@@ -1212,7 +1218,8 @@ if (root) {
       const q = quoteReady() ?? (body.quote as PriceQuote);
       unlock(q, body.testMode, body.expiresAt);
       gate?.setSmsConsent(body.smsConsent === true);
-      gate?.start(leadId, quoteRef(q.age, body.contact?.phone), () => {}, gateInfo(body.contact?.phone, q, String(body.contact?.state ?? body.state ?? '')));
+      if (gate && TRIAL_ARROW) startTrialFlow(leadId, q.age, String(body.contact?.phone ?? ''), gateInfo(body.contact?.phone, q, String(body.contact?.state ?? body.state ?? '')));
+      else gate?.start(leadId, quoteRef(q.age, body.contact?.phone), () => {}, gateInfo(body.contact?.phone, q, String(body.contact?.state ?? body.state ?? '')));
       return;
     }
     // Only if the visitor hasn't already answered (an answer given while this

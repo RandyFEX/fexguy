@@ -24,7 +24,7 @@ const fmt = (raw: string) => { const d = raw.replace(/\D/g, '').slice(-10); retu
 /** The sample prospect shown in the trial (the server's preview sample quote supplies age, gender and tobacco). */
 export function trialProspect(_age: number) { return { name: 'Sample Prospect', phone: SAMPLE_PHONE, state: 'Texas' }; }
 
-export function startTrialV3(callback: string) {
+export function startTrialV3(callback: string, visitorPhone?: string) {
   const s = settings();
   const age = Number((document.querySelector('[data-qx-sum="Age"]')?.textContent ?? '').replace(/\D/g, '')) || 0;
   const confirm = document.querySelector<HTMLElement>('[data-qt-confirm]')!;
@@ -205,7 +205,7 @@ export function startTrialV3(callback: string) {
 
   // ---- Quote confirmation window ----
   const $ = <T extends HTMLElement = HTMLElement>(q: string) => confirm.querySelector<T>(q)!;
-  const original = SAMPLE_PHONE;
+  const original = visitorPhone && toE164US(visitorPhone) ? fmt(visitorPhone) : SAMPLE_PHONE; // V4.3: the visitor's own number on the real journey
   let phone = original;
   let editing = false;
   const sms = $<HTMLInputElement>('[data-qt-sms]');

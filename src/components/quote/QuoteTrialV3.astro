@@ -55,6 +55,8 @@ const { phone } = Astro.props;
 </aside>
 
 <style>
+  /* V4.3 (preview builds only): no Start New Quote while the quotes are being calculated or the trial modal is open. */
+  :global(.qf-results[data-gate="calc"] [data-qf-restart]), :global(html:has(.qt-lc) [data-qf-restart]) { display: none !important; }
   .qt-overlay[hidden], .qt-panel[hidden] { display: none; }
   /* V3.5: on phones the trial panel would cover the Live Connect modal (z-index 1000); keep it behind the modal there. */
   @media (max-width: 40rem) { .qt-panel.qt-panel { z-index: 900; } }
