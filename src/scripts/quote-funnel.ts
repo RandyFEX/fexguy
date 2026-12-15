@@ -796,6 +796,8 @@ if (root) {
       }
       for (const r of comparison ?? []) list.push({ name: r.carrier || r.name, price: Number(r.monthlyPremium), coverage: r.coverage });
       gate.setQuotes(list);
+      // Live Connect V2.3 (preview): the visitor's real quotes and choices, for the agent's view of this visitor.
+      window.dispatchEvent(new CustomEvent('ff:lc-quotes', { detail: { quotes: list, age: quote.age, gender: quote.gender, tobacco: quote.tobacco, coverage: quote.coverage } }));
     }
     renderComparison(comparison);
     // The first quote shown is already on the contact; the server skips an unchanged one without an Agent CRM call.

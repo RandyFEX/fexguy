@@ -31,6 +31,7 @@
   "dependencies": {
     "@astrojs/markdown-satteri": "0.4.2",
     "@astrojs/sitemap": "^3.7.4",
+    "@telnyx/webrtc": "^2.29.0",
     "astro": "^7.3.5",
     "uqr": "0.1.3"
   },

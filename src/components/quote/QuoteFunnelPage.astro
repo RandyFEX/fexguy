@@ -114,6 +114,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
     data-page-reason="Interactive quote funnel (noindex)."
     data-quote-funnel
     data-funnel={funnel}
+    data-live-connect={apply ? undefined : ''}
     data-apply-page={apply ? 'true' : undefined}
     data-consent-version={CONSENT_VERSION}
     data-sms-consent-version={SMS_CONSENT_VERSION}
@@ -494,6 +495,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
 
 <script>
   import '@/scripts/quote-funnel';
+  import '@/scripts/live-connect';
 </script>
 
 <style>
