@@ -38,6 +38,8 @@ export function startTrialV3(callback: string) {
     .qt-lc .qt-lc-cta { background: #FF9900; color: #111111; }
     .qt-lc .qt-lc-main { display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
     .qt-lc .qt-lc-phone { flex: none; color: #111111; }
+    .qt-lc .qt-lc-hangup { margin: 0.5rem 0 0; font-size: 0.9375rem; line-height: 1.35; font-weight: 400; color: #374151; text-align: center; }
+    .qt-lc .qt-lc-hangup + .ff-lc-continue { margin-top: 0.25rem; }
     .qt-lc .qt-lc-cta .ff-lc-cta__small { color: #111111; opacity: 1; }
   ` }));
   document.body.append(confirm, panel); // outside the results (no stacking or blur from the page)
@@ -83,6 +85,7 @@ export function startTrialV3(callback: string) {
         <span class="ff-lc-cta__main qt-lc-main"><svg class="qt-lc-phone" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Click Here to Connect With a Live Agent Now</span><svg class="qt-lc-phone" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
         <span class="ff-lc-cta__small">(Ask about our Future Buyer Rate Lock Program)</span>
       </button>
+      <p class="qt-lc-hangup">If you don't like what you hear, simply hang up.</p>
       <button class="ff-lc-continue" type="button" data-lc-continue>Continue Viewing Rates</button>
     </div>`;
   const openInvite = () => { modalOpen = true; document.body.appendChild(invite); invite.querySelector<HTMLElement>('.ff-lc-card')?.focus({ preventScroll: true }); };
