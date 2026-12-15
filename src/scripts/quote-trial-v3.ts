@@ -48,6 +48,13 @@ export function startTrialV3(callback: string) {
     .qt-lc .qt-lc-qa p { margin: 0; font-size: 0.9375rem; line-height: 1.4; text-align: center; }
     .qt-lc .qt-lc-qa strong { font-weight: 700; color: #173F35; }
     .qt-lc .qt-lc-qa span { font-weight: 400; color: #A52222; }
+    .qt-lc .ff-lc-card[hidden] { display: none; }
+    .qt-lc .qt-why { text-align: center; background: #fff; }
+    .qt-lc .qt-why-title { margin: 0; font-size: 1.5rem; line-height: 1.2; font-weight: 800; color: #173F35; }
+    .qt-lc .qt-why-photo { display: block; width: 96px; height: 96px; margin: 0.75rem auto 0; border-radius: 50%; object-fit: cover; }
+    .qt-lc .qt-why-p { margin: 0.75rem 0 0; font-size: 1rem; line-height: 1.45; font-weight: 400; color: #111111; }
+    .qt-lc .qt-why-last { font-weight: 700; color: #173F35; }
+    .qt-lc .qt-why-btn { display: block; width: 100%; margin-top: 1.125rem; padding: 0.875rem 1rem; border: 0; border-radius: 0.625rem; background: #173F35; color: #fff; font-size: 1.125rem; font-weight: 800; text-align: center; cursor: pointer; }
     .qt-lc .ff-lc-continue { margin-top: 0.5rem; font-size: 0.875rem; font-weight: 400; color: #777777; }
   ` }));
   document.body.append(confirm, panel); // outside the results (no stacking or blur from the page)
@@ -78,9 +85,17 @@ export function startTrialV3(callback: string) {
   invite.className = 'ff-lc-overlay qt-lc';
   invite.setAttribute('role', 'dialog');
   invite.setAttribute('aria-modal', 'true');
-  invite.setAttribute('aria-labelledby', 'qt-lc-title');
+  invite.setAttribute('aria-labelledby', 'qt-why-title');
   invite.innerHTML = `
-    <div class="ff-lc-card" tabindex="-1">
+    <div class="ff-lc-card qt-why" tabindex="-1" data-qt-why>
+      <h2 class="qt-why-title" id="qt-why-title">Why Choose Funeral Funds?</h2>
+      <img class="qt-why-photo" src="/images/randy/randy-vandervaate-240.jpg" width="96" height="96" alt="Randy VanderVaate" />
+      <p class="qt-why-p">At 62 years old, Randy is a senior just like you. He understands what it's like to live on a budget and make every dollar count.</p>
+      <p class="qt-why-p">With over 11 years of life insurance experience, Randy sees you as a person who needs help, not just another commission check.</p>
+      <p class="qt-why-p qt-why-last">You deserve an agent who understands that family comes first, but it's just got to fit in your budget.</p>
+      <button class="qt-why-btn" type="button" data-qt-why-next>Continue</button>
+    </div>
+    <div class="ff-lc-card" tabindex="-1" data-qt-stage2 hidden>
       <button class="ff-lc-close" type="button" aria-label="Close" data-lc-close>
         <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none" /></svg>
       </button>
@@ -103,10 +118,18 @@ export function startTrialV3(callback: string) {
       </div>
       <button class="ff-lc-continue" type="button" data-lc-continue>Continue Viewing Rates</button>
     </div>`;
-  const openInvite = () => { modalOpen = true; document.body.appendChild(invite); invite.querySelector<HTMLElement>('.ff-lc-card')?.focus({ preventScroll: true }); };
+  // V3.8: one overlay, two stages. Stage One (trust) has no dismissal; Continue swaps to Stage Two inside the same blurred overlay.
+  const why = invite.querySelector<HTMLElement>('[data-qt-why]')!;
+  const stage2 = invite.querySelector<HTMLElement>('[data-qt-stage2]')!;
+  const inStageOne = () => !why.hidden;
+  const openInvite = () => { modalOpen = true; why.hidden = false; stage2.hidden = true; invite.setAttribute('aria-labelledby', 'qt-why-title'); document.body.appendChild(invite); why.focus({ preventScroll: true }); };
+  invite.querySelector('[data-qt-why-next]')!.addEventListener('click', () => {
+    why.hidden = true; stage2.hidden = false; invite.setAttribute('aria-labelledby', 'qt-lc-title'); stage2.focus({ preventScroll: true });
+    log('Stage One Continue: Live Connect invitation (Stage Two) shown.');
+  });
   function closeInvite() { if (invite.isConnected) { invite.remove(); modalOpen = false; } }
   const dismiss = () => { closeInvite(); log('Invitation dismissed: rates stay unblurred.'); };
-  invite.addEventListener('click', (e) => { if (e.target === invite) dismiss(); });
+  invite.addEventListener('click', (e) => { if (e.target === invite && !inStageOne()) dismiss(); });
   invite.querySelector('[data-lc-close]')!.addEventListener('click', dismiss);
   invite.querySelector('[data-lc-continue]')!.addEventListener('click', dismiss);
   invite.querySelector('[data-lc-talk]')!.addEventListener('click', () => { closeInvite(); void talk(); });
@@ -194,7 +217,7 @@ export function startTrialV3(callback: string) {
   $('[data-qt-close]').addEventListener('click', closeConfirm);
   $('[data-qt-continue]').addEventListener('click', closeConfirm);
   confirm.addEventListener('click', (e) => { if (e.target === confirm) closeConfirm(); });
-  document.addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; if (!confirm.hidden) closeConfirm(); else if (invite.isConnected) dismiss(); });
+  document.addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; if (!confirm.hidden) closeConfirm(); else if (invite.isConnected && !inStageOne()) dismiss(); });
   $('[data-qt-edit]').addEventListener('click', () => { editing = true; input.value = phone; sms.checked = false; status.textContent = ''; paint(); input.focus(); });
   input.addEventListener('input', paint);
   input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); submit(); } });
