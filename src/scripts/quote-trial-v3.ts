@@ -38,9 +38,17 @@ export function startTrialV3(callback: string) {
     .qt-lc .qt-lc-cta { background: #FF9900; color: #111111; }
     .qt-lc .qt-lc-main { display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
     .qt-lc .qt-lc-phone { flex: none; color: #111111; }
-    .qt-lc .qt-lc-hangup { margin: 0.5rem 0 0; font-size: 0.9375rem; line-height: 1.35; font-weight: 400; color: #374151; text-align: center; }
-    .qt-lc .qt-lc-hangup + .ff-lc-continue { margin-top: 0.25rem; }
-    .qt-lc .qt-lc-cta .ff-lc-cta__small { color: #111111; opacity: 1; }
+    .qt-lc .qt-lc-cta .ff-lc-cta__small { color: #111111; opacity: 1; font-weight: 400; margin-top: 0.125rem; }
+    .qt-lc .qt-lc-head { display: flex; align-items: center; justify-content: center; gap: 0.75rem; margin: 0.25rem auto 0; }
+    .qt-lc .qt-lc-photo { flex: none; width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
+    .qt-lc .qt-lc-who { text-align: left; }
+    .qt-lc .qt-lc-name { margin: 0; font-size: 1.0625rem; line-height: 1.25; font-weight: 800; color: #111111; }
+    .qt-lc .qt-lc-avail { justify-content: flex-start; margin: 0.125rem 0 0; }
+    .qt-lc .qt-lc-qa { margin-top: 0.875rem; display: grid; gap: 0.5rem; }
+    .qt-lc .qt-lc-qa p { margin: 0; font-size: 0.9375rem; line-height: 1.4; text-align: center; }
+    .qt-lc .qt-lc-qa strong { font-weight: 700; color: #173F35; }
+    .qt-lc .qt-lc-qa span { font-weight: 400; color: #A52222; }
+    .qt-lc .ff-lc-continue { margin-top: 0.5rem; font-size: 0.875rem; font-weight: 400; color: #777777; }
   ` }));
   document.body.append(confirm, panel); // outside the results (no stacking or blur from the page)
 
@@ -76,16 +84,23 @@ export function startTrialV3(callback: string) {
       <button class="ff-lc-close" type="button" aria-label="Close" data-lc-close>
         <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none" /></svg>
       </button>
-      <span class="ff-lc-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg>
-      </span>
-      <p class="ff-lc-avail" id="qt-lc-title"><span class="ff-lc-dot" aria-hidden="true"></span>Live Agent Helpline</p>
+      <div class="qt-lc-head">
+        <img class="qt-lc-photo" src="/images/randy/randy-vandervaate-96.jpg" srcset="/images/randy/randy-vandervaate-96.jpg 1x, /images/randy/randy-vandervaate-240.jpg 2x" width="56" height="56" alt="Randy VanderVaate" />
+        <div class="qt-lc-who">
+          <p class="qt-lc-name" id="qt-lc-title">Randy VanderVaate</p>
+          <p class="ff-lc-avail qt-lc-avail"><span class="ff-lc-dot" aria-hidden="true"></span>Live Licensed Agent Helpline</p>
+        </div>
+      </div>
       <p class="ff-lc-sub qt-lc-sub">Get answers in minutes, not days.</p>
       <button class="ff-lc-cta qt-lc-cta" type="button" data-lc-talk>
-        <span class="ff-lc-cta__main qt-lc-main"><svg class="qt-lc-phone" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Click Here to Connect With a Live Agent Now</span><svg class="qt-lc-phone" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
-        <span class="ff-lc-cta__small">(Ask about our Future Buyer Rate Lock Program)</span>
+        <span class="ff-lc-cta__main qt-lc-main"><svg class="qt-lc-phone" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Click Here to Connect With Randy in Under 60 Seconds</span><svg class="qt-lc-phone" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
+        <span class="ff-lc-cta__small">(You'll need to allow microphone access to talk with me.)</span>
       </button>
-      <p class="qt-lc-hangup">If you don't like what you hear, simply hang up.</p>
+      <div class="qt-lc-qa">
+        <p><strong>Can I get approved if I don't have money now?</strong> <span>Yes, with our delayed payment program.</span></p>
+        <p><strong>Should I choose the cheapest plan?</strong> <span>Yes, if I can get you qualified for it.</span></p>
+        <p><strong>Do I have to sign up today?</strong> <span>No, let's find out what you qualify for first.</span></p>
+      </div>
       <button class="ff-lc-continue" type="button" data-lc-continue>Continue Viewing Rates</button>
     </div>`;
   const openInvite = () => { modalOpen = true; document.body.appendChild(invite); invite.querySelector<HTMLElement>('.ff-lc-card')?.focus({ preventScroll: true }); };
