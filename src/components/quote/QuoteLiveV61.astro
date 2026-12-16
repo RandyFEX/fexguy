@@ -28,7 +28,6 @@ const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor
     </ol>
     <div class="v61-preview" data-v61-preview hidden aria-live="polite">
       <p class="v61-cov" data-v61-cov></p>
-      <p class="v61-key"><span class="v61-key__low">Lowest Estimated Rates</span><span class="v61-key__high">Higher Estimated Rates</span></p>
       <ul class="v61-list" data-v61-list></ul>
     </div>
     <p class="v61-error" role="alert" data-v61-error hidden>We could not calculate your rates just now. <button type="button" class="v61-retry" data-v61-retry>Try Again</button></p>
@@ -80,13 +79,9 @@ const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor
   @keyframes v61-spin { to { transform: rotate(360deg); } }
   .v61-preview { margin: 0 auto; max-width: 22rem; border: 2px solid #173f35; border-radius: 0.75rem; overflow: hidden; }
   .v61-cov { margin: 0; padding: 0.5rem; background: #173f35; color: #fff; font-size: 1.375rem; font-weight: 800; }
-  .v61-list { list-style: none; margin: 0; padding: 0; }
-  :global(.v61-list li) { display: flex; justify-content: space-between; padding: 0.1875rem 0.75rem; border-bottom: 1px solid #e3e7e5; font-size: 1.0625rem; line-height: 1.3; }
+  .v61-list { list-style: none; margin: 0; padding: 0.25rem 0.75rem; }
+  :global(.v61-list li) { display: flex; justify-content: space-between; padding: 0.1875rem 0; border-bottom: 1px solid #e3e7e5; font-size: 1.0625rem; line-height: 1.3; }
   :global(.v61-list li:last-child) { border-bottom: 0; }
-  :global(.v61-list li.v61-low), .v61-key__low { background: #e8f5e9; }
-  :global(.v61-list li.v61-high), .v61-key__high { background: #fbeceb; }
-  .v61-key { display: flex; margin: 0; border-bottom: 1px solid #e3e7e5; font-size: 0.9375rem; font-weight: 700; color: #173f35; }
-  .v61-key span { flex: 1; padding: 0.3125rem 0.25rem; }
   :global(.v61-list b) { color: #173f35; }
   :global(.v61-list .na) { color: #5b6560; font-weight: 600; }
   .v61-error { font-size: 1.0625rem; color: #b71c1c; }
