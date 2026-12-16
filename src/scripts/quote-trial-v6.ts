@@ -95,7 +95,7 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
       list.replaceChildren(...names.map((n, k) => {
         const li = document.createElement('li');
         const p = price.get(n);
-        li.innerHTML = `<span>Company ${k + 1}</span>${p ? `<b>${money(p)}/mo</b>` : '<span class="na">Not available</span>'}`;
+        li.innerHTML = `<span>Company ${k + 1}:</span>${p ? `<b>${money(p)}/mo</b>` : '<span class="na">Not available</span>'}`;
         return li;
       }));
       preview.hidden = false;
