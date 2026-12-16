@@ -158,7 +158,7 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
         b.onclick = () => {
           fs.querySelectorAll('[data-v61-answer]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
           answers[`q${fs.dataset.v61Q}`] = b.dataset.v61Answer!;
-          fs.querySelector<HTMLElement>('[data-v61-note]')!.hidden = b.dataset.v61Answer !== 'yes';
+          fs.querySelector<HTMLElement>('[data-v61-yesnote]')!.hidden = b.dataset.v61Answer !== 'yes';
           try { sessionStorage.setItem(HEALTH_KEY, JSON.stringify(answers)); } catch { /* private mode */ }
           // A Yes shows the agent note; give it a moment to be read before the last question moves on.
           if (Object.keys(answers).length === 3) window.setTimeout(() => void showReady(), b.dataset.v61Answer === 'yes' ? 1500 : 0);
