@@ -1,0 +1,103 @@
+---
+// Funeral Funds Live Connect V6.1 (Randy, December 2026): PREVIEW BUILDS ONLY (rendered when __FF_PREVIEW_TOOLS__;
+// production builds never contain it). After the contact form: the calculation with the visitor's real premiums for
+// five coverage amounts (anonymous Company 1-13), three health questions, then the real Live Connect (agent available)
+// or the click-to-call screen (src/scripts/quote-trial-v6.ts). No access code anywhere in this flow.
+const steps = [
+  'Checking 13 insurance companies',
+  'Calculating rates for your age',
+  'Comparing $25,000 coverage',
+  'Comparing $20,000 coverage',
+  'Comparing $15,000 coverage',
+  'Comparing $10,000 coverage',
+  'Comparing $5,000 coverage',
+];
+const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>';
+---
+
+<div class="v61" data-v61-root hidden>
+  <section class="v61-screen" data-v61-calc aria-labelledby="v61-calc-h">
+    <h2 class="v61-h" id="v61-calc-h">Creating 13 Estimated Quotes</h2>
+    <ol class="v61-steps">
+      {steps.map((s) => (
+        <li class="v61-step" data-state="waiting" data-v61-step>
+          <span class="v61-step__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>
+          <span>{s}</span>
+        </li>
+      ))}
+    </ol>
+    <div class="v61-preview" data-v61-preview hidden aria-live="polite">
+      <p class="v61-cov" data-v61-cov></p>
+      <ul class="v61-list" data-v61-list></ul>
+    </div>
+    <p class="v61-error" role="alert" data-v61-error hidden>We could not calculate your rates just now. <button type="button" class="v61-retry" data-v61-retry>Try Again</button></p>
+  </section>
+
+  <section class="v61-screen" data-v61-health aria-labelledby="v61-health-h" hidden>
+    <h2 class="v61-h" id="v61-health-h" tabindex="-1">Wait! Let's Check One More Thing.</h2>
+    <p class="v61-text">We've calculated your 13 estimated rates. Let's answer three quick health questions to help determine your lowest qualifying rate.</p>
+    {['Do you currently take any prescription medications?', 'Have you been treated by a doctor for any health conditions in the past 24 months?', 'Have you been hospitalized in the past five years?'].map((q, i) => (
+      <fieldset class="v61-q" data-v61-q={i}>
+        <legend class="v61-q__text">{q}</legend>
+        <div class="v61-q__btns">
+          <button type="button" class="v61-yn" data-v61-answer="yes" aria-pressed="false">Yes</button>
+          <button type="button" class="v61-yn" data-v61-answer="no" aria-pressed="false">No</button>
+        </div>
+      </fieldset>
+    ))}
+  </section>
+
+  <section class="v61-screen" data-v61-ready aria-labelledby="v61-ready-h" hidden>
+    <h2 class="v61-h" id="v61-ready-h" tabindex="-1">Your Estimated Rates Are Ready!</h2>
+    <p class="v61-text">Your estimated rates have been calculated for multiple coverage amounts.</p>
+    <div data-v61-on hidden>
+      <p class="v61-text">Connect with a licensed pricing specialist to determine your lowest qualifying rate based on your health history.</p>
+      <p class="v61-avail"><span class="v61-dot" aria-hidden="true"></span>Pricing specialist available now</p>
+      <button type="button" class="v61-btn" data-v61-connect><Fragment set:html={icon} /><span>CONNECT TO A LICENSED PRICING SPECIALIST</span></button>
+    </div>
+    <div data-v61-off hidden>
+      <p class="v61-text">Call Funeral Funds during business hours to speak with a licensed pricing specialist and determine your lowest qualifying rate based on your health history.</p>
+      <p class="v61-phone"><a href="tel:+18886564648">888-656-4648</a></p>
+      <a class="v61-btn" href="tel:+18886564648" data-v61-call><Fragment set:html={icon} /><span>CLICK TO CALL</span></a>
+    </div>
+  </section>
+</div>
+
+<style>
+  /* V6.1 (preview builds only): while the flow runs, nothing else of the results step shows (screen-reader status kept). */
+  :global(.qf-results[data-v61] > :not([data-v61-root]):not([role='status'])) { display: none !important; }
+  .v61[hidden], .v61-screen[hidden], .v61 [hidden] { display: none !important; }
+  .v61 { max-width: 30rem; margin: 0 auto; padding: 0 0 var(--space-6); color: #1f2926; text-align: center; }
+  .v61-h { margin: 0 0 var(--space-4); font-size: 1.75rem; line-height: 1.2; font-weight: 800; color: #173f35; }
+  .v61-text { margin: 0 0 var(--space-4); font-size: 1.1875rem; line-height: 1.45; }
+  .v61-steps { list-style: none; margin: 0 auto var(--space-4); padding: 0; max-width: 22rem; display: grid; gap: 0.5rem; }
+  .v61-step { display: flex; align-items: center; gap: 0.625rem; font-size: 1.125rem; font-weight: 600; color: #173f35; text-align: left; }
+  .v61-step[data-state='waiting'] { display: none; }
+  .v61-step__icon { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 1.625rem; height: 1.625rem; border-radius: 50%; border: 2px solid #c9cfcc; color: transparent; }
+  .v61-step[data-state='active'] .v61-step__icon { border-color: #2e7d32; border-right-color: transparent; animation: v61-spin 0.8s linear infinite; }
+  .v61-step[data-state='done'] .v61-step__icon { background: #2e7d32; border-color: #2e7d32; color: #fff; }
+  @keyframes v61-spin { to { transform: rotate(360deg); } }
+  .v61-preview { margin: 0 auto; max-width: 22rem; border: 2px solid #173f35; border-radius: 0.75rem; overflow: hidden; }
+  .v61-cov { margin: 0; padding: 0.5rem; background: #173f35; color: #fff; font-size: 1.375rem; font-weight: 800; }
+  .v61-list { list-style: none; margin: 0; padding: 0.25rem 0.75rem; }
+  .v61-list li { display: flex; justify-content: space-between; padding: 0.1875rem 0; border-bottom: 1px solid #e3e7e5; font-size: 1.0625rem; line-height: 1.3; }
+  .v61-list li:last-child { border-bottom: 0; }
+  .v61-list b { color: #173f35; }
+  .v61-list .na { color: #5b6560; font-weight: 600; }
+  .v61-error { font-size: 1.0625rem; color: #b71c1c; }
+  .v61-retry { min-height: var(--tap-target, 44px); margin-left: 0.5rem; padding: 0 1rem; border: 2px solid #173f35; border-radius: 0.5rem; background: #fff; color: #173f35; font: inherit; font-weight: 700; cursor: pointer; }
+  .v61-q { margin: 0 0 var(--space-4); padding: 0; border: 0; }
+  .v61-q__text { margin: 0 auto 0.5rem; padding: 0; font-size: 1.1875rem; line-height: 1.35; font-weight: 700; }
+  .v61-q__btns { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  .v61-yn { min-height: 3.5rem; border: 2px solid #173f35; border-radius: 0.625rem; background: #fff; color: #173f35; font: inherit; font-size: 1.375rem; font-weight: 800; cursor: pointer; }
+  .v61-yn[aria-pressed='true'] { background: #173f35; color: #fff; }
+  .v61-avail { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0 0 var(--space-3); font-size: 1rem; font-weight: 700; color: #173f35; }
+  .v61-dot { width: 0.75rem; height: 0.75rem; border-radius: 50%; background: #16a34a; box-shadow: 0 0 0 3px rgb(22 163 74 / 0.2); }
+  .v61-phone { margin: 0 0 var(--space-3); font-size: 2.25rem; font-weight: 800; }
+  .v61-phone a { color: #173f35; text-decoration: none; }
+  .v61-btn { display: flex; align-items: center; justify-content: center; gap: 0.75rem; width: 100%; min-height: 4rem; padding: 0.75rem 1rem; border: 0; border-radius: 0.75rem; background: #173f35; color: #fff; font: inherit; font-size: 1.25rem; line-height: 1.2; font-weight: 800; text-decoration: none; cursor: pointer; }
+  .v61-btn:hover { filter: brightness(1.15); }
+  .v61-btn:disabled { opacity: 0.7; cursor: wait; }
+  .v61-btn :global(svg) { flex: none; }
+  @media (prefers-reduced-motion: reduce) { .v61-step[data-state='active'] .v61-step__icon { animation: none; } }
+</style>

@@ -229,13 +229,14 @@ if (root) {
   // The funnel's phone number (888-656-4648 on /free-quote/) comes from the page HTML.
   const funnelPhone = root.dataset.funnelPhone || lead.phone.display;
   /** V4.3 (preview builds only): the approved V4.x sequence on the real journey: no access code, rates open by themselves, then the trial modals. */
-  function startTrialFlow(id: string, age: number, phone: string, info: Parameters<NonNullable<typeof gate>['start']>[3]) {
+  function startTrialFlow(_id: string, q: PriceQuote, _phone: string, _info: Parameters<NonNullable<typeof gate>['start']>[3]) {
     // V4.4: a returning visit whose results already expired (the hidden 10-minute viewing timer or the midnight quote
     // expiry) loads no prices, so the calculation could never finish. It shows the existing expired-results state
     // (Start New Quote, which runs a fresh quote) instead of a calculation with placeholder cards.
     // The obsolete three-column cards stay hidden (existing `.qf-results[data-gate] .qf-cards` rule); Start New Quote remains.
     if (expired) { pricing.dataset.gate = 'expired'; return; }
-    gate?.start(id, quoteRef(age, phone), () => { void import('@/scripts/quote-trial-v3').then((m) => m.startTrialV3(funnelPhone, phone)); }, info, { v3: true });
+    // Live Connect V6.1 (preview builds only): calculation with real premiums, health questions, real Live Connect.
+    void import('@/scripts/quote-trial-v6').then((m) => m.startLiveV61(pricing, q));
   }
   const contactForm = $<HTMLFormElement>('[data-qf-contact]');
   const firstInput = $<HTMLInputElement>('#qf-first');
@@ -456,7 +457,7 @@ if (root) {
     // Randy (December 2026): the video opens five seconds after the results show, if they still do.
     // Quote Access Funnel V1.0: on /get-rates/ and /free-quote/ only after the access code unlocks the rates.
     const openIntro = () => intro.open(() => resultsTitle.focus({ preventScroll: true }), () => current === 7);
-    if (gate && TRIAL_ARROW) startTrialFlow(leadId, quote.age, phoneInput.value, gateInfo(phoneInput.value, quote));
+    if (gate && TRIAL_ARROW) startTrialFlow(leadId, quote, phoneInput.value, gateInfo(phoneInput.value, quote));
     else if (gate) gate.start(leadId, quoteRef(quote.age, phoneInput.value), openIntro, gateInfo(phoneInput.value, quote));
     else openIntro();
   });
@@ -1177,10 +1178,8 @@ if (root) {
         gate?.setSmsConsent(r.body.smsConsent === true);
         if (gate && previewKind === 'v3') {
           const q = r.body.quote as PriceQuote;
-          const { trialProspect, startTrialV3 } = await import('@/scripts/quote-trial-v3');
-          const p = trialProspect(q.age);
-          visitorName = p.name;
-          gate.start('preview-v3', quoteRef(q.age, p.phone), () => startTrialV3(funnelPhone), gateInfo(p.phone, q, p.state), { v3: true });
+          // V6.1 (preview builds only): the sample quote runs the Live Connect V6.1 flow.
+          startTrialFlow('preview-v3', q, '', {});
           return;
         }
         if (gate) gate.start(`preview-${previewKind}`, quoteRef((r.body.quote as PriceQuote).age, r.body.contact?.phone), openPreview, gateInfo(r.body.contact?.phone, r.body.quote as PriceQuote, String(r.body.contact?.state ?? r.body.state ?? '')));
@@ -1220,7 +1219,7 @@ if (root) {
       const q = quoteReady() ?? (body.quote as PriceQuote);
       unlock(q, body.testMode, body.expiresAt);
       gate?.setSmsConsent(body.smsConsent === true);
-      if (gate && TRIAL_ARROW) startTrialFlow(leadId, q.age, String(body.contact?.phone ?? ''), gateInfo(body.contact?.phone, q, String(body.contact?.state ?? body.state ?? '')));
+      if (gate && TRIAL_ARROW) startTrialFlow(leadId, q, String(body.contact?.phone ?? ''), gateInfo(body.contact?.phone, q, String(body.contact?.state ?? body.state ?? '')));
       else gate?.start(leadId, quoteRef(q.age, body.contact?.phone), () => {}, gateInfo(body.contact?.phone, q, String(body.contact?.state ?? body.state ?? '')));
       return;
     }
