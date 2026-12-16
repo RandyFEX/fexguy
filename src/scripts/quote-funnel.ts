@@ -31,7 +31,9 @@ import { createAccessGate, quoteRef, type QxQuote } from '@/scripts/quote-access
 // ?preview=video: the same sample, with the video overlay opened on every load.
 declare const __FF_PREVIEW_TOOLS__: boolean;
 /** V4.2 trial: false in production builds, so the live funnel keeps its approved arrow sequence. */
-const TRIAL_ARROW = typeof __FF_PREVIEW_TOOLS__ !== 'undefined' && __FF_PREVIEW_TOOLS__;
+// Live Connect V6.1 (Randy, December 2026: production approved): /get-rates/ and /free-quote/ run the V6.1 flow after the
+// contact form (src/scripts/quote-trial-v6.ts) instead of the access-code sequence; the invitation's auto-start stays off.
+const TRIAL_ARROW = true;
 const previewKind = previewRequest();
 // ?preview=v3: Quote Funnel V3.0 trial (preview builds only; src/scripts/quote-trial-v3.ts). Live Connect stays off.
 // V4.3: in preview builds the real contact-form journey runs the approved V4.x trial flow too (never in production).

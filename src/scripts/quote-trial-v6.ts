@@ -1,5 +1,5 @@
-// Funeral Funds Live Connect V6.1 (Randy, December 2026): PREVIEW BUILDS ONLY (loaded from quote-funnel.ts when
-// __FF_PREVIEW_TOOLS__). Real premiums from the existing pricing API for $25,000 down to $5,000, shown as anonymous
+// Funeral Funds Live Connect V6.1 (Randy, December 2026): production (approved December 2026), loaded from
+// quote-funnel.ts on /get-rates/ and /free-quote/. Real premiums from the existing pricing API for $25,000 down to $5,000, shown as anonymous
 // Company 1-13 (each carrier keeps its number), three health questions (kept only in this tab's sessionStorage; never
 // sent to analytics, ad platforms, URLs or logs), then the real Live Connect presence check: an available agent gets the
 // existing browser call (createLiveCall), otherwise click-to-call 888-656-4648. No access code.

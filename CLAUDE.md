@@ -2017,6 +2017,20 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   pages apart by page path (no new events). Start New Quote stays on the
   page it was used on.
 
+## Live Connect V6.1 (Randy, December 2026; production)
+
+- /get-rates/ and /free-quote/ (QuoteFunnelPage, fb): after the contact form, no access code. "Creating 13 Estimated
+  Quotes" with seven checkmarked steps; the visitor's real premiums (POST /api/price-explorer/, one request per
+  coverage) for $25,000, $20,000, $15,000, $10,000 and $5,000, about 1 second each, as anonymous "Company N:" rows (one
+  number per product for every coverage; a coverage the product can't price exactly, e.g. Colonial Penn's units, shows
+  "Not available"); then "Wait! Let's Check One More Thing." with three Yes/No questions (Yes red, No green; answers kept
+  only in the tab's sessionStorage `ff:v61-health`, never sent anywhere); then "Your Estimated Rates Are Ready!": with a
+  logged-in AND available agent (Live Connect presence, checked on arrival and again on the click) the CONNECT TO A
+  LICENSED PRICING SPECIALIST button starts the existing Live Connect browser call (`createLiveCall` in
+  src/scripts/live-connect.ts); otherwise 888-656-4648 and CLICK TO CALL (tel:+18886564648). A disclosure line sits under
+  the submit button. Code: src/components/quote/QuoteLiveV61.astro, src/scripts/quote-trial-v6.ts. The 7-second
+  invitation and the access-code sequence don't run on these pages; the V3-V5 trial pieces stay preview-only.
+
 ## Personalized quote vCard (Randy, November 2026)
 
 - **Card refinements V1.0 (Randy, November 2026; updates Card V1.1):** under
