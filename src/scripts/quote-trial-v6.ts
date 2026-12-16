@@ -183,7 +183,12 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
     readyH.textContent = s === 'available' ? "We're Automatically Connecting You to a Licensed Pricing Specialist" : 'Your 65 Estimated Rates Are Ready!';
   };
   // "Don't hang up" shows while the call is being set up (microphone, connecting, ringing).
-  window.setInterval(() => { connecting.hidden = !['mic', 'connecting', 'ringing'].includes(call.phase()); }, 300);
+  window.setInterval(() => {
+    const show = ['mic', 'connecting', 'ringing'].includes(call.phase());
+    // Brought into view above the call bar at the bottom of the screen when it first appears.
+    if (show && connecting.hidden) window.setTimeout(() => connecting.scrollIntoView({ block: 'center', behavior: 'smooth' }), 50);
+    connecting.hidden = !show;
+  }, 300);
   let shown = false;
   async function showReady() {
     if (shown) return;
