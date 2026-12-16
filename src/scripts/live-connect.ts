@@ -18,7 +18,8 @@ const ACTIVE: Phase[] = ['mic', 'connecting', 'ringing', 'connected'];
 const DONE: Phase[] = ['declined', 'unanswered', 'failed', 'ended'];
 
 // Only the quote pages (not /apply/); the server refuses it in production unless the owner turns it on.
-const results = document.querySelector('[data-live-connect]') ? document.querySelector<HTMLElement>('.qf-results') : null;
+// Quote Funnel V3.0 trial (preview, ?preview=v3): the trial runs its own simulated invitation; no real presence or calls.
+const results = document.querySelector('[data-live-connect]') && document.documentElement.dataset.ffTrial !== 'v3' ? document.querySelector<HTMLElement>('.qf-results') : null;
 if (results) init(results);
 
 function init(results: HTMLElement) {
@@ -29,13 +30,6 @@ function init(results: HTMLElement) {
   let invited = false;
   let shown = false;
   let dismissed = false;
-  let phase: Phase = 'idle';
-  let callId: string | null = null;
-  let since = 0;
-  let muted = false;
-  let rtc: { disconnect: () => void } | null = null;
-  let local: RtcCall | null = null;
-  let ring: ReturnType<typeof tone> | null = null;
   let disabled = false;
 
   window.addEventListener('ff:lc-quotes', (e) => {
@@ -49,23 +43,17 @@ function init(results: HTMLElement) {
   new MutationObserver(check).observe(results, { attributes: true, attributeFilter: ['data-gate', 'hidden'] });
   check();
 
-  async function api(action: string, extra: Record<string, unknown> = {}) {
-    const r = await fetch('/api/live-connect/', { method: 'POST', headers: jsonHeaders(), credentials: 'same-origin', cache: 'no-store', body: JSON.stringify({ action, ...extra }) });
-    return { ok: r.ok, status: r.status, j: (await r.json().catch(() => ({}))) as Record<string, any> };
-  }
+  const call = createLiveCall();
+  const phase = () => call.phase();
 
   function start() {
     started = true;
     openAt = Date.now();
     void beat(true);
-    setInterval(() => { if (!disabled && !ACTIVE.includes(phase)) void beat(); }, 8000);
-    setInterval(() => { if (!disabled && ACTIVE.includes(phase)) void beat(); }, 2000);
+    setInterval(() => { if (!disabled && !ACTIVE.includes(phase())) void beat(); }, 8000);
+    setInterval(() => { if (!disabled && ACTIVE.includes(phase())) void beat(); }, 2000);
     // At 7 seconds the latest availability answer decides at once (no wait for another request); a fresh check follows.
     setTimeout(() => { if (disabled) return; maybeInvite(); void beat(); }, DELAY_MS);
-    setInterval(() => { if (phase === 'connected') render(); }, 1000);
-    window.addEventListener('pagehide', () => {
-      if (callId) fetch('/api/live-connect/', { method: 'POST', headers: jsonHeaders(), credentials: 'same-origin', keepalive: true, body: JSON.stringify({ action: 'hangup', callId }) }).catch(() => {});
-    });
   }
 
   async function beat(first = false) {
@@ -77,18 +65,13 @@ function init(results: HTMLElement) {
     const wasInvited = invited;
     invited = !!r.j.invited;
     if (invited && !wasInvited) dismissed = false; // an agent's personal invitation shows again
-    const st = r.j.call?.state as string | undefined;
-    if (st && callId && r.j.call.id === callId) {
-      if (st === 'ringing' && phase === 'connecting') { setPhase('ringing'); ring?.start(); }
-      if (st === 'connected' && phase !== 'connected') { ring?.stop(); since = Date.now(); setPhase('connected'); }
-      if (DONE.includes(st as Phase) && ACTIVE.includes(phase)) { cleanup(); setPhase(st as Phase); }
-    }
+    call.applyPresence(r.j);
     maybeInvite();
   }
 
   function maybeInvite() {
     const due = (available && Date.now() - openAt >= DELAY_MS) || invited;
-    if (due && !dismissed && phase === 'idle' && ratesVisible() && !modal.isConnected) {
+    if (due && !dismissed && phase() === 'idle' && ratesVisible() && !modal.isConnected) {
       showModal();
       if (!shown) { shown = true; void api('event', { event: 'invite_shown' }).catch(() => null); }
     }
@@ -121,14 +104,50 @@ function init(results: HTMLElement) {
   modal.addEventListener('click', (e) => { if (e.target === modal) dismiss(); });
   modal.querySelector('[data-lc-close]')!.addEventListener('click', dismiss);
   modal.querySelector('[data-lc-continue]')!.addEventListener('click', dismiss);
-  modal.querySelector('[data-lc-talk]')!.addEventListener('click', () => { hideModal(); void talkNow(); });
+  modal.querySelector('[data-lc-talk]')!.addEventListener('click', () => { hideModal(); void call.talkNow(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal.isConnected) dismiss(); });
 
   function showModal() { document.body.appendChild(modal); modal.querySelector<HTMLElement>('.ff-lc-card')?.focus({ preventScroll: true }); }
   function hideModal() { modal.remove(); }
   function dismiss() { dismissed = true; hideModal(); }
 
-  // ---- Call ----
+}
+
+async function api(action: string, extra: Record<string, unknown> = {}) {
+  const r = await fetch('/api/live-connect/', { method: 'POST', headers: jsonHeaders(), credentials: 'same-origin', cache: 'no-store', body: JSON.stringify({ action, ...extra }) });
+  return { ok: r.ok, status: r.status, j: (await r.json().catch(() => ({}))) as Record<string, any> };
+}
+
+/** Presence for this verified quote session (V6.1 preview reuses it): available only when the agent is logged in AND available. */
+export async function livePresence(profile: Record<string, unknown> = {}): Promise<'available' | 'unavailable'> {
+  const r = await api('presence', { profile }).catch(() => null);
+  return r?.ok && !r.j.disabled && r.j.available ? 'available' : 'unavailable';
+}
+
+/** The real browser call (Telnyx WebRTC through the Dialer) and its status bar; shared by the invitation and V6.1. */
+export function createLiveCall(opts: { poll?: () => Record<string, unknown> } = {}) {
+  let phase: Phase = 'idle';
+  let callId: string | null = null;
+  let since = 0;
+  let muted = false;
+  let rtc: { disconnect: () => void } | null = null;
+  let local: RtcCall | null = null;
+  let ring: ReturnType<typeof tone> | null = null;
+  setInterval(() => { if (phase === 'connected') render(); }, 1000);
+  // V6.1: a page without the invitation's heartbeat follows the call state itself (every 2 s while a call is active).
+  if (opts.poll) setInterval(() => { if (ACTIVE.includes(phase)) void api('presence', { profile: opts.poll!() }).then((r) => { if (r.ok) applyPresence(r.j); }).catch(() => null); }, 2000);
+  window.addEventListener('pagehide', () => {
+    if (callId) fetch('/api/live-connect/', { method: 'POST', headers: jsonHeaders(), credentials: 'same-origin', keepalive: true, body: JSON.stringify({ action: 'hangup', callId }) }).catch(() => {});
+  });
+  function applyPresence(j: Record<string, any>) {
+    const st = j.call?.state as string | undefined;
+    if (st && callId && j.call.id === callId) {
+      if (st === 'ringing' && phase === 'connecting') { setPhase('ringing'); ring?.start(); }
+      if (st === 'connected' && phase !== 'connected') { ring?.stop(); since = Date.now(); setPhase('connected'); }
+      if (DONE.includes(st as Phase) && ACTIVE.includes(phase)) { cleanup(); setPhase(st as Phase); }
+    }
+  }
+
   const bar = el('div', 'ff-lc-bar');
   bar.setAttribute('role', 'status');
   bar.setAttribute('aria-live', 'polite');
@@ -225,12 +244,13 @@ function init(results: HTMLElement) {
   }
   function hangUp() { if (callId) void api('hangup', { callId }).catch(() => null); cleanup(); setPhase('ended'); }
   function toggleMute() { if (!local) return; if (muted) local.unmuteAudio(); else local.muteAudio(); muted = !muted; render(); }
+  return { talkNow, applyPresence, phase: () => phase };
 }
 
 function el(tag: string, cls: string) { const e = document.createElement(tag); e.className = cls; return e; }
 
 /** Microphone permission, asked from the click itself (tracks released at once; the call opens its own). */
-async function askMicrophone(): Promise<'ok' | 'denied' | 'error'> {
+export async function askMicrophone(): Promise<'ok' | 'denied' | 'error'> {
   try {
     const s = await navigator.mediaDevices.getUserMedia({ audio: true });
     s.getTracks().forEach((t) => t.stop());
@@ -242,7 +262,7 @@ async function askMicrophone(): Promise<'ok' | 'denied' | 'error'> {
 }
 
 /** US ringback (440+480 Hz, 2 s on / 4 s off), Web Audio (no files). Created from the click. */
-function tone() {
+export function tone() {
   const Ctx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
   const ctx = new Ctx();
   const gain = ctx.createGain(); gain.gain.value = 0; gain.connect(ctx.destination);
@@ -255,7 +275,7 @@ function tone() {
   };
 }
 
-function injectStyles() {
+export function injectStyles() {
   const s = document.createElement('style');
   s.textContent = `
   @keyframes ff-lc-fade { from { opacity: 0; } to { opacity: 1; } }

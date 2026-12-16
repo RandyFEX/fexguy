@@ -19,6 +19,9 @@ import HeaderPhone from '@/components/HeaderPhone.astro';
 import GenderChoice from '@/components/quote/GenderChoice.astro';
 import ApplicationQuestions from '@/components/quote/ApplicationQuestions.astro';
 import QuoteAccess from '@/components/quote/QuoteAccess.astro';
+import QuoteTrialV3 from '@/components/quote/QuoteTrialV3.astro';
+import QuoteLiveV61 from '@/components/quote/QuoteLiveV61.astro';
+declare const __FF_PREVIEW_TOOLS__: boolean;
 import { PAGE_PHONES } from '@/config/phones';
 import { US_STATES } from '@/lib/lead/lead-form';
 import { AGES, COVERAGE } from '../../../server/rates/pricing-categories.js';
@@ -221,12 +224,13 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
               <div class="qf-split">
                 <button class="btn qf-btn-cta qf-split__sec qf-split__left" type="submit" aria-describedby="qf-disclosure" data-qf-submit><span class="qf-split__step">STEP 1: CLICK HERE</span><span class="qf-split__main">CALCULATE 13 PRICES</span></button>
                 <label class="qf-split__sec qf-split__right" for="qf-sms-consent">
-                  <span class="qf-split__step">STEP 2: CHECK HERE</span>
+                  <span class="qf-split__step">STEP 2: {__FF_PREVIEW_TOOLS__ ? 'AUTHORIZE' : 'CHECK HERE'}</span>
                   <span class="qf-split__main qf-split__row"><input type="checkbox" id="qf-sms-consent" name="smsConsent" aria-describedby="qf-sms-label qf-sms-disclosure" data-qf-sms-consent /><span>TEXT ME</span></span>
                 </label>
                 <!-- V3.5.2: one continuous disclosure: the SMS consent (described by the checkbox) | the telephone consent
                      (described by the button), then the links on their own line. -->
                 <p class="qf-sms-disclosure qf-split__disc" data-qf-sms-para><span id="qf-sms-label">{SMS_CONSENT_LABEL}</span> <span id="qf-sms-disclosure">{SMS_DISCLOSURE_TEXT}</span> | <span id="qf-disclosure" data-qf-disclosure>{CONSENT_DISCLOSURE}</span></p>
+                {fb && <p class="qf-disclosure qf-split__disc" data-v61-note>Estimated rates are previewed online. Connecting with a licensed pricing specialist is the next step for a personalized rate review.</p>}
                 <p class="qf-disclosure qf-split__disc qf-split__links"><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a></p>
               </div>
               <svg class="qf-arrow" data-qf-arrow aria-hidden="true" focusable="false"><defs><marker id="qf-arrow-head" viewBox="0 0 12 12" refX="7" refY="6" markerWidth="4" markerHeight="4" markerUnits="strokeWidth" orient="auto"><path d="M0 0 12 6 0 12 3 6z" fill="#d32f2f" stroke="#fff" stroke-width="1" /></marker></defs><path class="qf-arrow__halo" data-qf-arrow-halo d="" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" /><path class="qf-arrow__path" data-qf-arrow-path d="" fill="none" stroke="#d32f2f" stroke-width="7" stroke-linecap="round" marker-end="url(#qf-arrow-head)" /></svg>
@@ -260,6 +264,8 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
         <section class="qf-step qf-results" data-step="7" data-locked="true" aria-labelledby="qf-s7" hidden>
           {/* Quote Access Funnel V1.0 (Randy, December 2026): status sequence and 3-digit access code, /get-rates/ and /free-quote/ only. */}
           {fb && <QuoteAccess phone={phone} />}
+          {fb && __FF_PREVIEW_TOOLS__ && <QuoteTrialV3 phone={phone} />}
+          {fb && <QuoteLiveV61 />}
           <!-- Layout V1.1 (Randy, November 2026): the call line and the countdown share one compact row. -->
           <div class="qf-results-top">
             <h2 class="qf-q visually-hidden" id="qf-s7" tabindex="-1" data-qf-results-title>Your quote results</h2>
