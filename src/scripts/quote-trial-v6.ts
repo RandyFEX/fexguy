@@ -95,8 +95,6 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
       list.replaceChildren(...names.map((n, k) => {
         const li = document.createElement('li');
         const p = price.get(n);
-        // The three lowest $25,000 rates (Company 1-3) stay green on every coverage; the rest are rose. No rate: plain.
-        if (p) li.className = k < 3 ? 'v61-low' : 'v61-high';
         li.innerHTML = `<span>Company ${k + 1}:</span>${p ? `<b>${money(p)}/mo</b>` : '<span class="na">Not available</span>'}`;
         return li;
       }));
