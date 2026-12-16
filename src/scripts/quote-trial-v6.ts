@@ -180,7 +180,7 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
   const connecting = $('[data-v61-connecting]');
   const state = (s: 'available' | 'unavailable') => {
     on.hidden = s !== 'available'; off.hidden = s === 'available';
-    readyH.textContent = s === 'available' ? "We're Automatically Connecting You to a Licensed Pricing Specialist" : 'Your 65 Estimated Rates Are Ready!';
+    readyH.innerHTML = s === 'available' ? '<span class="v61-dot" aria-hidden="true"></span> Pricing Specialist Available Now' : 'Your 65 Estimated Rates Are Ready!';
   };
   // "Don't hang up" shows while the call is being set up (microphone, connecting, ringing).
   window.setInterval(() => {
