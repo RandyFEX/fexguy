@@ -9,6 +9,9 @@ import { createLiveCall, livePresence, injectStyles } from '@/scripts/live-conne
 
 type Quote = { age: number; gender: string; tobacco: unknown };
 type Row = { name: string; price: number; coverage: number };
+// One identity per product (a carrier can have two plans, e.g. Aetna Preferred and Standard). The two cards are always
+// these engine products; the comparison rows name the same products by carrier and plan (rate class after a comma dropped).
+const CARD_KEY: Record<string, string> = { 'Aetna': 'Aetna|Preferred', 'Mutual of Omaha': 'Mutual of Omaha|Living Promise Level', 'Transamerica': 'Transamerica|FE Express Solution', 'Gerber Life': 'Gerber Life|Guaranteed Issue' };
 
 const COVERAGES = [25000, 20000, 15000, 10000, 5000];
 const SHOW_MS = 1000;
@@ -31,11 +34,13 @@ async function pricesFor(q: Quote, coverage: number): Promise<Row[] | null> {
       for (const c of j.categories ?? []) {
         if (c.status !== 'ok') continue;
         const car = (c.carriers ?? []).find(Boolean);
-        rows.push({ name: String(car?.carrier ?? c.label ?? ''), price: Number(c.monthlyPremium ?? c.premium), coverage: Number(c.coverage ?? coverage) });
+        const carrier = String(car?.carrier ?? '');
+        rows.push({ name: CARD_KEY[carrier] ?? `${carrier}|${car?.plan ?? c.label ?? ''}`, price: Number(c.monthlyPremium ?? c.premium), coverage: Number(c.coverage ?? coverage) });
       }
-      for (const x of j.comparison ?? []) rows.push({ name: String(x.carrier || x.name || ''), price: Number(x.monthlyPremium), coverage: Number(x.coverage ?? coverage) });
-      // Only a real premium for exactly this coverage counts; anything else shows "Not available".
-      return rows.filter((x) => x.name && Number.isFinite(x.price) && x.price > 0 && x.coverage === coverage);
+      for (const x of j.comparison ?? []) rows.push({ name: `${x.name || x.carrier || ''}|${x.label || String(x.classification ?? '').split(',')[0]}`, price: Number(x.monthlyPremium), coverage: Number(x.coverage ?? coverage) });
+      // Every product keeps its Company number; only a real premium for exactly this coverage is shown, anything else
+      // (e.g. Colonial Penn's whole units buying a different amount) shows "Not available".
+      return rows.filter((x) => x.name !== '|').map((x) => (Number.isFinite(x.price) && x.price > 0 && x.coverage === coverage ? x : { ...x, price: 0 }));
     } catch { /* retried */ }
   }
   return null;
@@ -75,9 +80,9 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
     const byCov = all as Row[][];
     // Company numbers: ascending $25,000 premium, then any carrier without a $25,000 rate (by name). Stable for every coverage.
     const names: string[] = [];
-    for (const r of [...byCov[0]].sort((a, b) => a.price - b.price)) if (!names.includes(r.name)) names.push(r.name);
+    for (const r of byCov[0].filter((x) => x.price > 0).sort((a, b) => a.price - b.price)) if (!names.includes(r.name)) names.push(r.name);
     const rest = new Set<string>();
-    byCov.slice(1).forEach((rows) => rows.forEach((r) => { if (!names.includes(r.name)) rest.add(r.name); }));
+    byCov.forEach((rows) => rows.forEach((r) => { if (!names.includes(r.name)) rest.add(r.name); }));
     names.push(...[...rest].sort());
     setStep(0, 'done');
     setStep(1, 'active');
@@ -85,7 +90,7 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
     setStep(1, 'done');
     for (let i = 0; i < COVERAGES.length; i++) {
       setStep(i + 2, 'active');
-      const price = new Map(byCov[i].map((r) => [r.name, r.price]));
+      const price = new Map(byCov[i].filter((r) => r.price > 0).map((r) => [r.name, r.price]));
       cov.textContent = `$${COVERAGES[i].toLocaleString('en-US')} Coverage`;
       list.replaceChildren(...names.map((n, k) => {
         const li = document.createElement('li');
