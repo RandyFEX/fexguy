@@ -38,9 +38,9 @@ async function pricesFor(q: Quote, coverage: number): Promise<Row[] | null> {
         rows.push({ name: CARD_KEY[carrier] ?? `${carrier}|${car?.plan ?? c.label ?? ''}`, price: Number(c.monthlyPremium ?? c.premium), coverage: Number(c.coverage ?? coverage) });
       }
       for (const x of j.comparison ?? []) rows.push({ name: `${x.name || x.carrier || ''}|${x.label || String(x.classification ?? '').split(',')[0]}`, price: Number(x.monthlyPremium), coverage: Number(x.coverage ?? coverage) });
-      // Every product keeps its Company number; only a real premium for exactly this coverage is shown, anything else
-      // (e.g. Colonial Penn's whole units buying a different amount) shows "Not available".
-      return rows.filter((x) => x.name !== '|').map((x) => (Number.isFinite(x.price) && x.price > 0 && x.coverage === coverage ? x : { ...x, price: 0 }));
+      // Every product keeps its Company number. A premium buying at least this coverage is shown (Colonial Penn: the
+      // fewest whole units reaching it, Randy); a product that can't reach it (age or plan limits) shows "Not available".
+      return rows.filter((x) => x.name !== '|').map((x) => (Number.isFinite(x.price) && x.price > 0 && x.coverage >= coverage ? x : { ...x, price: 0 }));
     } catch { /* retried */ }
   }
   return null;
