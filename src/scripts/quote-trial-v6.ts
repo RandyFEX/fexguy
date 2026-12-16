@@ -16,6 +16,8 @@ const CARD_KEY: Record<string, string> = { 'Aetna': 'Aetna|Preferred', 'Mutual o
 const COVERAGES = [25000, 20000, 15000, 10000, 5000];
 const SHOW_MS = 1000;
 const STEP_MS = 700;
+/** "Checking 13 insurance companies" runs at least this long so the logos can be seen (Randy: 7 seconds). */
+const CHECK_MS = 7000;
 const HEALTH_KEY = 'ff:v61-health';
 
 const money = (n: number) => `$${n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
@@ -89,14 +91,18 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
     tick();
     logoTimer = window.setInterval(tick, 420);
   }
-  /** "Would you like us to compare them all?": Yes (green) runs the five lists, No (red) skips to the health questions. */
-  const askCompare = () => new Promise<boolean>((resolve) => {
+  /** "Yes, Compare All 65" (green) continues; No (red) shows the phone line and waits there until they tap Yes. */
+  const askCompare = () => new Promise<void>((resolve) => {
     compare.hidden = false;
+    const noLine = compare.querySelector<HTMLElement>('[data-v61-compare-no]')!;
     compare.querySelectorAll<HTMLButtonElement>('[data-v61-compare-answer]').forEach((b) => {
       b.onclick = () => {
         compare.querySelectorAll('[data-v61-compare-answer]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        const yes = b.dataset.v61CompareAnswer === 'yes';
+        noLine.hidden = yes;
+        if (!yes) return;
         compare.querySelectorAll<HTMLButtonElement>('button').forEach((x) => (x.disabled = true));
-        window.setTimeout(() => { compare.hidden = true; resolve(b.dataset.v61CompareAnswer === 'yes'); }, 600);
+        window.setTimeout(() => { compare.hidden = true; resolve(); }, 600);
       };
     });
   });
@@ -112,7 +118,7 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
     compare.hidden = true;
     logosOn(true);
     setStep(0, 'active');
-    const [all] = await Promise.all([Promise.all(COVERAGES.map((c) => pricesFor(quote, c))), wait(STEP_MS)]);
+    const [all] = await Promise.all([Promise.all(COVERAGES.map((c) => pricesFor(quote, c))), wait(CHECK_MS)]);
     if (all.some((x) => x === null)) { logosOn(false); steps[0].dataset.state = 'waiting'; err.hidden = false; return; }
     const byCov = all as Row[][];
     // Company numbers: ascending $25,000 premium, then any carrier without a $25,000 rate (by name). Stable for every coverage.
@@ -122,12 +128,10 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
     byCov.forEach((rows) => rows.forEach((r) => { if (!names.includes(r.name)) rest.add(r.name); }));
     names.push(...[...rest].sort());
     setStep(0, 'done');
+    await askCompare(); // the logos keep rotating while the question is shown
     setStep(1, 'active');
     await wait(STEP_MS);
     setStep(1, 'done');
-    logosOn(false);
-    if (!(await askCompare())) { showHealth(); return; }
-    logosOn(true);
     for (let i = 0; i < COVERAGES.length; i++) {
       setStep(i + 2, 'active');
       const price = new Map(byCov[i].filter((r) => r.price > 0).map((r) => [r.name, r.price]));
@@ -172,7 +176,19 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
   const on = $('[data-v61-on]');
   const off = $('[data-v61-off]');
   const connect = $<HTMLButtonElement>('[data-v61-connect]');
-  const state = (s: 'available' | 'unavailable') => { on.hidden = s !== 'available'; off.hidden = s === 'available'; };
+  const readyH = $('[data-v61-ready-h]');
+  const connecting = $('[data-v61-connecting]');
+  const state = (s: 'available' | 'unavailable') => {
+    on.hidden = s !== 'available'; off.hidden = s === 'available';
+    readyH.innerHTML = s === 'available' ? '<span class="v61-dot" aria-hidden="true"></span> Pricing Specialist Available Now' : 'Your 65 Estimated Rates Are Ready!';
+  };
+  // "Don't hang up" shows while the call is being set up (microphone, connecting, ringing).
+  window.setInterval(() => {
+    const show = ['mic', 'connecting', 'ringing'].includes(call.phase());
+    // Brought into view above the call bar at the bottom of the screen when it first appears.
+    if (show && connecting.hidden) window.setTimeout(() => connecting.scrollIntoView({ block: 'center', behavior: 'smooth' }), 50);
+    connecting.hidden = !show;
+  }, 300);
   let shown = false;
   async function showReady() {
     if (shown) return;
@@ -183,6 +199,9 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
     ready.hidden = false;
     root.scrollIntoView({ block: 'start', behavior: 'smooth' });
     $('#v61-ready-h').focus({ preventScroll: true });
+    // Randy: with an agent available the call starts automatically (the browser then asks for the microphone);
+    // the button stays as the way to start it again if the browser or the visitor stops it.
+    if (s === 'available') void call.talkNow();
   }
   connect.addEventListener('click', async () => {
     if (call.phase() !== 'idle' && !['declined', 'unanswered', 'failed', 'ended', 'mic-denied'].includes(call.phase())) return;

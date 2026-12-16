@@ -19,6 +19,7 @@ const logos = [
   'wall/lincoln-heritage.svg', 'wall/physicians-mutual.png', 'wall/trustage.svg', 'wall/aarp.svg', 'wall/state-farm.svg',
   'wall/allstate.svg', 'wall/aaa.svg',
 ].map((f) => `/images/carriers/${f}`);
+const arrow = (dir: 'r' | 'l') => `<svg class="v61-arrow v61-arrow--${dir}" viewBox="0 0 48 28" width="48" height="28" aria-hidden="true" focusable="false"><g transform="${dir === 'l' ? 'translate(48 0) scale(-1 1)' : ''}"><path class="v61-arrow__halo" d="M5 14H30" stroke="#fff" stroke-width="11" stroke-linecap="round" fill="none"/><path class="v61-arrow__shaft" d="M5 14H30" stroke="#d32f2f" stroke-width="8" stroke-linecap="round" fill="none"/><path class="v61-arrow__head" d="M27 3 45 14 27 25 31 14z" fill="#d32f2f" stroke="#fff" stroke-width="1.5"/></g></svg>`;
 const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>';
 ---
 
@@ -37,11 +38,12 @@ const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor
       {logos.map((src) => <img src={src} alt="" width="120" height="48" decoding="async" hidden />)}
     </div>
     <fieldset class="v61-q v61-compare" data-v61-compare hidden>
-      <legend class="v61-q__text"><span class="v61-compare__lead">We've found 65 rates from 13 insurance companies.</span> Would you like us to compare them all to earn your business?</legend>
+      <legend class="v61-q__text"><span class="v61-compare__lead">We found 65 rates.</span> We recommend you let us compare all 65 to earn your business.</legend>
       <div class="v61-q__btns">
-        <button type="button" class="v61-yn" data-v61-compare-answer="yes" aria-pressed="false">Yes</button>
+        <button type="button" class="v61-yn" data-v61-compare-answer="yes" aria-pressed="false">Yes, Compare All 65</button>
         <button type="button" class="v61-yn" data-v61-compare-answer="no" aria-pressed="false">No</button>
       </div>
+      <p class="v61-q__note" data-v61-compare-no hidden>Call <a href="tel:+18886564648">888-656-4648</a> at a time that's convenient for you.</p>
     </fieldset>
     <div class="v61-preview" data-v61-preview hidden aria-live="polite">
       <p class="v61-cov" data-v61-cov></p>
@@ -51,8 +53,7 @@ const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor
   </section>
 
   <section class="v61-screen" data-v61-health aria-labelledby="v61-health-h" hidden>
-    <h2 class="v61-h" id="v61-health-h" tabindex="-1">Wait! Let's Check One More Thing.</h2>
-    <p class="v61-text">We've calculated your 13 estimated rates. Let's answer three quick health questions to help determine your lowest qualifying rate.</p>
+    <h2 class="v61-h" id="v61-health-h" tabindex="-1">3 Quick Questions to Determine Your Lowest Qualifying Rate.</h2>
     {['Do you currently take any prescription medications?', 'Have you been treated by a doctor for any health conditions in the past 24 months?', 'Have you been hospitalized in the past five years?'].map((q, i) => (
       <fieldset class="v61-q" data-v61-q={i}>
         <legend class="v61-q__text">{q}</legend>
@@ -60,19 +61,17 @@ const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor
           <button type="button" class="v61-yn" data-v61-answer="yes" aria-pressed="false">Yes</button>
           <button type="button" class="v61-yn" data-v61-answer="no" aria-pressed="false">No</button>
         </div>
-        <p class="v61-q__note" data-v61-yesnote hidden>No problem. Just mention this to your agent.</p>
+        <p class="v61-q__note v61-q__note--red" data-v61-yesnote hidden>Please mention this to the agent we'll connect you with.</p>
       </fieldset>
     ))}
   </section>
 
   <section class="v61-screen" data-v61-ready aria-labelledby="v61-ready-h" hidden>
-    <p class="v61-count">We just calculated 65 rate opportunities for you.</p>
-    <h2 class="v61-h" id="v61-ready-h" tabindex="-1">Your Estimated Rates Are Ready!</h2>
-    <p class="v61-text">Your estimated rates have been calculated for multiple coverage amounts.</p>
+    <h2 class="v61-h" id="v61-ready-h" tabindex="-1" data-v61-ready-h>Your 65 Estimated Rates Are Ready!</h2>
     <div data-v61-on hidden>
-      <p class="v61-text">Connect with a licensed pricing specialist to determine your lowest qualifying rate based on your health history.</p>
-      <p class="v61-avail"><span class="v61-dot" aria-hidden="true"></span>Pricing specialist available now</p>
-      <button type="button" class="v61-btn" data-v61-connect><Fragment set:html={icon} /><span>CONNECT TO A LICENSED PRICING SPECIALIST</span></button>
+      <p class="v61-sub">We'll answer all your questions. No purchase necessary.</p>
+      <button type="button" class="v61-btn" data-v61-connect><Fragment set:html={icon} /><span>WE'RE AUTOMATICALLY CONNECTING YOU TO A LICENSED PRICING SPECIALIST</span><Fragment set:html={icon} /></button>
+      <p class="v61-connecting" data-v61-connecting hidden><Fragment set:html={arrow('r')} /><span>Don't hang up your phone. Allow access to your phone microphone.</span><Fragment set:html={arrow('l')} /></p>
     </div>
     <div data-v61-off hidden>
       <p class="v61-text">Call Funeral Funds during business hours to speak with a licensed pricing specialist and determine your lowest qualifying rate based on your health history.</p>
@@ -88,7 +87,6 @@ const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor
   .v61[hidden], .v61-screen[hidden], .v61 [hidden] { display: none !important; }
   .v61 { max-width: 30rem; margin: 0 auto; padding: 0 0 var(--space-6); color: #1f2926; text-align: center; }
   .v61-h { margin: 0 0 var(--space-4); font-size: 1.75rem; line-height: 1.2; font-weight: 800; color: #173f35; }
-  .v61-count { margin: 0 0 var(--space-3); font-size: 1.25rem; line-height: 1.3; font-weight: 800; color: #2e7d32; }
   .v61-text { margin: 0 0 var(--space-4); font-size: 1.1875rem; line-height: 1.45; }
   .v61-steps { list-style: none; margin: 0 auto var(--space-4); padding: 0; max-width: 22rem; display: grid; gap: 0.5rem; }
   .v61-step { display: flex; align-items: center; gap: 0.625rem; font-size: 1.125rem; font-weight: 600; color: #173f35; text-align: left; }
@@ -124,8 +122,27 @@ const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor
   @keyframes v61-blip { from { opacity: 0; transform: scale(0.6); } 60% { opacity: 1; transform: scale(1.12); } to { opacity: 1; transform: scale(1); } }
   @media (max-width: 39.99rem) { .v61-logos { gap: var(--space-2); } .v61-logos img { width: 4.5rem; height: 1.875rem; } }
   @media (prefers-reduced-motion: reduce) { .v61-logos img.is-in { animation: none; } }
+  .v61-compare .v61-yn { font-size: 1.1875rem; line-height: 1.2; padding: 0.375rem 0.5rem; }
+  .v61-q__note a { color: #173f35; white-space: nowrap; }
+  .v61-q__note--red { color: #b91c1c; font-size: 0.875rem; font-weight: 400; }
+  .v61-ready-sub { margin: 0 0 var(--space-3); font-size: 1.25rem; font-weight: 800; color: #2e7d32; }
+  .v61-sub { margin: 0 0 var(--space-3); font-size: 1.0625rem; font-weight: 600; color: #173f35; }
+  .v61-connecting { display: flex; align-items: center; justify-content: center; gap: 0.75rem; margin: var(--space-3) 0 0; font-size: 1.125rem; line-height: 1.35; font-weight: 800; color: #b91c1c; }
+  .v61-connecting[hidden] { display: none; }
+  .v61-screen[data-v61-ready] { padding-bottom: 8rem; }
+  .v61-connecting :global(.v61-arrow) { flex: none; width: 3rem; height: 1.75rem; overflow: visible; }
+  .v61-connecting :global(.v61-arrow--r) { animation: v61-lunge-r 0.28s ease-in-out infinite alternate; }
+  .v61-connecting :global(.v61-arrow--l) { animation: v61-lunge-l 0.28s ease-in-out infinite alternate; }
+  .v61-connecting :global(.v61-arrow__shaft) { animation: v61-flash 0.36s steps(1) infinite; }
+  .v61-connecting :global(.v61-arrow__head) { animation: v61-flash-fill 0.36s steps(1) infinite; }
+  @keyframes v61-lunge-r { from { transform: translateX(-6px); filter: drop-shadow(0 0 2px rgba(211, 47, 47, 0.6)); } to { transform: translateX(6px); filter: drop-shadow(0 0 10px rgba(255, 214, 0, 1)) drop-shadow(0 0 4px rgba(211, 47, 47, 1)); } }
+  @keyframes v61-lunge-l { from { transform: translateX(6px); filter: drop-shadow(0 0 2px rgba(211, 47, 47, 0.6)); } to { transform: translateX(-6px); filter: drop-shadow(0 0 10px rgba(255, 214, 0, 1)) drop-shadow(0 0 4px rgba(211, 47, 47, 1)); } }
+  @keyframes v61-flash { 0% { stroke: #d32f2f; } 50% { stroke: #ffd600; } }
+  @keyframes v61-flash-fill { 0% { fill: #d32f2f; } 50% { fill: #ffd600; } }
+  @media (prefers-reduced-motion: reduce) { .v61-connecting :global(.v61-arrow--r), .v61-connecting :global(.v61-arrow--l) { animation-duration: 1.4s; } .v61-connecting :global(.v61-arrow__shaft), .v61-connecting :global(.v61-arrow__head) { animation: none; } }
+
   .v61-avail { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0 0 var(--space-3); font-size: 1rem; font-weight: 700; color: #173f35; }
-  .v61-dot { width: 0.75rem; height: 0.75rem; border-radius: 50%; background: #16a34a; box-shadow: 0 0 0 3px rgb(22 163 74 / 0.2); }
+  :global(.v61-dot) { display: inline-block; vertical-align: middle; margin-right: 0.25rem; width: 0.875rem; height: 0.875rem; border-radius: 50%; background: #16a34a; box-shadow: 0 0 0 3px rgb(22 163 74 / 0.2); }
   .v61-phone { margin: 0 0 var(--space-3); font-size: 2.25rem; font-weight: 800; }
   .v61-phone a { color: #173f35; text-decoration: none; }
   .v61-btn { display: flex; align-items: center; justify-content: center; gap: 0.75rem; width: 100%; min-height: 4rem; padding: 0.75rem 1rem; border: 0; border-radius: 0.75rem; background: #173f35; color: #fff; font: inherit; font-size: 1.25rem; line-height: 1.2; font-weight: 800; text-decoration: none; cursor: pointer; }
