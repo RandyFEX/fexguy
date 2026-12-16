@@ -89,14 +89,18 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
     tick();
     logoTimer = window.setInterval(tick, 420);
   }
-  /** "Would you like us to compare them all?": Yes (green) runs the five lists, No (red) skips to the health questions. */
-  const askCompare = () => new Promise<boolean>((resolve) => {
+  /** "Yes, Compare All 65" (green) continues; No (red) shows the phone line and waits there until they tap Yes. */
+  const askCompare = () => new Promise<void>((resolve) => {
     compare.hidden = false;
+    const noLine = compare.querySelector<HTMLElement>('[data-v61-compare-no]')!;
     compare.querySelectorAll<HTMLButtonElement>('[data-v61-compare-answer]').forEach((b) => {
       b.onclick = () => {
         compare.querySelectorAll('[data-v61-compare-answer]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        const yes = b.dataset.v61CompareAnswer === 'yes';
+        noLine.hidden = yes;
+        if (!yes) return;
         compare.querySelectorAll<HTMLButtonElement>('button').forEach((x) => (x.disabled = true));
-        window.setTimeout(() => { compare.hidden = true; resolve(b.dataset.v61CompareAnswer === 'yes'); }, 600);
+        window.setTimeout(() => { compare.hidden = true; resolve(); }, 600);
       };
     });
   });
@@ -122,12 +126,12 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
     byCov.forEach((rows) => rows.forEach((r) => { if (!names.includes(r.name)) rest.add(r.name); }));
     names.push(...[...rest].sort());
     setStep(0, 'done');
+    logosOn(false);
+    await askCompare();
+    logosOn(true);
     setStep(1, 'active');
     await wait(STEP_MS);
     setStep(1, 'done');
-    logosOn(false);
-    if (!(await askCompare())) { showHealth(); return; }
-    logosOn(true);
     for (let i = 0; i < COVERAGES.length; i++) {
       setStep(i + 2, 'active');
       const price = new Map(byCov[i].filter((r) => r.price > 0).map((r) => [r.name, r.price]));
