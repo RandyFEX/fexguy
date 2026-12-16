@@ -65,6 +65,41 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
   const cov = $('[data-v61-cov]');
   const list = $('[data-v61-list]');
   const err = $('[data-v61-error]');
+  const compare = $('[data-v61-compare]');
+  const logoImgs = [...root.querySelectorAll<HTMLImageElement>('[data-v61-logos] img')];
+  let logoTimer = 0;
+  // Logos rotate (up to 4 at once on phones' width, 5 on wider screens) while the rates are calculated.
+  function logosOn(on: boolean) {
+    window.clearInterval(logoTimer);
+    logoImgs.forEach((img) => { img.hidden = true; img.classList.remove('is-in'); img.style.order = ''; });
+    if (!on) return;
+    let next = 0;
+    const shown: HTMLImageElement[] = [];
+    const tick = () => {
+      if (shown.length >= (window.innerWidth < 640 ? 4 : 5)) { const old = shown.shift()!; old.hidden = true; old.classList.remove('is-in'); }
+      const img = logoImgs[next % logoImgs.length];
+      next += 1;
+      img.style.order = String(next);
+      img.hidden = false;
+      img.classList.remove('is-in');
+      void img.offsetWidth;
+      img.classList.add('is-in');
+      shown.push(img);
+    };
+    tick();
+    logoTimer = window.setInterval(tick, 420);
+  }
+  /** "Would you like us to compare them all?": Yes (green) runs the five lists, No (red) skips to the health questions. */
+  const askCompare = () => new Promise<boolean>((resolve) => {
+    compare.hidden = false;
+    compare.querySelectorAll<HTMLButtonElement>('[data-v61-compare-answer]').forEach((b) => {
+      b.onclick = () => {
+        compare.querySelectorAll('[data-v61-compare-answer]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        compare.querySelectorAll<HTMLButtonElement>('button').forEach((x) => (x.disabled = true));
+        window.setTimeout(() => { compare.hidden = true; resolve(b.dataset.v61CompareAnswer === 'yes'); }, 600);
+      };
+    });
+  });
   calc.hidden = false; health.hidden = true; ready.hidden = true;
   root.scrollIntoView({ block: 'start', behavior: 'smooth' });
 
@@ -74,9 +109,11 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
     err.hidden = true;
     steps.forEach((s) => (s.dataset.state = 'waiting'));
     preview.hidden = true;
+    compare.hidden = true;
+    logosOn(true);
     setStep(0, 'active');
     const [all] = await Promise.all([Promise.all(COVERAGES.map((c) => pricesFor(quote, c))), wait(STEP_MS)]);
-    if (all.some((x) => x === null)) { steps[0].dataset.state = 'waiting'; err.hidden = false; return; }
+    if (all.some((x) => x === null)) { logosOn(false); steps[0].dataset.state = 'waiting'; err.hidden = false; return; }
     const byCov = all as Row[][];
     // Company numbers: ascending $25,000 premium, then any carrier without a $25,000 rate (by name). Stable for every coverage.
     const names: string[] = [];
@@ -88,6 +125,9 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
     setStep(1, 'active');
     await wait(STEP_MS);
     setStep(1, 'done');
+    logosOn(false);
+    if (!(await askCompare())) { showHealth(); return; }
+    logosOn(true);
     for (let i = 0; i < COVERAGES.length; i++) {
       setStep(i + 2, 'active');
       const price = new Map(byCov[i].filter((r) => r.price > 0).map((r) => [r.name, r.price]));
@@ -102,6 +142,7 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
       await wait(SHOW_MS);
       setStep(i + 2, 'done');
     }
+    logosOn(false);
     showHealth();
   }
   $('[data-v61-retry]').onclick = () => void run();
@@ -117,8 +158,10 @@ export function startLiveV61(results: HTMLElement, quote: Quote) {
         b.onclick = () => {
           fs.querySelectorAll('[data-v61-answer]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
           answers[`q${fs.dataset.v61Q}`] = b.dataset.v61Answer!;
+          fs.querySelector<HTMLElement>('[data-v61-yesnote]')!.hidden = b.dataset.v61Answer !== 'yes';
           try { sessionStorage.setItem(HEALTH_KEY, JSON.stringify(answers)); } catch { /* private mode */ }
-          if (Object.keys(answers).length === 3) void showReady();
+          // A Yes shows the agent note; give it a moment to be read before the last question moves on.
+          if (Object.keys(answers).length === 3) window.setTimeout(() => void showReady(), b.dataset.v61Answer === 'yes' ? 1500 : 0);
         };
       });
     });

@@ -12,6 +12,13 @@ const steps = [
   'Comparing $10,000 coverage',
   'Comparing $5,000 coverage',
 ];
+// The funnel's existing logo files (Randy, December 2026: run the existing logos for now).
+const logos = [
+  'wall/mutual-of-omaha.png', 'cvs-aetna-logo.png', 'wall/transamerica.svg', 'wall/aflac.png', 'wall/gerber-life.png',
+  'wall/colonial-penn.png', 'wall/trinity-life.png', 'wall/family-benefit-life.png', 'wall/foresters.svg',
+  'wall/lincoln-heritage.svg', 'wall/physicians-mutual.png', 'wall/trustage.svg', 'wall/aarp.svg', 'wall/state-farm.svg',
+  'wall/allstate.svg', 'wall/aaa.svg',
+].map((f) => `/images/carriers/${f}`);
 const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>';
 ---
 
@@ -26,6 +33,16 @@ const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor
         </li>
       ))}
     </ol>
+    <div class="v61-logos" data-v61-logos aria-hidden="true">
+      {logos.map((src) => <img src={src} alt="" width="120" height="48" decoding="async" hidden />)}
+    </div>
+    <fieldset class="v61-q v61-compare" data-v61-compare hidden>
+      <legend class="v61-q__text"><span class="v61-compare__lead">We've found 65 rates from 13 insurance companies.</span> Would you like us to compare them all to earn your business?</legend>
+      <div class="v61-q__btns">
+        <button type="button" class="v61-yn" data-v61-compare-answer="yes" aria-pressed="false">Yes</button>
+        <button type="button" class="v61-yn" data-v61-compare-answer="no" aria-pressed="false">No</button>
+      </div>
+    </fieldset>
     <div class="v61-preview" data-v61-preview hidden aria-live="polite">
       <p class="v61-cov" data-v61-cov></p>
       <ul class="v61-list" data-v61-list></ul>
@@ -43,6 +60,7 @@ const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor
           <button type="button" class="v61-yn" data-v61-answer="yes" aria-pressed="false">Yes</button>
           <button type="button" class="v61-yn" data-v61-answer="no" aria-pressed="false">No</button>
         </div>
+        <p class="v61-q__note" data-v61-yesnote hidden>No problem. Just mention this to your agent.</p>
       </fieldset>
     ))}
   </section>
@@ -94,6 +112,18 @@ const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor
   .v61-yn { min-height: 3.5rem; border: 2px solid #173f35; border-radius: 0.625rem; background: #fff; color: #173f35; font: inherit; font-size: 1.375rem; font-weight: 800; cursor: pointer; }
   .v61-yn[data-v61-answer='yes'][aria-pressed='true'] { background: #b91c1c; border-color: #b91c1c; color: #fff; }
   .v61-yn[data-v61-answer='no'][aria-pressed='true'] { background: #2e7d32; border-color: #2e7d32; color: #fff; }
+  .v61-compare__lead { display: block; margin-bottom: 0.25rem; font-size: 1.25rem; font-weight: 800; color: #2e7d32; }
+  .v61-yn[data-v61-compare-answer='yes'][aria-pressed='true'] { background: #2e7d32; border-color: #2e7d32; color: #fff; }
+  .v61-yn[data-v61-compare-answer='no'][aria-pressed='true'] { background: #b91c1c; border-color: #b91c1c; color: #fff; }
+  .v61-q__note { margin: 0.5rem 0 0; font-size: 1.0625rem; font-weight: 700; color: #173f35; }
+  .v61-q__note[hidden] { display: none; }
+  .v61-logos { display: flex; justify-content: center; align-items: center; gap: var(--space-3); height: 3.5rem; margin: 0 auto var(--space-3); overflow: hidden; }
+  .v61-logos img { width: 6rem; height: 2.25rem; object-fit: contain; }
+  .v61-logos img[hidden] { display: none; }
+  .v61-logos img.is-in { animation: v61-blip 0.35s ease-out both; }
+  @keyframes v61-blip { from { opacity: 0; transform: scale(0.6); } 60% { opacity: 1; transform: scale(1.12); } to { opacity: 1; transform: scale(1); } }
+  @media (max-width: 39.99rem) { .v61-logos { gap: var(--space-2); } .v61-logos img { width: 4.5rem; height: 1.875rem; } }
+  @media (prefers-reduced-motion: reduce) { .v61-logos img.is-in { animation: none; } }
   .v61-avail { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0 0 var(--space-3); font-size: 1rem; font-weight: 700; color: #173f35; }
   .v61-dot { width: 0.75rem; height: 0.75rem; border-radius: 50%; background: #16a34a; box-shadow: 0 0 0 3px rgb(22 163 74 / 0.2); }
   .v61-phone { margin: 0 0 var(--space-3); font-size: 2.25rem; font-weight: 800; }
