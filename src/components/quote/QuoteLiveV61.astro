@@ -52,7 +52,7 @@ const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor
   </section>
 
   <section class="v61-screen" data-v61-health aria-labelledby="v61-health-h" hidden>
-    <h2 class="v61-h" id="v61-health-h" tabindex="-1">Wait! 3 Quick Questions to Determine Your Lowest Qualifying Rate.</h2>
+    <h2 class="v61-h" id="v61-health-h" tabindex="-1">3 Quick Questions to Determine Your Lowest Qualifying Rate.</h2>
     {['Do you currently take any prescription medications?', 'Have you been treated by a doctor for any health conditions in the past 24 months?', 'Have you been hospitalized in the past five years?'].map((q, i) => (
       <fieldset class="v61-q" data-v61-q={i}>
         <legend class="v61-q__text">{q}</legend>
@@ -60,17 +60,19 @@ const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor
           <button type="button" class="v61-yn" data-v61-answer="yes" aria-pressed="false">Yes</button>
           <button type="button" class="v61-yn" data-v61-answer="no" aria-pressed="false">No</button>
         </div>
-        <p class="v61-q__note" data-v61-yesnote hidden>Please mention this to the agent we'll connect you with.</p>
+        <p class="v61-q__note v61-q__note--red" data-v61-yesnote hidden>Please mention this to the agent we'll connect you with.</p>
       </fieldset>
     ))}
   </section>
 
   <section class="v61-screen" data-v61-ready aria-labelledby="v61-ready-h" hidden>
-    <h2 class="v61-h" id="v61-ready-h" tabindex="-1">Your 65 Estimated Rates Are Ready!</h2>
+    <h2 class="v61-h" id="v61-ready-h" tabindex="-1" data-v61-ready-h>Your 65 Estimated Rates Are Ready!</h2>
     <div data-v61-on hidden>
+      <p class="v61-ready-sub">Your 65 Estimated Rates Are Ready!</p>
       <p class="v61-avail"><span class="v61-dot" aria-hidden="true"></span>Pricing specialist available now</p>
-      <button type="button" class="v61-btn" data-v61-connect><Fragment set:html={icon} /><span>CONNECT TO A LICENSED PRICING SPECIALIST</span></button>
-      <p class="v61-sub">Who will answer all your questions. No purchase necessary.</p>
+      <p class="v61-sub">We'll answer all your questions. No purchase necessary.</p>
+      <button type="button" class="v61-btn" data-v61-connect><Fragment set:html={icon} /><span>CONNECT TO A LICENSED PRICING SPECIALIST</span><Fragment set:html={icon} /></button>
+      <p class="v61-connecting" data-v61-connecting hidden><span class="v61-arrow" aria-hidden="true">&darr;</span><span>We're connecting you to a licensed specialist right now. Don't hang up the phone.</span><span class="v61-arrow" aria-hidden="true">&darr;</span></p>
     </div>
     <div data-v61-off hidden>
       <p class="v61-text">Call Funeral Funds during business hours to speak with a licensed pricing specialist and determine your lowest qualifying rate based on your health history.</p>
@@ -123,7 +125,15 @@ const icon = '<svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor
   @media (prefers-reduced-motion: reduce) { .v61-logos img.is-in { animation: none; } }
   .v61-compare .v61-yn { font-size: 1.1875rem; line-height: 1.2; padding: 0.375rem 0.5rem; }
   .v61-q__note a { color: #173f35; white-space: nowrap; }
-  .v61-sub { margin: var(--space-2) 0 0; font-size: 1.0625rem; font-weight: 600; color: #173f35; }
+  .v61-q__note--red { color: #b91c1c; }
+  .v61-ready-sub { margin: 0 0 var(--space-3); font-size: 1.25rem; font-weight: 800; color: #2e7d32; }
+  .v61-sub { margin: 0 0 var(--space-3); font-size: 1.0625rem; font-weight: 600; color: #173f35; }
+  .v61-connecting { display: flex; align-items: center; justify-content: center; gap: 0.75rem; margin: var(--space-3) 0 0; font-size: 1.125rem; line-height: 1.35; font-weight: 800; color: #b91c1c; }
+  .v61-connecting[hidden] { display: none; }
+  .v61-arrow { flex: none; font-size: 2rem; line-height: 1; animation: v61-bob 0.9s ease-in-out infinite alternate; }
+  @keyframes v61-bob { to { transform: translateY(6px); } }
+  @media (prefers-reduced-motion: reduce) { .v61-arrow { animation: none; } }
+
   .v61-avail { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0 0 var(--space-3); font-size: 1rem; font-weight: 700; color: #173f35; }
   .v61-dot { width: 0.75rem; height: 0.75rem; border-radius: 50%; background: #16a34a; box-shadow: 0 0 0 3px rgb(22 163 74 / 0.2); }
   .v61-phone { margin: 0 0 var(--space-3); font-size: 2.25rem; font-weight: 800; }
