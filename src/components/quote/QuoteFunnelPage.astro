@@ -21,12 +21,13 @@ import ApplicationQuestions from '@/components/quote/ApplicationQuestions.astro'
 import QuoteAccess from '@/components/quote/QuoteAccess.astro';
 import QuoteTrialV3 from '@/components/quote/QuoteTrialV3.astro';
 import QuoteLiveV61 from '@/components/quote/QuoteLiveV61.astro';
+import QuoteInboundV2 from '@/components/quote/QuoteInboundV2.astro';
 declare const __FF_PREVIEW_TOOLS__: boolean;
 import { PAGE_PHONES } from '@/config/phones';
 import { US_STATES } from '@/lib/lead/lead-form';
 import { AGES, COVERAGE } from '../../../server/rates/pricing-categories.js';
 import { PROPOSAL_TEXTING } from '../../../server/quote/proposal.js';
-import { CONSENT_DISCLOSURE, CONSENT_VERSION, PROPOSAL_BUTTON, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_DISCLOSURE_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_CONSENT_WINDOW_SECONDS } from '../../../server/quote/consent.js';
+import { CONSENT_DISCLOSURE, CONSENT_VERSION, CONSENT_DISCLOSURE_GET_RATES, CONSENT_VERSION_GET_RATES, PROPOSAL_BUTTON, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_DISCLOSURE_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_CONSENT_WINDOW_SECONDS } from '../../../server/quote/consent.js';
 // V21.7: the label's two desktop lines (wording unchanged; split before "Funeral Funds").
 // V1.3 proposal consent: the same label in two balanced lines (break before "from Funeral Funds").
 const PROP_LABEL_LINES = [SMS_CONSENT_LABEL.slice(0, SMS_CONSENT_LABEL.indexOf(' from Funeral Funds')), SMS_CONSENT_LABEL.slice(SMS_CONSENT_LABEL.indexOf(' from Funeral Funds') + 1)];
@@ -58,8 +59,10 @@ const TOTAL = 5;
 // (Facebook ads) render this same funnel; only the SEO head and the funnel id
 // (data-funnel, validated by the server to pick the Agent CRM source and tag)
 // differ.
-interface Props { title: string; robots: string; canonical: string; headMeta: HeadMeta[]; jsonLd?: string[]; funnel: 'free-quote' | 'get-rates'; apply?: boolean }
-const { title, robots, canonical, headMeta, jsonLd, funnel, apply = false } = Astro.props;
+interface Props { title: string; robots: string; canonical: string; headMeta: HeadMeta[]; jsonLd?: string[]; funnel: 'free-quote' | 'get-rates'; apply?: boolean; inbound?: boolean }
+// Inbound Pricing Funnel V2.7 (Randy, December 2026): `inbound` renders the approved /get-rates/ inbound sequence; used
+// only by the owner test page /test/get-rates/ until Randy releases it to /get-rates/.
+const { title, robots, canonical, headMeta, jsonLd, funnel, apply = false, inbound = false } = Astro.props;
 // Quote results conversion redesign V1.5 (Randy, November 2026; preview): the
 // Facebook funnel (/get-rates/) shows Transamerica and Mutual of Omaha (ranked
 // by price by the server) with an Approval Potential meter, Call Now and
@@ -117,9 +120,10 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
     data-page-reason="Interactive quote funnel (noindex)."
     data-quote-funnel
     data-funnel={funnel}
+    data-inbound={inbound ? 'v2' : undefined}
     data-live-connect={apply ? undefined : ''}
     data-apply-page={apply ? 'true' : undefined}
-    data-consent-version={CONSENT_VERSION}
+    data-consent-version={inbound ? CONSENT_VERSION_GET_RATES : CONSENT_VERSION}
     data-sms-consent-version={SMS_CONSENT_VERSION}
     data-sms-presentation={SMS_PRESENTATION_VERSION}
     data-sms-window={SMS_CONSENT_WINDOW_SECONDS}
@@ -146,7 +150,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
 
         <!-- Step 1 -->
         <section class="qf-step" data-step="1" aria-labelledby="qf-s1">
-          <h2 class="qf-q" id="qf-s1" tabindex="-1">Show me 13 quotes for a...</h2>
+          <h2 class="qf-q" id="qf-s1" tabindex="-1">{inbound ? 'Show me quotes for a...' : 'Show me 13 quotes for a...'}</h2>
           <GenderChoice as="button" />
           <p class="qf-start-note">Get Started in Less Than 30 Seconds</p>
         </section>
@@ -222,14 +226,14 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
                  with the curved arrow from the SMS disclosure to the checkbox. */}
             <div class="qf-cgroup" data-qf-cgroup>
               <div class="qf-split">
-                <button class="btn qf-btn-cta qf-split__sec qf-split__left" type="submit" aria-describedby="qf-disclosure" data-qf-submit><span class="qf-split__step">STEP 1: CLICK HERE</span><span class="qf-split__main">CALCULATE 13 PRICES</span></button>
+                <button class="btn qf-btn-cta qf-split__sec qf-split__left" type="submit" aria-describedby="qf-disclosure" data-qf-submit><span class="qf-split__step">STEP 1: CLICK HERE</span><span class="qf-split__main">{inbound ? 'CALCULATE PRICES NOW' : 'CALCULATE 13 PRICES'}</span></button>
                 <label class="qf-split__sec qf-split__right" for="qf-sms-consent">
                   <span class="qf-split__step">STEP 2: {__FF_PREVIEW_TOOLS__ ? 'AUTHORIZE' : 'CHECK HERE'}</span>
                   <span class="qf-split__main qf-split__row"><input type="checkbox" id="qf-sms-consent" name="smsConsent" aria-describedby="qf-sms-label qf-sms-disclosure" data-qf-sms-consent /><span>TEXT ME</span></span>
                 </label>
                 <!-- V3.5.2: one continuous disclosure: the SMS consent (described by the checkbox) | the telephone consent
                      (described by the button), then the links on their own line. -->
-                <p class="qf-sms-disclosure qf-split__disc" data-qf-sms-para><span id="qf-sms-label">{SMS_CONSENT_LABEL}</span> <span id="qf-sms-disclosure">{SMS_DISCLOSURE_TEXT}</span> | <span id="qf-disclosure" data-qf-disclosure>{CONSENT_DISCLOSURE}</span></p>
+                <p class="qf-sms-disclosure qf-split__disc" data-qf-sms-para><span id="qf-sms-label">{SMS_CONSENT_LABEL}</span> <span id="qf-sms-disclosure">{SMS_DISCLOSURE_TEXT}</span> | <span id="qf-disclosure" data-qf-disclosure>{inbound ? CONSENT_DISCLOSURE_GET_RATES : CONSENT_DISCLOSURE}</span></p>
                 {fb && <p class="qf-disclosure qf-split__disc" data-v61-note>Estimated rates are previewed online. Connecting with a licensed pricing specialist is the next step for a personalized rate review.</p>}
                 <p class="qf-disclosure qf-split__disc qf-split__links"><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a></p>
               </div>
@@ -265,7 +269,8 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
           {/* Quote Access Funnel V1.0 (Randy, December 2026): status sequence and 3-digit access code, /get-rates/ and /free-quote/ only. */}
           {fb && <QuoteAccess phone={phone} />}
           {fb && __FF_PREVIEW_TOOLS__ && <QuoteTrialV3 phone={phone} />}
-          {fb && <QuoteLiveV61 />}
+          {fb && inbound && <QuoteInboundV2 />}
+          {fb && !inbound && <QuoteLiveV61 />}
           <!-- Layout V1.1 (Randy, November 2026): the call line and the countdown share one compact row. -->
           <div class="qf-results-top">
             <h2 class="qf-q visually-hidden" id="qf-s7" tabindex="-1" data-qf-results-title>Your quote results</h2>

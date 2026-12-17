@@ -72,8 +72,10 @@ for (const path of ['/get-rates/', '/free-quote/']) {
     await page.goto(`${srv.base}/test/`);
     await page.fill('input[name="password"]', OWNER_TEST_PASSWORD);
     await page.click('button[type="submit"]');
-    await page.waitForSelector(`a[href="${path}"]`);
-    await page.click(`a[href="${path}"]`);
+    // The hub's /get-rates/ button opens the V2.7 test page /test/get-rates/ (tests/quote/inbound-v2.browser.mjs);
+    // the live /get-rates/ page still runs in test mode when opened directly.
+    await page.waitForSelector('a[href="/test/get-rates/"]');
+    if (path === '/get-rates/') await page.goto(`${srv.base}${path}`); else await page.click(`a[href="${path}"]`);
     await page.waitForURL(new RegExp(path));
     await toContact(page);
     await page.click('[data-qf-submit]');

@@ -262,6 +262,12 @@ const FUNNEL_EVENTS = new Set([
   'quote_video_dismiss',
   'quote_video_autoplay_blocked',
   'quote_video_error',
+  // Inbound Pricing Funnel V2.0 (/get-rates/): milestones only (never the purpose or personal data; nothing to Meta).
+  'quote_pricing_complete',
+  'quote_purpose_selected',
+  'quote_live_click',
+  'quote_live_connected',
+  'quote_live_failed',
 ]);
 // V3.3: texting taps on /facebook/ (the page's own handoff code is unchanged).
 document.addEventListener('click', (e) => {

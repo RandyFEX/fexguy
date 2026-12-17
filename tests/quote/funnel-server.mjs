@@ -77,7 +77,7 @@ export async function startFunnelServer({ production = false, videoIntro = false
       return res.end(JSON.stringify(await redis.command(['KEYS', url.searchParams.get('p') ?? 'none'])));
     }
     if (url.pathname === '/__evidence/') {
-      const ids = await redis.command(['KEYS', `qe:${production ? 'production' : 'preview'}:lead:*`]);
+      const ids = await redis.command(['KEYS', `qe:${url.searchParams.get('ns') ?? (production ? 'production' : 'preview')}:lead:*`]);
       const records = [];
       for (const k of ids) records.push(JSON.parse(await redis.store.get(k)));
       res.writeHead(200, { 'content-type': 'application/json' });

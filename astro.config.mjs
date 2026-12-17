@@ -93,6 +93,7 @@ export default defineConfig({
           path !== '/facebook/' &&
           path !== '/free-quote/' &&
           path !== '/get-rates/' &&
+          path !== '/test/get-rates/' &&
           // /apply/ is the 10 Easy Questions application page (noindex; Randy, November 2026).
           path !== '/apply/' &&
           path !== '/help/' &&
