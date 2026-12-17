@@ -12,7 +12,7 @@ import { handleQuote, SUBMIT_LIMITS } from '../../server/quote/handler.js';
 import { quoteStore } from '../../server/quote/store.js';
 import { COOKIE, sign, sessionKey, verifiedLead, SESSION_MS } from '../../server/quote/session.js';
 import { toE164US } from '../../server/quote/phone.js';
-import { CONSENT_METHOD, CONSENT_TEXT, CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION } from '../../server/quote/consent.js';
+import { CONSENT_METHOD, CONSENT_TEXT, CONSENT_TEXT_GET_RATES, CONSENT_VERSION, CONSENT_VERSION_GET_RATES, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION } from '../../server/quote/consent.js';
 import { handlePriceExplorer } from '../../server/rates/public-pricing.js';
 import { priceCategories } from '../../server/rates/pricing-categories.js';
 import { RATE_FIELD_KEY, COVERAGE_FIELD_KEY, PREMIUM_FIELD_KEY } from '../../server/quote/crm.js';
@@ -68,7 +68,7 @@ function client(env, { fetchImpl, ip = `10.0.0.${++ipCounter}`, now, visit = `vi
     const res = await handleQuote(new Request('https://x.test/api/quote/', {
       method: 'POST',
       headers: { 'content-type': 'application/json', origin, 'x-real-ip': ip, 'user-agent': 'TestAgent/1.0', 'x-quote-visit': visit, ...(withCookie && cookie ? { cookie } : {}) },
-      body: JSON.stringify(body),
+      body: JSON.stringify(body?.funnel === 'get-rates' && body.consentVersion === CONSENT_VERSION ? { ...body, consentVersion: CONSENT_VERSION_GET_RATES } : body),
     }), env, deps);
     const set = res.headers.get('set-cookie');
     if (set) cookie = set.split(';')[0];
@@ -1030,7 +1030,7 @@ test('Dialer: both funnels delivered once with source, mapping, exact-body signa
     assert.deepEqual([p.firstName, p.lastName, p.phone, p.email, p.state, p.source, p.pageUrl], ['Mary', 'Smith', p.phone, 'pat@example.com', 'OH', source, `https://funeralfunds.com${page}`]);
     assert.match(p.phone, /^\d{10}$/);
     assert.deepEqual([p.utm_source, p.utm_medium, p.utm_campaign, p.campaign, p.referrer], ['facebook', 'paid', 'fe-dec', 'fe-dec', 'm.facebook.com']);
-    assert.deepEqual([p.consentSms, p.consentCalls, p.consentText.startsWith(CONSENT_TEXT), p.consentTimestamp], [false, true, true, p.submittedAt]); // V13.4: SMS only via the checkbox
+    assert.deepEqual([p.consentSms, p.consentCalls, p.consentText.startsWith(page === "/get-rates/" ? CONSENT_TEXT_GET_RATES : CONSENT_TEXT), p.consentTimestamp], [false, true, true, p.submittedAt]); // V13.4: SMS only via the checkbox
     assert.equal(p.coverageAmount, 10000); assert.equal(typeof p.monthlyPremium, 'number');
     assert.deepEqual([p.ipAddress, p.userAgent, p.websiteLeadId, p.age, p.gender, p.tobacco12Months], [p.ipAddress, 'TestAgent/1.0', r.body.lead, 70, 'female', false]);
     assert.match(p.ipAddress, /^10\.0\.0\./);

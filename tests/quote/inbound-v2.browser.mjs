@@ -30,6 +30,7 @@ async function run(purpose, available, shot) {
   await page.route('**/api/live-connect/', async (r) => { const b = JSON.parse(r.request().postData() ?? '{}'); lc.push(b.action + (b.event ? `:${b.event}` : '')); await r.fulfill({ json: b.action === 'presence' ? { available } : { ok: true } }); });
   await page.goto(`${srv.base}/get-rates/`);
   await page.waitForSelector('[data-step="1"]:not([hidden])');
+  ok((await page.textContent('#qf-s1')) === 'Show me quotes for a...' && (await page.isVisible('text=Get Started in Less Than 30 Seconds')) && (await page.textContent('[data-qf-submit] .qf-split__main')) === 'CALCULATE PRICES NOW', 'V2.3 copy replacements');
   for (const s of ['[data-pick="gender"][data-value="male"]', '[data-pick="age"][data-value="65"]', '[data-pick="tobacco"][data-value="no"]']) await page.click(s);
   await page.selectOption('[data-qf-state]', 'Kentucky');
   await page.waitForSelector('[data-step="6"]:not([hidden])');
@@ -38,7 +39,10 @@ async function run(purpose, available, shot) {
   await page.click('[data-qf-submit]');
   await page.waitForSelector('[data-v2-calc]:not([hidden])', { timeout: 15000 });
   const texts = await page.$$eval('[data-v2-step-text]', (els) => els.map((e) => e.textContent));
-  ok(JSON.stringify(texts) === JSON.stringify(['burial', 'cremation', 'funeral'].map((k) => `Checking ${k} insurance rates for a 65-year-old male in Kentucky`)), `statements: ${texts[0]}`);
+  const strong = await page.$$eval('[data-v2-step-text] strong', (els) => els.map((e) => [e.textContent, getComputedStyle(e).color, getComputedStyle(e).fontWeight]));
+  ok(strong.length === 3 && strong.every(([, c, w]) => c === 'rgb(23, 63, 53)' && Number(w) >= 700), `categories bold dark green: ${JSON.stringify(strong[0])}`);
+  const t0 = Date.now();
+  ok(JSON.stringify(texts) === JSON.stringify(['burial', 'cremation', 'funeral'].map((k) => `Checking for ${k.toUpperCase()} insurance rates for a 65-year-old male in Kentucky.`)), `statements: ${texts[0]}`);
   await page.waitForFunction(() => document.querySelectorAll('[data-v2-track] img').length > 0, null, { timeout: 8000 });
   const x1 = await page.$eval('[data-v2-track]', (e) => e.style.transform); await page.waitForTimeout(400);
   const x2 = await page.$eval('[data-v2-track]', (e) => e.style.transform);
@@ -47,6 +51,8 @@ async function run(purpose, available, shot) {
   ok(!(await page.isVisible('#v2-done-h')), 'completion not shown during calculation');
   if (shot) await page.screenshot({ path: `${shot}-calc.png` });
   await page.waitForSelector('#v2-done-h', { state: 'visible', timeout: 20000 });
+  ok(Date.now() - t0 >= 8500, `calculation readable (${Date.now() - t0} ms)`);
+  ok((await page.textContent('#v2-done-h')) === "We've located multiple coverage options." && (await page.textContent('[data-v2-checking]')).includes('Checking which plan will be right for you...'), 'completion headline and checking line');
   const st = await page.$$eval('[data-v2-step]', (els) => els.map((e) => e.dataset.state));
   ok(st.every((s) => s === 'done') && !(await page.isVisible('[data-v2-logos]')), 'all three green checks; logos removed at completion');
   await page.waitForSelector('[data-v2-purpose]:not([hidden])', { timeout: 5000 });
@@ -54,7 +60,12 @@ async function run(purpose, available, shot) {
   await page.click(`[data-v2-pick="${purpose}"]`);
   await page.waitForSelector('[data-v2-final]:not([hidden])', { timeout: 12000 });
   const want = { burial: 'burial', cremation: 'cremation', other: 'funeral expense' }[purpose];
-  ok((await page.textContent('[data-v2-let]')) === `Let's get you exact rates for your future ${want} needs.`, `final sentence (${purpose})`);
+  ok((await page.$eval('.v2-let', (e) => e.textContent)) === `Let's get you the best low-cost options for your future ${want.toUpperCase()} needs.` && (await page.$eval('[data-v2-let]', (e) => e.tagName)) === 'STRONG', `final sentence (${purpose})`);
+  ok(!(await page.isVisible('[data-v2-done]')) && !(await page.isVisible('[data-v2-calc]')), 'final screen replaces previous screens');
+  const order = await page.$eval('[data-v2-final]', (f) => [...f.querySelectorAll('.v2-bigcheck,#v2-perfect,.v2-let,.v2-urgent,[data-v2-avail],[data-v2-connect],.v2-nodial,.v2-randy')].filter((e) => e.offsetParent).map((e) => e.className || e.id));
+  ok(available ? order.join('|') === 'v2-bigcheck|v2-h|v2-let|v2-urgent|v2-avail|v2-btn|v2-nodial|v2-randy' : order.join('|') === 'v2-bigcheck|v2-h|v2-let|v2-urgent|v2-randy', `final order: ${order.join(', ')}`);
+  ok((await page.textContent('#v2-perfect')) === 'Process Complete!' && (await page.textContent('.v2-urgent')) === 'You Will Lose Eligibility Through Us Once You Leave This Page.', 'Process Complete! and eligibility line exact');
+  if (available) ok((await page.textContent('[data-v2-connect]')).trim() === 'Click Here to Get Rates From a Live Agent' && (await page.$$('[data-v2-connect] svg')).length === 2, 'button wording and two handset icons');
   ok((await page.isVisible('[data-v2-avail]')) === available, `available-now line ${available ? 'shown' : 'hidden'} (presence ${available})`);
   ok((await page.isVisible('[data-v2-connect]')) === available, `green Live Connect button ${available ? 'shown' : 'replaced by the after-hours fallback'}`);
   const body = await page.$eval('[data-v2-root]', (e) => e.innerText);

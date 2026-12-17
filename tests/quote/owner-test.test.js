@@ -13,7 +13,7 @@ import { PRODUCTS } from '../../server/rates/products.js';
 import { handleQuote, SUBMIT_LIMITS } from '../../server/quote/handler.js';
 import { quoteStore } from '../../server/quote/store.js';
 import { verifiedLead } from '../../server/quote/session.js';
-import { CONSENT_VERSION } from '../../server/quote/consent.js';
+import { CONSENT_VERSION, CONSENT_VERSION_GET_RATES } from '../../server/quote/consent.js';
 import { handlePriceExplorer } from '../../server/rates/public-pricing.js';
 import { TEST_LEAD_TTL_MS, TEST_NAMESPACE, loginCookies, ownerTestState } from '../../server/quote/owner-test.js';
 import { handleTestPage } from '../../server/quote/test-page.js';
@@ -79,7 +79,7 @@ function browser(env, { testCookies = '', header = false } = {}) {
     const res = await handlePriceExplorer(req, env, { store: redis.store, getEngine: async () => ({ engine }), isVerified: async (r) => (await verifiedLead(r, env, q))?.leadId ?? false, funnelOf: async (id) => (await q.getLead(id))?.funnel ?? null, unlimited: () => owner === 'valid' });
     return { http: res.status, body: await res.json() };
   };
-  const start = (phone = '2148675309') => call({ action: 'start', email: 'pat@example.com', firstName: 'Owner Check', phone, state: 'Texas', quote: { age: 65, gender: 'male', tobacco: false, coverage: 10000 }, consentVersion: CONSENT_VERSION, funnel: 'get-rates' });
+  const start = (phone = '2148675309') => call({ action: 'start', email: 'pat@example.com', firstName: 'Owner Check', phone, state: 'Texas', quote: { age: 65, gender: 'male', tobacco: false, coverage: 10000 }, consentVersion: CONSENT_VERSION_GET_RATES, funnel: 'get-rates' });
   return { call, price, start, crm, store, testStore };
 }
 

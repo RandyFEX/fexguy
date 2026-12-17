@@ -20,7 +20,7 @@
 // it is. Personal data never goes into logs, URLs or analytics.
 
 import { createHmac, randomUUID } from 'node:crypto';
-import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSIONS, QUESTIONNAIRE_CONSENT_TEXT, QUESTIONNAIRE_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS, SMS_CONSENT_WINDOW_SECONDS, SMS_ACCESS_CONSENT_SOURCE, SMS_ACCESS_CONSENT_TEXT, SMS_ACCESS_PRESENTATION_VERSION } from './consent.js';
+import { CONSENT_METHOD, consentFor, QUESTIONNAIRE_CONSENT_TEXT, QUESTIONNAIRE_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS, SMS_CONSENT_WINDOW_SECONDS, SMS_ACCESS_CONSENT_SOURCE, SMS_ACCESS_CONSENT_TEXT, SMS_ACCESS_PRESENTATION_VERSION } from './consent.js';
 import { firstNameOf, isValidName } from './name.js';
 import { toE164US } from './phone.js';
 import { APPLICATION_TAG, COVERAGE_FIELD_KEY, FUNNEL_URL_FIELD_KEY, PREMIUM_FIELD_KEY, RATE_FIELD_COVERAGE, crmContact, crmSource, displayedCoverage, funnelSource, funnelUrl, sendApplicationToCrm, sendCoverageToCrm, sendLeadToCrm } from './crm.js';
@@ -197,7 +197,8 @@ export async function handleQuote(request, env, deps) {
       if (!quote) return bad();
       // V3.8: no checkbox. Clicking SEE MY RATES under the disclosure is the
       // consent; the page must have shown the current disclosure version.
-      if (body.consentVersion !== CONSENT_VERSION) return bad('Please reload the page and try again.');
+      const consentNow = consentFor(parseFunnel(body.funnel));
+      if (body.consentVersion !== consentNow.version) return bad('Please reload the page and try again.');
       // V13.4: SMS consent only from the optional checkbox, and only with the wording this page showed.
       const smsGiven = body.smsConsent === true;
       // V3.4: the visitor clicked CALCULATE 13 PRICES INSTANTLY with the SMS box unchecked (the consent window follows).
@@ -229,7 +230,7 @@ export async function handleQuote(request, env, deps) {
       ]);
       if (over) return json(429, { status: 'rate-limited', message: `Too many quote requests. Please try again later or call ${FUNNEL_PHONE}.` }, { 'Retry-After': '3600' });
 
-      const consentText = CONSENT_VERSIONS[CONSENT_VERSION];
+      const consentText = consentNow.text;
       const fields = {
         mode: test ? 'test' : 'direct',
         ...(ownerTest ? { ownerTest: true } : {}),
@@ -245,7 +246,7 @@ export async function handleQuote(request, env, deps) {
           method: CONSENT_METHOD,
           action: 'clicked SEE MY RATES (disclosure shown under the button)',
           at: iso,
-          version: CONSENT_VERSION,
+          version: consentNow.version,
           text: consentText,
           // V13.4: separate optional SMS checkbox (unchecked = no SMS consent; never inferred from the phone number).
           sms: { given: smsGiven, method: 'checkbox', at: smsGiven ? iso : null, version: SMS_CONSENT_VERSION, text: SMS_CONSENT_TEXT, presentation: smsPresentation },

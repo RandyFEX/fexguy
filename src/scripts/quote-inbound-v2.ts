@@ -10,7 +10,8 @@ import { createLiveCall, livePresence, injectStyles } from '@/scripts/live-conne
 
 type Quote = { age: number; gender: string; tobacco: unknown };
 const COVERAGES = [25000, 20000, 15000, 10000, 5000];
-const STEP_MS = 2200;
+const STEP_MS = 3000; // V2.3: each calculation statement shows at least 3 seconds
+const CHECKING_MS = 2000; // V2.3: "Checking which plan will be right for you..."
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const track = (name: string) => window.dispatchEvent(new CustomEvent('ff:funnel', { detail: { name } }));
 
@@ -55,7 +56,10 @@ export function startInboundV2(results: HTMLElement, quote: Quote, info: { state
   const calc = $('[data-v2-calc]'), done = $('[data-v2-done]'), err = $('[data-v2-error]');
   const steps = [...root.querySelectorAll<HTMLElement>('[data-v2-step]')];
   const who = `a ${quote.age}-year-old ${quote.gender === 'female' ? 'female' : 'male'} in ${info.state}`;
-  steps.forEach((s) => { s.querySelector('[data-v2-step-text]')!.textContent = `Checking ${s.dataset.v2Step} insurance rates for ${who}`; });
+  steps.forEach((s) => {
+    const t = s.querySelector('[data-v2-step-text]')!;
+    t.replaceChildren('Checking for ', Object.assign(document.createElement('strong'), { textContent: String(s.dataset.v2Step).toUpperCase() }), ` insurance rates for ${who}.`);
+  });
   root.scrollIntoView({ block: 'start', behavior: 'smooth' });
 
   // Continuous scroll with one copy of each logo: a logo that leaves on the left is moved to the end of the row.
@@ -98,7 +102,6 @@ export function startInboundV2(results: HTMLElement, quote: Quote, info: { state
     const [res] = await Promise.all([all, wait(STEP_MS)]);
     if (res.some((r) => r === null || !r.length)) { logosOff(); steps.forEach((s) => (s.dataset.state = 'waiting')); err.hidden = false; return; }
     steps[2].dataset.state = 'done';
-    await wait(500);
     logosOff();
     track('quote_pricing_complete');
     showDone();
@@ -117,7 +120,7 @@ export function startInboundV2(results: HTMLElement, quote: Quote, info: { state
     done.hidden = false;
     root.scrollIntoView({ block: 'start', behavior: 'smooth' });
     $('#v2-done-h').focus({ preventScroll: true });
-    await wait(1800);
+    await wait(CHECKING_MS);
     $('[data-v2-checking]').hidden = true;
     const fs = $('[data-v2-purpose]');
     fs.hidden = false;
@@ -137,11 +140,12 @@ export function startInboundV2(results: HTMLElement, quote: Quote, info: { state
   async function showFinal(purpose: 'burial' | 'cremation' | 'other') {
     const s = await presence();
     setAvail(s);
-    $('[data-v2-purpose]').hidden = true;
-    $('[data-v2-let]').textContent = `Let's get you exact rates for your future ${purpose === 'other' ? 'funeral expense' : purpose} needs.`;
+    $('[data-v2-let]').textContent = purpose === 'other' ? 'FUNERAL EXPENSE' : purpose.toUpperCase();
+    // V2.3: the final screen replaces the completion and purpose screen.
+    done.hidden = true;
     $('[data-v2-final]').hidden = false;
     $('#v2-perfect').focus({ preventScroll: true });
-    $('[data-v2-final]').scrollIntoView({ block: 'start', behavior: 'smooth' });
+    root.scrollIntoView({ block: 'start', behavior: 'smooth' });
   }
 
   // Milestones from the existing call phases; "Tap Allow" while the browser asks for the microphone.
