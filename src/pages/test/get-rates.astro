@@ -1,0 +1,16 @@
+---
+// /test/get-rates/ (Randy, December 2026): the owner test page for the approved Inbound Pricing Funnel V2.7 (the
+// /get-rates/ sequence awaiting release). Opened from the /test/ hub; works only in owner test mode (a browser
+// without the ff_tm_ui test cookie is sent to /test/, and the server accepts its v13 consent only with a valid ff_tm
+// session), so it never creates a real lead. The public /get-rates/ page is unchanged until Randy releases V2.7.
+// noindex, nofollow; out of the sitemap, llms.txt and site search.
+import QuoteFunnelPage from '@/components/quote/QuoteFunnelPage.astro';
+
+const title = 'Free Burial Insurance Quotes | Compare Rates | Funeral Funds';
+const robots = 'noindex, nofollow';
+---
+
+<script is:inline>
+  if (!/(?:^|;\s*)ff_tm_ui=1(?:;|$)/.test(document.cookie)) location.replace('/test/');
+</script>
+<QuoteFunnelPage title={title} robots={robots} canonical="/get-rates/" headMeta={[]} funnel="get-rates" inbound />

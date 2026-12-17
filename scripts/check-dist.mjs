@@ -220,7 +220,7 @@ for (const file of walk(DIST).filter((f) => /\.(html|js|xml|txt)$/.test(f) && !f
   for (const [label, re] of GUARDS) {
     // The campaign number is allowed only on its ad landing pages, /roku/ and /facebook/,
     // and in the /free-quote/ "Direct Contact" line (Randy, November 2026, V3.3).
-    if (label.startsWith('TV/streaming') && ['roku/index.html', 'facebook/index.html', 'free-quote/index.html', 'get-rates/index.html', 'apply/index.html'].includes(file.slice(DIST.length))) continue;
+    if (label.startsWith('TV/streaming') && ['roku/index.html', 'facebook/index.html', 'free-quote/index.html', 'get-rates/index.html', 'test/get-rates/index.html', 'apply/index.html'].includes(file.slice(DIST.length))) continue;
     // Randy's approved email (randy@funeralfunds.com) is allowed only on his digital card, /randy/ (Randy, November 2026).
     if (label.endsWith('email address') && file.slice(DIST.length) === 'randy/index.html') continue;
     if (re.test(text)) (guardHits[label] ??= []).push('/' + file.slice(DIST.length));
@@ -703,7 +703,7 @@ for (const file of pages) {
 // external URLs, review-only or campaign pages), every category button
 // controls its own panel, and the mega menu is identical on every page.
 const COMPACT_NAV_PAGES = new Set(['/roku/']);
-const NO_NAV_PAGES = ['/facebook/', '/free-quote/', '/get-rates/', '/apply/', '/help/'];
+const NO_NAV_PAGES = ['/facebook/', '/free-quote/', '/get-rates/', '/test/get-rates/', '/apply/', '/help/'];
 const NAV_FORBIDDEN = new Set(['/health-question-search-preview/', '/facebook/', '/roku/', '/help/']);
 const navProblems = [];
 let navPages = 0;
@@ -780,10 +780,10 @@ const HEADER_ICON = PHONES_SRC.match(/HEADER_PHONE_ICON_PATH =\s*'([^']+)'/)?.[1
 // /facebook/ (Randy, November 2026) is built with the main number; its page
 // script switches Facebook/Instagram ad visitors to the campaign number.
 // /free-quote/ (Randy, November 2026, V3.7): the quote funnel uses the advertising number throughout.
-const CAMPAIGN_PAGES = new Set(['/roku/', '/free-quote/', '/get-rates/', '/apply/']);
+const CAMPAIGN_PAGES = new Set(['/roku/', '/free-quote/', '/get-rates/', '/test/get-rates/', '/apply/']);
 // The one approved exception (Randy, Quote System v3.6): the dedicated quote
 // funnel's minimal header shows Secure Form above the number, with no label.
-const NO_LABEL_PAGES = new Set(['/free-quote/', '/get-rates/', '/apply/']); // the funnel's page since v5.8
+const NO_LABEL_PAGES = new Set(['/free-quote/', '/get-rates/', '/test/get-rates/', '/apply/']); // the funnel's page since v5.8
 const headerProblems = [];
 let headersChecked = 0;
 if (!HEADER_LABEL || !HEADER_ICON) headerProblems.push('src/config/phones.ts: HEADER_PHONE_LABEL or HEADER_PHONE_ICON_PATH not found');
@@ -875,11 +875,11 @@ for (const file of [...pages, join(DIST, '404.html')].filter((f) => existsSync(f
 // module's Male/Female choices (data-gp-gender) and ordinary editorial links
 // (no button class), unless their text is an old pricing label.
 const CTA_TEXT = 'SEE PRICES NOW';
-// The pricing module's green header reads Randy's wording (V14.1; GET 13 QUOTES NOW, December 2026).
-const CTA_MODULE_TEXT = 'GET 13 QUOTES NOW';
+// The pricing module's green header reads Randy's wording (V14.1; GET QUOTES NOW since Quote CTA V1.0, December 2026).
+const CTA_MODULE_TEXT = 'GET QUOTES NOW';
 // Every orange quote button (hero, pre-footer, article and page buttons) reads
 // Randy's V14.9 wording; the green menu button and the /roku/ top link keep CTA_TEXT.
-const CTA_ORANGE_TEXT = 'GET 13 QUOTES NOW';
+const CTA_ORANGE_TEXT = 'GET QUOTES NOW';
 const CTA_MENU_CLASS = /\b(?:nav__quote|nav__top-link)\b/;
 // The funeral cost map's CTA reads Randy's own wording for that page (Map V3.0, November 2026).
 // The state-regulated investigation's first closing card reads Randy's own wording (V6.7, November 2026), at its URL and on its preview copy.

@@ -20,7 +20,7 @@
 // it is. Personal data never goes into logs, URLs or analytics.
 
 import { createHmac, randomUUID } from 'node:crypto';
-import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSIONS, QUESTIONNAIRE_CONSENT_TEXT, QUESTIONNAIRE_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS, SMS_CONSENT_WINDOW_SECONDS, SMS_ACCESS_CONSENT_SOURCE, SMS_ACCESS_CONSENT_TEXT, SMS_ACCESS_PRESENTATION_VERSION } from './consent.js';
+import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSION_GET_RATES, CONSENT_VERSIONS, QUESTIONNAIRE_CONSENT_TEXT, QUESTIONNAIRE_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS, SMS_CONSENT_WINDOW_SECONDS, SMS_ACCESS_CONSENT_SOURCE, SMS_ACCESS_CONSENT_TEXT, SMS_ACCESS_PRESENTATION_VERSION } from './consent.js';
 import { firstNameOf, isValidName } from './name.js';
 import { toE164US } from './phone.js';
 import { APPLICATION_TAG, COVERAGE_FIELD_KEY, FUNNEL_URL_FIELD_KEY, PREMIUM_FIELD_KEY, RATE_FIELD_COVERAGE, crmContact, crmSource, displayedCoverage, funnelSource, funnelUrl, sendApplicationToCrm, sendCoverageToCrm, sendLeadToCrm } from './crm.js';
@@ -197,7 +197,9 @@ export async function handleQuote(request, env, deps) {
       if (!quote) return bad();
       // V3.8: no checkbox. Clicking SEE MY RATES under the disclosure is the
       // consent; the page must have shown the current disclosure version.
-      if (body.consentVersion !== CONSENT_VERSION) return bad('Please reload the page and try again.');
+      // Inbound V2.7 owner test page (/test/get-rates/): its v13 disclosure is accepted only in owner test mode.
+      const consentVersion = ownerTest && body.consentVersion === CONSENT_VERSION_GET_RATES && parseFunnel(body.funnel) === 'get-rates' ? CONSENT_VERSION_GET_RATES : CONSENT_VERSION;
+      if (body.consentVersion !== consentVersion) return bad('Please reload the page and try again.');
       // V13.4: SMS consent only from the optional checkbox, and only with the wording this page showed.
       const smsGiven = body.smsConsent === true;
       // V3.4: the visitor clicked CALCULATE 13 PRICES INSTANTLY with the SMS box unchecked (the consent window follows).
@@ -229,7 +231,7 @@ export async function handleQuote(request, env, deps) {
       ]);
       if (over) return json(429, { status: 'rate-limited', message: `Too many quote requests. Please try again later or call ${FUNNEL_PHONE}.` }, { 'Retry-After': '3600' });
 
-      const consentText = CONSENT_VERSIONS[CONSENT_VERSION];
+      const consentText = CONSENT_VERSIONS[consentVersion];
       const fields = {
         mode: test ? 'test' : 'direct',
         ...(ownerTest ? { ownerTest: true } : {}),
@@ -245,7 +247,7 @@ export async function handleQuote(request, env, deps) {
           method: CONSENT_METHOD,
           action: 'clicked SEE MY RATES (disclosure shown under the button)',
           at: iso,
-          version: CONSENT_VERSION,
+          version: consentVersion,
           text: consentText,
           // V13.4: separate optional SMS checkbox (unchecked = no SMS consent; never inferred from the phone number).
           sms: { given: smsGiven, method: 'checkbox', at: smsGiven ? iso : null, version: SMS_CONSENT_VERSION, text: SMS_CONSENT_TEXT, presentation: smsPresentation },
@@ -431,6 +433,25 @@ export async function handleQuote(request, env, deps) {
       await store.putLead(v.leadId, record);
       await store.event(v.leadId, click);
       return json(200, { status: 'ok' });
+    }
+
+    // Inbound Pricing Funnel V2.0 (/get-rates/): "Is this for burial, cremation, or other funeral expenses?" Saved once
+    // on the existing lead (never a new lead, contact or conversion) and sent to the Dialer through the existing
+    // lead-update path (shown with the contact's website answers). Never sent to analytics or ad platforms.
+    case 'purpose': {
+      const v = await verifiedLead(request, env, store, now);
+      if (!v) return json(401, { status: 'verify-required' });
+      const PURPOSES = /** @type {Record<string, string>} */ ({ burial: 'Burial', cremation: 'Cremation', other: 'Other Funeral Expenses' });
+      const label = typeof body.purpose === 'string' && Object.hasOwn(PURPOSES, body.purpose) ? PURPOSES[body.purpose] : null;
+      if (!label) return bad();
+      const record = await store.getLead(v.leadId);
+      if (!record) return json(401, { status: 'verify-required' });
+      if (record.purpose) return json(200, { status: 'ok', saved: false });
+      record.purpose = { value: body.purpose, label, at: iso };
+      await store.putLead(v.leadId, record);
+      await store.event(v.leadId, { at: iso, type: 'purpose-selected', purpose: body.purpose }).catch(() => {});
+      const queued = await queueDialerUpdate(env, store, record, test, { type: 'application', event: 'purpose', at: iso, health: [{ question: 'Coverage purpose', answer: label }] }).catch(() => false);
+      return json(200, { status: 'ok', saved: true, queued });
     }
 
     // Carrier-specific health questions, one at a time, after Apply Now.

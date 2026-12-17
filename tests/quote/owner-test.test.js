@@ -169,7 +169,7 @@ test('/test/: 404 without a password; wrong password refused; right password sig
   assert.ok(cookies.some((c) => /^ff_tm_ui=1;/.test(c) && !/HttpOnly/.test(c)));
   const hub = await get(PROD, cookies.map((c) => c.split(';')[0]).join('; '));
   const html = await hub.text();
-  assert.match(html, /href="\/get-rates\/"/);
+  assert.match(html, /href="\/test\/get-rates\/"/);
   assert.match(html, /href="\/free-quote\/"/);
   const out = await post(PROD, 'action=logout');
   assert.ok(out.headers.getSetCookie().every((c) => /Max-Age=0/.test(c)));
