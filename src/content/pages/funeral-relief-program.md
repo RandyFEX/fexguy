@@ -73,7 +73,7 @@ sidebar: true
 
 <p><br>Randy VanderVaate<br>Funeral Relief Program Specialist<br><a href="/">FuneralFunds.com<br></a>Licensed in most States<br>(888) 862-9456</p>
 
-<p><a class="button-link" href="/free-quote/">GET 13 QUOTES NOW</a></p>
+<p><a class="button-link" href="/free-quote/">GET QUOTES NOW</a></p>
 
 <p><a href="tel:8888629456">(888) 862-9456</a></p>
 
