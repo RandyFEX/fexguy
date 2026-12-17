@@ -433,6 +433,25 @@ export async function handleQuote(request, env, deps) {
       return json(200, { status: 'ok' });
     }
 
+    // Inbound Pricing Funnel V2.0 (/get-rates/): "Is this for burial, cremation, or other funeral expenses?" Saved once
+    // on the existing lead (never a new lead, contact or conversion) and sent to the Dialer through the existing
+    // lead-update path (shown with the contact's website answers). Never sent to analytics or ad platforms.
+    case 'purpose': {
+      const v = await verifiedLead(request, env, store, now);
+      if (!v) return json(401, { status: 'verify-required' });
+      const PURPOSES = /** @type {Record<string, string>} */ ({ burial: 'Burial', cremation: 'Cremation', other: 'Other Funeral Expenses' });
+      const label = typeof body.purpose === 'string' && Object.hasOwn(PURPOSES, body.purpose) ? PURPOSES[body.purpose] : null;
+      if (!label) return bad();
+      const record = await store.getLead(v.leadId);
+      if (!record) return json(401, { status: 'verify-required' });
+      if (record.purpose) return json(200, { status: 'ok', saved: false });
+      record.purpose = { value: body.purpose, label, at: iso };
+      await store.putLead(v.leadId, record);
+      await store.event(v.leadId, { at: iso, type: 'purpose-selected', purpose: body.purpose }).catch(() => {});
+      const queued = await queueDialerUpdate(env, store, record, test, { type: 'application', event: 'purpose', at: iso, health: [{ question: 'Coverage purpose', answer: label }] }).catch(() => false);
+      return json(200, { status: 'ok', saved: true, queued });
+    }
+
     // Carrier-specific health questions, one at a time, after Apply Now.
     case 'intake-next':
     case 'intake-answer': {

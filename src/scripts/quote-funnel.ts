@@ -238,6 +238,8 @@ if (root) {
     // The obsolete three-column cards stay hidden (existing `.qf-results[data-gate] .qf-cards` rule); Start New Quote remains.
     if (expired) { pricing.dataset.gate = 'expired'; return; }
     // Live Connect V6.1 (preview builds only): calculation with real premiums, health questions, real Live Connect.
+    // Inbound Pricing Funnel V2.0 (preview): /get-rates/ runs the calculation-to-connection flow; /free-quote/ keeps V6.1.
+    if (root!.dataset.funnel === 'get-rates') { void import('@/scripts/quote-inbound-v2').then((m) => m.startInboundV2(pricing, q, { state: String((_info as Record<string, string> | undefined)?.State || answers.state || '') })); return; }
     void import('@/scripts/quote-trial-v6').then((m) => m.startLiveV61(pricing, q));
   }
   const contactForm = $<HTMLFormElement>('[data-qf-contact]');

@@ -21,6 +21,7 @@ import ApplicationQuestions from '@/components/quote/ApplicationQuestions.astro'
 import QuoteAccess from '@/components/quote/QuoteAccess.astro';
 import QuoteTrialV3 from '@/components/quote/QuoteTrialV3.astro';
 import QuoteLiveV61 from '@/components/quote/QuoteLiveV61.astro';
+import QuoteInboundV2 from '@/components/quote/QuoteInboundV2.astro';
 declare const __FF_PREVIEW_TOOLS__: boolean;
 import { PAGE_PHONES } from '@/config/phones';
 import { US_STATES } from '@/lib/lead/lead-form';
@@ -265,7 +266,8 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
           {/* Quote Access Funnel V1.0 (Randy, December 2026): status sequence and 3-digit access code, /get-rates/ and /free-quote/ only. */}
           {fb && <QuoteAccess phone={phone} />}
           {fb && __FF_PREVIEW_TOOLS__ && <QuoteTrialV3 phone={phone} />}
-          {fb && <QuoteLiveV61 />}
+          {fb && funnel === 'get-rates' && <QuoteInboundV2 />}
+          {fb && funnel !== 'get-rates' && <QuoteLiveV61 />}
           <!-- Layout V1.1 (Randy, November 2026): the call line and the countdown share one compact row. -->
           <div class="qf-results-top">
             <h2 class="qf-q visually-hidden" id="qf-s7" tabindex="-1" data-qf-results-title>Your quote results</h2>
