@@ -6,6 +6,9 @@
 const check = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>';
 const handset = '<svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>';
 const kinds = ['burial', 'cremation', 'funeral'];
+// V2.7: the authorization-screen arrow (red #d32f2f shaft and head on a white halo), drawn pointing right and rotated.
+const arrow = '<svg viewBox="0 0 40 24" width="40" height="24" aria-hidden="true" focusable="false"><path d="M4 12H26" stroke="#fff" stroke-width="11" stroke-linecap="round"/><path d="M24 3 38 12 24 21z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><path d="M4 12H26" stroke="#d32f2f" stroke-width="7" stroke-linecap="round"/><path d="M24 3 38 12 24 21z" fill="#d32f2f"/></svg>';
+const arrowSides = [['left', [45, 0, -45]], ['right', [135, 180, 225]]] as const;
 ---
 
 <div class="v2" data-v2-root hidden>
@@ -48,11 +51,19 @@ const kinds = ['burial', 'cremation', 'funeral'];
     <p class="v2-urgent">You will lose your eligibility through us once you leave this page.</p>
     <p class="v2-avail" data-v2-avail hidden><span class="v2-dot" aria-hidden="true"></span>We have a specialist available right now.</p>
     <div data-v2-on hidden>
-      <button type="button" class="v2-btn" data-v2-connect>
-        <span class="v2-btn__icon"><Fragment set:html={handset} /></span>
-        <span class="v2-btn__text"><span class="v2-btn__main">Click Here to Connect With a Live Agent With Access to Plans You Qualify For</span></span>
-        <span class="v2-btn__icon"><Fragment set:html={handset} /></span>
-      </button>
+      <div class="v2-cta">
+        {arrowSides.slice(0, 1).map(([side, rots]) => (
+          <span class={`v2-arrows v2-arrows--${side}`} aria-hidden="true">{rots.map((r) => <span class="v2-arrow" data-v2-arrow style={`--r:${r}deg`}><Fragment set:html={arrow} /></span>)}</span>
+        ))}
+        <button type="button" class="v2-btn" data-v2-connect>
+          <span class="v2-btn__icon"><Fragment set:html={handset} /></span>
+          <span class="v2-btn__text"><span class="v2-btn__click">CLICK HERE</span><span class="v2-btn__main">To Connect With a Live Agent With Access to Affordable Plans You Qualify For</span></span>
+          <span class="v2-btn__icon"><Fragment set:html={handset} /></span>
+        </button>
+        {arrowSides.slice(1).map(([side, rots]) => (
+          <span class={`v2-arrows v2-arrows--${side}`} aria-hidden="true">{rots.map((r) => <span class="v2-arrow" data-v2-arrow style={`--r:${r}deg`}><Fragment set:html={arrow} /></span>)}</span>
+        ))}
+      </div>
       <p class="v2-nodial">No dialing required.</p>
       <p class="v2-mic" data-v2-mic hidden>Tap Allow to let us use your microphone.</p>
     </div>
@@ -119,8 +130,17 @@ const kinds = ['burial', 'cremation', 'funeral'];
   .v2-btn { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; width: 100%; min-height: 5rem; padding: 0.75rem 0.875rem; border: 0; border-radius: 0.75rem; background: #173f35; color: #fff; font: inherit; text-decoration: none; cursor: pointer; box-shadow: 0 4px 12px rgb(23 63 53 / 0.3); }
   .v2-btn:hover { filter: brightness(1.15); }
   /* V2.5: the Live Connect button in the site's orange CTA color with black text and black handsets. */
-  .v2-btn[data-v2-connect] { background: var(--color-cta); color: #000; box-shadow: 0 4px 12px rgb(0 0 0 / 0.25); }
-  .v2-btn[data-v2-connect] .v2-btn__main { color: #000; }
+  /* V2.7: bright orange #FFA500 (replaces #c2410c); CLICK HERE and the six arrows share one 1-second opacity pulse. */
+  .v2-btn[data-v2-connect] { background: #ffa500; color: #000; box-shadow: 0 4px 12px rgb(0 0 0 / 0.25); }
+  .v2-btn[data-v2-connect] .v2-btn__main { color: #000; font-size: 1.125rem; line-height: 1.25; }
+  .v2-btn__click { display: block; margin-bottom: 0.25rem; white-space: nowrap; font-size: clamp(1.25rem, 6vw, 1.75rem); line-height: 1.1; font-weight: 900; text-transform: uppercase; color: #000; animation: v2-pulse 1s ease-in-out infinite; }
+  .v2-cta { display: flex; align-items: stretch; gap: 0.25rem; }
+  .v2-cta .v2-btn { flex: 1; min-width: 0; }
+  .v2-arrows { flex: none; display: flex; flex-direction: column; justify-content: space-between; width: 2rem; padding: 0.125rem 0; pointer-events: none; }
+  .v2-arrow { display: flex; justify-content: center; animation: v2-pulse 1s ease-in-out infinite; }
+  .v2-arrow :global(svg) { width: 2rem; height: auto; transform: rotate(var(--r)); }
+  @keyframes v2-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  @media (prefers-reduced-motion: reduce) { .v2-btn__click, .v2-arrow { animation: none; } }
   .v2-btn[data-v2-connect]:hover { filter: brightness(0.9); }
   .v2-checking strong { font-weight: 800; color: #173f35; }
   .v2-btn:disabled { opacity: 0.7; cursor: wait; }
