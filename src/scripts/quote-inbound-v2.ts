@@ -11,6 +11,7 @@ import { createLiveCall, livePresence, injectStyles } from '@/scripts/live-conne
 type Quote = { age: number; gender: string; tobacco: unknown };
 const COVERAGES = [25000, 20000, 15000, 10000, 5000];
 const STEP_MS = 3000; // V2.3: each calculation statement shows at least 3 seconds
+const PLANS_MS = 3000; // V2.5: "Checking available plans for your ... needs..." after the purpose choice
 const CHECKING_MS = 2000; // V2.3: "Checking which plan will be right for you..."
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const track = (name: string) => window.dispatchEvent(new CustomEvent('ff:funnel', { detail: { name } }));
@@ -131,18 +132,22 @@ export function startInboundV2(results: HTMLElement, quote: Quote, info: { state
         b.setAttribute('aria-pressed', 'true');
         const purpose = b.dataset.v2Pick as 'burial' | 'cremation' | 'other';
         track('quote_purpose_selected');
-        void fetch('/api/quote/', { method: 'POST', headers: jsonHeaders(), credentials: 'same-origin', cache: 'no-store', body: JSON.stringify({ action: 'purpose', purpose }) }).catch(() => null);
-        void showFinal(purpose);
+        // V2.5: a 3-second processing screen while the purpose is saved and availability is checked.
+        const label = purpose === 'other' ? 'FUNERAL EXPENSE' : purpose.toUpperCase();
+        $('[data-v2-plans-purpose]').textContent = label;
+        done.hidden = true;
+        $('[data-v2-plans]').hidden = false;
+        const saved = fetch('/api/quote/', { method: 'POST', headers: jsonHeaders(), credentials: 'same-origin', cache: 'no-store', body: JSON.stringify({ action: 'purpose', purpose }) }).catch(() => null);
+        void showFinal(Promise.all([saved, wait(PLANS_MS)]));
       };
     });
   }
 
-  async function showFinal(purpose: 'burial' | 'cremation' | 'other') {
-    const s = await presence();
+  async function showFinal(before: Promise<unknown>) {
+    const [s] = await Promise.all([presence(), before]);
     setAvail(s);
-    $('[data-v2-let]').textContent = purpose === 'other' ? 'FUNERAL EXPENSE' : purpose.toUpperCase();
-    // V2.3: the final screen replaces the completion and purpose screen.
-    done.hidden = true;
+    // The final screen replaces the processing screen.
+    $('[data-v2-plans]').hidden = true;
     $('[data-v2-final]').hidden = false;
     $('#v2-perfect').focus({ preventScroll: true });
     root.scrollIntoView({ block: 'start', behavior: 'smooth' });

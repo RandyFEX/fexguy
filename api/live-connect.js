@@ -22,7 +22,8 @@ import { TEST_LEAD_TTL_MS, TEST_NAMESPACE } from '../server/quote/owner-test.js'
 import { sessionKey, verifiedLead } from '../server/quote/session.js';
 import { redisConfig, upstashStore } from '../server/health-search/stores.js';
 
-const DIALER_PREVIEW = 'https://funeral-funds-dialer-git-cla-0eb032-final-expense-guys-projects.vercel.app';
+// V2.5 preview: the dialer branch claude/live-connect-tollfree (/get-rates/ rings 888-656-4648).
+const DIALER_PREVIEW = 'https://funeral-funds-dialer-git-cla-cc5269-final-expense-guys-projects.vercel.app';
 const DIALER_PRODUCTION = 'https://dialer.funeralfunds.com';
 const ACTIONS = new Set(['presence', 'event', 'token', 'call', 'hangup']);
 const cfg = redisConfig(process.env);
@@ -53,6 +54,8 @@ function profile(record, client) {
     : [];
   return {
     name: String(record.firstName ?? '').trim().slice(0, 80) || 'Website visitor',
+    // V2.5: the dialer rings the toll-free number (server-side) for /get-rates/ prospects.
+    funnel: record.funnel === 'get-rates' ? 'get-rates' : 'free-quote',
     phone: d.length === 10 ? `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}` : undefined,
     state: str(record.state ?? q.state, 2),
     age: Number(q.age ?? client?.age) || undefined,
