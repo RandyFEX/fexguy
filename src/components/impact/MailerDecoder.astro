@@ -7,8 +7,8 @@
 // unpublished revision on claude/new-session-lhzc27. Short source notes keep
 // this card's own wording apart from what regulators found about OTHER
 // mailers; nothing ties this card to a sender or an insurer.
-interface Props { part: 'figure' | 'claims'; mailer?: '2026' | '2027' | 'notice'; /** false when the page's section banner carries the heading */ heading?: boolean }
-const { part, mailer = '2026', heading = true } = Astro.props;
+interface Props { part: 'figure' | 'claims'; mailer?: '2026' | '2027' | 'notice'; /** false when the page's section banner carries the heading */ heading?: boolean; /** false hides the numbered claim markers (no claims table on the page) */ pins?: boolean; /** replaces the figure's default caption */ caption?: string }
+const { part, mailer = '2026', heading = true, pins = true, caption } = Astro.props;
 
 const src = '/images/mailers/2026-f2-benefit-information-mailer-redacted.jpg';
 const alt = 'A 2026 mailer marked “F-2” with the headline “2026 Benefit Information for State Residents.” It says the reader may qualify for a State-regulated program to pay final expenses, offers a life insurance benefit up to $25,000 described as tax-free, offers a free Walmart gift card and Final Wishes Planning Guide, asks for a reply within 5 days, and has blank lines for name, home address, phone, age, spouse’s name and spouse’s age. Small print reads “Not affiliated with or endorsed by any government agency.”';
@@ -67,12 +67,12 @@ const Tag = M.Tag;
     <div class="mdec__card" data-mdec-zoom role="button" tabindex="0" aria-haspopup="dialog" aria-label={`Enlarge the ${mailer === 'notice' ? 'Important Benefit Notice' : mailer} mailer image`}>
       <span class="mdec__enlarge" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg><span class="mdec__enlarge-desk">Click to enlarge</span><span class="mdec__enlarge-touch">Tap to enlarge</span></span>
       <img src={M.src} width={M.w} height={M.h} decoding="async" loading={mailer === '2026' ? 'eager' : 'lazy'} alt={M.alt} />
-      {M.claims.map((c: { box?: { x: number; y: number; w: number; h: number } }) => c.box && <span class="mdec__box" style={`left:${c.box.x}%;top:${c.box.y}%;width:${c.box.w}%;height:${c.box.h}%`} aria-hidden="true"></span>)}
-      {M.claims.map((c, i) => <span class="mdec__pin" style={`left:${c.x}%;top:${c.y}%`} aria-hidden="true">{i + 1}</span>)}
+      {pins && M.claims.map((c: { box?: { x: number; y: number; w: number; h: number } }) => c.box && <span class="mdec__box" style={`left:${c.box.x}%;top:${c.box.y}%;width:${c.box.w}%;height:${c.box.h}%`} aria-hidden="true"></span>)}
+      {pins && M.claims.map((c, i) => <span class="mdec__pin" style={`left:${c.x}%;top:${c.y}%`} aria-hidden="true">{i + 1}</span>)}
     </div>
     </div>
     {mailer !== '2026' && <p class="mdec__hint">Swipe to see the full card.</p>}
-    {mailer === '2026' && <figcaption>A 2026 “Benefit Information” reply card marked “F-2.”</figcaption>}
+    {caption !== undefined ? (caption && <figcaption>{caption}</figcaption>) : mailer === '2026' && <figcaption>A 2026 “Benefit Information” reply card marked “F-2.”</figcaption>}
   </figure>
 )}
 
