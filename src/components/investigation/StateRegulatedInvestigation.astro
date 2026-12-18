@@ -14,7 +14,6 @@ interface Props { preview?: boolean }
 const { preview = false } = Astro.props;
 
 const quickAnswer = "A “State-Regulated Life Insurance” card is a lead-generation mailer for ordinary final expense whole life insurance, not a State program. Every life insurance policy sold in the U.S. is State-regulated, the State pays no premiums and no death benefit, and the reply card is sold to agents as a sales lead. If you want $5,000 to $35,000 of burial coverage, compare first-day plans from licensed insurance companies directly instead of mailing your personal details back.";
-const CAPTION = 'Illustration based on real mailers.';
 const keyPoints = [
   "“State-regulated” describes every licensed life insurance policy, from Mutual of Omaha and Aetna to Gerber Life and Colonial Penn. It is not a benefit, a subsidy or a government program.",
   "The 2026 card shown below says it in its own small print: “Not affiliated with or endorsed by any government agency.”",
@@ -38,17 +37,17 @@ const keyPoints = [
     <p>The mailers use the phrase to sound like a government benefit. They aren’t one. The State doesn’t pay your premiums, and it doesn’t pay a death benefit.</p>
     <p>What the card is selling is final expense whole life insurance. That’s a small policy, usually $50,000 or less, with:</p>
     <ul>
-      <li>a fixed premium;</li>
-      <li>a death benefit that never goes down;</li>
-      <li>coverage that lasts your whole life.</li>
+      <li>A fixed premium</li>
+      <li>A death benefit that never goes down</li>
+      <li>Coverage that lasts your whole life</li>
     </ul>
     <p>Real government help with funeral costs is limited. Social Security pays a one-time $255 to an eligible spouse or child. Veterans may qualify for VA burial benefits. To see what a funeral costs where you live, use our <a href="/funeral-cost-map/">funeral cost map</a>.</p>
 
     <h2 id="examples">Examples of State-Regulated Life Insurance Mailers</h2>
-    <MailerDecoder part="figure" pins={false} caption={CAPTION} />
-    <MailerDecoder part="figure" mailer="2027" pins={false} caption={CAPTION} />
-    <MailerDecoder part="figure" mailer="notice" pins={false} caption={CAPTION} />
-    <p>These three pieces look different, but they use the same tactics.</p>
+    <MailerDecoder part="figure" pins={false} caption="" />
+    <MailerDecoder part="figure" mailer="2027" pins={false} caption="" />
+    <MailerDecoder part="figure" mailer="notice" pins={false} caption="" />
+    <p>These 3 illustrations based on real mailers look different, but they use the same tactics.</p>
     <p><strong>They look official.</strong> The 2026 card is headed “2026 Benefit Information for State Residents” and carries a form code, “F-2.” The 2027 card says “State Citizens Only” and names a “State-Regulated Life Insurance Program.” The letter is headed “IMPORTANT BENEFIT NOTICE.” D.C. and Nebraska regulators showed real cards with the same headline format.</p>
     <p><strong>They promise a lot.</strong> All three promise “100%” of funeral expenses: up to $25,000 on the 2026 card and up to $35,000 on the other two. They also say the money is “tax-free for state residents.” Under federal tax law, life insurance paid to a beneficiary generally isn’t taxable income, but that’s true of every policy. It isn’t a special State benefit.</p>
     <p><strong>They hint that health doesn’t matter.</strong> The 2027 card says “Regardless of Your Medical Condition,” and the letter says “regardless of your current health” and “No Medical Exam.” That describes guaranteed acceptance coverage. The guaranteed acceptance plans I compare cost more and have a 2-year waiting period, except for accidental death.</p>
@@ -58,12 +57,9 @@ const keyPoints = [
     <p><strong>The truth is in the small print.</strong> The 2026 card says “Not affiliated with or endorsed by any government agency.” Federal law requires a notice like this on mail that could be read as implying a connection to the Federal Government.</p>
 
     <h2 id="send-back">What Happens If You Return the Card?</h2>
-    <ol>
-      <li><strong>You fill it out.</strong> You add your name, phone, age and address, often your spouse’s too.</li>
-      <li><strong>Your reply becomes a lead.</strong> The company that receives the card passes your information on. In Iowa, the mailing company was paid for every lead it generated.</li>
-      <li><strong>An agent buys the lead.</strong> Agents commonly pay $40, $50 or $60 for each one.</li>
-      <li><strong>The agent contacts you.</strong> Expect phone calls and possibly a home visit. Signing up at donotcall.gov or 1-888-382-1222 won’t stop calls you asked for by mailing the card.</li>
-    </ol>
+    <p><strong>Your reply becomes a lead:</strong> The company that receives the card passes your information on. In Iowa, the mailing company was paid for every lead it generated.</p>
+    <p><strong>An agent buys the lead:</strong> Agents commonly pay $40, $50 or $60 for each one.</p>
+    <p><strong>The agent contacts you:</strong> Expect phone calls and possibly a home visit. Signing up at donotcall.gov or 1-888-382-1222 won’t stop calls you asked for by mailing the card.</p>
     <p>The agent who calls may represent one company or many. Some agents lean toward guaranteed acceptance plans because they’re easy to sell. Those plans cost more and come with that 2-year waiting period.</p>
 
     <h2 id="regulators">What State Insurance Regulators Have Found</h2>
@@ -74,12 +70,9 @@ const keyPoints = [
     <p><strong>Is it a scam?</strong> Regulators have called these mailers deceptive and misleading, and Iowa ordered one operation to stop. That isn’t the same as a court finding of illegal conduct: the Iowa companies settled and denied breaking the law. These findings cover those specific mailers. They don’t identify who sent the pieces shown above or show that the sender broke the law.</p>
 
     <h2 id="what-to-do">What Should You Do If You Receive One?</h2>
-    <ul>
-      <li><strong>Don’t mail it back.</strong> Your information will go to agents you didn’t choose.</li>
-      <li><strong>Check any agent who calls.</strong> Confirm their license with your State insurance department or the NAIC Consumer Insurance Search.</li>
-      <li><strong>Ask one question.</strong> “If I die the day after my first premium, what does my family get?” The answer tells you whether you have first-day coverage or a waiting period.</li>
-      <li><strong>Know your protection.</strong> Every State has a guaranty association that protects at least $300,000 in life insurance death benefits and $100,000 in cash value if an insurer fails.</li>
-    </ul>
+    <p><strong>Don’t mail it back:</strong> Your information goes to agents who buy it as a lead from the mailing company.</p>
+    <p><strong>Check any agent who calls:</strong> Confirm their license with your State insurance department or the NAIC Consumer Insurance Search.</p>
+    <p><strong>Ask one question:</strong> “If I die the day after my first premium, what does my family get?” The answer tells you whether you have first-day coverage or a waiting period.</p>
     <div class="inv__cta">
       <p>You can skip the reply card and see real prices without giving anyone your address.</p>
       <a class="btn art-cta__btn" href="https://funeralfunds.com/free-quote/">GET QUOTES NOW</a>
@@ -88,9 +81,9 @@ const keyPoints = [
     <h2 id="legitimate-coverage">How to Get Legitimate Final Expense Insurance</h2>
     <p>Your price depends on your age, health, tobacco use, coverage amount and the company. Your health answers decide which of three plan types you get:</p>
     <ul>
-      <li><strong>Level:</strong> full coverage from the first day.</li>
-      <li><strong>Graded or modified:</strong> partial coverage in the first years.</li>
-      <li><strong>Guaranteed acceptance:</strong> no health questions, a higher price and a 2-year waiting period.</li>
+      <li><strong>Level:</strong> Full coverage from the first day</li>
+      <li><strong>Graded or modified:</strong> Partial coverage in the first years</li>
+      <li><strong>Guaranteed acceptance:</strong> No health questions, a higher price and a 2-year waiting period</li>
     </ul>
     <p>Most of the people I help qualify for first-day coverage at the lowest rates. As an independent broker, I often compare rates from 20 to 30 insurance companies to find the plan you qualify for. Some people already have enough money set aside for a funeral and don’t need a policy. If that’s you, I’ll tell you.</p>
     <div class="inv__close">
@@ -146,5 +139,5 @@ const keyPoints = [
   /* Fill each line before breaking: the site-wide text-wrap: balance (global.css)
      would split a long heading into two short halves. */
   .inv > h2 { text-align: center; text-wrap: wrap; }
-  .inv :global(.mdec__figure) { margin-block: var(--space-4) var(--space-6); }
+  .inv :global(.mdec__figure) { margin-block: var(--space-3); }
 </style>
