@@ -1227,8 +1227,11 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   },
   '/final-expense-life-insurance-over-80/': {
     section: 'burialInsurance',
+    // Master Article Prompt V1.0 preview (Randy, December 2026): banner H2s.
+    headingStyle: 'banner',
     quickAnswer:
-      'Yes. Final expense insurance is usually your only real option over 80, and it’s small whole life coverage meant for funeral and final expenses, with no medical exam. If your health matches a company’s guidelines, simplified issue whole life can still give you first-day coverage. If not, guaranteed issue plans accept you without health questions but cost more and have a two-year waiting period for natural causes. Each company sets its own age cutoffs, so another company may still accept you after one says no.',
+      'Yes, you can buy final expense insurance after age 80. Preferred companies Aetna and Aflac accept new applicants up to age 89; Trinity Life, Family Benefit Life, Mutual of Omaha, Transamerica and Foresters up to age 85; and Guarantee Trust Life up to age 90 on a graded plan. If your health fits a carrier’s guidelines, the full benefit is paid from day one; if not, graded and guaranteed issue plans still accept you but cost more and pay less for the first 2 years.',
+
   },
   '/final-expense-life-insurance-medicaid/': {
     section: 'burialInsurance',
