@@ -1228,7 +1228,7 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
   '/final-expense-life-insurance-over-80/': {
     section: 'burialInsurance',
     quickAnswer:
-      'Yes. Final expense insurance is usually your only real option over 80, and it’s small whole life coverage meant for funeral and final expenses, with no medical exam. If your health matches a company’s guidelines, simplified issue whole life can still give you first-day coverage. If not, guaranteed issue plans accept you without health questions but cost more and have a two-year waiting period for natural causes. Each company sets its own age cutoffs, so another company may still accept you after one says no.',
+      'Yes, you can buy final expense insurance after 80. Most carriers accept new applicants through age 85, and a few go to 90. Over 80, coverage is usually $5,000 to $25,000 of whole life with level premiums and no medical exam. If your health fits a carrier’s guidelines, simplified issue plans can pay the full benefit from day one. If not, guaranteed issue plans accept everyone, but they cost more and usually return only premiums plus interest for the first 2 or 3 years. Age cutoffs and limits differ by carrier, so a “no” from one company doesn’t mean no from all of them.',
   },
   '/final-expense-life-insurance-medicaid/': {
     section: 'burialInsurance',
