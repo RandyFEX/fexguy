@@ -23,15 +23,15 @@ sidebar: true
 
 <p><strong>Here’s the Bottom Line:</strong></p>
 
-<p>• At age 80, $10,000 of first-day coverage starts at $98.43 a month for a woman and $139.73 for a man (Mutual of Omaha, non-tobacco)<br>• Aetna and Aflac accept new applicants up to age 89; Trinity Life, Family Benefit Life, Mutual of Omaha, Transamerica and Foresters up to age 85<br>• Guarantee Trust Life’s Heritage plan goes to age 90, with a 2-year graded benefit<br>• A guaranteed issue plan costs up to 79% more at age 80 and pays only a reduced amount for the first 2 years<br>• Every birthday raises your locked-in price, and at ages 81, 86 and 90 you lose carriers</p>
+<p>• If your health qualifies, simplified issue plans pay the full benefit from day one, with no medical exam<br>• Aetna and Aflac accept new applicants up to age 89; Trinity Life, Family Benefit Life, Mutual of Omaha, Transamerica and Foresters up to age 85<br>• Guarantee Trust Life’s Heritage plan goes to age 90, with a 2-year graded benefit<br>• Guaranteed issue plans ask no health questions but cost more and pay only a reduced amount for natural death in the first 2 years<br>• Every birthday raises your locked-in price, and at ages 81, 86 and 90 you lose carriers</p>
 
 <p>Yes, you can buy final expense insurance after age 80. If your health fits a carrier’s guidelines, simplified issue whole life pays the full benefit from the first day. If not, graded and guaranteed issue plans still accept you, but they cost more and pay less than the full benefit for the first 2 years.</p>
 
 <hr>
 
-<h2>Which Insurance Companies Still Sell Final Expense Insurance After Age 80?</h2>
+<h2>Which Preferred Insurance Companies Still Sell Final Expense Insurance After Age 80?</h2>
 
-<p>Here are 8 of the insurance companies I work with that still accept new final expense applicants after age 80: Aetna and Aflac up to age 89; Trinity Life, Family Benefit Life, Mutual of Omaha, Transamerica and Foresters up to age 85; and Guarantee Trust Life up to age 90. Each one sets its own age cutoff and coverage cap, which is why one company can turn down an 82-year-old while another approves the same person that day.</p>
+<p>Here are 8 preferred insurance companies that still accept new final expense applicants after age 80: Aetna and Aflac up to age 89; Trinity Life, Family Benefit Life, Mutual of Omaha, Transamerica and Foresters up to age 85; and Guarantee Trust Life up to age 90. Each one sets its own age cutoff and coverage cap, which is why one company can turn down an 82-year-old while another approves the same person that day.</p>
 
 <table>
 <thead><tr><th>Carrier and plan</th><th>New applicants through age</th><th>Coverage after age 80</th><th>Full benefit starts</th><th>AM Best rating</th></tr></thead>
