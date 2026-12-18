@@ -29,9 +29,9 @@ sidebar: true
 
 <hr>
 
-<h2>Carriers that still write final expense coverage after 80</h2>
+<h2>Who still writes final expense after 80</h2>
 
-<p>These are the companies I place clients over 80 with. Each sets its own age cutoff and coverage cap, which is why one company can turn down an 82-year-old while another approves them the same day.</p>
+<p>Eight carriers still accept new final expense applicants after 80: Aetna and Aflac through age 89, Trinity Life, Family Benefit Life, Mutual of Omaha, Transamerica and Foresters through 85, and Guarantee Trust Life through 90. Each sets its own age cutoff and coverage cap, which is why one company can turn down an 82-year-old while another approves them the same day.</p>
 
 <table>
 <thead><tr><th>Carrier and plan</th><th>Accepts new applicants through age</th><th>Coverage after 80</th><th>When the full benefit starts</th><th>AM Best rating</th></tr></thead>
@@ -55,7 +55,9 @@ sidebar: true
 <li><strong>Gerber Life Guaranteed Life stops at 80.</strong> It accepts applicants 50 to 80 (50 to 75 in New York), so apply before your 81st birthday if it’s the plan you want.</li>
 </ul>
 
-<h2>What final expense insurance costs after 80</h2>
+<h2>What final expense costs after 80</h2>
+
+<p>At 80, $5,000 of first-day final expense coverage costs about $51 a month for a woman who doesn’t use tobacco, based on the lowest rate in our quote tool (Texas, December 2026). Men pay more, tobacco users pay more, and the price rises with every birthday.</p>
 
 <p><strong>Three things drive your price after 80:</strong></p>
 <ol>
@@ -64,11 +66,9 @@ sidebar: true
 <li><strong>Your plan type.</strong> A graded or guaranteed issue plan costs more than a simplified issue plan for the same amount, and it pays less than the full benefit for the first 2 years.</li>
 </ol>
 
-<p>Want your real numbers? Call Randy at <a href="tel:8888629456">888-862-9456</a>. I’ll quote the carriers above against your health and state in one call.</p>
+<h2>First-day coverage or guaranteed issue</h2>
 
-<h2>First-day coverage versus guaranteed issue after 80</h2>
-
-<p>This is the most important decision on this page, and it’s where most people over 80 lose money.</p>
+<p>If your health qualifies, first-day coverage is the better buy after 80: it pays the full benefit from the day the policy starts and costs less than guaranteed issue. Guaranteed issue accepts everyone, but if you die of natural causes in the first 2 years, your family gets only a reduced amount.</p>
 
 <p><strong>Simplified issue whole life (first-day coverage):</strong></p>
 <ul>
@@ -90,7 +90,9 @@ sidebar: true
 
 <p><strong>A note on accidental death riders:</strong> some policies pay extra if death is accidental. After 80, natural causes are far more likely, so treat an accidental death benefit as a small extra, never as a replacement for whole life coverage.</p>
 
-<h2>Age cutoffs: what changes at 80, 85, 89 and 90</h2>
+<h2>Age cutoffs after 80</h2>
+
+<p>After 80, carriers drop out at four ages: Gerber Life stops at 80, most simplified issue carriers stop at 85, Aetna and Aflac stop at 89, and Guarantee Trust Life is the last option at 90.</p>
 
 <table>
 <thead><tr><th>Age</th><th>What changes</th><th>What to do</th></tr></thead>
@@ -106,7 +108,7 @@ sidebar: true
 
 <h2>What underwriters typically look at after 80</h2>
 
-<p>Simplified issue carriers don’t order an exam. They check your answers against your prescription history, your MIB file and the application questions. After 80, the questions ask about specific time frames, such as the last 12 or 24 months, and stability matters more than the diagnosis itself.</p>
+<p>After 80, underwriters typically look at your prescription history, your MIB record, and your answers about hospital stays, new diagnoses and medication changes in the last 12 to 24 months. There’s no medical exam, and a condition that has stayed stable matters less than one that changed recently.</p>
 
 <table>
 <thead><tr><th>Condition</th><th>Typically still eligible for first-day coverage when</th><th>Typically moves to a waiting period plan when</th></tr></thead>
@@ -132,7 +134,7 @@ sidebar: true
 
 <p>Condition guides: <a href="/burial-insurance/copd/">COPD</a>, <a href="/burial-insurance/congestive-heart-failure/">congestive heart failure</a>, <a href="/final-expense-life-insurance-diabetics/">diabetes</a>, <a href="/burial-insurance/cancer/">cancer</a>, <a href="/burial-insurance/dialysis-patients/">dialysis</a>, <a href="/burial-insurance/oxygen-use/">oxygen use</a>, <a href="/burial-insurance/dementia-alzheimers/">dementia and Alzheimer’s</a>.</p>
 
-<h2>How much coverage you need at 80 and older</h2>
+<h2>How much coverage you need after 80</h2>
 
 <p>National Funeral Directors Association figures from 2023 put the median funeral with viewing and burial at $8,300, and a funeral with cremation at $6,280. Neither figure includes a cemetery plot, headstone or opening and closing fees.</p>
 
@@ -152,6 +154,8 @@ sidebar: true
 
 <h2>Mistakes that cost people over 80 the most</h2>
 
+<p>The mistakes that cost people over 80 the most are buying from a TV ad without comparing, accepting one company’s “no,” waiting to buy, buying more coverage than they can keep paying for, and buying a policy whose premiums rise.</p>
+
 <p><strong>Calling the number on a TV ad first.</strong> Call centers and captive agents represent one company. If that company only sells guaranteed issue to people over 80, that’s what you’ll be offered, whether or not you qualify for first-day coverage.</p>
 
 <p><strong>Taking one company’s “no” as the final answer.</strong> One carrier’s age cutoff or medication rule isn’t the industry’s. Another carrier may approve the same application.</p>
@@ -162,7 +166,9 @@ sidebar: true
 
 <p><strong>Buying a policy with premiums that rise every 5 years.</strong> Some advertised plans, such as Globe Life’s term policies, raise rates as you enter each new 5-year age band. Final expense whole life should have level premiums. <a href="/globe-life-price-increase/">Read how Globe Life pricing works.</a></p>
 
-<h2>How to judge the insurance company itself</h2>
+<h2>How to judge the insurance company</h2>
+
+<p>Judge an insurance company by two numbers: its AM Best rating, which measures its ability to pay claims, and its NAIC complaint index, which measures how it treats customers.</p>
 
 <p><strong>Financial strength:</strong> AM Best ratings measure a company’s ability to pay claims, so check the rating and the date it was issued. Not every final expense carrier is rated by AM Best, as the table above shows. Don’t treat a BBB letter grade as a financial rating. It measures customer service, not the ability to pay claims.</p>
 
@@ -174,8 +180,9 @@ sidebar: true
 
 <h2>How to get your quote</h2>
 
+<p>You get a quote with one phone call to <a href="tel:8888629456">888-862-9456</a> or the quote form on this page, with no exam.</p>
+
 <ol>
-<li><strong>Call <a href="tel:8888629456">888-862-9456</a></strong> or complete the quote form on this page.</li>
 <li><strong>Have three things ready:</strong> your date of birth, your medication list with doses, and any hospital stays or diagnoses from the last 2 to 3 years.</li>
 <li><strong>I compare carriers that fit your age and health,</strong> starting with first-day coverage options. I’ll only recommend a graded or guaranteed issue plan if nothing better is available.</li>
 <li><strong>Most applications are done by phone with no exam,</strong> and many get a decision the same day.</li>
