@@ -29,9 +29,9 @@ sidebar: true
 
 <hr>
 
-<h2>Preferred carriers that still write final expense coverage after 80</h2>
+<h2>Carriers that still write final expense coverage after 80</h2>
 
-<p>These are the companies I place most often for clients over 80. Each sets its own age cutoff and coverage cap, which is why one company can turn down an 82-year-old while another approves them the same day.</p>
+<p>These are the companies I place clients over 80 with. Each sets its own age cutoff and coverage cap, which is why one company can turn down an 82-year-old while another approves them the same day.</p>
 
 <table>
 <thead><tr><th>Carrier and plan</th><th>Accepts new applicants through age</th><th>Coverage after 80</th><th>When the full benefit starts</th><th>AM Best rating</th></tr></thead>
@@ -40,32 +40,22 @@ sidebar: true
 <tr><td>Aflac Final Expense, Level plan (issued by Tier One Insurance Company)</td><td>89</td><td>From $5,000</td><td>Day one</td><td>No AM Best rating published for Tier One</td></tr>
 <tr><td>Trinity Life Golden Eagle, simplified issue</td><td>85</td><td>$2,500 to $25,000</td><td>Day one</td><td>Not rated by AM Best</td></tr>
 <tr><td>Family Benefit Life Golden Eagle, simplified issue</td><td>85</td><td>$2,500 to $25,000</td><td>Day one</td><td>Not rated by AM Best</td></tr>
+<tr><td>Mutual of Omaha Living Promise, Level plan</td><td>85</td><td>$2,000 to $40,000 ($5,000 minimum in WA; not sold in NY)</td><td>Day one</td><td>A+ (Superior)</td></tr>
+<tr><td>Transamerica FE Express Solution</td><td>85</td><td>$5,000 to $25,000 (ages 76 to 85; not sold in NY)</td><td>Day one</td><td>A (Excellent), affirmed February 2026</td></tr>
+<tr><td>Foresters PlanRight, Preferred and Standard plans</td><td>85</td><td>Up to $15,000 (ages 81 to 85; not sold in OR)</td><td>Day one</td><td>A (Excellent), affirmed November 2026</td></tr>
 <tr><td>Guarantee Trust Life Heritage plan (graded)</td><td>90</td><td>$2,500 to $20,000 through 85; $2,500 to $10,000 at 86 to 90</td><td>Year 3 (accidental death pays in full from day one)</td><td>A (Excellent), upgraded October 2024</td></tr>
 </tbody>
 </table>
 
 <p><strong>What the table shows:</strong></p>
 <ul>
-<li><strong>At 80 to 85,</strong> you can still get first-day coverage from Aetna, Aflac, Trinity Life and Family Benefit Life. Trinity Life and Family Benefit Life sell the same Golden Eagle plan; which one you get depends on your state.</li>
+<li><strong>At 80 to 85,</strong> you can still get first-day coverage from Aetna, Aflac, Trinity Life, Family Benefit Life, Mutual of Omaha, Transamerica and Foresters. Mutual of Omaha allows the most, up to $40,000. Trinity Life and Family Benefit Life sell the same Golden Eagle plan; which one you get depends on your state.</li>
 <li><strong>At 86 to 89,</strong> Aetna and Aflac are the first-day options left.</li>
 <li><strong>At 90,</strong> Guarantee Trust Life’s Heritage plan still accepts you, up to $10,000. In year 1 it pays your premiums plus 5%, in year 2 it pays 50% of the face amount, and from year 3 it pays the full amount.</li>
 <li><strong>Gerber Life Guaranteed Life stops at 80.</strong> It accepts applicants 50 to 80 (50 to 75 in New York), so apply before your 81st birthday if it’s the plan you want.</li>
 </ul>
 
-<p>Other carriers that write coverage after 80 include Mutual of Omaha Living Promise (through 85), Transamerica Immediate Solution (through 85, up to $25,000 at ages 76 to 85) and Foresters PlanRight (through 85, up to $15,000 at ages 81 to 85).</p>
-
-<h2>Sample Trinity Life Golden Eagle premiums at 80, 82 and 85</h2>
-
-<p>Monthly premiums for non-tobacco applicants on the simplified issue plan, quoted <mark>[rates pending]</mark>. Your rate depends on your health and state.</p>
-
-<table>
-<thead><tr><th>Age</th><th>Female $5,000</th><th>Male $5,000</th><th>Female $10,000</th><th>Male $10,000</th><th>Female $15,000</th><th>Male $15,000</th></tr></thead>
-<tbody>
-<tr><td>80</td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td></tr>
-<tr><td>82</td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td></tr>
-<tr><td>85</td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td><td><mark>[pending]</mark></td></tr>
-</tbody>
-</table>
+<h2>What final expense insurance costs after 80</h2>
 
 <p><strong>Three things drive your price after 80:</strong></p>
 <ol>
@@ -85,7 +75,7 @@ sidebar: true
 <li>No medical exam. You answer health questions, and the carrier checks your prescription history and MIB records.</li>
 <li>Pays the full death benefit for natural or accidental death from the first day the policy is in force.</li>
 <li>Level premiums for life and coverage that never expires.</li>
-<li>After 80: Aetna and Aflac through 89; Trinity Life, Family Benefit Life, Mutual of Omaha and Transamerica through 85.</li>
+<li>After 80: Aetna and Aflac through 89; Trinity Life, Family Benefit Life, Mutual of Omaha, Transamerica and Foresters through 85.</li>
 </ul>
 
 <p><strong>Graded and guaranteed issue whole life (waiting period):</strong></p>
@@ -149,7 +139,7 @@ sidebar: true
 <ul>
 <li><strong>Cremation with a service:</strong> $5,000 to $10,000.</li>
 <li><strong>Traditional funeral and burial:</strong> $10,000 to $15,000, plus your plot costs if you don’t already own one.</li>
-<li><strong>Funeral plus final bills:</strong> $15,000 to $25,000, available from Aetna, Trinity Life and Family Benefit Life after 80.</li>
+<li><strong>Funeral plus final bills:</strong> $15,000 to $25,000, available after 80 from Aetna, Trinity Life, Family Benefit Life, Transamerica and Mutual of Omaha (up to $40,000).</li>
 </ul>
 
 <p>Don’t count on Social Security to cover much of it. The lump-sum death benefit is $255, and only an eligible surviving spouse or child can receive it.</p>
@@ -162,13 +152,15 @@ sidebar: true
 
 <h2>Mistakes that cost people over 80 the most</h2>
 
-<ol>
-<li><strong>Calling the number on a TV ad first.</strong> Call centers and captive agents represent one company. If that company only sells guaranteed issue to people over 80, that’s what you’ll be offered, whether or not you qualify for first-day coverage.</li>
-<li><strong>Taking one company’s “no” as the final answer.</strong> One carrier’s age cutoff or medication rule isn’t the industry’s. Another carrier may approve the same application.</li>
-<li><strong>Waiting a year to see if prices drop.</strong> They don’t. Your locked-in rate rises with your age, and at 81, 86 and 90 you lose carriers.</li>
-<li><strong>Buying more coverage than you can keep paying.</strong> A policy that lapses pays nothing. Pick an amount your fixed income can carry for life.</li>
-<li><strong>Buying a policy with premiums that rise every 5 years.</strong> Some advertised plans, such as Globe Life’s term policies, raise rates as you enter each new 5-year age band. Final expense whole life should have level premiums. <a href="/globe-life-price-increase/">Read how Globe Life pricing works.</a></li>
-</ol>
+<p><strong>Calling the number on a TV ad first.</strong> Call centers and captive agents represent one company. If that company only sells guaranteed issue to people over 80, that’s what you’ll be offered, whether or not you qualify for first-day coverage.</p>
+
+<p><strong>Taking one company’s “no” as the final answer.</strong> One carrier’s age cutoff or medication rule isn’t the industry’s. Another carrier may approve the same application.</p>
+
+<p><strong>Waiting a year to see if prices drop.</strong> They don’t. Your locked-in rate rises with your age, and at 81, 86 and 90 you lose carriers.</p>
+
+<p><strong>Buying more coverage than you can keep paying.</strong> A policy that lapses pays nothing. Pick an amount your fixed income can carry for life.</p>
+
+<p><strong>Buying a policy with premiums that rise every 5 years.</strong> Some advertised plans, such as Globe Life’s term policies, raise rates as you enter each new 5-year age band. Final expense whole life should have level premiums. <a href="/globe-life-price-increase/">Read how Globe Life pricing works.</a></p>
 
 <h2>How to judge the insurance company itself</h2>
 
