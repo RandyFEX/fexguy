@@ -1230,7 +1230,8 @@ export const ARTICLE_PAGES: Record<string, ArticlePageConfig> = {
     // Master Article Prompt V1.0 preview (Randy, December 2026): banner H2s.
     headingStyle: 'banner',
     quickAnswer:
-      'Yes, you can buy final expense insurance after 80. Aetna and Aflac accept new applicants through age 89; Trinity Life, Family Benefit Life, Mutual of Omaha, Transamerica and Foresters through 85; and Guarantee Trust Life through 90 on a graded plan. At 80, $10,000 of first-day coverage starts at $98.43 a month for a woman and $139.73 for a man who don’t use tobacco (Mutual of Omaha, December 2026). If your health fits a carrier’s guidelines, the full benefit is paid from day one; if not, graded and guaranteed issue plans still accept you but cost more and pay less for the first 2 years.',
+      'Yes, you can buy final expense insurance after age 80. Aetna and Aflac accept new applicants up to age 89; Trinity Life, Family Benefit Life, Mutual of Omaha, Transamerica and Foresters up to age 85; and Guarantee Trust Life up to age 90 on a graded plan. At age 80, $10,000 of first-day coverage starts at $98.43 a month for a woman and $139.73 for a man who don’t use tobacco (Mutual of Omaha, December 2026). If your health fits a carrier’s guidelines, the full benefit is paid from day one; if not, graded and guaranteed issue plans still accept you but cost more and pay less for the first 2 years.',
+
   },
   '/final-expense-life-insurance-medicaid/': {
     section: 'burialInsurance',

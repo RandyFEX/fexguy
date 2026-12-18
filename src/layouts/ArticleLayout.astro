@@ -219,6 +219,9 @@ const bodyParts = splitForInlinePricing(article.body);
   }
   body.page-article-v2 .art-body--banner > h2::before,
   body.page-article-v2 .art-body--banner .article-faq > h2::before { display: none; }
+  /* Alternate table columns (opt-in class art-col-alt): light gray cells so
+     neighboring columns, e.g. male and female premiums, don't blur together. */
+  body.page-article-v2 .art-body table tr td.art-col-alt { background: #f2f2f2; }
   body.page-article-v2 .art-body > h2:first-child {
     margin-top: 2.5rem;
   }
