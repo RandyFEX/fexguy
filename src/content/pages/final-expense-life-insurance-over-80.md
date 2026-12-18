@@ -36,14 +36,14 @@ sidebar: true
 <table>
 <thead><tr><th>Carrier and plan</th><th>New applicants through age</th><th>Coverage after age 80</th><th>Full benefit starts</th><th>AM Best rating</th></tr></thead>
 <tbody>
-<tr><td>Aetna (Accendo) Final Expense, Level</td><td>89</td><td>$2,000 to $25,000 (ages 76 to 89)</td><td>Day one</td><td>A (Excellent), affirmed June 2026; under review since November 2026</td></tr>
-<tr><td>Aflac Final Expense, Level (issued by Tier One Insurance Company)</td><td>89</td><td>From $5,000</td><td>Day one</td><td>No AM Best rating published for Tier One</td></tr>
-<tr><td>Trinity Life Golden Eagle, simplified issue</td><td>85</td><td>$2,500 to $25,000</td><td>Day one</td><td>Not rated by AM Best</td></tr>
-<tr><td>Family Benefit Life Golden Eagle, simplified issue</td><td>85</td><td>$2,500 to $25,000</td><td>Day one</td><td>Not rated by AM Best</td></tr>
-<tr><td>Mutual of Omaha Living Promise, Level</td><td>85</td><td>$2,000 to $40,000 ($5,000 minimum in WA; not sold in NY)</td><td>Day one</td><td>A+ (Superior)</td></tr>
-<tr><td>Transamerica FE Express Solution</td><td>85</td><td>$5,000 to $25,000 (ages 76 to 85; not sold in NY)</td><td>Day one</td><td>A (Excellent), affirmed February 2026</td></tr>
-<tr><td>Foresters PlanRight, Preferred and Standard</td><td>85</td><td>Up to $15,000 (ages 81 to 85; not sold in OR)</td><td>Day one</td><td>A (Excellent), affirmed November 2026</td></tr>
-<tr><td>Guarantee Trust Life Heritage, graded</td><td>90</td><td>$2,500 to $20,000 through 85; $2,500 to $10,000 at ages 86 to 90</td><td>Year 3 (accidental death pays in full from day one)</td><td>A (Excellent), upgraded October 2024</td></tr>
+<tr><td><a href="/aetna-burial-insurance-review/">Aetna</a> (Accendo) Final Expense, Level</td><td>89</td><td>$2,000 to $25,000 (ages 76 to 89)</td><td>Day one</td><td>A (Excellent), <a href="https://www.businesswire.com/news/home/20260605635029/en">affirmed June 2026</a>; <a href="https://news.ambest.com/newscontent.aspx?refnum=278633">under review since November 2026</a></td></tr>
+<tr><td><a href="/aflac-burial-insurance-review/">Aflac</a> Final Expense, Level (issued by Tier One Insurance Company)</td><td>89</td><td>From $5,000</td><td>Day one</td><td>No AM Best rating published for Tier One</td></tr>
+<tr><td><a href="/trinity-life-insurance-review/">Trinity Life</a> Golden Eagle, simplified issue</td><td>85</td><td>$2,500 to $25,000</td><td>Day one</td><td>Not rated by AM Best</td></tr>
+<tr><td><a href="/family-benefit-life-burial-insurance-review/">Family Benefit Life</a> Golden Eagle, simplified issue</td><td>85</td><td>$2,500 to $25,000</td><td>Day one</td><td>Not rated by AM Best</td></tr>
+<tr><td><a href="/mutual-of-omaha-burial-insurance/">Mutual of Omaha</a> Living Promise, Level</td><td>85</td><td>$2,000 to $40,000 ($5,000 minimum in WA; not sold in NY)</td><td>Day one</td><td>A+ (Superior)</td></tr>
+<tr><td><a href="/transamerica-burial-insurance-review/">Transamerica</a> FE Express Solution</td><td>85</td><td>$5,000 to $25,000 (ages 76 to 85; not sold in NY)</td><td>Day one</td><td>A (Excellent), affirmed February 2026</td></tr>
+<tr><td><a href="/foresters-burial-insurance-review/">Foresters</a> PlanRight, Preferred and Standard</td><td>85</td><td>Up to $15,000 (ages 81 to 85; not sold in OR)</td><td>Day one</td><td>A (Excellent), <a href="https://www.cantechletter.com/newswires/twenty-six-years-strong-foresters-financial-earns-its-a-excellent-a-m-best-rating-once-again-as-morningstar-dbrs-reaffirms-its-a-rating/">affirmed November 2026</a></td></tr>
+<tr><td><a href="/guarantee-trust-life-insurance-review/">Guarantee Trust Life</a> Heritage, graded</td><td>90</td><td>$2,500 to $20,000 through 85; $2,500 to $10,000 at ages 86 to 90</td><td>Year 3 (accidental death pays in full from day one)</td><td>A (Excellent), <a href="https://www.businesswire.com/news/home/20241024080577/en">upgraded October 2024</a></td></tr>
 </tbody>
 </table>
 
@@ -51,8 +51,8 @@ sidebar: true
 <ul>
 <li><strong>Ages 80 to 85 in fair health:</strong> Mutual of Omaha, Aetna and the Golden Eagle plan are the lowest-cost first-day options in the rate table below. Mutual of Omaha allows the most coverage, up to $40,000. Trinity Life and Family Benefit Life sell the same Golden Eagle plan; which company issues it depends on your State.</li>
 <li><strong>Ages 86 to 89:</strong> Aetna and Aflac are the only first-day options left.</li>
-<li><strong>Age 90:</strong> Guarantee Trust Life’s Heritage plan accepts you for up to $10,000. It pays your premiums plus 5% in year 1, 50% of the face amount in year 2 and the full amount from year 3.</li>
-<li><strong>Who should skip Gerber Life:</strong> anyone age 81 or older. Gerber Life Guaranteed Life accepts applicants 50 to 80 (50 to 75 in New York).</li>
+<li><strong>Age 90:</strong> Guarantee Trust Life’s <a href="https://www.gtlic.com/?p=2736">Heritage plan</a> accepts you for up to $10,000. It pays your premiums plus 5% in year 1, 50% of the face amount in year 2 and the full amount from year 3.</li>
+<li><strong>Who should skip Gerber Life:</strong> anyone age 81 or older. Gerber Life Guaranteed Life <a href="https://www.gerberlife.com/gl/gl/refguides">accepts applicants 50 to 80</a> (50 to 75 in New York).</li>
 </ul>
 
 <h2>How Much Does Final Expense Insurance Cost After Age 80?</h2>
@@ -109,7 +109,7 @@ sidebar: true
 </tbody>
 </table>
 
-<p><strong>Who should buy guaranteed issue after age 80:</strong> someone with diagnosed dementia or Alzheimer’s, daily oxygen use, or another condition that every first-day carrier for their age declines.</p>
+<p><strong>Who should buy guaranteed issue after age 80:</strong> someone with diagnosed dementia or Alzheimer’s, daily oxygen use, or another condition that every first-day carrier for their age declines. Our guide to <a href="/burial-insurance/guaranteed-issue-life-insurance-for-seniors/">guaranteed issue life insurance for seniors</a> explains how these plans work.</p>
 
 <p><strong>Who should avoid it:</strong> anyone who can still answer health questions honestly and qualify. Buying guaranteed issue when you could have qualified for first-day coverage means paying more every month for a policy that won’t pay your family the full benefit for 2 years.</p>
 
@@ -154,24 +154,24 @@ sidebar: true
 
 <p><strong>Timing matters more than the diagnosis.</strong> A hospital stay 9 months ago and one 25 months ago lead to different carriers.</p>
 
-<p><strong>Never leave out a fall or a diagnosis.</strong> Prescription and medical records will show it, and a misstatement found within the 2-year contestability period can lead the carrier to deny the claim.</p>
+<p><strong>Never leave out a fall or a diagnosis.</strong> Prescription and medical records will show it, and a misstatement found within the <a href="/burial-insurance/contestability-period/">2-year contestability period</a> can lead the carrier to deny the claim.</p>
 
-<p>Condition guides: <a href="/burial-insurance/copd/">COPD</a>, <a href="/burial-insurance/congestive-heart-failure/">congestive heart failure</a>, <a href="/final-expense-life-insurance-diabetics/">diabetes</a>, <a href="/burial-insurance/cancer/">cancer</a>, <a href="/burial-insurance/dialysis-patients/">dialysis</a>, <a href="/burial-insurance/oxygen-use/">oxygen use</a> and <a href="/burial-insurance/dementia-alzheimers/">dementia and Alzheimer’s</a>.</p>
+<p>For condition-by-condition underwriting, see our guides to burial insurance with <a href="/burial-insurance/copd/">COPD</a>, <a href="/burial-insurance/congestive-heart-failure/">congestive heart failure</a>, <a href="/final-expense-life-insurance-diabetics/">diabetes</a>, <a href="/burial-insurance/cancer/">cancer</a>, <a href="/burial-insurance/dialysis-patients/">dialysis</a>, <a href="/burial-insurance/oxygen-use/">oxygen use</a>, and <a href="/burial-insurance/dementia-alzheimers/">dementia and Alzheimer’s</a>.</p>
 
 <h2>How Much Coverage Do You Need After Age 80?</h2>
 
 <p>Most people over age 80 need $5,000 to $15,000 of coverage. A cremation with a service typically needs $5,000 to $10,000. A traditional funeral and burial typically needs $10,000 to $15,000, plus a cemetery plot if you don’t already own one.</p>
 
-<p>The National Funeral Directors Association’s 2023 figures put the median funeral with viewing and burial at $8,300 and a funeral with cremation at $6,280, before a cemetery plot, headstone or opening and closing fees.</p>
+<p>The National Funeral Directors Association’s <a href="https://nfda.org/news/media-center/nfda-news-releases/articletype/articleview/articleid/8134">2023 General Price List Study</a> puts the median funeral with viewing and burial at $8,300 and a funeral with cremation at $6,280, before a cemetery plot, headstone or opening and closing fees.</p>
 
 <ul>
 <li><strong>Funeral plus final bills:</strong> $15,000 to $25,000, available after age 80 from Aetna, Trinity Life, Family Benefit Life and Transamerica, and up to $40,000 from Mutual of Omaha.</li>
-<li><strong>Social Security pays very little:</strong> the lump-sum death payment is $255, and only an eligible surviving spouse or child can receive it.</li>
+<li><strong>Social Security pays very little:</strong> the <a href="https://www.ssa.gov/personal-record/when-someone-dies/lump-sum-death-payment">lump-sum death payment</a> is $255, and only an eligible surviving spouse or child can receive it.</li>
 <li><strong>Old policies fall short:</strong> a $5,000 policy bought in 1995 still pays $5,000, more than $3,000 short of today’s median burial funeral. Also confirm that any employer or term policy is still in force; many end at 65, 70 or 80.</li>
 <li><strong>A will and savings are slow:</strong> a will goes through probate, and an account in one person’s name can be frozen until the paperwork clears. A final expense policy pays your beneficiary directly, typically within days of the claim being approved. If death happens in the first 2 years, the contestability period, the carrier can review the application before it approves the claim.</li>
 </ul>
 
-<p>More detail: <a href="/how-much-does-a-funeral-cost/">How much does a funeral cost</a> and <a href="/how-much-burial-insurance-do-i-need/">How much burial insurance do I need</a>.</p>
+<p>For a full cost breakdown, see <a href="/how-much-does-a-funeral-cost/">how much a funeral costs</a>, and to size your policy, see <a href="/how-much-burial-insurance-do-i-need/">how much burial insurance you need</a>.</p>
 
 <h2>What Mistakes Cost People Over Age 80 the Most?</h2>
 
@@ -185,7 +185,7 @@ sidebar: true
 
 <p><strong>Buying more coverage than you can keep paying.</strong> A policy that lapses pays nothing. Pick an amount your fixed income can carry for life.</p>
 
-<p><strong>Buying a policy with premiums that rise.</strong> Some advertised plans, such as Globe Life’s term policies, raise rates as you enter each new 5-year age band. Final expense whole life should have level premiums. <a href="/globe-life-price-increase/">See how Globe Life pricing works.</a></p>
+<p><strong>Buying a policy with premiums that rise.</strong> Some advertised plans, such as Globe Life’s term policies, raise rates as you enter each new 5-year age band. Final expense whole life should have level premiums. See <a href="/globe-life-price-increase/">how Globe Life’s price increases work</a>.</p>
 
 <h2>How Do You Judge a Final Expense Insurance Company?</h2>
 
@@ -193,7 +193,7 @@ sidebar: true
 
 <p><strong>Financial strength:</strong> check the AM Best rating and the date it was issued. Not every final expense carrier is rated by AM Best, as the carrier table shows. A BBB letter grade measures customer service, not the ability to pay claims.</p>
 
-<p><strong>Complaints:</strong> the NAIC complaint index compares a company’s complaints with its size. An index of 1.00 is average, below 1.00 is better than average, and above 1.00 is worse. A company can be financially strong and still have a high complaint index, so check both.</p>
+<p><strong>Complaints:</strong> the <a href="https://content.naic.org/article/how-file-complaint-and-research-complaints-against-insurance-carriers">NAIC complaint index</a> compares a company’s complaints with its size. An index of 1.00 is average, below 1.00 is better than average, and above 1.00 is worse. A company can be financially strong and still have a high complaint index, so check both.</p>
 
 <h2>What Randy Thinks</h2>
 
@@ -214,16 +214,16 @@ sidebar: true
 
 <p>You get a quote with one call to Randy at <a href="tel:8888629456">888-862-9456</a> or the quote form on this page, with no medical exam. Have three things ready: your date of birth, your medication list with doses, and any hospital stays or diagnoses from the last 2 to 3 years. I compare the carriers that fit your age and health, starting with first-day coverage, and I’ll only suggest a graded or guaranteed issue plan if nothing better is available. Many applications get a decision the same day.</p>
 
-<p>Randy VanderVaate is an independent life insurance broker licensed in most States. NPN and State licenses: <a href="/licenses/">funeralfunds.com/licenses</a>.</p>
+<p>Randy VanderVaate is an independent life insurance broker licensed in most States. See <a href="/licenses/">Randy’s NPN and State license numbers</a>.</p>
 
 <h2>Sources</h2>
 
 <ul>
 <li>Premiums: Funeral Funds quote engine, December 18, 2026 (Texas representative rates, non-tobacco, each plan’s best rate class).</li>
-<li>Carrier ages and limits: Aetna Accendo, Mutual of Omaha Living Promise and Transamerica FE Express Solution agent guides; <a href="https://www.gtlic.com/?p=2736">Guarantee Trust Life Heritage Life</a>; <a href="https://www.gerberlife.com/gl/gl/refguides">Gerber Life Guaranteed Life reference guide</a>; <a href="https://aflac.com/individuals/products/final-expense-whole-life-insurance.aspx">Aflac Final Expense</a>; Foresters PlanRight agent guide.</li>
-<li>Ratings: AM Best, <a href="https://www.businesswire.com/news/home/20260605635029/en">Aetna Health and Life Group affirmation (June 5, 2026)</a> and <a href="https://news.ambest.com/newscontent.aspx?refnum=278633">review notice (November 5, 2026)</a>; <a href="https://www.businesswire.com/news/home/20241024080577/en">Guarantee Trust Life upgrade (October 24, 2024)</a>; <a href="https://www.cantechletter.com/newswires/twenty-six-years-strong-foresters-financial-earns-its-a-excellent-a-m-best-rating-once-again-as-morningstar-dbrs-reaffirms-its-a-rating/">Foresters Financial (November 6, 2026)</a>.</li>
+<li>Issue ages and coverage limits: Aetna Accendo, Mutual of Omaha Living Promise, Transamerica FE Express Solution and Foresters PlanRight agent guides; Guarantee Trust Life and Gerber Life product pages (linked above).</li>
+<li>Financial strength ratings: AM Best rating actions (linked in the carrier table).</li>
 <li>Funeral costs: National Funeral Directors Association, 2023 General Price List Study.</li>
-<li>Social Security lump-sum death payment: 20 CFR 404.390.</li>
+<li>Social Security lump-sum death payment: Social Security Administration; 20 CFR 404.390.</li>
 </ul>
 
 <h2 class="as-h5">About Funeral Funds</h2>
