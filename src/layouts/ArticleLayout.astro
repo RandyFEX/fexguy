@@ -119,7 +119,7 @@ const bodyParts = splitForInlinePricing(article.body);
 
       {article.intro && <div class="prose wp-content art-body art-body--intro" data-article-part="body" data-pagefind-body={searchable} set:html={article.intro} />}
 
-      <div class:list={['prose wp-content art-body', { 'art-body--hub': hub }]} data-article-part="body" data-pagefind-body={searchable}>
+      <div class:list={['prose wp-content art-body', { 'art-body--hub': hub, 'art-body--banner': config.headingStyle === 'banner' }]} data-article-part="body" data-pagefind-body={searchable}>
         {/* v5.9: the phone copy of Get Pricing, between two complete sections (text unchanged). */}
         <Fragment set:html={bodyParts[0]} />
         <QuoteBox placement="inline" />
@@ -196,6 +196,27 @@ const bodyParts = splitForInlinePricing(article.body);
     height: 3px;
     background: var(--home-gold);
   }
+  /* Master Article Prompt V1.0 (Randy, December 2026): opt-in banner H2s
+     (config headingStyle 'banner'), the same treatment as the approved State
+     Regulated article (StateRegulatedInvestigation.astro): #173f35 background,
+     white 800 text, space-3/space-4 padding, the site radius, centered, filled
+     lines (no balanced split), the site h2 size, headings as stored. */
+  body.page-article-v2 .art-body--banner > h2 {
+    margin: var(--space-12) 0 var(--space-4);
+    padding: var(--space-3) var(--space-4);
+    border-top: 0;
+    border-radius: var(--radius);
+    background: #173f35;
+    color: #ffffff;
+    font-size: clamp(1.4rem, 1.15rem + 1.2vw, 2rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: normal;
+    text-align: center;
+    text-transform: none;
+    text-wrap: wrap;
+  }
+  body.page-article-v2 .art-body--banner > h2::before { display: none; }
   body.page-article-v2 .art-body > h2:first-child {
     margin-top: 2.5rem;
   }

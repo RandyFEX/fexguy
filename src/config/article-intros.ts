@@ -189,7 +189,7 @@ export const LEGACY_INTROS: Record<string, readonly string[]> = {
   '/final-expense-life-insurance-complete-guide/': ["Final expense life insurance is a type of whole"],
   '/final-expense-life-insurance-diabetics/': ["Getting final expense life insurance for diabetics is more"],
   '/final-expense-life-insurance-medicaid/': ["Final expense life insurance Medicaid planning is about how"],
-  '/final-expense-life-insurance-over-80/': ["Final expense life insurance over 80 is usually your"],
+  '/final-expense-life-insurance-over-80/': ["Yes, you can buy final expense insurance after 80. If"],
   '/final-expense-life-insurance-pre-existing-conditions/': ["Getting final expense life insurance with pre-existing conditions is"],
   '/final-expense-life-insurance-retired-truckers/': ["Final expense life insurance for retired truckers is usually easier"],
   '/flameless-cremation-burial-insurance/': ["Flameless cremation burial insurance is simply burial insurance used"],

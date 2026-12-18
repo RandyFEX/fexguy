@@ -48,6 +48,10 @@ export interface ArticlePageConfig {
   /** Related Topics: optional; without links the section isn't shown. */
   related?: { href: string; title?: string }[];
   relatedHub?: RelatedLink;
+  /** 'banner': section H2s as full-width dark green banners with white text,
+   * matching the approved State Regulated article (Master Article Prompt V1.0).
+   * Opt-in per page; every other article keeps the standard heading. */
+  headingStyle?: 'banner';
 }
 
 /** Longest H1 used as a breadcrumb label without an explicit `crumb`. */
@@ -60,6 +64,7 @@ export interface ResolvedArticle {
   breadcrumbs: Crumb[];
   related: RelatedLink[];
   relatedHub?: RelatedLink;
+  headingStyle?: 'banner';
 }
 
 export const isArticlePage = (path: string): boolean => path in ARTICLE_PAGES;
@@ -97,5 +102,6 @@ export function resolveArticle(path: string, h1Of: (path: string) => string | un
     breadcrumbs: [{ label: 'Home', href: '/' }, ...(section ? [section] : []), { label: crumb }],
     related,
     relatedHub: c.relatedHub,
+    headingStyle: c.headingStyle,
   };
 }
