@@ -15,6 +15,7 @@
 // available (see the methodology section). Visitors can enter a price from a
 // funeral home's General Price List; every dollar figure is calculated from it.
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import { pageGraph, absoluteUrl } from '@/lib/seo/schema';
 import { pageTitle } from '@/lib/seo/meta';
 import { lead } from '@/config/lead';
 import paths from '@/data/funeral-map/state-paths.json';
@@ -89,17 +90,7 @@ const cpi2123 = monthlyCpi['2023']['M07'] / monthlyCpi['2021']['M07'];
 
 const title = 'Funeral Cost and Mortality Map by State';
 const description = 'Interactive U.S. map: how much funeral prices have risen (BLS), projected future funeral costs, a funding shortfall calculator, and the leading causes of death in every state (CDC).';
-const jsonLd = [
-  JSON.stringify({
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    name: title,
-    description,
-    url: 'https://funeralfunds.com/funeral-cost-map/',
-    isPartOf: { '@id': 'https://funeralfunds.com/#website' },
-    publisher: { '@id': 'https://funeralfunds.com/#organization' },
-  }),
-];
+const jsonLd = [pageGraph({ url: absoluteUrl('/funeral-cost-map/'), name: title, description })];
 ---
 
 <BaseLayout title={pageTitle(title)} description={description} canonical="/funeral-cost-map/" jsonLd={jsonLd}>

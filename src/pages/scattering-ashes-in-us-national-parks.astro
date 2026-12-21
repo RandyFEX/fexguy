@@ -5,6 +5,7 @@
 // indexable and in the sitemap, at /scattering-ashes-in-us-national-parks/.
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { pageTitle } from '@/lib/seo/meta';
+import { pageGraph, absoluteUrl } from '@/lib/seo/schema';
 import { parks, states, parkOrder, parkStates, stateId, mapsUrl, type Point, type Photo } from '@/data/last-adventure/parks';
 
 const total = parks.reduce((n, p) => n + p.destinations.length, 0);
@@ -68,12 +69,14 @@ const difficultyRange = (text: string): [number, number] | null => {
   });
   return found.length ? [Math.min(...found), Math.max(...found)] : null;
 };
+const jsonLd = [pageGraph({ url: absoluteUrl('/scattering-ashes-in-us-national-parks/'), name: 'Scattering Ashes in U.S. National Parks', description: 'Can you scatter ashes in a national park? See the rules, permits and extraordinary places to say goodbye in all 63 U.S. national parks.' })];
 ---
 
 <BaseLayout
   title={pageTitle('Scattering Ashes in U.S. National Parks: One Last Amazing Adventure')}
   description="Can you scatter ashes in a national park? See the rules, permits and extraordinary places to say goodbye in all 63 U.S. national parks."
   canonical="/scattering-ashes-in-us-national-parks/"
+  jsonLd={jsonLd}
   stickyCall={false}
   preFooter={false}
   bodyClass="page-ola"

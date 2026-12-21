@@ -59,4 +59,4 @@ const ogImage = site.defaultOgImage ? new URL(site.defaultOgImage, Astro.site).t
   )
 }
 
-{jsonLd.map((block) => <script type="application/ld+json" is:inline set:html={normalizeMigratedJsonLd(block)} />)}
+{jsonLd.map(normalizeMigratedJsonLd).filter(Boolean).map((block) => <script type="application/ld+json" is:inline set:html={block} />)}

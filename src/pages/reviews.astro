@@ -12,6 +12,7 @@
 // reveals STEP more at a time.
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { pageTitle } from '@/lib/seo/meta';
+import { pageGraph, absoluteUrl } from '@/lib/seo/schema';
 import data from '../../data/customer-reviews.json';
 import { displayAttribution } from '@/lib/reviews';
 
@@ -19,12 +20,14 @@ const reviews = data.reviews;
 const count = reviews.length;
 const INITIAL = 25; // keep in sync with the nth-child rule in the <style> below
 const STEP = 25;
+const jsonLd = [pageGraph({ url: absoluteUrl('/reviews/'), name: 'Funeral Funds Reviews', description: `${count} reviews from Funeral Funds clients, reproduced exactly as they were published.` })];
 ---
 
 <BaseLayout
   title={pageTitle('Reviews', 'Funeral Funds Reviews')}
   description={`${count} reviews from Funeral Funds clients, reproduced exactly as they were published.`}
   canonical="/reviews/"
+  jsonLd={jsonLd}
 >
   <div class="container reviews-page" data-pagefind-body data-page-type="company" data-page-reason="Client reviews archive (verbatim reviews, not an article).">
     <h1 class="reviews-title">Funeral Funds Reviews</h1>
