@@ -38,6 +38,7 @@ export function organizationEntity(): JsonLd {
     alternateName: 'Final Expense Guy', // former name (2025-2026); the business began as Funeral Funds of America
     url: `${BASE}/`,
     description: 'Independent life insurance agency, licensed in most States, offering burial, cremation and final expense life insurance.',
+    foundingDate: '2015', // the insurance business (Randy, December 2026); not the 2008 domain registration or the LLC
     telephone: '+1-888-862-9456',
     // The published mailing address (a mailbox, not an office open to
     // customers): marked as a mailing address, with no geo or opening hours.
@@ -99,7 +100,7 @@ export function randyEntity(): JsonLd {
     name: 'Randy VanderVaate',
     url: absoluteUrl('/randy-vandervaate/'),
     jobTitle: 'Licensed Life Insurance Agent',
-    description: 'Licensed life insurance agent and founder of Funeral Funds.',
+    description: 'Founder and President of Funeral Funds, a licensed life insurance agent since 2015 specializing in final expense life insurance.',
     image: { '@type': 'ImageObject', url: absoluteUrl('/images/randy/randy-vandervaate-240.jpg'), width: 240, height: 240 },
     worksFor: { '@id': IDS.organization },
     // The migrated knowsAbout list ("Serior" typo corrected).
