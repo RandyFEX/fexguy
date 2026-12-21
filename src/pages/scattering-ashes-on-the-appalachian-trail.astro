@@ -10,8 +10,10 @@ import AtMapDefs from '@/components/appalachian-trail/AtMapDefs.astro';
 import AtLocatorMap from '@/components/appalachian-trail/AtLocatorMap.astro';
 import travel from '@/data/appalachian-trail/travel.json';
 import { pageTitle } from '@/lib/seo/meta';
+import { pageGraph, absoluteUrl } from '@/lib/seo/schema';
 import { intro, destinations, states, hero, CLASS_LABEL, mapsUrl, linkLabel, type AtPoint, type AtDestination, type Classification } from '@/data/appalachian-trail/guide';
 
+const jsonLd = [pageGraph({ url: absoluteUrl('/scattering-ashes-on-the-appalachian-trail/'), name: 'Scattering Ashes Along the Appalachian Trail', description: 'Where families can remember a loved one along the Appalachian Trail, and what each land manager allows for scattering ashes.' })];
 const total = destinations.length;
 const kindLabel = { accessible: 'Accessible', extraordinary: 'Extraordinary' } as const;
 const coord = (p: AtPoint) => `${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}`;
@@ -42,6 +44,7 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
   title={pageTitle('Scattering Ashes Along the Appalachian Trail: One Last Amazing Adventure')}
   description="Where families can remember a loved one along the Appalachian Trail, and what each land manager allows for scattering ashes."
   canonical="/scattering-ashes-on-the-appalachian-trail/"
+  jsonLd={jsonLd}
   stickyCall={false}
   preFooter={false}
   bodyClass="page-ola"

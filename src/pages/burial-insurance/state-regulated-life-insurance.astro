@@ -34,6 +34,7 @@ const headMeta = [
 const jsonLd = [articleGraph({
   url,
   headline: INVESTIGATION.h1,
+  description: INVESTIGATION.description,
   crumbs: [{ label: 'Home', href: '/' }, SECTIONS.burialInsurance, { label: INVESTIGATION.h1 }],
   dates: { published: INVESTIGATION.published },
   image,

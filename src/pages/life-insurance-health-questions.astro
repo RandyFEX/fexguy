@@ -6,12 +6,15 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import HealthQuestionSearch from '@/components/health-search/HealthQuestionSearch.astro';
 import { pageTitle } from '@/lib/seo/meta';
+import { pageGraph, absoluteUrl } from '@/lib/seo/schema';
 import { lead } from '@/config/lead';
+const jsonLd = [pageGraph({ url: absoluteUrl('/life-insurance-health-questions/'), name: 'Life Insurance Health Questions', description: 'Search the health questions life insurance companies ask on their applications.' })];
 ---
 
 <BaseLayout
   title={pageTitle('Life Insurance Health Questions')}
   description="Search the health questions life insurance companies ask on their applications."
+  jsonLd={jsonLd}
 >
   <div class="container hqs-page" data-pagefind-body data-page-type="utility" data-page-reason="Health question search tool.">
     <h1>Life Insurance Health Questions</h1>

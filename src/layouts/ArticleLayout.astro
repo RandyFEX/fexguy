@@ -74,12 +74,21 @@ const updated = dates.modified?.slice(0, 10);
 const canonical = d.canonical ?? pagePath(entry);
 const ogImage = d.headMeta?.find((m) => m.property === 'og:image')?.content;
 const ogSize = (p: string) => Number(d.headMeta?.find((m) => m.property === p)?.content) || undefined;
+// Article image: the og:image, else the visible header illustration.
+const featureImg = article.feature.match(/<img\b[^>]*>/)?.[0];
+const featureAttr = (name: string) => featureImg?.match(new RegExp(`\\s${name}="([^"]+)"`))?.[1];
+const featureSrc = featureAttr('src');
 const schema = articleGraph({
   url: absoluteUrl(canonical),
   headline: htmlToText(article.h1),
+  description: d.description,
   crumbs: config.breadcrumbs,
   dates,
-  image: ogImage ? { url: ogImage, width: ogSize('og:image:width'), height: ogSize('og:image:height') } : undefined,
+  image: ogImage
+    ? { url: ogImage, width: ogSize('og:image:width'), height: ogSize('og:image:height') }
+    : featureSrc
+      ? { url: absoluteUrl(featureSrc), width: Number(featureAttr('width')) || undefined, height: Number(featureAttr('height')) || undefined }
+      : undefined,
 });
 const bodyParts = splitForInlinePricing(article.body);
 ---

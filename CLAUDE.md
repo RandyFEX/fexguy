@@ -2481,6 +2481,21 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   the visible H1 and breadcrumbs); their frontmatter `jsonLd` is not printed
   and only supplies the migrated dates (never build time). No FAQPage, sameAs,
   credentials or other schema is generated.
+  **Structured Data V1.0 (Randy, December 2026; supersedes the line above where
+  they differ):** one set of canonical entities in schema.ts on every page:
+  Funeral Funds as an `InsuranceAgency` (@id /#organization; legalName Saturn
+  Street, LLC, the published mailing address, 888-862-9456 ContactPoint, logo,
+  founder Randy; no sameAs, ratings, offers or areaServed), the WebSite, and
+  Randy's Person (byline job title, the migrated knowsAbout; V1.1: no sameAs
+  until Randy confirms his profile URLs, never press articles; the address is
+  marked "Mailing address", not an office;
+  his Texas license 2050599 as hasCredential and NPN 17792459 as identifier,
+  as /licenses/ shows them). Migrated JSON-LD is printed through
+  normalizeMigratedJsonLd(), which swaps in those entities, drops Rank Math's
+  Article on the homepage, /about/ (AboutPage) and /contact/ (ContactPage),
+  and drops migrated FAQPage markup (Colonial Penn's didn't match its visible
+  FAQ). Hand-built indexable pages use pageGraph(). Dates come only from the
+  migrated values or a page's visible updated date.
 - Colors/spacing: CSS custom properties at the top of `src/styles/global.css`.
 - Quick Answers (ArticleLayout): the `quickAnswer` field in
   `src/config/article-pages.ts`, rendered by ArticleSummary above the Bottom
