@@ -120,7 +120,7 @@ sidebar: true
 
 <p><strong>All insurance companies have different eligibility and waiting period criteria. Here is one example of an insurance company waiting period:</strong></p>
 
-<figure><img fetchpriority="high" decoding="async" loading="eager" width="1024" height="414" src="/wp-content/uploads/2018/04/Level-Graded-Modified-Burial-Policy-1024x414.jpg" alt=""></figure>
+<figure><img fetchpriority="high" decoding="async" loading="eager" width="1024" height="414" src="/wp-content/uploads/2018/04/Level-Graded-Modified-Burial-Policy-1024x414.jpg" alt="Summary table comparing level, graded and modified burial policies by description and death benefit"></figure>
 
 <h2 id="best-features-of-burial-insurance"><br><strong>Best features of burial policies for seniors</strong></h2>
 

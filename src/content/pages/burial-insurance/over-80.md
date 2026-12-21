@@ -177,7 +177,7 @@ sidebar: true
 
 <p>Yeah, the old “bait and switch” is still alive and well in America….buyer beware!</p>
 
-<figure><img fetchpriority="high" decoding="async" loading="eager" width="749" height="350" src="/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png" alt=""></figure>
+<figure><img fetchpriority="high" decoding="async" loading="eager" width="749" height="350" src="/wp-content/uploads/2018/03/Misleading-Burial-Policy-Advertisements.png" alt="Burial insurance search ads marked to show that “no health questions” plans carry a 2-year waiting period"></figure>
 
 <h3 id="h-why-choose-final-expense-guy-for-my-burial-policy"><strong>Why choose Funeral Funds for my burial policy?</strong></h3>
 

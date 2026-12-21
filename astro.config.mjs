@@ -6,6 +6,7 @@ import { satteri } from '@astrojs/markdown-satteri';
 import { quoteFormPlugin } from './src/lib/lead/quote-form-plugin.ts';
 import { unitTablePlugin } from './src/lib/coverage/unit-table.ts';
 import { hubNavPlugin } from './src/lib/hub-nav.ts';
+import { tableScopeIntegration } from './src/lib/build/table-scope.mjs';
 
 // Keep in sync with `url` in src/config/site.ts.
 const SITE_URL = 'https://funeralfunds.com';
@@ -80,6 +81,7 @@ export default defineConfig({
     processor: satteri({ hastPlugins: [quoteFormPlugin, hubNavPlugin, unitTablePlugin] }),
   },
   integrations: [
+    tableScopeIntegration,
     sitemap({
       filter: (page) => {
         const path = new URL(page).pathname;

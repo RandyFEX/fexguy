@@ -9,7 +9,7 @@ source: "live"
 
 <h1 class="visually-hidden">Final Expense Life Insurance First Time Shopper Book</h1>
 
-<figure><img fetchpriority="high" decoding="async" loading="eager" width="576" height="1024" src="/wp-content/uploads/2025/07/FEX-GUY-BOOK-COVER-916-FACEBOOK-AD-BOOK-576x1024.jpg" alt=""></figure>
+<figure><img fetchpriority="high" decoding="async" loading="eager" width="576" height="1024" src="/wp-content/uploads/2025/07/FEX-GUY-BOOK-COVER-916-FACEBOOK-AD-BOOK-576x1024.jpg" alt="Cover of the free book Final Expense Life Insurance First Time Shopper"></figure>
 
 <hr>
 
@@ -683,7 +683,7 @@ source: "live"
 
 <hr>
 
-<figure><img decoding="async" loading="lazy" width="667" height="1024" src="/wp-content/uploads/2025/05/FEXGUY.COM-BOOK-LAST-PAGE-667x1024.png" alt=""></figure>
+<figure><img decoding="async" loading="lazy" width="667" height="1024" src="/wp-content/uploads/2025/05/FEXGUY.COM-BOOK-LAST-PAGE-667x1024.png" alt="Book back page: Life Insurance That Fits Your Finances, Funeral Funds, FuneralFunds.com, 888-862-9456"></figure>
 
 <p id="h-2025-final-expense-guy-all-rights-reserved-no-part-of-this-publication-may-be-copied-reproduced-stored-in-a-retrieval-system-or-transmitted-in-any-form-or-by-any-means-electronic-mechanical-photocopying-recording-or-otherwise-without-the-prior-written-permission-of-the-author-except-in-the-case-of-brief-quotations-used-for-the-purposes-of-review-or-commentary" class="as-h6">© 2025 Funeral Funds. All rights reserved.<br>No part of this publication may be copied, reproduced, stored in a retrieval system, or transmitted in any form or by any means, electronic, mechanical, photocopying, recording, or otherwise, without the prior written permission of the author, except in the case of brief quotations used for the purposes of review or commentary.</p>
 

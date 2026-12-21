@@ -165,15 +165,15 @@ sidebar: true
 
 <hr>
 
-<figure><img decoding="async" loading="lazy" width="815" height="1024" src="/wp-content/uploads/2025/09/2025-AMAM-BUILD-CHART-FEX-815x1024.png" alt=""></figure>
+<figure><img decoding="async" loading="lazy" width="815" height="1024" src="/wp-content/uploads/2025/09/2025-AMAM-BUILD-CHART-FEX-815x1024.png" alt="American Amicable final expense build chart: weight limits by height"></figure>
 
-<figure><img decoding="async" loading="lazy" width="1024" height="831" src="/wp-content/uploads/2025/09/AHL-GUIDESTAR-BUILD-CHART-1024x831.png" alt=""></figure>
+<figure><img decoding="async" loading="lazy" width="1024" height="831" src="/wp-content/uploads/2025/09/AHL-GUIDESTAR-BUILD-CHART-1024x831.png" alt="GuideStar build chart: decline, level, graded and decline weights by height"></figure>
 
-<figure><img decoding="async" loading="lazy" width="895" height="1024" src="/wp-content/uploads/2025/09/2025-MOO-LIVING-PROMISE-BUILD-CHART-ALL-PRODUCTS-895x1024.png" alt=""></figure>
+<figure><img decoding="async" loading="lazy" width="895" height="1024" src="/wp-content/uploads/2025/09/2025-MOO-LIVING-PROMISE-BUILD-CHART-ALL-PRODUCTS-895x1024.png" alt="Mutual of Omaha Living Promise build chart: weight limits by height"></figure>
 
-<figure><img decoding="async" loading="lazy" width="810" height="1002" src="/wp-content/uploads/2025/09/PRUDENTIAL-18-59-BUILD-CHART.jpg" alt=""></figure>
+<figure><img decoding="async" loading="lazy" width="810" height="1002" src="/wp-content/uploads/2025/09/PRUDENTIAL-18-59-BUILD-CHART.jpg" alt="Prudential build chart for ages 18 to 59: maximum weight by height and rating class"></figure>
 
-<figure><img decoding="async" loading="lazy" width="1024" height="838" src="/wp-content/uploads/2025/09/BMI-Index-Page-1024x838.jpg" alt=""></figure>
+<figure><img decoding="async" loading="lazy" width="1024" height="838" src="/wp-content/uploads/2025/09/BMI-Index-Page-1024x838.jpg" alt="Body mass index chart by height and weight"></figure>
 
 <hr>
 

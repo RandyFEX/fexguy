@@ -137,6 +137,12 @@ p {
   margin: 0 0 var(--space-4);
 }
 
+/* Contact details marked up as <address> (Semantic HTML V1.0) keep the
+   surrounding text style instead of the browser's default italics. */
+address {
+  font-style: normal;
+}
+
 a {
   color: var(--color-primary);
   text-underline-offset: 0.15em;

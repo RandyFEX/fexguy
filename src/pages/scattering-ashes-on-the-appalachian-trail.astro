@@ -186,8 +186,10 @@ const verification = { verified: 'Verified', partial: 'Partly verified', unverif
                 <a class="ola-statenav__all" href="#at-browse">All States, Georgia to Maine</a>
               </nav>
 
-              <p class="ola-kicker">State {s.order} of 14</p>
-              <h2 id={`${s.id}-title`}>{s.heading}</h2>
+              <hgroup>
+                <p class="ola-kicker">State {s.order} of 14</p>
+                <h2 id={`${s.id}-title`}>{s.heading}</h2>
+              </hgroup>
               {s.intro.map((p) => <p class="ola-park__intro">{p}</p>)}
               {s.held.map((p) => <p class="ola-park__note">{p}</p>)}
 

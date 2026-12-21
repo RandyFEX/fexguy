@@ -135,7 +135,7 @@ sidebar: true
 
 <p>The final expense company will advertise their lowest premium, those at their best underwriting class for healthy people. Only very few applicants will qualify for this rate. After you apply, you will realize that your coverage will cost much more.</p>
 
-<figure><img fetchpriority="high" decoding="async" loading="eager" width="800" height="104" src="/wp-content/uploads/2018/08/Globe-Life-Burial-Insurance-1-e1533643954723.png" alt=""></figure>
+<figure><img fetchpriority="high" decoding="async" loading="eager" width="800" height="104" src="/wp-content/uploads/2018/08/Globe-Life-Burial-Insurance-1-e1533643954723.png" alt="Globe Life search ad: “$1* buys up to $30,000 whole life insurance”"></figure>
 
 <p>Don’t be deceived by an advertisement stating you can buy burial insurance for $9.95. The Colonial Penn life insurance per unit is confusing and can mislead you. While the price per unit is fixed at $9.95, the death benefit is set by your age and what the company decides is appropriate. </p>
 

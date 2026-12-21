@@ -12,7 +12,7 @@ source: "live"
 
 <p>Funeral Funds is a business based in Texas and is licensed to sell life insurance products in most States.</p>
 
-<figure class="randy-portrait"><img decoding="async" loading="lazy" width="500" height="500" src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png" alt=""></figure>
+<figure class="randy-portrait"><img decoding="async" loading="lazy" width="500" height="500" src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png" alt="Randy VanderVaate"></figure>
 
 <h2 id="h-lines-of-authority"><br><strong>Lines Of Authority</strong></h2>
 
