@@ -18,7 +18,6 @@ import RegretFreePricing from '@/components/home/RegretFreePricing.astro';
 import StateMap from '@/components/home/StateMap.astro';
 import HealthConditions from '@/components/home/HealthConditions.astro';
 import CompanyReviews from '@/components/home/CompanyReviews.astro';
-import ResourceLibrary from '@/components/home/ResourceLibrary.astro';
 import HomeFaq from '@/components/home/HomeFaq.astro';
 import FinalCta from '@/components/home/FinalCta.astro';
 import { isSearchable } from '@/lib/pages';
@@ -54,8 +53,6 @@ const searchable = isSearchable(entry) ? '' : undefined;
     <StateMap />
     <HealthConditions />
     <CompanyReviews />
-
-    <ResourceLibrary />
 
     <HomeFaq />
     <FinalCta />
