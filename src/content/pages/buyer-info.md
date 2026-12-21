@@ -22,7 +22,7 @@ source: "live"
 
 <p>Hopefully, I can tell you “You’re Approved” someday!</p>
 
-<figure><img decoding="async" loading="lazy" width="500" height="500" src="/wp-content/uploads/2022/10/Randy-Picture-Round-500x500-1.jpg" alt=""></figure>
+<figure><img decoding="async" loading="lazy" width="500" height="500" src="/wp-content/uploads/2022/10/Randy-Picture-Round-500x500-1.jpg" alt="Randy VanderVaate"></figure>
 
 <div class="button-link"><a href="tel:8888629456" target="_blank" rel="noreferrer noopener"><strong>CALL RANDY NOW (888) 862-9456</strong></a></div>
 

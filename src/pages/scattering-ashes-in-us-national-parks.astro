@@ -202,8 +202,10 @@ const difficultyRange = (text: string): [number, number] | null => {
 
               <div class="ola-park__head">
                 <div>
-                  <p class="ola-kicker">{p.state}</p>
-                  <h2 id={`${p.id}-title`}>{p.name}</h2>
+                  <hgroup>
+                    <p class="ola-kicker">{p.state}</p>
+                    <h2 id={`${p.id}-title`}>{p.name}</h2>
+                  </hgroup>
                   <p class="ola-park__intro">{p.intro}</p>
                   <ul class="ola-links">
                     <li><a href={p.homepage} rel="noopener" target="_blank">Official NPS website</a></li>

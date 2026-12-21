@@ -15,13 +15,13 @@ source: "live"
 
 <p>Randy VanderVaate<br>President &amp; Licensed Agent<br><em>Term Life &amp; Whole Life Insurance</em></p>
 
-<figure><img decoding="async" loading="lazy" width="500" height="500" src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png" alt=""></figure>
+<figure><img decoding="async" loading="lazy" width="500" height="500" src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png" alt="Randy VanderVaate"></figure>
 
-<p><strong>DIRECT PHONE</strong><br>(888) 862-9456</p>
+<address><p><strong>DIRECT PHONE</strong><br>(888) 862-9456</p></address>
 
 <p><strong>LICENSED</strong><br>In most States</p>
 
-<p><strong>MAILING ADDRESS</strong><br>Funeral Funds<br>2300 Olympia Drive #270179<br>Flower Mound, TX 75027</p>
+<address><p><strong>MAILING ADDRESS</strong><br>Funeral Funds<br>2300 Olympia Drive #270179<br>Flower Mound, TX 75027</p></address>
 
 <p><strong>ALREADY HAVE A POLICY?</strong><br>Need to update a beneficiary, payment information, or contact your insurance company? Visit <a href="/forms/">Policy Support</a>.</p>
 

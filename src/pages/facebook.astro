@@ -113,29 +113,29 @@ const advantage = [
   layout="landing"
   bodyClass="page-fb track-page-calls"
 >
+  <header class="fb-top" slot="banner">
+    <div class="container fb-top__inner">
+      <HeaderLogo>
+        <img
+          class="fb-top__logo"
+          src="/images/logo/funeral-funds-wordmark-800.webp"
+          srcset="/images/logo/funeral-funds-wordmark-400.webp 400w, /images/logo/funeral-funds-wordmark-800.webp 800w"
+          sizes="14rem"
+          width="1987"
+          height="285"
+          alt="Funeral Funds"
+          fetchpriority="high"
+        />
+      </HeaderLogo>
+      <HeaderPhone phone={phone} />
+    </div>
+  </header>
   <div class="fb" data-campaign-phone={campaignPhone.href} data-page-type="sales" data-page-reason="Facebook ad landing page (noindex, campaign phone number).">
     <!-- Phone numbers stay hidden until the page script sets the right one for
          this visitor (no wrong number shows or can be tapped while loading).
          If that script never runs, the main number shows after 3 seconds;
          without JavaScript it shows at once. -->
     <script is:inline>document.documentElement.classList.add('fb-phone-pending');setTimeout(function(){document.documentElement.classList.remove('fb-phone-pending')},3000);</script>
-    <div class="fb-top">
-      <div class="container fb-top__inner">
-        <HeaderLogo>
-          <img
-            class="fb-top__logo"
-            src="/images/logo/funeral-funds-wordmark-800.webp"
-            srcset="/images/logo/funeral-funds-wordmark-400.webp 400w, /images/logo/funeral-funds-wordmark-800.webp 800w"
-            sizes="14rem"
-            width="1987"
-            height="285"
-            alt="Funeral Funds"
-            fetchpriority="high"
-          />
-        </HeaderLogo>
-        <HeaderPhone phone={phone} />
-      </div>
-    </div>
 
     <section class="fb-hero" aria-labelledby="fb-title">
       <div class="container fb-hero__inner">

@@ -19,7 +19,7 @@ source: "live"
 
 <p><strong>MY RECOMMENDED COVERAGE AMOUNTS:</strong><br><strong>Cremation: $2,500 to $5,000</strong><br><strong>Burial: $10,000 to $15,000</strong><br><strong>Final Expense: $2,500 to $15,000</strong><br><strong>Life Insurance: $2,500 to $25,000</strong></p>
 
-<figure><img decoding="async" loading="lazy" width="500" height="500" src="/wp-content/uploads/2021/12/Randy-V-500x500-Left-Look-BW.png" alt=""></figure>
+<figure><img decoding="async" loading="lazy" width="500" height="500" src="/wp-content/uploads/2021/12/Randy-V-500x500-Left-Look-BW.png" alt="Randy VanderVaate"></figure>
 
 <p><em><strong>Final Expense</strong></em></p>
 

@@ -72,6 +72,8 @@ const { layout = 'default', stickyCall = true, preFooter = true, bodyClass, phon
   <body class:list={[{ 'is-landing': layout === 'landing' }, bodyClass]}>
     <a class="skip-link" href="#main">Skip to main content</a>
     {layout !== 'landing' && <Header phone={phone} />}
+    {/* Landing pages' own headers (Semantic HTML V1.0): a banner landmark before <main>. */}
+    <slot name="banner" />
     <main id="main" tabindex="-1">
       <slot />
     </main>

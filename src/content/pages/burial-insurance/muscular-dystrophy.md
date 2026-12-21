@@ -51,7 +51,7 @@ sidebar: true
 </tbody>
 </table>
 
-<figure><img fetchpriority="high" decoding="async" loading="eager" width="1024" height="768" src="/wp-content/uploads/2018/04/Love-Has-No-Expiration-Date....png" alt=""></figure>
+<figure><img fetchpriority="high" decoding="async" loading="eager" width="1024" height="768" src="/wp-content/uploads/2018/04/Love-Has-No-Expiration-Date....png" alt="Smiling older couple above the words “love has no expiration date…”"></figure>
 
 <h2 id="best-insurance-option-if-you-have-muscular-dystrophy"><br><strong>What is my best insurance option if I have a history of muscular dystrophy?</strong></h2>
 

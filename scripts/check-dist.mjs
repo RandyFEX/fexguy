@@ -792,7 +792,7 @@ for (const file of [...pages, join(DIST, '404.html')].filter((f) => existsSync(f
   const page = '/' + file.slice(DIST.length).replace(/index\.html$/, '');
   const regions = [];
   for (const m of html.matchAll(/<header\b[^>]*class="site-header"[\s\S]*?<\/header>/g)) regions.push(['site header', m[0]]);
-  for (const m of html.matchAll(/<div\b[^>]*class="(?:fb|fq|hp|qh)-top"[\s\S]*?(?=<section\b)/g)) regions.push(['landing header', m[0]]);
+  for (const m of html.matchAll(/<(?:div|header)\b[^>]*class="(?:fb|fq|hp|qh)-top"[\s\S]*?(?:<\/header>|(?=<section\b))/g)) regions.push(['landing header', m[0]]);
   for (const [kind, region] of regions) {
     headersChecked++;
     if (/call\s+randy/i.test(region.replace(/<[^>]+>/g, ' '))) headerProblems.push(`${page}: ${kind} says "Call Randy"`);
@@ -837,7 +837,7 @@ for (const file of [...pages, join(DIST, '404.html')].filter((f) => existsSync(f
   const page = '/' + file.slice(DIST.length).replace(/index\.html$/, '');
   const regions = [];
   for (const m of html.matchAll(/<header\b[^>]*class="site-header"[\s\S]*?<\/header>/g)) regions.push(['site header', m[0]]);
-  for (const m of html.matchAll(/<div\b[^>]*class="(?:fb|fq|hp|qh)-top"[\s\S]*?(?=<section\b)/g)) regions.push(['landing header', m[0]]);
+  for (const m of html.matchAll(/<(?:div|header)\b[^>]*class="(?:fb|fq|hp|qh)-top"[\s\S]*?(?:<\/header>|(?=<section\b))/g)) regions.push(['landing header', m[0]]);
   for (const [kind, region] of regions) {
     logosChecked++;
     const links = [...region.matchAll(/<a\b([^>]*\bdata-header-logo\b[^>]*)>([\s\S]*?)<\/a>/g)];

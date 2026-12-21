@@ -33,7 +33,7 @@ search: false
 
 <p><strong>CLICK HERE TO GO TO MY ABOUT PAGE</strong><br><strong>CLICK HERE FOR MY LICENSES PAGE</strong></p>
 
-<figure><img fetchpriority="high" decoding="async" loading="eager" width="749" height="1024" src="/wp-content/uploads/2026/04/FEX-GUY-TERM-WHOLE-LIFE-749x1024.png" alt=""></figure>
+<figure><img fetchpriority="high" decoding="async" loading="eager" width="749" height="1024" src="/wp-content/uploads/2026/04/FEX-GUY-TERM-WHOLE-LIFE-749x1024.png" alt="Funeral Funds card for Randy VanderVaate, owner and licensed insurance agent: term life and whole life insurance"></figure>
 
 <p><strong>COMPANIES CHOICES &amp; RATE EXAMPLES</strong></p>
 

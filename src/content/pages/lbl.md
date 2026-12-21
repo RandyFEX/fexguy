@@ -12,4 +12,4 @@ sidebar: true
 
 <h1>LBL</h1>
 
-<figure><img fetchpriority="high" decoding="async" loading="eager" width="1035" height="2560" src="/wp-content/uploads/2022/01/2022-LBL-Application-Disclosures-scaled.jpg" alt=""></figure>
+<figure><img fetchpriority="high" decoding="async" loading="eager" width="1035" height="2560" src="/wp-content/uploads/2022/01/2022-LBL-Application-Disclosures-scaled.jpg" alt="2022 LBL application disclosures page"></figure>

@@ -14,7 +14,7 @@ import { regretFree } from '@/lib/home/content';
       {
         regretFree.steps.map((s, i) => (
           <li class="rf__item">
-            <span class="rf__icon">{i + 1}</span>
+            <span class="rf__icon" aria-hidden="true">{i + 1}</span>
             <h3 class="rf__name">{s.title}</h3>
             <p class="rf__text">{s.text}</p>
           </li>

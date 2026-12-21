@@ -25,7 +25,7 @@ sidebar: true
 
 <p>These are just different names for the same thing. A small whole life insurance policy that provides an immediate 1st-day coverage death benefit to protect your loved ones financially when you pass away.</p>
 
-<figure><img fetchpriority="high" decoding="async" loading="eager" width="250" height="250" src="/wp-content/uploads/2025/11/FINAL-EXPENSE-CIRCULAR-CHART-SMALl-250x250-1.png" alt=""></figure>
+<figure><img fetchpriority="high" decoding="async" loading="eager" width="250" height="250" src="/wp-content/uploads/2025/11/FINAL-EXPENSE-CIRCULAR-CHART-SMALl-250x250-1.png" alt="Circle chart: 1st-day permanent coverage for burial, cremation, funeral and final expenses"></figure>
 
 <p>You can pick a monthly payment that fits your budget, and your coverage will stay the same for life. The premiums never climb, the benefit never drops, and the policy never expires because you get older.</p>
 

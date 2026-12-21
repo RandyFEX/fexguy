@@ -520,7 +520,7 @@ sidebar: true
 
 <h2 id="moo-company-overview"><br><br><strong>Mutual of Omaha company overview</strong></h2>
 
-<figure><img fetchpriority="high" decoding="async" loading="eager" src="/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg" alt=""></figure>
+<figure><img fetchpriority="high" decoding="async" loading="eager" src="/wp-content/uploads/2018/05/Mutual-of-Omaha-Logo.jpg" alt="Mutual of Omaha logo"></figure>
 
 <p>Mutual of Omaha Life Insurance Company was established on March 5, 1909. It is a privately owned, full-service Fortune 500 company based in Omaha, Nebraska. </p>
 

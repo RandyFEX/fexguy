@@ -50,24 +50,24 @@ const jsonLd = ["{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"O
   preFooter={false}
   bodyClass="page-help"
 >
-  <div class="hp" data-page-type="utility" data-page-reason="Thank-you page after a quote request.">
-    <div class="hp-top">
-      <div class="container hp-top__inner">
-        <HeaderLogo>
-          <img
-            class="hp-top__logo"
-            src="/images/logo/funeral-funds-wordmark-800.webp"
-            srcset="/images/logo/funeral-funds-wordmark-400.webp 400w, /images/logo/funeral-funds-wordmark-800.webp 800w"
-            sizes="14rem"
-            width="1987"
-            height="285"
-            alt="Funeral Funds"
-            fetchpriority="high"
-          />
-        </HeaderLogo>
-        <HeaderPhone phone={phone} />
-      </div>
+  <header class="hp-top" slot="banner">
+    <div class="container hp-top__inner">
+      <HeaderLogo>
+        <img
+          class="hp-top__logo"
+          src="/images/logo/funeral-funds-wordmark-800.webp"
+          srcset="/images/logo/funeral-funds-wordmark-400.webp 400w, /images/logo/funeral-funds-wordmark-800.webp 800w"
+          sizes="14rem"
+          width="1987"
+          height="285"
+          alt="Funeral Funds"
+          fetchpriority="high"
+        />
+      </HeaderLogo>
+      <HeaderPhone phone={phone} />
     </div>
+  </header>
+  <div class="hp" data-page-type="utility" data-page-reason="Thank-you page after a quote request.">
 
     <section class="hp-hero" aria-labelledby="hp-title">
       <div class="container hp-hero__inner">
