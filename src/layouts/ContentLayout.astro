@@ -21,6 +21,7 @@ import ArticleToc from '@/components/article/ArticleToc.astro';
 import { CONTENT_ARTICLES, nonArticlePage } from '@/config/content-articles';
 import { splitContentArticle } from '@/lib/article/content-article';
 import { migratedDates } from '@/lib/seo/schema';
+import { lastModified } from '@/lib/seo/lastmod';
 // Summary-box styles for content pages that carry Key Points markup.
 import '@/styles/article-summary.css';
 
@@ -45,7 +46,7 @@ const pageReason = landing ? 'Sales landing page (layout: landing).' : other?.re
 
 // Editorial article: the shared opening around the page's own text.
 const parts = articleConfig ? splitContentArticle(entry.rendered?.html ?? '') : undefined;
-const updated = articleConfig ? migratedDates(d.jsonLd, d.headMeta).modified?.slice(0, 10) : undefined;
+const updated = articleConfig ? (lastModified(Astro.url.pathname) ?? migratedDates(d.jsonLd, d.headMeta).modified)?.slice(0, 10) : undefined;
 const ex = articleConfig?.exceptions ?? {};
 const exceptions =
   [ex.quickAnswer && 'quick-answer', ex.keyPoints && 'key-points', ex.toc && 'toc', ex.tocPosition && 'toc-position'].filter(Boolean).join(' ') || undefined;

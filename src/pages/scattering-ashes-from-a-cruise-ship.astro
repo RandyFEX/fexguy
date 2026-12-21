@@ -6,10 +6,11 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import CruiseAshesGuide from '@/components/cruise-ashes/CruiseAshesGuide.astro';
 import { pageTitle } from '@/lib/seo/meta';
 import { pageGraph, absoluteUrl } from '@/lib/seo/schema';
+import { lastModified } from '@/lib/seo/lastmod';
 
 const path = '/scattering-ashes-from-a-cruise-ship/';
 const h1 = 'Scattering Ashes From a Cruise Ship: Cruise Line Policies, Rules and Planning Guide';
-const updated = '2026-11-21';
+const updated = (lastModified(path) ?? '2026-11-21').slice(0, 10);
 const description = 'Which cruise lines allow scattering ashes at sea? Compare verified cruise line policies, required documents, ceremony procedures and legal rules.';
 // Article: the page shows Randy's byline and this updated date.
 const jsonLd = [pageGraph({ url: absoluteUrl(path), name: h1, description, article: { headline: h1, dates: { modified: updated } } })];
