@@ -308,7 +308,7 @@ export const site: SiteConfig = {
   quoteLink: { label: 'SEE PRICES NOW', href: '/free-quote/' },
   footer: {
     columns: [
-      '<address><p><strong>Mailing Address</strong><br>2300 Olympia Drive #270179<br>Flower Mound, TX 75027</p></address>',
+      '<address><p><strong>Mailing Address</strong><br>Funeral Funds<br>2300 Olympia Drive #270179<br>Flower Mound, TX 75027</p></address>',
       '<address><p><strong>Phone</strong><br><a href="tel:8888629456">(888) 862-9456</a></p></address>',
       '<p><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a><br> <a href="/terms-of-use/" target="_blank" rel="noopener">Terms Of Use</a><br> <a href="/licenses/" target="_blank" rel="noopener">Licenses</a></p>',
     ],
