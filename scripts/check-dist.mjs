@@ -194,7 +194,9 @@ const GUARDS = [
   ['TV/streaming ad number 888-656-4648', /888[\s.\-)]*656[\s.\-]*4648|8886564648/],
   ['retired Meta Pixel ID', /422716154769594/],
   ['third-party video embed', /youtube(?:-nocookie)?\.com\/embed|player\.vimeo\.com|adilo\.|bigcommand\.com/i],
-  ['Funeral Funds social link', /facebook\.com\/funeralfunds|youtube\.com\/(?:c\/|@)funeralfunds|linkedin\.com\/company\/funeral-funds/i],
+  // youtube.com/@FuneralFunds is the approved channel (Randy, December 2026,
+  // Structured Data V1.3: the InsuranceAgency's sameAs); the old /c/ form stays banned.
+  ['Funeral Funds social link', /facebook\.com\/funeralfunds|youtube\.com\/c\/funeralfunds|linkedin\.com\/company\/funeral-funds/i],
   ['FEXGuy or Funeral Funds email address', /[a-z0-9._%+-]+@(?:www\.)?(?:fexguy|funeralfunds)\.com|mailto:[^"]*(?:fexguy|funeralfunds)/i],
   // Domain migration: no URL may still point at the old domain (it only
   // redirects). Visible mentions of the old name are checked by the
