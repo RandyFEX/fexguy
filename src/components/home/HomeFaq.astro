@@ -40,9 +40,7 @@ import { faqs } from '@/lib/home/content';
   /* V1.0 cleanup: no gold rule above the heading, tighter padding. */
   .faq {
     padding-block: 2.5rem;
-    /* Cream: alternates with the white Company Reviews section above
-       (Resource section removed, December 2026). */
-    background: var(--home-cream);
+    background: var(--color-bg);
   }
   .faq__grid {
     display: grid;
@@ -107,7 +105,7 @@ import { faqs } from '@/lib/home/content';
   }
   .faq__q:hover,
   .faq__q:focus-visible {
-    background: var(--color-bg);
+    background: var(--home-cream);
   }
   /* Open: the question turns green and the chevron points up. */
   .faq__item[open] > .faq__q .faq__question {
