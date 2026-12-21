@@ -1053,7 +1053,15 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   in all 50 states" (or similar) about Randy/Funeral Funds; don't publish a
   list of states unless Randy asks (the old 50-state lists on /about/ and
   /licenses/, and the /about/ JSON-LD `providesServiceIn` list, were
-  removed). /licenses/ shows the NPN (17792459), Randy's Texas resident
+  removed). Biography V1.1 (Randy, December 2026): his standard title is
+  Founder and President; licensed since 2015 (evergreen wording, never a
+  year count); specialty final expense life insurance; the insurance business
+  began in 2015 (InsuranceAgency foundingDate 2015; funeralfunds.com was
+  registered April 15, 2008, never presented as the founding date; no LLC
+  formation date); Saturn Street, LLC (Texas) holds no separate agency
+  license; Funeral Funds is based in the Dallas, Texas area (the mailing
+  address is not an office). /licenses/ is indexable and in the sitemap.
+  /licenses/ shows the NPN (17792459), Randy's Texas resident
   Life & Health license number (2050599) and (Randy, October 2026) all 50
   states' license numbers as he supplied them, introduced as "current and
   past", never as all currently active. Current licensing/availability

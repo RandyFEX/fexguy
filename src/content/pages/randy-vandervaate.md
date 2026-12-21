@@ -11,13 +11,11 @@ source: "live"
 
 <h1>Randy VanderVaate</h1>
 
-<p>Randy is President and Owner of Funeral Funds and has been a licensed insurance agent since 2015.</p>
+<p>Randy is the Founder and President of Funeral Funds and has been a licensed life insurance agent since 2015, specializing in final expense life insurance.</p>
 
-<p>He is licensed in most States and has access to the best A-rated insurance companies that offer burial, cremation, funeral, and final expense life insurance.</p>
+<p>He is licensed in most States and works independently with multiple A-rated insurance companies specializing in burial, cremation, funeral and final expense life insurance.</p>
 
-<p>Under Randy’s leadership, <a href="/" target="_blank">Funeral Funds</a> has become a top-rated and nationally respected final expense life insurance agency.</p>
-
-<p>Randy is a respected authority in the insurance, business, and marketing world and has been featured in many premier publications such as Investopedia, Medium, Authority Magazine, Best Company, Marketing Sherpa, The Simple Dollar, LegalZoom, Databox, Insurance Support World, and many more.</p>
+<p>Randy has been quoted or featured in publications such as Investopedia, Medium, Authority Magazine, Best Company, Marketing Sherpa, The Simple Dollar, LegalZoom, Databox, Insurance Support World, and many more.</p>
 
 <p><br><strong><a href="#Randy-Is-Featured-In-These-Media-Publications-&-More">View Media Publications</a></strong></p>
 
