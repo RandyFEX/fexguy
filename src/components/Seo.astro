@@ -33,6 +33,24 @@ const { title, description, robots, noindex = false, canonical, headMeta = [], j
 const canonicalUrl = new URL(canonical ?? Astro.url.pathname, Astro.site).toString();
 const robotsContent = !allowIndexing ? 'noindex, nofollow' : robots || (noindex ? 'noindex, nofollow' : 'index, follow');
 const ogImage = site.defaultOgImage ? new URL(site.defaultOgImage, Astro.site).toString() : undefined;
+// Default social image (Default Social Sharing Image V1.0): pages whose own
+// tags carry no og:image get the branded default, with its size and alt text;
+// a page's own image is never replaced. Not used in structured data.
+const DEFAULT_OG = { width: '1200', height: '630', alt: 'Funeral Funds: Affordable Final Expense, FuneralFunds.com' };
+const hasOwnImage = headMeta.some((m) => m.property === 'og:image');
+const metaTags: HeadMeta[] =
+  headMeta.length > 0 && !hasOwnImage && ogImage
+    ? [
+        ...headMeta.map((m) => (m.name === 'twitter:card' ? { ...m, content: 'summary_large_image' } : m)),
+        { property: 'og:image', content: ogImage },
+        { property: 'og:image:width', content: DEFAULT_OG.width },
+        { property: 'og:image:height', content: DEFAULT_OG.height },
+        { property: 'og:image:alt', content: DEFAULT_OG.alt },
+        { property: 'og:image:type', content: 'image/png' },
+        ...(headMeta.some((m) => m.name === 'twitter:card') ? [] : [{ name: 'twitter:card', content: 'summary_large_image' }]),
+        ...(headMeta.some((m) => m.name === 'twitter:image') ? [] : [{ name: 'twitter:image', content: ogImage }, { name: 'twitter:image:alt', content: DEFAULT_OG.alt }]),
+      ]
+    : headMeta;
 ---
 
 <title>{title}</title>
@@ -41,8 +59,8 @@ const ogImage = site.defaultOgImage ? new URL(site.defaultOgImage, Astro.site).t
 {!noindex && <link rel="canonical" href={canonicalUrl} />}
 
 {
-  headMeta.length > 0 ? (
-    headMeta.map((m) => (m.property ? <meta property={m.property} content={m.content} /> : <meta name={m.name} content={m.content} />))
+  metaTags.length > 0 ? (
+    metaTags.map((m) => (m.property ? <meta property={m.property} content={m.content} /> : <meta name={m.name} content={m.content} />))
   ) : (
     <>
       <meta property="og:type" content="website" />
@@ -52,7 +70,12 @@ const ogImage = site.defaultOgImage ? new URL(site.defaultOgImage, Astro.site).t
       {description && <meta property="og:description" content={description} />}
       <meta property="og:url" content={canonicalUrl} />
       {ogImage && <meta property="og:image" content={ogImage} />}
+      {ogImage && <meta property="og:image:width" content={DEFAULT_OG.width} />}
+      {ogImage && <meta property="og:image:height" content={DEFAULT_OG.height} />}
+      {ogImage && <meta property="og:image:alt" content={DEFAULT_OG.alt} />}
       <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+      {ogImage && <meta name="twitter:image" content={ogImage} />}
+      {ogImage && <meta name="twitter:image:alt" content={DEFAULT_OG.alt} />}
       <meta name="twitter:title" content={title} />
       {description && <meta name="twitter:description" content={description} />}
     </>
