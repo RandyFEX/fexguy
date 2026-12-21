@@ -63,14 +63,10 @@ const { balancedTitle = false, title } = Astro.props as { balancedTitle?: boolea
 <style>
   /* V4.13: about half of Meet Randy's bottom padding (2.5rem; 3.5rem from
      64rem) is taken back, halving the gap below ABOUT RANDY. */
+  /* Its own section since the December 2026 reorder (it no longer follows the
+     white Four-Step section), so it has the standard top padding. */
   .home-map {
-    padding-block: 0 var(--space-12);
-    margin-top: -1.25rem;
-  }
-  @media (min-width: 64rem) {
-    .home-map {
-      margin-top: -1.75rem;
-    }
+    padding-block: var(--space-12);
   }
   /* Same heading style as the homepage section headings (CoverageNote). */
   .home-map__title {
