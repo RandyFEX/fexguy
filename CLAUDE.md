@@ -2818,7 +2818,14 @@ without asking Randy: commit the content change, then run `git fetch
 --unshallow` (cloud sessions start shallow; skip if already full), `npm run
 build`, `node scripts/sitemap-lastmod.mjs`, and commit
 `src/data/sitemap-lastmod.json` in the same branch/PR. Never edit the dates by
-hand and never use build, deployment or today's date. Layout, design or
+hand and never use build, deployment or today's date. The same data is the site's only
+modification date (Modification Date Consistency V1.0, Randy, December 2026):
+src/lib/seo/lastmod.ts feeds JSON-LD dateModified, article:modified_time /
+og:updated_time and the byline's Updated date, so all match the sitemap;
+publication dates are untouched. Sitewide mechanical commits (brand rename,
+dash normalization, quote-instruction line, TOC bullets) are listed in
+MECHANICAL_COMMITS in the script and never count; add any future sitewide
+mechanical edit there. Layout, design or
 code-only changes don't need it (rerunning is harmless: unchanged words keep
 their dates). Then
 run `npm run verify` (scripts/check-dist.mjs): it crawls dist/ for internal

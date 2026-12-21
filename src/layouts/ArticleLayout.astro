@@ -26,6 +26,7 @@ import AuthorBio from '@/components/article/AuthorBio.astro';
 import RelatedTopics from '@/components/article/RelatedTopics.astro';
 import { enhanceArticle, htmlToText } from '@/lib/article/enhance';
 import { absoluteUrl, articleGraph, migratedDates } from '@/lib/seo/schema';
+import { lastModified } from '@/lib/seo/lastmod';
 import type { ResolvedArticle } from '@/lib/article/config';
 import type { PageEntry } from '@/lib/pages';
 import { isSearchable, pagePath } from '@/lib/pages';
@@ -66,7 +67,7 @@ const categoryMore = categoryMoreHtml(pagePath(entry));
 
 // The page's real dates, from its migrated metadata only (never the build).
 const dates = migratedDates(d.jsonLd, d.headMeta);
-const updated = dates.modified?.slice(0, 10);
+const updated = (lastModified(Astro.url.pathname) ?? dates.modified)?.slice(0, 10);
 
 // Structured data: the shared graph replaces the page's migrated WordPress
 // JSON-LD (which stays in frontmatter only as the source of its dates).

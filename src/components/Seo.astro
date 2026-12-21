@@ -6,6 +6,7 @@
 // "noindex, nofollow" unless PUBLIC_ALLOW_INDEXING=true (see .env.example).
 import { site, allowIndexing } from '@/config/site';
 import { normalizeMigratedJsonLd } from '@/lib/seo/schema';
+import { lastModified } from '@/lib/seo/lastmod';
 
 export interface HeadMeta {
   property?: string;
@@ -28,7 +29,28 @@ export interface Props {
   jsonLd?: string[];
 }
 
-const { title, description, robots, noindex = false, canonical, headMeta = [], jsonLd = [] } = Astro.props;
+const { title, description, robots, noindex: noindexProp = false, canonical, headMeta: rawHeadMeta = [], jsonLd: rawJsonLd = [] } = Astro.props;
+const noindex = noindexProp;
+// Modification dates (V1.0): the page's established last modification replaces
+// the migrated modified dates, so the sitemap, JSON-LD and meta tags agree.
+// Publication dates are never changed.
+const modified = lastModified(Astro.url.pathname);
+const MODIFIED_META = new Set(['article:modified_time', 'og:updated_time']);
+const headMeta = modified ? rawHeadMeta.map((m) => (MODIFIED_META.has(m.property ?? '') ? { ...m, content: modified } : m)) : rawHeadMeta;
+const withModified = (block: string): string => {
+  if (!modified) return block;
+  try {
+    const set = (v: unknown): unknown => {
+      if (Array.isArray(v)) return v.map(set);
+      if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, k === 'dateModified' ? modified : set(x)]));
+      return v;
+    };
+    return JSON.stringify(set(JSON.parse(block)));
+  } catch {
+    return block;
+  }
+};
+const jsonLd = rawJsonLd.map(withModified);
 
 const canonicalUrl = new URL(canonical ?? Astro.url.pathname, Astro.site).toString();
 const robotsContent = !allowIndexing ? 'noindex, nofollow' : robots || (noindex ? 'noindex, nofollow' : 'index, follow');

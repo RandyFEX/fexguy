@@ -25,6 +25,14 @@ import path from 'node:path';
 const ROOT = new URL('..', import.meta.url).pathname;
 const REF = process.env.LASTMOD_REF ?? 'HEAD'; // the branch being committed (includes main's history)
 const IMPORT_COMMITS = new Set(['0e24d71f', 'e07e79b9']); // Phase 1 migration of the live WordPress pages
+// Sitewide mechanical edits that changed words on many pages without changing what an
+// article says (Modification Date Consistency V1.0, Randy, December 2026): they are not
+// significant content modifications, so they never set a page's modified date.
+//   f4da9548, 4a4151c3, c4af17e6: brand rename Final Expense Guy / FEXGuy.com -> Funeral Funds
+//   51819263: Nov 2 en dash normalization ("50-85" -> "50 to 85"; squashed with #32)
+//   e7c2acf0, 75f22a0c: quote-form instruction line swapped for the Get Pricing box line (26 pages)
+//   9f46cab8: tables of contents changed from numbered to bulleted lists
+const MECHANICAL_COMMITS = new Set(['f4da9548', '4a4151c3', 'c4af17e6', '51819263', 'e7c2acf0', '75f22a0c', '9f46cab8']);
 const git = (...args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] });
 if (git('rev-parse', '--is-shallow-repository').trim() === 'true') throw new Error('Shallow clone: run `git fetch --unshallow` first.');
 
@@ -82,21 +90,27 @@ function lastWordChange(target) {
   }
   for (const c of commits) { // newest first
     if (IMPORT_COMMITS.has(c.h.slice(0, 8))) continue;
+    const mechanical = MECHANICAL_COMMITS.has(c.h.slice(0, 8));
     for (const f of c.files) {
       if (f.status.startsWith('D')) continue;
       const before = words(show(`${c.h}^`, f.status.startsWith('R') ? f.old : f.file), f.file);
       const after = words(show(c.h, f.file), f.file);
+      if (mechanical && before) continue; // a page created in such a commit still counts
       if (after && after !== before) return c.d;
     }
   }
   return null;
 }
 
+// The page's own published modified date, read from its SOURCE (the migrated
+// frontmatter JSON-LD dateModified or article:modified_time), never from the built
+// HTML: the site now prints this script's output there (src/lib/seo/lastmod.ts).
 function publishedModified(p) {
-  const f = path.join(ROOT, 'dist', p, 'index.html');
-  if (!fs.existsSync(f)) return null;
-  const h = fs.readFileSync(f, 'utf8');
-  return h.match(/"dateModified":"([^"]+)"/)?.[1] ?? h.match(/article:modified_time" content="([^"]+)"/)?.[1] ?? null;
+  const src = sourceFor(p);
+  if (!src || !src.endsWith('.md')) return null;
+  const t = fs.readFileSync(path.join(ROOT, src), 'utf8');
+  const fm = t.match(/^---\n([\s\S]*?)\n---/)?.[1] ?? '';
+  return fm.match(/\\"dateModified\\":\\"([^"\\]+)\\"/)?.[1] ?? fm.match(/"article:modified_time","content":"([^"]+)"/)?.[1] ?? null;
 }
 
 const sitemap = fs.readFileSync(path.join(ROOT, 'dist/sitemap-0.xml'), 'utf8');

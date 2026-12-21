@@ -12,6 +12,7 @@
 // reviews, offers, prices or FAQ markup is generated.
 
 import { site } from '@/config/site';
+import { lastModified } from './lastmod';
 
 export type JsonLd = Record<string, unknown>;
 
@@ -355,7 +356,8 @@ export function pageGraph({ url, name, description, type = 'WebPage', crumbs, im
   const webpageId = `${url}#webpage`;
   const breadcrumbId = `${url}#breadcrumb`;
   const imageId = `${url}#primaryimage`;
-  const dates = article?.dates ?? {};
+  const own = article?.dates ?? {};
+  const dates = { ...own, modified: lastModified(new URL(url).pathname) ?? own.modified };
   const graph: JsonLd[] = [
     organizationEntity(),
     websiteEntity(),
