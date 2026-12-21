@@ -94,7 +94,9 @@ export const site: SiteConfig = {
     { rel: 'icon', href: '/images/favicon/funeral-funds-favicon.svg', sizes: 'any' },
     { rel: 'apple-touch-icon', href: '/images/favicon/funeral-funds-favicon-180.png' },
   ],
-  defaultOgImage: '',
+  // Default social sharing image (Randy, December 2026, Default Social Sharing
+  // Image V1.0): used only when a page has no og:image of its own (Seo.astro).
+  defaultOgImage: '/images/social/funeral-funds-default-social.png',
   primaryNav: [
     { label: 'SEE PRICES NOW', href: '/free-quote/' },
     {
