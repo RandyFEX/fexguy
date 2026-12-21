@@ -39,8 +39,12 @@ export function organizationEntity(): JsonLd {
     url: `${BASE}/`,
     description: 'Independent life insurance agency, licensed in most States, offering burial, cremation and final expense life insurance.',
     telephone: '+1-888-862-9456',
+    // The published mailing address (a mailbox, not an office open to
+    // customers): marked as a mailing address, with no geo or opening hours.
     address: {
       '@type': 'PostalAddress',
+      contactType: 'Mailing address',
+      name: 'Funeral Funds mailing address',
       streetAddress: '2300 Olympia Drive #270179',
       addressLocality: 'Flower Mound',
       addressRegion: 'TX',
@@ -71,52 +75,11 @@ export function websiteEntity(): JsonLd {
   };
 }
 
-/** Randy's published profiles and the press articles that feature him (the
- * sameAs values of the migrated JSON-LD, deduplicated; the YouTube URL the
- * brand rename broke, "@FUNERAL FUNDS" with a space, restored to the
- * channel recorded in CLAUDE.md). */
-const RANDY_SAME_AS = [
-  'https://www.linkedin.com/in/randyvandervaate/',
-  'https://x.com/rvandervaate',
-  'https://www.facebook.com/randyvandervaate.lifeinsurance/',
-  'https://www.instagram.com/randyvandervaate',
-  'https://www.youtube.com/@FEXGUY',
-  'https://medium.com/@randyvandervaate/',
-  'https://flipboard.com/@randyvandervaate',
-  'https://medium.com/authority-magazine/randy-vandervaate-of-funeral-funds-5-ways-to-create-a-wow-customer-experience-7d56eaeff7e4',
-  'https://medium.com/authority-magazine/randy-vandervaate-how-to-be-great-at-sales-without-seeming-salesey-4a76fc52fb9e',
-  'https://authoritymag.co/randy-vandervaate-of-final-expense-guy-5-ways-to-create-a-wow-customer-experience-f78a7f72439a',
-  'https://valiantceo.com/randy-vandervaate-funeral-funds-of-america/',
-  'https://valiantceo.com/randy-vandervaate-fex-guy/',
-  'https://bestcompany.com/blog/life-insurance/living-benefits-questions',
-  'https://bestcompany.com/blog/life-insurance/do-i-need-life-insurance',
-  'https://www.insurance.com/life-insurance/how-do-you-get-a-life-insurance-policy-for-seniors',
-  'https://www.insurance.com/life-insurance/best-life-insurance-policy-for-seniors',
-  'https://perelson.com/why-should-business-owners-hire-accountants/',
-  'https://www.themeetingmagazines.com/ifmm/home-work/',
-  'https://www.opploans.com/oppu/financial-literacy/what-are-some-good-money-habits/',
-  'https://www.opploans.com/oppu/articles/habits-of-financially-healthy-people/',
-  'https://sellingsignals.com/best-sales-techniques/',
-  'https://www.ruleranalytics.com/wp-content/uploads/2016/04/Expert-Insight_-Converting-Marketing-Leads.pdf',
-  'https://www.ruleranalytics.com/blog/lead-generation/marketing-leads-to-sales/',
-  'https://newlinlawoffices.com/blog/oregon-wrongful-death-claims',
-  'https://finance.yahoo.com/news/5-types-insurance-protect-financial-140009326.html',
-  'https://www.msn.com/en-us/money/careers/recession-proof-jobs-that-need-workers-now/ss-BB11Xv2W',
-  'https://www.legalzoom.com/articles/how-to-use-your-covid-19-downtime-to-plan-for-later-business-success',
-  'https://www.shrm.org/resourcesandtools/hr-topics/behavioral-competencies/pages/small-businesses-get-creative-to-survive-during-the-pandemic.aspx',
-  'https://www.theepochtimes.com/5-questions-to-ask-before-purchasing-life-insurance_3234988.html',
-  'https://marketingsherpa.com/article/case-study/5-effective-CTAs',
-  'https://www.gobankingrates.com/saving-money/holiday/recession-proof-jobs-hiring-now/',
-  'https://www.newsbreak.com/news/1582234057997/would-life-insurance-cover-zombies-we-asked-the-experts',
-  'https://www.finder.com/should-you-use-your-stimulus-check-to-buy-life-insurance',
-  'https://www.everquote.com/blog/insurance/motivational-quotes-insurance-agents/',
-  'https://databox.com/improve-lead-generation-process',
-  'https://thriveglobal.com/stories/hire-employees-who-prioritize-customer-satisfaction/',
-  'https://www.cheapism.com/family/funeral-rules-during-pandemic-15967/',
-  'https://www.upcity.com/blog/best-seo-blogs-to-read/',
-  'https://www.mycorporation.com/blog/what-i-love-about-being-an-entrepreneur/',
-  'https://www.insurancequotes.com/life/state-of-cannabis-and-the-insurance-industry',
-];
+// Randy's profile URLs (sameAs) are omitted until Randy confirms them
+// (Structured Data V1.1, Randy, December 2026: unverified URLs stay out;
+// press articles don't identify him, so they never go in sameAs). The
+// migrated list is in git history (commit 3b5e6895).
+
 
 /** Randy VanderVaate, the author. Image: the headshot the article byline uses
  * (scripts/optimize-randy-headshot.mjs). Job title and affiliation as the byline
@@ -144,7 +107,6 @@ export function randyEntity(): JsonLd {
       },
     ],
     identifier: { '@type': 'PropertyValue', propertyID: 'NAIC National Producer Number (NPN)', value: '17792459' },
-    sameAs: RANDY_SAME_AS,
   };
 }
 

@@ -2486,7 +2486,9 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   Funeral Funds as an `InsuranceAgency` (@id /#organization; legalName Saturn
   Street, LLC, the published mailing address, 888-862-9456 ContactPoint, logo,
   founder Randy; no sameAs, ratings, offers or areaServed), the WebSite, and
-  Randy's Person (byline job title, the migrated sameAs list and knowsAbout,
+  Randy's Person (byline job title, the migrated knowsAbout; V1.1: no sameAs
+  until Randy confirms his profile URLs, never press articles; the address is
+  marked "Mailing address", not an office;
   his Texas license 2050599 as hasCredential and NPN 17792459 as identifier,
   as /licenses/ shows them). Migrated JSON-LD is printed through
   normalizeMigratedJsonLd(), which swaps in those entities, drops Rank Math's
