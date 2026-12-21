@@ -60,6 +60,7 @@ export function organizationEntity(): JsonLd {
     logo: { '@type': 'ImageObject', '@id': IDS.logo, url: logo, contentUrl: logo, width: site.logo.width, height: site.logo.height, caption: 'Funeral Funds' },
     image: { '@id': IDS.logo },
     founder: { '@id': IDS.randy },
+    sameAs: ORGANIZATION_SAME_AS,
   };
 }
 
@@ -75,10 +76,17 @@ export function websiteEntity(): JsonLd {
   };
 }
 
-// Randy's profile URLs (sameAs) are omitted until Randy confirms them
-// (Structured Data V1.1, Randy, December 2026: unverified URLs stay out;
-// press articles don't identify him, so they never go in sameAs). The
-// migrated list is in git history (commit 3b5e6895).
+// Randy's confirmed profile URLs (Structured Data V1.3, Randy, December 2026).
+// Never press articles; never the retired Medium/Flipboard profiles.
+const RANDY_SAME_AS = [
+  'https://www.linkedin.com/in/randyvandervaate/',
+  'https://x.com/rvandervaate',
+  'https://www.facebook.com/randyvandervaate.lifeinsurance/',
+  'https://www.instagram.com/randyvandervaate',
+];
+
+/** The Funeral Funds YouTube channel (Randy, V1.3). */
+const ORGANIZATION_SAME_AS = ['https://www.youtube.com/@FuneralFunds'];
 
 
 /** Randy VanderVaate, the author. Image: the headshot the article byline uses
@@ -107,6 +115,7 @@ export function randyEntity(): JsonLd {
       },
     ],
     identifier: { '@type': 'PropertyValue', propertyID: 'NAIC National Producer Number (NPN)', value: '17792459' },
+    sameAs: RANDY_SAME_AS,
   };
 }
 
