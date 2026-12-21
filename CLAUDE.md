@@ -1063,10 +1063,13 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   may stay. Insurance companies' own licensing in reviews is unaffected.
 - **No social-media links** on the site for now (footer `social: []`); the old
   Funeral Funds profiles were removed and not replaced with FEXGuy ones.
-  JSON-LD `sameAs` on Randy's Person entity keeps his current profiles
-  (LinkedIn, X, Facebook randyvandervaate.lifeinsurance, Instagram, Medium,
-  Flipboard) and youtube.com/@FEXGUY, plus press-article URLs — no visible
-  buttons. No Funeral Funds business accounts there. The leftover WordPress
+  JSON-LD `sameAs` on Randy's Person entity lists only his confirmed profiles
+  (Structured Data V1.3, Randy, December 2026): LinkedIn, X, Facebook
+  randyvandervaate.lifeinsurance and Instagram; no press articles; the old
+  Medium and Flipboard profiles are invalid and never restored. The Funeral
+  Funds YouTube channel https://www.youtube.com/@FuneralFunds is the
+  InsuranceAgency's `sameAs` (the old @FEXGUY link is retired). No visible
+  buttons. The leftover WordPress
   "wpengine" author entity (and its wpengine.com sameAs) was removed from
   /about/ and /contact/ JSON-LD.
 - **No third-party video embeds** (YouTube, Vimeo, Adilo) — all removed with
@@ -2485,9 +2488,10 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   they differ):** one set of canonical entities in schema.ts on every page:
   Funeral Funds as an `InsuranceAgency` (@id /#organization; legalName Saturn
   Street, LLC, the published mailing address, 888-862-9456 ContactPoint, logo,
-  founder Randy; no sameAs, ratings, offers or areaServed), the WebSite, and
-  Randy's Person (byline job title, the migrated knowsAbout; V1.1: no sameAs
-  until Randy confirms his profile URLs, never press articles; the address is
+  founder Randy; sameAs only its YouTube channel (V1.3); no ratings, offers or
+  areaServed), the WebSite, and
+  Randy's Person (byline job title, the migrated knowsAbout; sameAs only his
+  confirmed profiles (V1.3), never press articles; the address is
   marked "Mailing address", not an office;
   his Texas license 2050599 as hasCredential and NPN 17792459 as identifier,
   as /licenses/ shows them). Migrated JSON-LD is printed through
