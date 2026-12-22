@@ -46,13 +46,14 @@ const titleId = `${id}-title`;
   </div>
   </div>
   {/* Policy Review CTA V1.0 (Randy, December 2026; preview): a second offer under the
-      quote choices for visitors who already own life insurance. The link opens the same
-      quote funnel with a policy-review intent (src/scripts/quote-entry.ts). */}
+      quote choices for visitors who already own life insurance. Contact Randy form V1.2: the link
+      opens the About page's contact form (#contact-randy) with the policy-review intent and the
+      article (src/scripts/quote-entry.ts). */}
   <div class="pr" data-policy-review>
     <div class="pr__top"><p class="pr__lead">Already Have Burial Insurance?</p></div>
     <div class="pr__mid"><p class="pr__save"><span class="pr__line">Save Up to</span><span class="pr__big">50%</span><span class="pr__line">On Your Premium</span></p></div>
     <div class="pr__bot">
-      <a class="pr__btn" href="/free-quote/?entry=policy-review" data-pr-link>SCHEDULE A FREE POLICY REVIEW</a>
+      <a class="pr__btn" href="/about/?entry=policy-review#contact-randy" data-pr-link>SCHEDULE A FREE POLICY REVIEW</a>
       <p class="pr__fine">Potential savings vary by policy and eligibility.</p>
     </div>
   </div>

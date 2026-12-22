@@ -1355,6 +1355,20 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   button submits a normal lead). The 50% figure has no verified substantiation in the repository
   or knowledge base; Randy kept the wording. Test: tests/quote/policy-review.browser.mjs.
 
+- **Contact Randy form V1.2 (Randy, December 2026; preview):** /about/ carries the REACH OUT TO RANDY form right
+  after Randy's photo (`<div data-contact-randy></div>` in about.md, rendered by src/lib/contact/contact-form.ts via
+  quote-form-plugin.ts; script src/scripts/contact-randy.ts, loaded only where the form is). The quote contact step's
+  fields (First Name, Last Name, Email Address, Mobile Number), its split button (STEP 1: CLICK HERE / REQUEST RANDY
+  CONTACT ME, green; STEP 2: CHECK HERE / TEXT ME, optional, unchecked), its curved arrow and 5-second window, and its
+  consent text with only the button name adapted (CONTACT_CONSENT_VERSION in server/quote/consent.js). POST
+  /api/quote/ `contact` saves one lead (`funnel: 'contact'`, entryUrl https://funeralfunds.com/about/) and delivers it
+  to the Funeral Funds Dialer (held for the window when TEXT ME is unchecked; `contact-sms` records the decision on the
+  same lead and sends it at once): source "Website - Policy Review" when it came from the policy review ad (intent and
+  article kept), otherwise "Website - Contact Randy". No quote, no Agent CRM (its quote tag would start the rate text
+  workflow), no DBGA, no GA4/Meta conversion. The policy review ad's button now opens
+  /about/?entry=policy-review&origin=<article>#contact-randy. Success: "Thank you! Randy will contact you shortly."
+  with tel:8888629456. Test: tests/quote/policy-review.browser.mjs.
+
 ## Health Question Search (Randy, October 2026; launched November 2026)
 
 - Reusable component `src/components/health-search/HealthQuestionSearch.astro`
