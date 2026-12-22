@@ -23,6 +23,7 @@ for (const [label, opts, sel] of [['desktop', { viewport: { width: 1280, height:
     const page = await ctx.newPage();
     await page.goto(srv.base + ARTICLE);
     const box = page.locator(sel).locator('xpath=ancestor::*[@data-get-prices][1]');
+    await page.addStyleTag({ content: '.gp--article-aside{position:static!important;max-height:none!important;overflow:visible!important}' });
     await box.scrollIntoViewIfNeeded();
     if (OUT) await box.screenshot({ path: `${OUT}/policy-review-${label}.png` });
     const text = (await box.innerText()).replace(/\s+/g, ' ');
