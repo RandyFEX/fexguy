@@ -1342,6 +1342,19 @@ KB-STYLE-011 (RandyFEX/fexguy-monitoring).
   bar under the header was removed site-wide (Randy, October 2026; the header
   already has GET A QUOTE and the phone number): don't bring it back.
 
+- **Policy Review CTA V1.0-V1.5 (Randy, December 2026):** the shared Get Pricing module
+  (src/components/lead/QuoteBox.astro) is two independent boxes, 20px apart: the quote widget
+  (header GET QUOTES HERE, cream body, stacked white Male/Female cards with the illustration and
+  label centered together) and the policy review ad ("Already Have Burial Insurance?", "Save Up to
+  / 50% / On Your Premium", gold SCHEDULE A FREE POLICY REVIEW button, "Potential savings vary by
+  policy and eligibility."). The button opens /free-quote/?entry=policy-review&origin=<article>;
+  the funnel shows a "Free Policy Review Request" note, and the lead keeps `source.leadIntent:
+  'policy-review'` with the article attribution; the CRM note starts with "REQUEST: FREE POLICY
+  REVIEW (already has life insurance)" and the Dialer source is "Website - Policy Review" (or
+  "Facebook - Policy Review"). Nothing goes to GA4 or Meta. No scheduling mechanism exists (the
+  button submits a normal lead). The 50% figure has no verified substantiation in the repository
+  or knowledge base; Randy kept the wording. Test: tests/quote/policy-review.browser.mjs.
+
 ## Health Question Search (Randy, October 2026; launched November 2026)
 
 - Reusable component `src/components/health-search/HealthQuestionSearch.astro`
