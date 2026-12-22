@@ -37,7 +37,7 @@ const titleId = `${id}-title`;
   aria-labelledby={titleId}
 >
   <div class="gp__card">
-  <p class="quote-box__title gp__title" id={titleId}><span class="gp__title-text" data-gp-title>GET QUOTES NOW</span></p>
+  <p class="quote-box__title gp__title" id={titleId}><span class="gp__title-text" data-gp-title>GET QUOTES HERE</span></p>
   <div class="gp__body">
     <p class="gp__q">I need quotes for a...</p>
     <GenderChoice as="link" />
@@ -49,7 +49,7 @@ const titleId = `${id}-title`;
       quote choices for visitors who already own life insurance. The link opens the same
       quote funnel with a policy-review intent (src/scripts/quote-entry.ts). */}
   <div class="pr" data-policy-review>
-    <div class="pr__top"><p class="pr__lead">Already Have Life Insurance?</p></div>
+    <div class="pr__top"><p class="pr__lead">Already Have Burial Insurance?</p></div>
     <div class="pr__mid"><p class="pr__save"><span class="pr__line">Save Up to</span><span class="pr__big">50%</span><span class="pr__line">On Your Premium</span></p></div>
     <div class="pr__bot">
       <a class="pr__btn" href="/free-quote/?entry=policy-review" data-pr-link>SCHEDULE A FREE POLICY REVIEW</a>
@@ -82,9 +82,11 @@ const titleId = `${id}-title`;
   .gp.gp .pr .pr__fine { margin: var(--space-2) 0 0; font-size: 10px; font-weight: 400; line-height: 1.35; color: #fff; }
   /* Quote widget V1.3: cards stacked on every screen, illustration left, label right. */
   .gp.gp .qf-people { grid-template-columns: 1fr; }
-  .gp.gp .qf-person { flex-direction: row; align-items: center; justify-content: flex-start; gap: var(--space-4); min-height: 0; padding: var(--space-2) var(--space-3); background: #fff; }
-  .gp.gp .qf-person__art { width: 4.5rem; flex: none; }
-  .gp.gp .qf-person__label { font-size: 1.375rem; color: var(--color-primary); padding: 0; }
+  /* V1.5: illustration and label about 20% larger, centered together as one group; the
+     vertical padding shrinks by the extra art height so the card keeps its height. */
+  .gp.gp .qf-person { flex-direction: row; align-items: center; justify-content: center; gap: var(--space-4); min-height: 0; padding: 1px var(--space-3); background: #fff; }
+  .gp.gp .qf-person__art { width: 5.4rem; flex: none; }
+  .gp.gp .qf-person__label { font-size: 1.65rem; color: var(--color-primary); padding: 0; }
   @media (hover: hover) { .gp.gp .qf-person:hover { background: #fff; border-color: #c9c1ae; } }
   /* Header (Randy, November 2026; wording SEE PRICES NOW since V2.0): in yellow, weight 900, as
      large as fits on one line with about 8px each side (26px minimum, 40px

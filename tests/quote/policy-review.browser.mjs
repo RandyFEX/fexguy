@@ -27,7 +27,7 @@ for (const [label, opts, sel] of [['desktop', { viewport: { width: 1280, height:
     await box.scrollIntoViewIfNeeded();
     if (OUT) await box.screenshot({ path: `${OUT}/policy-review-${label}.png` });
     const text = (await box.innerText()).replace(/\s+/g, ' ');
-    for (const t of ['Already Have Life Insurance?', 'Save Up to', '50%', 'On Your Premium', 'SCHEDULE A FREE POLICY REVIEW', 'Potential savings vary by policy and eligibility.']) assert(text.includes(t), `missing "${t}"`);
+    for (const t of ['Already Have Burial Insurance?', 'Save Up to', '50%', 'On Your Premium', 'SCHEDULE A FREE POLICY REVIEW', 'Potential savings vary by policy and eligibility.']) assert(text.includes(t), `missing "${t}"`);
     await page.click(sel);
     await page.waitForURL(/\/free-quote\//);
     assert(await page.isVisible('[data-qf-policy-review]'), 'no policy review note');
