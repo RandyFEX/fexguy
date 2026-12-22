@@ -36,16 +36,58 @@ const titleId = `${id}-title`;
   role="region"
   aria-labelledby={titleId}
 >
-  <p class="quote-box__title gp__title" id={titleId}><span class="gp__title-text" data-gp-title>GET QUOTES NOW</span></p>
+  <div class="gp__card">
+  <p class="quote-box__title gp__title" id={titleId}><span class="gp__title-text" data-gp-title>GET QUOTES HERE</span></p>
   <div class="gp__body">
     <p class="gp__q">I need quotes for a...</p>
     <GenderChoice as="link" />
     <p class="gp__note">Get Started in Less Than 30 Seconds</p>
     {/* V14.4 (Randy): the v5.9 CALL NOW button under the choices was removed. */}
   </div>
+  </div>
+  {/* Policy Review CTA V1.0 (Randy, December 2026; preview): a second offer under the
+      quote choices for visitors who already own life insurance. The link opens the same
+      quote funnel with a policy-review intent (src/scripts/quote-entry.ts). */}
+  <div class="pr" data-policy-review>
+    <div class="pr__top"><p class="pr__lead">Already Have Burial Insurance?</p></div>
+    <div class="pr__mid"><p class="pr__save"><span class="pr__line">Save Up to</span><span class="pr__big">50%</span><span class="pr__line">On Your Premium</span></p></div>
+    <div class="pr__bot">
+      <a class="pr__btn" href="/free-quote/?entry=policy-review" data-pr-link>SCHEDULE A FREE POLICY REVIEW</a>
+      <p class="pr__fine">Potential savings vary by policy and eligibility.</p>
+    </div>
+  </div>
 </div>
 
 <style is:global>
+  /* Policy Review CTA V1.3 (Randy, December 2026; preview): two independent advertisements,
+     20px apart. The module root is only a wrapper (no border or background); the quote widget
+     is .gp__card and the policy review ad is .pr, each with its own dark green border and
+     rounded corners. The doubled .gp.gp outranks the article body rules
+     (body.page-article-v2 .art-body .gp p / a) on the in-article copy. */
+  .quote-box.gp { border: 0; border-radius: 0; background: none; overflow: visible; }
+  .gp.gp .gp__card,
+  .gp.gp .pr { border: 2px solid var(--color-primary); border-radius: var(--radius); overflow: hidden; overflow: clip; }
+  .gp.gp .gp__body { background: #f7f3e8; }
+  .gp.gp .pr { margin-top: 20px; text-align: center; }
+  .gp.gp .pr__top { padding: var(--space-3); background: var(--color-primary); }
+  .gp.gp .pr .pr__lead { margin: 0; color: #fff; font-weight: 800; font-size: 1.125rem; line-height: 1.3; }
+  .gp.gp .pr__mid { padding: var(--space-3) var(--space-3) var(--space-4); background: #f7f3e8; }
+  .gp.gp .pr .pr__save { margin: 0; display: flex; flex-direction: column; align-items: center; color: var(--color-primary); font-weight: 800; line-height: 1.1; }
+  .gp.gp .pr .pr__line { font-size: 1.125rem; }
+  .gp.gp .pr .pr__big { font-size: 4.5rem; font-weight: 900; line-height: 1; letter-spacing: -0.02em; }
+  .gp.gp .pr__bot { padding: var(--space-4) var(--space-3) var(--space-3); background: var(--color-primary); }
+  /* Gold button (V1.4: lighter gold #d4aa5a, 5.4:1 with the dark green lettering), 14px bold. */
+  .gp.gp .pr a.pr__btn, .gp.gp .pr a.pr__btn:visited { display: flex; align-items: center; justify-content: center; width: 100%; min-height: var(--tap-target, 44px); padding: var(--space-2) var(--space-3); background: #d4aa5a; color: var(--color-primary); font-weight: 800; font-size: 14px; line-height: 1.2; text-decoration: none; border-radius: 999px; }
+  .gp.gp .pr a.pr__btn:hover { filter: brightness(1.08); color: var(--color-primary); }
+  .gp.gp .pr .pr__fine { margin: var(--space-2) 0 0; font-size: 10px; font-weight: 400; line-height: 1.35; color: #fff; }
+  /* Quote widget V1.3: cards stacked on every screen, illustration left, label right. */
+  .gp.gp .qf-people { grid-template-columns: 1fr; }
+  /* V1.5: illustration and label about 20% larger, centered together as one group; the
+     vertical padding shrinks by the extra art height so the card keeps its height. */
+  .gp.gp .qf-person { flex-direction: row; align-items: center; justify-content: center; gap: var(--space-4); min-height: 0; padding: 1px var(--space-3); background: #fff; }
+  .gp.gp .qf-person__art { width: 5.4rem; flex: none; }
+  .gp.gp .qf-person__label { font-size: 1.65rem; color: var(--color-primary); padding: 0; }
+  @media (hover: hover) { .gp.gp .qf-person:hover { background: #fff; border-color: #c9c1ae; } }
   /* Header (Randy, November 2026; wording SEE PRICES NOW since V2.0): in yellow, weight 900, as
      large as fits on one line with about 8px each side (26px minimum, 40px
      cap for the wide tablet copy). CSS
@@ -148,7 +190,7 @@ const titleId = `${id}-title`;
 </style>
 
 <script>
-  import { rememberSidebarEntry } from '@/scripts/quote-entry';
+  import { rememberPolicyReviewEntry, rememberSidebarEntry } from '@/scripts/quote-entry';
 
   // The header text (Randy, December 2026): the largest size whose lettering
   // (ink, not the font's line box) fills the bar's content width on one line,
@@ -208,6 +250,12 @@ const titleId = `${id}-title`;
     call.addEventListener('click', () => {
       const placement = call.closest<HTMLElement>('[data-get-prices]')?.dataset.getPrices === 'inline' ? 'in-article' : 'sidebar';
       window.dispatchEvent(new CustomEvent('ff:funnel', { detail: { name: 'quote_module_call_click', entryType: 'article-sidebar', entryPath: location.pathname, placement } }));
+    });
+  }
+
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-get-prices] [data-pr-link]')) {
+    link.addEventListener('click', () => {
+      link.href = rememberPolicyReviewEntry();
     });
   }
 

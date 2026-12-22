@@ -64,7 +64,9 @@ export const US_STATES = [
 ];
 const SOURCE_KEYS = ['page', 'landingPage', 'trafficSource', 'referrer', 'utmSource', 'utmMedium', 'utmCampaign', 'utmTerm', 'utmContent',
   // v5.8: where the funnel visit started (src/scripts/quote-entry.ts).
-  'entryType', 'originTitle', 'originUrl', 'entryGender', 'entryAt'];
+  'entryType', 'originTitle', 'originUrl', 'entryGender', 'entryAt',
+  // Policy Review CTA V1.0: why the visitor came ('policy-review' only).
+  'leadIntent'];
 const ENTRY_LABELS = { 'article-sidebar': 'Article sidebar', direct: 'Direct funnel entry', campaign: 'Campaign' };
 // V3.7: the funnel's own phone number (Randy's advertising number on /free-quote/).
 const FUNNEL_PHONE = '888-656-4648';
@@ -108,6 +110,7 @@ function parseSource(src) {
   }
   if (out.entryType && !Object.hasOwn(ENTRY_LABELS, out.entryType)) delete out.entryType;
   if (out.entryGender && !['male', 'female'].includes(out.entryGender)) delete out.entryGender;
+  if (out.leadIntent && out.leadIntent !== 'policy-review') delete out.leadIntent;
   if (out.originUrl && !/^https?:\/\/[^\s]+$/.test(out.originUrl)) delete out.originUrl;
   return out;
 }

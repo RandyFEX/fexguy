@@ -60,7 +60,10 @@ export function dialerPayload(record, displayed = null) {
     phone: String(record.phone ?? '').replace(/\D/g, '').slice(-10),
     email: record.email,
     state: STATE_ABBR[record.state] ?? record.state,
-    source: funnelSource(record), // Facebook (/get-rates/) or Website (/free-quote/)
+    // Facebook (/get-rates/) or Website (/free-quote/); Policy Review CTA V1.0: "Website - Policy Review"
+    // (dialer workflows match sources by substring, so "Website" routing still applies).
+    source: src.leadIntent === 'policy-review' ? `${funnelSource(record)} - Policy Review` : funnelSource(record),
+    leadIntent: src.leadIntent,
     campaign: src.utmCampaign,
     utm_source: src.utmSource,
     utm_medium: src.utmMedium,

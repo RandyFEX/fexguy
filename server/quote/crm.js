@@ -74,6 +74,7 @@ export function crmNote(record, rates = []) {
   const lines = [
     /^\s*test\b/i.test(record.firstName ?? '') ? 'TEST LEAD (not a real customer)' : null,
     'Funeral Funds website quote',
+    s.leadIntent === 'policy-review' ? 'REQUEST: FREE POLICY REVIEW (already has life insurance)' : null,
     `Quote page: /${isFacebookFunnel(record) ? 'get-rates' : 'free-quote'}/`,
     // V1.9: the original funnel, kept from the first page for the whole journey.
     `Lead Source: ${funnelSource(record)}`,

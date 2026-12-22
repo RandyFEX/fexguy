@@ -17,7 +17,9 @@ import { leadSourceFields } from '@/scripts/lead-source';
 
 export type EntryType = 'article-sidebar' | 'direct' | 'campaign';
 export type Gender = 'male' | 'female';
-export type QuoteEntry = { type: EntryType; title?: string; url?: string; gender?: Gender; at: string };
+/** Policy Review CTA V1.0: the visitor asked for a review of a policy they already own. */
+export type Intent = 'policy-review';
+export type QuoteEntry = { type: EntryType; title?: string; url?: string; gender?: Gender; intent?: Intent; at: string };
 
 const KEY = 'ff:quote-entry';
 const PATH_RE = /^\/[A-Za-z0-9._~\-/]{0,200}$/;
@@ -53,6 +55,15 @@ export function rememberSidebarEntry(gender: Gender): string {
   return `/free-quote/?${q}`;
 }
 
+/** Policy Review CTA: remember this article and the review intent; returns the funnel URL. */
+export function rememberPolicyReviewEntry(): string {
+  const title = (document.querySelector('h1')?.textContent || document.title).replace(/\s+/g, ' ').trim().slice(0, 200);
+  save({ type: 'article-sidebar', title, url: `${location.origin}${location.pathname}`, intent: 'policy-review', at: new Date().toISOString() });
+  const q = new URLSearchParams({ entry: 'policy-review', origin: location.pathname });
+  for (const [k, v] of new URLSearchParams(location.search)) if (UTM_RE.test(k) && v) q.set(k, v.slice(0, 200));
+  return `/free-quote/?${q}`;
+}
+
 /** The funnel page, once on load: the visit's entry record and the gender to preselect. */
 export function readFunnelEntry(): { entry: QuoteEntry; preselect: Gender | null; fromSidebar: boolean } {
   const params = new URLSearchParams(location.search);
@@ -63,7 +74,12 @@ export function readFunnelEntry(): { entry: QuoteEntry; preselect: Gender | null
   const stored = load();
   let entry: QuoteEntry | null = null;
   let fromSidebar = false;
-  if (params.get('entry') === 'sidebar' && PATH_RE.test(origin)) {
+  if (params.get('entry') === 'policy-review') {
+    // Policy Review CTA: the record the link saved (same tab), else the article from the URL.
+    entry = stored?.intent === 'policy-review' && (!PATH_RE.test(origin) || pathOf(stored.url) === origin)
+      ? stored
+      : { type: 'article-sidebar', ...(PATH_RE.test(origin) ? { url: `${location.origin}${origin}` } : {}), intent: 'policy-review', at: now };
+  } else if (params.get('entry') === 'sidebar' && PATH_RE.test(origin)) {
     // The record the sidebar saved, when it is this article's (same tab); else
     // the article from the URL (a new tab or window: no title then).
     entry = stored?.type === 'article-sidebar' && pathOf(stored.url) === origin
@@ -106,6 +122,7 @@ export const entrySource = (e: QuoteEntry) => ({
   originUrl: e.url ?? '',
   entryGender: e.gender ?? '',
   entryAt: e.at,
+  leadIntent: e.intent ?? '',
 });
 
 /** Analytics parameters: the entry type and the article's path only. */
