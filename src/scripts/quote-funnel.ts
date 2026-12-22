@@ -72,6 +72,8 @@ const money = (n: number) => `$${n.toLocaleString('en-US')}`;
 // v5.8: where this visit started (article sidebar, campaign or direct); every
 // funnel event carries the entry type and the article's path (never personal data).
 const arrival = root ? readFunnelEntry() : null;
+// Policy Review CTA V1.0: acknowledge a policy-review request on every step.
+if (arrival?.entry.intent === 'policy-review') root?.querySelector<HTMLElement>('[data-qf-policy-review]')?.removeAttribute('hidden');
 const track = (name: string, extra: Record<string, unknown> = {}) =>
   window.dispatchEvent(new CustomEvent('ff:funnel', { detail: { name, ...(arrival ? entryAnalytics(arrival.entry) : {}), ...extra } }));
 

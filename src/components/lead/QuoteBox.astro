@@ -43,9 +43,28 @@ const titleId = `${id}-title`;
     <p class="gp__note">Get Started in Less Than 30 Seconds</p>
     {/* V14.4 (Randy): the v5.9 CALL NOW button under the choices was removed. */}
   </div>
+  {/* Policy Review CTA V1.0 (Randy, December 2026; preview): a second offer under the
+      quote choices for visitors who already own life insurance. The link opens the same
+      quote funnel with a policy-review intent (src/scripts/quote-entry.ts). */}
+  <div class="pr" data-policy-review>
+    <p class="pr__lead">Already Have Life Insurance?</p>
+    <p class="pr__save"><span class="pr__line">Save Up to</span><span class="pr__big">50%</span><span class="pr__line">On Your Premium</span></p>
+    <a class="pr__btn" href="/free-quote/?entry=policy-review" data-pr-link>SCHEDULE A FREE POLICY REVIEW</a>
+    <p class="pr__fine">Potential savings vary by policy and eligibility.</p>
+  </div>
 </div>
 
 <style is:global>
+  /* Policy Review CTA V1.0: cream panel, dark green text, the 50% in the brand gold. The doubled
+     .gp.gp outranks the article body rules (body.page-article-v2 .art-body .gp p / a) on the in-article copy. */
+  .gp.gp .pr { padding: var(--space-4) var(--space-3); background: #f7f3e8; border-top: 1px solid var(--color-border); text-align: center; color: var(--color-primary); }
+  .gp.gp .pr .pr__lead { margin: 0; font-weight: 800; font-size: 1.125rem; line-height: 1.3; }
+  .gp.gp .pr .pr__save { margin: var(--space-2) 0 var(--space-3); display: flex; flex-direction: column; align-items: center; font-weight: 800; line-height: 1.1; }
+  .gp.gp .pr .pr__line { font-size: 1.125rem; }
+  .gp.gp .pr .pr__big { font-size: 3.5rem; font-weight: 900; line-height: 1; color: #b68a35; letter-spacing: -0.02em; }
+  .gp.gp .pr a.pr__btn, .gp.gp .pr a.pr__btn:visited { display: flex; align-items: center; justify-content: center; width: 100%; min-height: var(--tap-target, 44px); padding: var(--space-2) var(--space-3); background: var(--color-primary); color: #fff; font-weight: 800; font-size: 1rem; line-height: 1.2; text-decoration: none; border-radius: 0.375rem; }
+  .gp.gp .pr a.pr__btn:hover { filter: brightness(1.15); color: #fff; }
+  .gp.gp .pr .pr__fine { margin: var(--space-2) 0 0; font-size: 0.8125rem; line-height: 1.35; color: var(--color-text); }
   /* Header (Randy, November 2026; wording SEE PRICES NOW since V2.0): in yellow, weight 900, as
      large as fits on one line with about 8px each side (26px minimum, 40px
      cap for the wide tablet copy). CSS
@@ -148,7 +167,7 @@ const titleId = `${id}-title`;
 </style>
 
 <script>
-  import { rememberSidebarEntry } from '@/scripts/quote-entry';
+  import { rememberPolicyReviewEntry, rememberSidebarEntry } from '@/scripts/quote-entry';
 
   // The header text (Randy, December 2026): the largest size whose lettering
   // (ink, not the font's line box) fills the bar's content width on one line,
@@ -208,6 +227,12 @@ const titleId = `${id}-title`;
     call.addEventListener('click', () => {
       const placement = call.closest<HTMLElement>('[data-get-prices]')?.dataset.getPrices === 'inline' ? 'in-article' : 'sidebar';
       window.dispatchEvent(new CustomEvent('ff:funnel', { detail: { name: 'quote_module_call_click', entryType: 'article-sidebar', entryPath: location.pathname, placement } }));
+    });
+  }
+
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-get-prices] [data-pr-link]')) {
+    link.addEventListener('click', () => {
+      link.href = rememberPolicyReviewEntry();
     });
   }
 

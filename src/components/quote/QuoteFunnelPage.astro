@@ -146,6 +146,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
         </div>
         <div class="qf-progress" aria-hidden="true" data-qf-progress-wrap><span class="qf-progress__bar" data-qf-progress></span></div>
 
+        <p class="qf-pr-note" data-qf-policy-review hidden><strong>Free Policy Review Request:</strong> answer a few quick questions so Randy can review your current coverage and look for savings.</p>
         <p class="qf-test" data-qf-test hidden><strong>TEST MODE:</strong> leads are saved as test records and are not sent to Agent CRM.</p>
 
         <!-- Step 1 -->
@@ -576,6 +577,7 @@ const CARD_URL = 'https://funeralfunds.com/randy/';
   .qf-progress { height: 0.5rem; background: #e3e8e5; border-radius: 999px; overflow: hidden; margin: var(--space-2) 0 var(--space-4); }
   .qf-progress__bar { display: block; height: 100%; width: 14%; background: var(--color-primary); border-radius: inherit; transition: width 0.3s ease; }
   .qf-test { background: #fff4d6; border: 2px solid #b7791f; border-radius: var(--radius); padding: var(--space-3); margin: 0 0 var(--space-4); }
+  .qf-pr-note { margin: 0 0 var(--space-3); padding: var(--space-2) var(--space-3); background: #f7f3e8; border: 1px solid #b68a35; border-radius: 0.375rem; color: var(--color-primary); font-size: 0.9375rem; line-height: 1.4; text-align: center; }
   .qf-step { animation: qf-in 0.25s ease; }
   @keyframes qf-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
   @media (prefers-reduced-motion: reduce) { .qf-step { animation: none; } .qf-progress__bar { transition: none; } }
