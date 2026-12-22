@@ -33,7 +33,11 @@ export function upstashStore(cfg, fetchImpl = fetch) {
     });
     const body = /** @type {{ result?: unknown, error?: string }} */ (await res.json().catch(() => ({})));
     // Never echo the command (it may hold data) or the token in errors.
-    if (!res.ok || body.error !== undefined) throw new Error(`search store error (${res.status})`);
+    if (!res.ok || body.error !== undefined) {
+      // Contact Randy form V1.3: the store's own error class (e.g. OOM, WRONGTYPE), never the command, data or token.
+      const reason = String(body.error ?? '').match(/^[A-Z]+[A-Za-z ,'>()-]{0,80}/)?.[0] ?? '';
+      throw new Error(`search store error (${res.status})${reason ? `: ${reason}` : ''}`);
+    }
     return body.result;
   };
   return {
