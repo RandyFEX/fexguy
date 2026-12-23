@@ -70,12 +70,8 @@ const wholeLife = [
       <p class="pc__close">Real Experience. Real People. Real Protection.</p>
     </li>
     <li class="rate__item pc pc--shopping">
-      <p class="pc__head">We Help People on Fixed Incomes Get the Lowest Rates</p>
-      <p class="pc__shop">
-        <span class="pc__shop-side">We Price Shop</span>
-        <span class="pc__num">20 to 30</span>
-        <span class="pc__shop-side">Insurance Companies for You</span>
-      </p>
+      <p class="pc__head">We Help People Get the Lowest Rates</p>
+      <p class="pc__shop">We Can Price Shop <span class="pc__num">20 to 30</span> Insurance Companies</p>
       <ul class="pc__icons" role="list">
         {compare.map(([t, k]) => <li><span class="pc__icon" set:html={icon[k]} />{t}</li>)}
       </ul>
@@ -101,7 +97,7 @@ const wholeLife = [
     <li class="rate__item pc pc--companies">
       <p class="pc__head">We Work With A-Rated Companies</p>
       <ul class="pc__logos" role="list">
-        {logos.map((l) => <li><img src={l.src} alt={l.alt} width={l.w} height={l.h} loading="lazy" decoding="async" /></li>)}
+        {logos.map((l) => <li><img src={l.src} alt={l.alt} width={l.w} height={l.h} loading="lazy" fetchpriority="low" decoding="async" /></li>)}
       </ul>
       <p class="pc__close">And Many More</p>
     </li>
@@ -152,7 +148,7 @@ const wholeLife = [
     // is still downloading (slow connections), the current example stays up
     // and the rotation continues as soon as it arrives. A photo that failed to
     // load is skipped, so the carousel can't get stuck on it.
-    const photo = (item: HTMLElement) => item.querySelector<HTMLImageElement>('.rate__wait');
+    const photo = (item: HTMLElement) => item.querySelector<HTMLImageElement>('img');
     const loaded = (img: HTMLImageElement | null) => !img || (img.complete && img.naturalWidth > 0);
     const failed = (img: HTMLImageElement | null) => !!img && img.complete && img.naturalWidth === 0;
     let waiting: HTMLImageElement | null = null;
@@ -264,6 +260,12 @@ const wholeLife = [
     visibility: hidden;
     opacity: 0;
   }
+  /* As with the original portraits: the hidden cards' images (the carrier
+     logos) are not rendered until the page's load event (the script adds
+     .is-ready), so they never compete with the hero photo. */
+  .rate:not(.is-ready) .rate__item:not(.is-active) img {
+    display: none;
+  }
   @media (prefers-reduced-motion: reduce) {
     .rate__item {
       transition: none;
@@ -372,23 +374,11 @@ const wholeLife = [
 
   /* Price shopping: the number is the focal point. */
   .pc__shop {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.6rem;
-  }
-  .pc__shop-side {
-    font-size: 0.8125rem;
+    font-size: 0.875rem;
     font-weight: 500;
-    line-height: 1.15;
+    line-height: 1.2;
     color: var(--color-text);
-  }
-  .pc__shop-side:first-child {
-    text-align: right;
-  }
-  .pc__shop-side:last-child {
-    max-width: 8rem;
-    text-align: left;
+    text-wrap: balance;
   }
   .pc__num {
     font-size: 1.75rem;
@@ -396,8 +386,9 @@ const wholeLife = [
     line-height: 1;
     letter-spacing: -0.02em;
     white-space: nowrap;
-    padding: 0 0.6rem;
-    border-inline: 1px solid var(--pc-gold);
+    color: var(--color-primary);
+    vertical-align: -0.12em;
+    padding-inline: 0.15rem;
   }
   .pc__icons {
     display: grid;
@@ -568,11 +559,8 @@ const wholeLife = [
     .pc__gen li {
       font-size: 0.6875rem;
     }
-    .pc__shop-side {
-      font-size: 0.75rem;
-    }
-    .pc__shop-side:last-child {
-      max-width: 6rem;
+    .pc__shop {
+      font-size: 0.8125rem;
     }
     .pc__num {
       font-size: 1.5rem;
