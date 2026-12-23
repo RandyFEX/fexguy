@@ -1,159 +1,133 @@
 ---
-// Hero rate examples: one example at a time, shown like part of the ad —
-// a representative person (a decorative portrait, not a customer; alt="")
-// and three lines: the product, the amount with its context, and the
-// monthly premium (see rateExamples in src/lib/home/content.ts). Not
-// testimonials: no names, ages, genders or stories. Each example ends with
-// the same small fine-print disclosure under its premium, so the portrait
-// runs the card's full height.
-//
-// Every example is in the HTML and they share one grid cell, so the card
-// keeps the height of the tallest and nothing shifts when they change.
-// Without JavaScript the first example simply stays visible. With it, the
-// examples change every 3 seconds, pausing while the pointer or keyboard
-// focus is on the card or the tab is hidden. One small Pause/Play button is
-// the visible control: WCAG 2.2.2 requires a way to pause content that changes
-// on its own, and hover/focus pausing alone doesn't cover touch screens. With
-// prefers-reduced-motion nothing changes until the visitor presses Play.
-import HomeIcon from './HomeIcon.astro';
-import { rateExamples } from '@/lib/home/content';
-
-// Homepage hero promotional carousel V1.0 (Randy, December 2026): six
-// promotional cards (Randy's exact wording) replace the rate examples. Each
-// keeps one of the existing portraits (rateExamples[i].image, in order).
-const portraits = rateExamples.map((r) => r.image);
-const promos = ['experience', 'shopping', 'ages', 'health', 'companies', 'whole-life'] as const;
-const conditions = [
-  ['Cancer History', 'Congestive Heart Failure', 'COPD'],
-  ['Diabetes', 'Heart Disease', 'High Blood Pressure'],
+// Homepage hero promotional carousel V1.2 (Randy, December 2026; replaces
+// the rate examples, V1.0 and V1.1): six promotional cards with Randy's exact
+// wording, no portraits. All cards share one grid cell, so the card keeps the
+// height of the tallest and nothing shifts when they change. Without
+// JavaScript the first card stays visible. With it, the cards change every 6
+// seconds, pausing while the pointer or keyboard focus is on the card or the
+// tab is hidden; the Pause/Play button covers touch screens (WCAG 2.2.2).
+// With prefers-reduced-motion nothing changes until the visitor presses Play.
+const check = '<svg class="pc__ck" aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+const icon = {'couple': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-3.3 2.5-6 5.5-6s5.5 2.7 5.5 6"/><path d="M13.4 14.4A5 5 0 0 1 21 18.8V20"/></svg>', 'family': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="6.5" r="2.5"/><circle cx="17" cy="6.5" r="2.5"/><circle cx="12" cy="12.5" r="2"/><path d="M3 20v-3.5A4 4 0 0 1 7 12.5h0M21 20v-3.5a4 4 0 0 0-4-4h0"/><path d="M9 20v-1.5a3 3 0 0 1 6 0V20"/></svg>', 'wallet': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a1 1 0 0 1-1-1z"/><path d="M4 7l11-3v3"/><path d="M16 13.5h4"/><circle cx="16.5" cy="13.5" r=".6" fill="currentColor"/></svg>', 'calendar': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M9 14.5l2 2 4-4"/></svg>', 'price': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></svg>', 'shield': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>', 'gift': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="9" width="17" height="11" rx="1.5"/><path d="M12 9v11M3.5 13h17"/><path d="M12 9c-1.5-3-5-4-5-1.5S10 9 12 9zM12 9c1.5-3 5-4 5-1.5S14 9 12 9z"/></svg>', 'clip': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4.5" width="14" height="16.5" rx="2"/><path d="M9 4.5V3h6v1.5"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg>'} as Record<string, string>;
+const experience = [
+  'Independent Insurance Broker',
+  'Licensed in Most States',
+  'Final Expense Specialists',
+  'Personalized Insurance Solutions',
+  'Multiple Insurance Companies',
+  'Personal Service by Phone',
 ];
-// Existing carrier logo files (public/images/carriers/); no Aflac.
+const compare = [
+  ['Compare Prices', 'price'],
+  ['Compare Coverage', 'shield'],
+  ['Compare Benefits', 'gift'],
+  ['Compare Eligibility', 'clip'],
+];
+const generations = [
+  ['Individuals & Couples', 'couple'],
+  ['Parents & Grandparents', 'family'],
+  ['Fixed or Limited Incomes', 'wallet'],
+  ['Flexible Payment Dates', 'calendar'],
+];
+// Alphabetical, read top to bottom within each column.
+const conditions = [
+  'Anxiety', 'Arthritis', 'Cancer History', 'Congestive Heart Failure', 'COPD',
+  'Diabetes', 'Heart Attacks', 'Heart Disease', 'High Blood Pressure', 'High Cholesterol',
+  'Kidney Disease', 'Liver Disease', 'Obesity', 'Pacemakers', 'Stroke History',
+];
+// Existing logo files (public/images/carriers/) of companies with a carrier
+// relationship on record; no Aflac, Americo or CICA.
 const logos = [
   { src: '/images/carriers/cvs-aetna-logo.png', alt: 'CVS Health Aetna', w: 325, h: 44 },
   { src: '/images/carriers/wall/mutual-of-omaha.png', alt: 'Mutual of Omaha', w: 299, h: 112 },
   { src: '/images/carriers/wall/transamerica.svg', alt: 'Transamerica', w: 147, h: 26 },
+  { src: '/images/carriers/wall/foresters.svg', alt: 'Foresters Financial', w: 144, h: 55 },
   { src: '/images/carriers/wall/gerber-life.png', alt: 'Gerber Life', w: 211, h: 236 },
+  { src: '/images/carriers/wall/lincoln-heritage.svg', alt: 'Lincoln Heritage Funeral Advantage', w: 373, h: 59 },
   { src: '/images/carriers/wall/family-benefit-life.png', alt: 'Family Benefit Life', w: 480, h: 89 },
   { src: '/images/carriers/wall/trinity-life.png', alt: 'Trinity Life', w: 480, h: 84 },
 ];
-const check =
-  '<svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+const wholeLife = [
+  'Payments Never Increase',
+  'Coverage Never Decreases',
+  'Policy Never Expires',
+  'Affordable Monthly Payments',
+  'No Medical Exam Options',
+  'First-Day Coverage Options',
+  'Cash Value Accumulation',
+  'Flexible Payment Terms',
+];
 ---
 
 <div class="rate" data-rate data-interval="6000" role="group" aria-label="Why choose Funeral Funds" data-pagefind-ignore>
-  {/* Automatic changes are not announced (aria-live off); only the shown
-     example is exposed to screen readers. */}
+  {/* Automatic changes are not announced (aria-live off); only the shown card is exposed to screen readers. */}
   <ul class="rate__list" role="list" aria-live="off">
-    {
-      promos.map((kind, i) => {
-        const r = { image: portraits[i] };
-        return (
-        <li class:list={['rate__item', { 'is-active': i === 0 }]}>
-          <div class="rate__photo">
-            {r.image ? (
-              <picture>
-                <source
-                  type="image/avif"
-                  srcset={`/images/rate-examples/${r.image.name}-640.avif 640w, /images/rate-examples/${r.image.name}-960.avif 960w`}
-                  sizes="360px"
-                />
-                <source
-                  type="image/webp"
-                  srcset={`/images/rate-examples/${r.image.name}-640.webp 640w, /images/rate-examples/${r.image.name}-960.webp 960w`}
-                  sizes="360px"
-                />
-                <img
-                  src={`/images/rate-examples/${r.image.name}.jpg`}
-                  alt=""
-                  width="960"
-                  height="540"
-                  loading={i === 0 ? 'eager' : 'lazy'}
-                  fetchpriority="low"
-                  decoding="async"
-                  style={`--focus: ${r.image.focus}`}
-                />
-              </picture>
-            ) : (
-              <span class="rate__placeholder" aria-hidden="true">
-                <HomeIcon name="person" size={44} />
-              </span>
-            )}
-          </div>
-          <div class:list={['rate__body', 'promo', `promo--${kind}`]}>
-            {kind === 'experience' && (
-              <>
-                <p class="promo__big">Thousands</p>
-                <p class="promo__line">of Seniors</p>
-                <p class="promo__sub">Protected Since 2015</p>
-              </>
-            )}
-            {kind === 'shopping' && (
-              <>
-                <p class="promo__line">We Can Price Shop</p>
-                <p class="promo__big">20 to 30</p>
-                <p class="promo__line">Companies for You</p>
-                <p class="promo__tag">More Companies = More Options</p>
-              </>
-            )}
-            {kind === 'ages' && (
-              <>
-                <p class="promo__title">Coverage for All Generations</p>
-                <div class="promo__ages">
-                  <p><span class="promo__small">Most Plans</span><span class="promo__range"><span class="promo__ages-word">Ages</span> 50&nbsp;to&nbsp;85</span></p>
-                  <p><span class="promo__small">Some Plans</span><span class="promo__range"><span class="promo__ages-word">Ages</span> 18&nbsp;to&nbsp;89</span></p>
-                </div>
-              </>
-            )}
-            {kind === 'health' && (
-              <>
-                <p class="promo__title">Health Problems We Can Help You With</p>
-                <div class="promo__checks">
-                  {conditions.map((col) => (
-                    <ul role="list">
-                      {col.map((c) => (
-                        <li><span class="promo__check" set:html={check} />{c}</li>
-                      ))}
-                    </ul>
-                  ))}
-                </div>
-              </>
-            )}
-            {kind === 'companies' && (
-              <>
-                <p class="promo__title">We Work With A-Rated Companies</p>
-                <ul class="promo__logos" role="list">
-                  {logos.map((l) => (
-                    <li><img src={l.src} alt={l.alt} width={l.w} height={l.h} loading="lazy" decoding="async" /></li>
-                  ))}
-                </ul>
-                <p class="promo__more">And Many More</p>
-              </>
-            )}
-            {kind === 'whole-life' && (
-              <>
-                <p class="promo__title">Whole Life Insurance</p>
-                <p class="promo__tag">Permanent Protection</p>
-                <ul class="promo__uses" role="list">
-                  <li>
-                    <svg aria-hidden="true" focusable="false" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V10a6 6 0 0 1 12 0v11z"/><path d="M4 21h16M12 9v6M9.5 11.5h5"/></svg>
-                    Burial
-                  </li>
-                  <li>
-                    <svg aria-hidden="true" focusable="false" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v2.5M14 3v2.5M8 5.5h8"/><path d="M8.5 5.5C6 8 5.5 11 6.5 15c.6 2.4 1.5 4 2 5.5h7c.5-1.5 1.4-3.1 2-5.5 1-4 .5-7-2-9.5"/><path d="M7 21h10"/></svg>
-                    Cremation
-                  </li>
-                  <li>
-                    <svg aria-hidden="true" focusable="false" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-2.5-1.5L13 21l-2.5-1.5L8 21l-2-1.5z"/><path d="M9 8h6M9 11.5h6M9 15h4"/></svg>
-                    Final Expenses
-                  </li>
-                </ul>
-              </>
-            )}
-          </div>
-        </li>
-        );
-      })
-    }
+    <li class="rate__item pc pc--experience is-active">
+      <div class="pc__main">
+        <p class="pc__head">Thousands of Seniors Protected Since 2015</p>
+        <ul class="pc__checks pc__checks--2" role="list">
+          {experience.map((t) => <li><Fragment set:html={check} />{t}</li>)}
+        </ul>
+      </div>
+      <p class="pc__band">Real Experience. Real People. Real Protection.</p>
+    </li>
+    <li class="rate__item pc pc--shopping">
+      <div class="pc__main">
+        <p class="pc__head">We Help People on Fixed Incomes Get the Lowest Rates</p>
+        <p class="pc__shop">
+          <span class="pc__shop-side">We Price Shop</span>
+          <span class="pc__num">20 to 30</span>
+          <span class="pc__shop-side">Insurance Companies for You</span>
+        </p>
+        <ul class="pc__icons" role="list">
+          {compare.map(([t, k]) => <li><span class="pc__icon" set:html={icon[k]} />{t}</li>)}
+        </ul>
+      </div>
+      <p class="pc__band">More Companies = More Options</p>
+    </li>
+    <li class="rate__item pc pc--ages">
+      <div class="pc__main">
+        <p class="pc__head">We Have Coverage Options for All Generations</p>
+        <div class="pc__ages">
+          <p><span class="pc__kicker">MOST PLANS</span><span class="pc__age">Ages 50 to 85</span></p>
+          <p><span class="pc__kicker">SOME PLANS</span><span class="pc__age">Ages 18 to 89</span></p>
+        </div>
+      </div>
+      <ul class="pc__band pc__band--icons" role="list">
+        {generations.map(([t, k]) => <li><span class="pc__icon" set:html={icon[k]} />{t}</li>)}
+      </ul>
+    </li>
+    <li class="rate__item pc pc--health">
+      <div class="pc__main">
+        <p class="pc__head">Health Problems We Can Help You With</p>
+        <ul class="pc__checks pc__checks--cols" role="list">
+          {conditions.map((t) => <li><Fragment set:html={check} />{t}</li>)}
+        </ul>
+      </div>
+      <p class="pc__band">Health Problems Don&apos;t Always Mean No</p>
+    </li>
+    <li class="rate__item pc pc--companies">
+      <div class="pc__main">
+        <p class="pc__head">We Work With A-Rated Companies</p>
+        <ul class="pc__logos" role="list">
+          {logos.map((l) => <li><img src={l.src} alt={l.alt} width={l.w} height={l.h} loading="lazy" decoding="async" /></li>)}
+        </ul>
+      </div>
+      <p class="pc__band">And Many More</p>
+    </li>
+    <li class="rate__item pc pc--whole">
+      <div class="pc__main">
+        <p class="pc__head">Whole Life Insurance Delivers Permanent Protection</p>
+        <ul class="pc__checks pc__checks--2 pc__checks--4rows" role="list">
+          {wholeLife.map((t) => <li><Fragment set:html={check} />{t}</li>)}
+        </ul>
+      </div>
+      <p class="pc__band pc__band--uses">
+        <span class="pc__pair">Burial <span class="pc__dot" aria-hidden="true">•</span> Cremation</span>
+        <span class="pc__dot pc__dot--mid" aria-hidden="true">•</span>
+        <span class="pc__pair">Funeral Expenses <span class="pc__dot" aria-hidden="true">•</span> Final Expenses</span>
+      </p>
+    </li>
   </ul>
   <button class="rate__toggle" type="button" data-rate-toggle aria-label="Pause highlights" hidden>
     <svg class="rate__icon-pause" aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z" /></svg>
@@ -190,7 +164,7 @@ const check =
     // is still downloading (slow connections), the current example stays up
     // and the rotation continues as soon as it arrives. A photo that failed to
     // load is skipped, so the carousel can't get stuck on it.
-    const photo = (item: HTMLElement) => item.querySelector<HTMLImageElement>('.rate__photo img');
+    const photo = (item: HTMLElement) => item.querySelector<HTMLImageElement>('.rate__wait');
     const loaded = (img: HTMLImageElement | null) => !img || (img.complete && img.naturalWidth > 0);
     const failed = (img: HTMLImageElement | null) => !!img && img.complete && img.naturalWidth === 0;
     let waiting: HTMLImageElement | null = null;
@@ -247,15 +221,18 @@ const check =
   .rate {
     --color-focus: var(--color-text);
     --color-focus-inner: #ffffff;
+    --pc-gold: #b68a35;
+    --pc-gold-light: #d4aa5a;
+    --pc-cream: #f7f3e8;
     position: relative;
     width: 100%;
     background: #ffffff;
     border-radius: var(--home-radius);
-    color: var(--color-text);
+    color: var(--color-primary);
     box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
+    overflow: hidden;
+    container-type: inline-size;
   }
-
-  /* All examples share one grid cell; only the active one is shown. */
   .rate__list {
     list-style: none;
     margin: 0;
@@ -264,8 +241,6 @@ const check =
   }
   .rate__item {
     grid-area: 1 / 1;
-    display: grid;
-    grid-template-columns: 6.5rem minmax(0, 1fr);
     transition:
       opacity 0.5s ease,
       visibility 0.5s;
@@ -280,103 +255,234 @@ const check =
     }
   }
 
-  /* Person photo: a full-height portrait panel on the card's left edge. The
-     16:9 photo fills the panel's height and is cropped at the sides; each
-     example's object-position (inline) centers the face. */
-  .rate__photo {
-    position: relative;
-    overflow: hidden;
-    border-radius: var(--home-radius) 0 0 var(--home-radius);
-    background: var(--home-stone);
-    container-type: size;
+  /* Card frame: content centered above a dark green closing band. */
+  .pc {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    line-height: 1.2;
   }
-  /* The 16:9 photo is drawn at the panel's full height (177.78cqh wide) and
-     shifted so the face's center (--focus, 0–1 across the photo) lands in
-     the middle of the panel, clamped so the photo always covers it. */
-  .rate__photo img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: clamp(calc(100cqw - 177.78cqh), calc(50cqw - var(--focus, 0.5) * 177.78cqh), 0px) 50%;
+  .pc p,
+  .pc ul {
+    margin: 0;
   }
-  /* The hidden examples' photos are not rendered until the page has loaded
-     (the script adds .is-ready), so their lazy loading waits and the hero
-     photo, the page's largest image, downloads first (all the portraits
-     also load at low priority). Without JavaScript only the first example is
-     ever shown. */
-  .rate:not(.is-ready) .rate__item:not(.is-active) .rate__photo img {
-    display: none;
+  .pc ul {
+    list-style: none;
+    padding: 0;
   }
-  .rate__placeholder {
-    position: absolute;
-    inset: 0;
+  .pc__main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.85rem 1rem 0.8rem;
+  }
+  /* Headline with a short gold rule; side room keeps it clear of the Pause button. */
+  .pc__head {
+    max-width: 21rem;
+    padding-inline: 1.25rem;
+    font-size: 1.0625rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.005em;
+    text-wrap: balance;
+  }
+  .pc__head::after {
+    content: '';
+    display: block;
+    width: 2.5rem;
+    height: 2px;
+    margin: 0.45rem auto 0;
+    background: var(--pc-gold);
+    border-radius: 2px;
+  }
+  .pc__band {
+    background: var(--color-primary);
+    color: var(--pc-gold-light);
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 800;
+    letter-spacing: 0.01em;
+  }
+
+  /* Checklists: left-aligned entries in a centered group, gold checks. */
+  .pc__checks {
+    display: grid;
+    gap: 0.3rem 1.25rem;
+    justify-content: center;
+    text-align: left;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--color-text);
+  }
+  .pc__checks li {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    white-space: nowrap;
+  }
+  .pc__checks :global(.pc__ck) {
+    flex: none;
+    color: var(--pc-gold);
+  }
+  .pc__checks--2 {
+    grid-template-columns: auto auto;
+    grid-template-rows: repeat(3, auto);
+    grid-auto-flow: column;
+  }
+  .pc__checks--4rows {
+    grid-template-rows: repeat(4, auto);
+  }
+  .pc__checks--cols {
+    grid-template-columns: repeat(3, auto);
+    grid-template-rows: repeat(5, auto);
+    grid-auto-flow: column;
+    gap: 0.22rem 0.9rem;
+    font-size: 0.75rem;
+  }
+
+  /* Price shopping: the number is the focal point. */
+  .pc__shop {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--color-text-muted);
+    gap: 0.6rem;
   }
-
-  /* Room for the corner Pause button is kept beside the label only. */
-  .rate__body {
-    padding: var(--space-4) var(--space-4) var(--space-4) var(--space-4);
+  .pc__shop-side {
+    font-size: 0.8125rem;
+    font-weight: 800;
+    line-height: 1.15;
+    max-width: 8rem;
+    color: var(--color-text);
   }
-  .rate__body p {
-    margin: 0;
+  .pc__shop-side:first-child {
+    text-align: right;
   }
-  .rate__label {
-    padding-right: var(--space-8);
+  .pc__shop-side:last-child {
+    text-align: left;
+  }
+  .pc__num {
+    font-size: 2.375rem;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    padding: 0.1rem 0.75rem;
+    border-inline: 2px solid var(--pc-gold);
+  }
+  .pc__icons {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.5rem;
+    width: 100%;
+  }
+  .pc__icons li,
+  .pc__band--icons li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
     font-size: 0.75rem;
     font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--color-text-muted);
+    line-height: 1.15;
   }
-  .rate__product {
-    margin-top: var(--space-1) !important;
-    font-size: 1rem;
-    font-weight: 800;
-    letter-spacing: 0.03em;
-    line-height: 1.25;
-    text-transform: uppercase;
-    color: var(--color-primary);
-  }
-  .rate__coverage {
-    font-size: 1.0625rem;
-    font-weight: 600;
-    line-height: 1.35;
+  .pc__icons li {
     color: var(--color-text);
   }
-  /* If the amount line must wrap, it breaks only after the bullet. */
-  .rate__nw {
-    white-space: nowrap;
-  }
-  .rate__premium {
-    margin-top: var(--space-1) !important;
-    font-size: 2rem;
-    font-weight: 800;
-    line-height: 1.05;
-    letter-spacing: -0.01em;
-    color: var(--color-text);
-  }
-  .rate__per {
-    font-size: 1rem;
-    font-weight: 700;
-    letter-spacing: 0;
-    color: var(--color-text-muted);
-  }
-  /* The disclosure: subordinate fine print directly under the premium. */
-  .rate__note {
-    margin-top: var(--space-1) !important;
-    font-size: 0.6875rem;
-    font-weight: 400;
-    line-height: 1.3;
-    color: var(--color-text-muted);
+  .pc__icon {
+    display: inline-flex;
+    color: var(--pc-gold);
   }
 
-  /* The one control: a small, quiet Pause/Play button in the corner (a full
-     44px target; the visible icon is small). */
+  /* Ages: two ranges side by side with a gold divider. */
+  .pc__ages {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+  .pc__ages p {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  .pc__ages p + p {
+    border-left: 2px solid var(--pc-gold);
+  }
+  .pc__kicker {
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    color: var(--pc-gold);
+    filter: brightness(0.85);
+  }
+  .pc__age {
+    font-size: 1.625rem;
+    font-weight: 900;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+  .pc__band--icons {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.5rem;
+    padding: 0.55rem 0.5rem;
+  }
+  .pc__band--icons li {
+    color: #ffffff;
+  }
+  .pc__band--icons .pc__icon {
+    color: var(--pc-gold-light);
+  }
+
+  /* Logos: one optical size per logo cell, never stretched. */
+  .pc__logos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.6rem 0.9rem;
+    align-items: center;
+    width: 100%;
+  }
+  .pc__logos li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.4rem;
+  }
+  .pc__logos img {
+    max-width: 100%;
+    max-height: 1.6rem;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+  /* Tall or square marks get more height to match the wordmarks optically. */
+  .pc__logos li:nth-child(2) img,
+  .pc__logos li:nth-child(4) img {
+    max-height: 2.1rem;
+  }
+  .pc__logos li:nth-child(5) img {
+    max-height: 2.4rem;
+  }
+
+  .pc__band--uses {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 0.25em;
+    white-space: nowrap;
+  }
+  .pc__dot {
+    color: #ffffff;
+    opacity: 0.6;
+  }
+  .pc__pair {
+    white-space: nowrap;
+  }
+
+  /* Pause/Play: a small, quiet button in the corner (full 44px target). */
   .rate__toggle {
     position: absolute;
     top: 0;
@@ -408,232 +514,69 @@ const check =
     display: block;
   }
 
-  /* Narrow phones: a slimmer photo, less padding and slightly smaller
-     product and amount lines, so each stays on one line where it can. */
-  @media (max-width: 29.99rem) {
-    .rate__coverage {
+  /* Narrower cards (phones and tablets): two-column grids where three or
+     four don't fit. */
+  @container (max-width: 31.99rem) {
+    .pc__main {
+      padding-inline: 0.75rem;
+    }
+    .pc__head {
       font-size: 1rem;
     }
-    .rate__item {
-      grid-template-columns: 5rem minmax(0, 1fr);
+    .pc__checks--2 {
+      grid-template-columns: auto;
+      grid-template-rows: none;
+      grid-auto-flow: row;
+      gap: 0.25rem;
     }
-    .rate__body {
-      padding-right: var(--space-3);
+    .pc__checks--cols {
+      grid-template-columns: repeat(2, auto);
+      grid-template-rows: repeat(8, auto);
     }
-  }
-  /* Very narrow phones (320px): a smaller photo and premium. */
-  @media (max-width: 22rem) {
-    .rate__item {
-      grid-template-columns: 4.5rem minmax(0, 1fr);
+    .pc__icons,
+    .pc__band--icons {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.5rem;
     }
-    .rate__product {
-      font-size: 0.9375rem;
-      letter-spacing: 0.01em;
+    .pc__icons li {
+      flex-direction: row;
+      justify-content: center;
+      gap: 0.35rem;
     }
-    .rate__premium {
-      font-size: 1.75rem;
+    .pc__band--icons {
+      padding-block: 0.65rem;
+      row-gap: 0.7rem;
     }
-  }
-  @media (min-width: 48rem) {
-    .rate__item {
-      grid-template-columns: 8rem minmax(0, 1fr);
+    .pc__age {
+      font-size: 1.5rem;
     }
-    .rate__body {
-      padding: var(--space-4) var(--space-6);
+    .pc__ages p {
+      padding-inline: 0.4rem;
     }
-    .rate__premium {
-      font-size: 2.25rem;
+    .pc__shop {
+      gap: 0.4rem;
     }
-  }
-  /* Promotional cards V1.0: same card, portrait and size; dark green type with gold accents. */
-  .promo {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    min-height: 100%;
-    padding-right: var(--space-8);
-    color: var(--color-primary);
-    line-height: 1.15;
-  }
-  .promo p {
-    margin: 0;
-  }
-  .promo__big {
-    font-size: 2.5rem;
-    font-weight: 900;
-    letter-spacing: -0.02em;
-    line-height: 1;
-  }
-  .promo__line {
-    font-size: 1.125rem;
-    font-weight: 800;
-  }
-  .promo__sub {
-    margin-top: var(--space-2) !important;
-    padding-top: var(--space-2);
-    border-top: 2px solid var(--home-gold, #b68a35);
-    align-self: flex-start;
-    font-size: 1rem;
-    font-weight: 700;
-  }
-  .promo__tag {
-    margin-top: var(--space-2) !important;
-    align-self: flex-start;
-    padding: 0.15rem 0.6rem;
-    border-radius: 999px;
-    background: #f7f3e8;
-    border: 1px solid var(--home-gold, #b68a35);
-    font-size: 0.8125rem;
-    font-weight: 700;
-  }
-  .promo--shopping .promo__big {
-    margin-block: 0.1rem;
-  }
-  .promo__title {
-    font-size: 1.0625rem;
-    font-weight: 800;
-    padding-bottom: var(--space-2);
-    margin-bottom: var(--space-2) !important;
-    border-bottom: 2px solid var(--home-gold, #b68a35);
-    align-self: flex-start;
-  }
-  .promo__ages {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-  }
-  .promo__ages p {
-    display: flex;
-    flex-direction: column;
-    gap: 0.15rem;
-  }
-  .promo__ages p + p {
-    border-left: 2px solid var(--home-gold, #b68a35);
-    padding-left: var(--space-3);
-  }
-  .promo__small {
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--color-text-muted);
-  }
-  .promo__range {
-    font-size: 1.375rem;
-    font-weight: 900;
-    line-height: 1.05;
-  }
-  .promo__ages-word {
-    display: block;
-    font-size: 0.875rem;
-    font-weight: 700;
-  }
-  .promo__checks {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-3);
-  }
-  .promo__checks ul,
-  .promo__logos,
-  .promo__uses {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-  }
-  .promo__checks li {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.35rem;
-    font-size: 0.8125rem;
-    font-weight: 700;
-    line-height: 1.2;
-  }
-  .promo__checks li + li {
-    margin-top: 0.3rem;
-  }
-  .promo__check {
-    flex: none;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 16px;
-    height: 16px;
-    margin-top: 0.05rem;
-    border-radius: 50%;
-    background: var(--color-primary);
-    color: #e3c27a;
-  }
-  .promo--companies .promo__title {
-    margin-bottom: var(--space-1) !important;
-    padding-bottom: var(--space-1);
-  }
-  .promo__logos {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.35rem var(--space-3);
-    align-items: center;
-  }
-  .promo__logos li {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 2rem;
-  }
-  .promo__logos img {
-    max-width: 100%;
-    max-height: 100%;
-    width: auto;
-    height: auto;
-    object-fit: contain;
-  }
-  .promo__more {
-    margin-top: var(--space-1) !important;
-    font-size: 0.8125rem;
-    font-weight: 800;
-    font-style: italic;
-    color: var(--home-gold, #b68a35);
-    filter: brightness(0.8);
-  }
-  .promo__uses {
-    display: flex;
-    gap: var(--space-4);
-    margin-top: var(--space-3);
-  }
-  .promo__uses li {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.2rem;
-    font-size: 0.8125rem;
-    font-weight: 700;
-    text-align: center;
-  }
-  .promo__uses svg {
-    color: var(--home-gold, #b68a35);
-  }
-  .promo--whole-life .promo__title {
-    margin-bottom: 0 !important;
-  }
-  @media (max-width: 29.99rem) {
-    .promo {
-      padding-right: var(--space-6);
-    }
-    .promo__big {
-      font-size: 2.125rem;
-    }
-    .promo__title {
-      font-size: 0.9375rem;
-    }
-    .promo__checks {
-      gap: var(--space-2);
-    }
-    .promo__checks li {
+    .pc__shop-side {
       font-size: 0.75rem;
     }
-    .promo__range {
-      font-size: 1.125rem;
+    .pc__num {
+      font-size: 2rem;
+      padding-inline: 0.5rem;
     }
-    .promo__uses {
-      gap: var(--space-3);
+    .pc__logos {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.35rem 1.25rem;
+      max-width: 19rem;
+    }
+    .pc__logos img {
+      max-height: 1.75rem;
+    }
+    .pc__band--uses {
+      flex-direction: column;
+      align-items: center;
+    }
+    .pc__dot--mid {
+      display: none;
     }
   }
 </style>
