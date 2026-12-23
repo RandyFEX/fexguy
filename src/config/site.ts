@@ -313,6 +313,8 @@ export const site: SiteConfig = {
       '<address><p><strong>Mailing Address</strong><br>Funeral Funds<br>2300 Olympia Drive #270179<br>Flower Mound, TX 75027</p></address>',
       '<address><p><strong>Phone</strong><br><a href="tel:8888629456">(888) 862-9456</a></p></address>',
       '<p><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a><br> <a href="/terms-of-use/" target="_blank" rel="noopener">Terms Of Use</a><br> <a href="/licenses/" target="_blank" rel="noopener">Licenses</a></p>',
+      // Footer book link V1.0 (Randy, December 2026): the existing book cover, linked to the book page.
+      '<p><a class="site-footer__book" href="/final-expense-life-insurance-book/"><img src="/wp-content/uploads/2025/07/FEX-GUY-BOOK-COVER-916-FACEBOOK-AD-BOOK-576x1024.jpg" alt="" width="576" height="1024" loading="lazy" decoding="async"><span>Final Expense Life Insurance First-Time Shopper Book</span></a></p>',
     ],
     // No social-media links on the site for now (Randy, October 2026): the
     // old Funeral Funds profiles were removed and not replaced.
