@@ -63,68 +63,56 @@ const wholeLife = [
   {/* Automatic changes are not announced (aria-live off); only the shown card is exposed to screen readers. */}
   <ul class="rate__list" role="list" aria-live="off">
     <li class="rate__item pc pc--experience is-active">
-      <div class="pc__main">
-        <p class="pc__head">Thousands of Seniors Protected Since 2015</p>
-        <ul class="pc__checks pc__checks--2" role="list">
-          {experience.map((t) => <li><Fragment set:html={check} />{t}</li>)}
-        </ul>
-      </div>
-      <p class="pc__band">Real Experience. Real People. Real Protection.</p>
+      <p class="pc__head">Thousands of Seniors Protected Since 2015</p>
+      <ul class="pc__checks pc__checks--2" role="list">
+        {experience.map((t) => <li><Fragment set:html={check} />{t}</li>)}
+      </ul>
+      <p class="pc__close">Real Experience. Real People. Real Protection.</p>
     </li>
     <li class="rate__item pc pc--shopping">
-      <div class="pc__main">
-        <p class="pc__head">We Help People on Fixed Incomes Get the Lowest Rates</p>
-        <p class="pc__shop">
-          <span class="pc__shop-side">We Price Shop</span>
-          <span class="pc__num">20 to 30</span>
-          <span class="pc__shop-side">Insurance Companies for You</span>
-        </p>
-        <ul class="pc__icons" role="list">
-          {compare.map(([t, k]) => <li><span class="pc__icon" set:html={icon[k]} /><span class="pc__two"><span>Compare</span> <span>{t.replace('Compare ', '')}</span></span></li>)}
-        </ul>
-      </div>
-      <p class="pc__band">More Companies = More Options</p>
+      <p class="pc__head">We Help People on Fixed Incomes Get the Lowest Rates</p>
+      <p class="pc__shop">
+        <span class="pc__shop-side">We Price Shop</span>
+        <span class="pc__num">20 to 30</span>
+        <span class="pc__shop-side">Insurance Companies for You</span>
+      </p>
+      <ul class="pc__icons" role="list">
+        {compare.map(([t, k]) => <li><span class="pc__icon" set:html={icon[k]} />{t}</li>)}
+      </ul>
+      <p class="pc__close">More Companies = More Options</p>
     </li>
     <li class="rate__item pc pc--ages">
-      <div class="pc__main">
-        <p class="pc__head">We Have Coverage Options for All Generations</p>
-        <div class="pc__ages">
-          <p><span class="pc__kicker">MOST PLANS</span><span class="pc__age">Ages 50 to 85</span></p>
-          <p><span class="pc__kicker">SOME PLANS</span><span class="pc__age">Ages 18 to 89</span></p>
-        </div>
+      <p class="pc__head">We Have Coverage Options for All Generations</p>
+      <div class="pc__ages">
+        <p><span class="pc__kicker">MOST PLANS</span><span class="pc__age">Ages 50 to 85</span></p>
+        <p><span class="pc__kicker">SOME PLANS</span><span class="pc__age">Ages 18 to 89</span></p>
       </div>
-      <ul class="pc__band pc__band--icons" role="list">
+      <ul class="pc__gen" role="list">
         {generations.map(([t, k]) => <li><span class="pc__icon" set:html={icon[k]} />{t}</li>)}
       </ul>
     </li>
     <li class="rate__item pc pc--health">
-      <div class="pc__main">
-        <p class="pc__head">Health Problems We Can Help You With</p>
-        <ul class="pc__checks pc__checks--cols" role="list">
-          {conditions.map((t) => <li><Fragment set:html={check} />{t}</li>)}
-        </ul>
-      </div>
-      <p class="pc__band">Health Problems Don&apos;t Always Mean No</p>
+      <p class="pc__head">Health Problems We Can Help You With</p>
+      <ul class="pc__checks pc__checks--cols" role="list">
+        {conditions.map((t) => <li><Fragment set:html={check} />{t}</li>)}
+      </ul>
+      <p class="pc__close">Health Problems Don&apos;t Always Mean No</p>
     </li>
     <li class="rate__item pc pc--companies">
-      <div class="pc__main">
-        <p class="pc__head">We Work With A-Rated Companies</p>
-        <ul class="pc__logos" role="list">
-          {logos.map((l) => <li><img src={l.src} alt={l.alt} width={l.w} height={l.h} loading="lazy" decoding="async" /></li>)}
-        </ul>
-      </div>
-      <p class="pc__band">And Many More</p>
+      <p class="pc__head">We Work With A-Rated Companies</p>
+      <ul class="pc__logos" role="list">
+        {logos.map((l) => <li><img src={l.src} alt={l.alt} width={l.w} height={l.h} loading="lazy" decoding="async" /></li>)}
+      </ul>
+      <p class="pc__close">And Many More</p>
     </li>
     <li class="rate__item pc pc--whole">
-      <div class="pc__main">
-        <p class="pc__head">Whole Life Insurance Delivers Permanent Protection</p>
-        <ul class="pc__checks pc__checks--2 pc__checks--4rows" role="list">
-          {wholeLife.map((t) => <li><Fragment set:html={check} />{t}</li>)}
-        </ul>
-      </div>
-      <p class="pc__band pc__band--uses">
+      <p class="pc__head">Whole Life Insurance Delivers Permanent Protection</p>
+      <ul class="pc__checks pc__checks--2 pc__checks--4rows" role="list">
+        {wholeLife.map((t) => <li><Fragment set:html={check} />{t}</li>)}
+      </ul>
+      <p class="pc__close pc__close--uses">
         <span class="pc__pair">Burial <span class="pc__dot" aria-hidden="true">•</span> Cremation</span>
-        <span class="pc__dot pc__dot--mid" aria-hidden="true">•</span>
+        <span class="pc__dot" aria-hidden="true">•</span>
         <span class="pc__pair">Funeral Expenses <span class="pc__dot" aria-hidden="true">•</span> Final Expenses</span>
       </p>
     </li>
@@ -218,27 +206,53 @@ const wholeLife = [
 </script>
 
 <style>
+  /* Outer size is fixed to the original rate-example card (measured on
+     production before this change): 158.22px tall from 48rem, 154.02px from
+     30rem, 152.67px on phones, 172.67px at 360px and 168.81px at 320px; the
+     width comes from the unchanged hero (28rem max). Content never grows it. */
   .rate {
     --color-focus: var(--color-text);
     --color-focus-inner: #ffffff;
     --pc-gold: #b68a35;
-    --pc-gold-light: #d4aa5a;
-    --pc-cream: #f7f3e8;
+    --rate-h: 152.67px;
     position: relative;
     width: 100%;
     background: #ffffff;
     border-radius: var(--home-radius);
     color: var(--color-primary);
-    border: 1px solid var(--pc-gold-light);
-    box-shadow: 0 10px 28px rgb(0 0 0 / 0.28), 0 2px 6px rgb(0 0 0 / 0.14);
-    overflow: hidden;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
     container-type: inline-size;
+  }
+  @media (max-width: 24.3rem) {
+    .rate {
+      --rate-h: 172.67px;
+    }
+  }
+  @media (max-width: 21.25rem) {
+    .rate {
+      --rate-h: 168.81px;
+    }
+  }
+  @media (min-width: 30rem) {
+    .rate {
+      --rate-h: 154.02px;
+    }
+  }
+  @media (min-width: 48rem) {
+    .rate {
+      --rate-h: 158.22px;
+    }
   }
   .rate__list {
     list-style: none;
     margin: 0;
     padding: 0;
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    height: var(--rate-h);
+    overflow: hidden;
+    border-radius: inherit;
   }
   .rate__item {
     grid-area: 1 / 1;
@@ -256,10 +270,15 @@ const wholeLife = [
     }
   }
 
-  /* Card frame: content centered above a dark green closing band. */
+  /* Card: one centered column, evenly spaced inside the fixed height. */
   .pc {
     display: flex;
     flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    min-height: 0;
+    min-width: 0;
+    padding: 0.5rem 0.875rem;
     text-align: center;
     line-height: 1.2;
   }
@@ -271,54 +290,68 @@ const wholeLife = [
     list-style: none;
     padding: 0;
   }
-  .pc__main {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 0.75rem;
-    padding: 1rem;
-  }
-  /* Headline with a short gold rule; side room keeps it clear of the Pause button. */
-  /* Headline: full width, with side room only for the corner Pause button. */
+  /* Headline: side room only for the corner Pause button. */
   .pc__head {
     padding-inline: 1.75rem;
-    font-size: 1.1875rem;
+    font-size: 1rem;
     font-weight: 700;
     line-height: 1.2;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.005em;
     text-wrap: balance;
   }
-  /* Closing line: a cream section with a hairline gold top edge. */
-  .pc__band {
-    background: var(--pc-cream);
-    border-top: 1px solid rgb(182 138 53 / 0.35);
-    color: var(--color-primary);
-    padding: 0.6rem 1rem;
-    font-size: 0.9375rem;
+  /* Closing line: dark green with short gold rules on each side. */
+  .pc__close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 0.8125rem;
     font-weight: 600;
-    letter-spacing: 0.01em;
+    color: var(--color-primary);
+  }
+  .pc__close::before,
+  .pc__close::after {
+    content: '';
+    flex: none;
+    width: 1.25rem;
+    height: 1px;
+    background: var(--pc-gold);
+  }
+  .pc__close--uses {
+    gap: 0.3rem;
+    flex-wrap: wrap;
+  }
+  .pc__close--uses::before,
+  .pc__close--uses::after {
+    display: none;
+  }
+  .pc__pair {
+    white-space: nowrap;
+  }
+  .pc__dot {
+    color: var(--pc-gold);
   }
 
   /* Checklists: left-aligned entries in a centered group, gold checks. */
   .pc__checks {
     display: grid;
-    gap: 0.3rem 1.1rem;
+    gap: 0.1rem 0.875rem;
     justify-content: center;
     text-align: left;
-    font-size: 0.875rem;
+    font-size: 0.8125rem;
     font-weight: 500;
     color: var(--color-text);
   }
   .pc__checks li {
     display: flex;
     align-items: center;
-    gap: 0.35rem;
+    gap: 0.3rem;
     white-space: nowrap;
   }
   .pc__checks :global(.pc__ck) {
     flex: none;
+    width: 11px;
+    height: 11px;
     color: var(--pc-gold);
   }
   .pc__checks--2 {
@@ -333,8 +366,8 @@ const wholeLife = [
     grid-template-columns: repeat(3, auto);
     grid-template-rows: repeat(5, auto);
     grid-auto-flow: column;
-    gap: 0.25rem 0.85rem;
-    font-size: 0.8125rem;
+    gap: 0 0.875rem;
+    font-size: 0.75rem;
   }
 
   /* Price shopping: the number is the focal point. */
@@ -345,52 +378,54 @@ const wholeLife = [
     gap: 0.6rem;
   }
   .pc__shop-side {
-    font-size: 0.9375rem;
+    font-size: 0.8125rem;
     font-weight: 500;
-    line-height: 1.2;
-    max-width: 10rem;
+    line-height: 1.15;
     color: var(--color-text);
   }
   .pc__shop-side:first-child {
     text-align: right;
   }
   .pc__shop-side:last-child {
+    max-width: 8rem;
     text-align: left;
   }
   .pc__num {
-    font-size: 2.5rem;
+    font-size: 1.75rem;
     font-weight: 800;
     line-height: 1;
     letter-spacing: -0.02em;
     white-space: nowrap;
-    padding: 0 0.85rem;
-    border-inline: 1px solid var(--pc-gold-light);
+    padding: 0 0.6rem;
+    border-inline: 1px solid var(--pc-gold);
   }
   .pc__icons {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.5rem;
-    width: 100%;
+    grid-template-columns: repeat(2, auto);
+    gap: 0.1rem 1.5rem;
+    justify-content: center;
   }
   .pc__icons li,
-  .pc__band--icons li {
+  .pc__gen li {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    gap: 0.25rem;
-    font-size: 0.8125rem;
+    gap: 0.2rem;
+    font-size: 0.75rem;
     font-weight: 500;
-    line-height: 1.2;
-  }
-  .pc__icons li {
     color: var(--color-text);
+    white-space: nowrap;
   }
   .pc__icon {
     display: inline-flex;
+    flex: none;
     color: var(--pc-gold);
   }
+  .pc__icon :global(svg) {
+    width: 14px;
+    height: 14px;
+  }
 
-  /* Ages: two ranges side by side with a gold divider. */
+  /* Ages: two ranges side by side with a thin gold divider. */
   .pc__ages {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -399,48 +434,41 @@ const wholeLife = [
   .pc__ages p {
     display: flex;
     flex-direction: column;
-    gap: 0.2rem;
+    gap: 0.1rem;
   }
   .pc__ages p + p {
-    border-left: 1px solid var(--pc-gold-light);
+    border-left: 1px solid var(--pc-gold);
   }
   .pc__kicker {
-    font-size: 0.75rem;
+    font-size: 0.6875rem;
     font-weight: 600;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.1em;
     color: var(--color-text-muted);
   }
   .pc__age {
-    font-size: 1.75rem;
+    font-size: 1.375rem;
     font-weight: 800;
     line-height: 1.05;
-    letter-spacing: -0.01em;
     white-space: nowrap;
   }
-  .pc__band--icons {
+  .pc__gen {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.25rem;
-    padding: 0.7rem 0.5rem;
+    gap: 0 0.4rem;
+    width: 100%;
   }
-  .pc__band--icons li {
-    font-size: 0.78rem;
-  }
-  .pc__two > span {
-    display: block;
-  }
-  .pc__band--icons li {
-    color: var(--color-primary);
-  }
-  .pc__band--icons .pc__icon {
-    color: var(--pc-gold);
+  .pc__gen li {
+    flex-direction: column;
+    gap: 0.1rem;
+    white-space: normal;
+    line-height: 1.15;
   }
 
-  /* Logos: one optical size per logo cell, never stretched. */
+  /* Logos: one optical size per cell, never stretched. */
   .pc__logos {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.6rem 0.9rem;
+    gap: 0.25rem 1rem;
     align-items: center;
     width: 100%;
   }
@@ -448,39 +476,27 @@ const wholeLife = [
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 2.6rem;
+    height: 1.75rem;
   }
   .pc__logos img {
     max-width: 100%;
-    max-height: 1.6rem;
+    max-height: 1.3rem;
     width: auto;
     height: auto;
     object-fit: contain;
   }
-  /* Tall or square marks get more height to match the wordmarks optically. */
   .pc__logos li:nth-child(2) img,
   .pc__logos li:nth-child(4) img {
-    max-height: 2.1rem;
+    max-height: 1.6rem;
   }
   .pc__logos li:nth-child(5) img {
-    max-height: 2.6rem;
+    max-height: 1.75rem;
+  }
+  .pc__logos li:nth-child(6) img {
+    max-height: 1.5rem;
   }
 
-  .pc__band--uses {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0 0.25em;
-    white-space: nowrap;
-  }
-  .pc__dot {
-    color: var(--pc-gold);
-  }
-  .pc__pair {
-    white-space: nowrap;
-  }
-
-  /* Pause/Play: a small, quiet button in the corner (full 44px target). */
+  /* Pause/Play: the original small corner button (full 44px target). */
   .rate__toggle {
     position: absolute;
     top: 0;
@@ -512,77 +528,79 @@ const wholeLife = [
     display: block;
   }
 
-  /* Narrower cards (phones and tablets): two-column grids where three or
-     four don't fit. */
-  @container (max-width: 31rem) {
-    .pc__main {
-      padding-inline: 0.75rem;
+  /* Phone-width cards (under 448px): tighter type and grids. */
+  @container (max-width: 27.9rem) {
+    .pc {
+      padding-inline: 0.625rem;
     }
     .pc__head {
-      font-size: 1rem;
+      font-size: 0.875rem;
+    }
+    .pc__checks {
+      font-size: 0.6875rem;
+      column-gap: 0.6rem;
+      width: 100%;
     }
     .pc__checks--2 {
-      grid-template-columns: auto;
-      grid-template-rows: none;
-      grid-auto-flow: row;
-      gap: 0.25rem;
+      grid-template-columns: repeat(2, minmax(0, max-content));
     }
     .pc__checks--cols {
-      grid-template-columns: repeat(2, auto);
-      grid-template-rows: repeat(8, auto);
+      grid-template-columns: repeat(3, minmax(0, max-content));
+      font-size: 0.6875rem;
+      column-gap: 0.5rem;
     }
-    .pc__icons,
-    .pc__band--icons {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.5rem;
+    .pc__checks li {
+      align-items: flex-start;
+      white-space: normal;
+      line-height: 1.15;
     }
-    .pc__icons li {
-      flex-direction: row;
-      justify-content: flex-start;
-      gap: 0.4rem;
+    .pc__checks :global(.pc__ck) {
+      margin-top: 0.1em;
     }
-    .pc__two > span {
-      display: inline;
+    .pc__close {
+      font-size: 0.75rem;
     }
-    .pc__band--icons {
-      padding-block: 0.65rem;
-      row-gap: 0.7rem;
+    .pc__icons {
+      column-gap: 1rem;
+      row-gap: 0.15rem;
     }
-    .pc__age {
-      font-size: 1.5rem;
-    }
-    .pc__ages p {
-      padding-inline: 0.4rem;
-    }
-    .pc__shop {
-      gap: 0.4rem;
+    .pc__icons li,
+    .pc__gen li {
+      font-size: 0.6875rem;
     }
     .pc__shop-side {
-      font-size: 0.8125rem;
-      max-width: 5.75rem;
+      font-size: 0.75rem;
     }
-    .pc__band {
-      font-size: 0.875rem;
-      padding-inline: 0.5rem;
+    .pc__shop-side:last-child {
+      max-width: 6rem;
     }
     .pc__num {
-      font-size: 2rem;
-      padding-inline: 0.5rem;
+      font-size: 1.5rem;
+    }
+    .pc__age {
+      font-size: 1.125rem;
     }
     .pc__logos {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.35rem 1.25rem;
-      max-width: 19rem;
+      column-gap: 0.6rem;
     }
-    .pc__logos img {
-      max-height: 1.75rem;
+  }
+  /* The narrowest phones (cards under 22.5rem): tighter vertical rhythm. */
+  @container (max-width: 22.4rem) {
+    .pc {
+      padding-block: 0.3rem;
     }
-    .pc__band--uses {
-      flex-direction: column;
-      align-items: center;
+    .pc__head {
+      font-size: 0.8125rem;
+      line-height: 1.15;
     }
-    .pc__dot--mid {
-      display: none;
+    .pc__checks {
+      row-gap: 0;
+    }
+    .pc__checks li {
+      line-height: 1.1;
+    }
+    .pc__close {
+      font-size: 0.6875rem;
     }
   }
 </style>
