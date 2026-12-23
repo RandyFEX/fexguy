@@ -35,6 +35,9 @@ const TABS = [
   { id: 'inflation', label: 'Inflation & Future Costs' },
   { id: 'mortality', label: 'Mortality' },
   { id: 'calculator', label: 'Coverage Calculator' },
+  // V1.0 (Randy, December 2026): the rights and methodology sections moved into
+  // their own tab (still server-rendered in the HTML).
+  { id: 'sources', label: 'Sources & Methodology' },
 ];
 type HcOption = { id: string; label: string };
 type HcType = { id: string; label: string; sexes: string[] };
@@ -177,8 +180,8 @@ const jsonLd = [pageGraph({ url: absoluteUrl('/funeral-cost-map/'), name: title,
               age ({le.year} NCHS State life table). The solid line is the estimated life expectancy at birth for men or
               women. The Death Danger Zone (red) runs from the earliest age linked to a selected condition up to that line;
               ages after it are gray. Condition markers place a published figure against this State's average; they
-              illustrate published research and are not a prediction for any one person. Sources are listed under each marker and in Sources
-              and Methodology below.
+              illustrate published research and are not a prediction for any one person. Sources are listed under each marker and in
+              <a href="#fcm-method-h" data-fcm-open>Sources and Methodology</a>.
             </p>
           </div>
         </div>
@@ -374,16 +377,8 @@ const jsonLd = [pageGraph({ url: absoluteUrl('/funeral-cost-map/'), name: title,
       <p class="fcm-note">Projections are estimates, not guaranteed future prices.</p>
       </div>
       </div>
-    </section>
-
-    <section class="fcm-cta" aria-labelledby="fcm-cta-h">
-      <h2 id="fcm-cta-h" class="fcm-h2">Cover the cost so your family doesn't have to</h2>
-      <p>See burial insurance rates from several insurance companies in under a minute.</p>
-      <a class="fcm-btn" href="/free-quote/">GET QUOTES NOW</a>
-      <p>Or call Funeral Funds at <a href={lead.phone.href}>{lead.phone.display}</a>.</p>
-    </section>
-
-    <div class="fcm-card fcm-fine">
+      <div class="fcm-pane" role="tabpanel" id="fcm-p-sources" aria-labelledby="fcm-tab-sources" data-fcm-pane="sources" hidden>
+      <div class="fcm-fine">
     <section aria-labelledby="fcm-rights-h">
       <h2 id="fcm-rights-h" class="fcm-h2">Your Rights When You Buy a Funeral</h2>
       <p>The Federal Trade Commission's Funeral Rule (16 CFR Part 453) applies to funeral homes nationwide. Under it, a funeral home must:</p>
@@ -501,7 +496,17 @@ const jsonLd = [pageGraph({ url: absoluteUrl('/funeral-cost-map/'), name: title,
       </ul>
       <p class="fcm-note">Last updated November 11, 2026.</p>
     </section>
-    </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="fcm-cta" aria-labelledby="fcm-cta-h">
+      <h2 id="fcm-cta-h" class="fcm-h2">Cover the cost so your family doesn't have to</h2>
+      <p>See burial insurance rates from several insurance companies in under a minute.</p>
+      <a class="fcm-btn" href="/free-quote/">GET QUOTES NOW</a>
+      <p>Or call Funeral Funds at <a href={lead.phone.href}>{lead.phone.display}</a>.</p>
+    </section>
+
   </div>
 </BaseLayout>
 
