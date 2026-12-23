@@ -213,7 +213,7 @@ const wholeLife = [
     --rate-h: 152.67px;
     position: relative;
     width: 100%;
-    background: #ffffff;
+    background: #d4dfd5;
     border-radius: var(--home-radius);
     color: var(--color-primary);
     box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
@@ -350,11 +350,16 @@ const wholeLife = [
     gap: 0.3rem;
     white-space: nowrap;
   }
+  /* V1.8: solid dark green circle with a white check. */
   .pc__checks :global(.pc__ck) {
     flex: none;
-    width: 11px;
-    height: 11px;
-    color: var(--pc-gold);
+    box-sizing: border-box;
+    width: 13px;
+    height: 13px;
+    padding: 2.5px;
+    border-radius: 50%;
+    background: #173f35;
+    color: #ffffff;
   }
   .pc__checks--2 {
     grid-template-columns: auto auto;
@@ -586,6 +591,11 @@ const wholeLife = [
     }
     .pc__checks li {
       line-height: 1.1;
+    }
+    .pc__checks :global(.pc__ck) {
+      width: 11px;
+      height: 11px;
+      padding: 2px;
     }
     .pc__close {
       font-size: 0.6875rem;
