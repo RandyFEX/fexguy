@@ -80,7 +80,7 @@ const wholeLife = [
           <span class="pc__shop-side">Insurance Companies for You</span>
         </p>
         <ul class="pc__icons" role="list">
-          {compare.map(([t, k]) => <li><span class="pc__icon" set:html={icon[k]} />{t}</li>)}
+          {compare.map(([t, k]) => <li><span class="pc__icon" set:html={icon[k]} /><span class="pc__two"><span>Compare</span> <span>{t.replace('Compare ', '')}</span></span></li>)}
         </ul>
       </div>
       <p class="pc__band">More Companies = More Options</p>
@@ -229,7 +229,8 @@ const wholeLife = [
     background: #ffffff;
     border-radius: var(--home-radius);
     color: var(--color-primary);
-    box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
+    border: 1px solid var(--pc-gold-light);
+    box-shadow: 0 10px 28px rgb(0 0 0 / 0.28), 0 2px 6px rgb(0 0 0 / 0.14);
     overflow: hidden;
     container-type: inline-size;
   }
@@ -276,45 +277,38 @@ const wholeLife = [
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 0.6rem;
-    padding: 0.85rem 1rem 0.8rem;
+    gap: 0.75rem;
+    padding: 1rem;
   }
   /* Headline with a short gold rule; side room keeps it clear of the Pause button. */
+  /* Headline: full width, with side room only for the corner Pause button. */
   .pc__head {
-    max-width: 21rem;
-    padding-inline: 1.25rem;
-    font-size: 1.0625rem;
-    font-weight: 800;
+    padding-inline: 1.75rem;
+    font-size: 1.1875rem;
+    font-weight: 700;
     line-height: 1.2;
-    letter-spacing: -0.005em;
+    letter-spacing: -0.01em;
     text-wrap: balance;
   }
-  .pc__head::after {
-    content: '';
-    display: block;
-    width: 2.5rem;
-    height: 2px;
-    margin: 0.45rem auto 0;
-    background: var(--pc-gold);
-    border-radius: 2px;
-  }
+  /* Closing line: a cream section with a hairline gold top edge. */
   .pc__band {
-    background: var(--color-primary);
-    color: var(--pc-gold-light);
-    padding: 0.5rem 0.75rem;
-    font-size: 0.875rem;
-    font-weight: 800;
+    background: var(--pc-cream);
+    border-top: 1px solid rgb(182 138 53 / 0.35);
+    color: var(--color-primary);
+    padding: 0.6rem 1rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
     letter-spacing: 0.01em;
   }
 
   /* Checklists: left-aligned entries in a centered group, gold checks. */
   .pc__checks {
     display: grid;
-    gap: 0.3rem 1.25rem;
+    gap: 0.3rem 1.1rem;
     justify-content: center;
     text-align: left;
-    font-size: 0.8125rem;
-    font-weight: 700;
+    font-size: 0.875rem;
+    font-weight: 500;
     color: var(--color-text);
   }
   .pc__checks li {
@@ -339,8 +333,8 @@ const wholeLife = [
     grid-template-columns: repeat(3, auto);
     grid-template-rows: repeat(5, auto);
     grid-auto-flow: column;
-    gap: 0.22rem 0.9rem;
-    font-size: 0.75rem;
+    gap: 0.25rem 0.85rem;
+    font-size: 0.8125rem;
   }
 
   /* Price shopping: the number is the focal point. */
@@ -351,10 +345,10 @@ const wholeLife = [
     gap: 0.6rem;
   }
   .pc__shop-side {
-    font-size: 0.8125rem;
-    font-weight: 800;
-    line-height: 1.15;
-    max-width: 8rem;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.2;
+    max-width: 10rem;
     color: var(--color-text);
   }
   .pc__shop-side:first-child {
@@ -364,13 +358,13 @@ const wholeLife = [
     text-align: left;
   }
   .pc__num {
-    font-size: 2.375rem;
-    font-weight: 900;
+    font-size: 2.5rem;
+    font-weight: 800;
     line-height: 1;
     letter-spacing: -0.02em;
     white-space: nowrap;
-    padding: 0.1rem 0.75rem;
-    border-inline: 2px solid var(--pc-gold);
+    padding: 0 0.85rem;
+    border-inline: 1px solid var(--pc-gold-light);
   }
   .pc__icons {
     display: grid;
@@ -383,10 +377,10 @@ const wholeLife = [
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 0.2rem;
-    font-size: 0.75rem;
-    font-weight: 700;
-    line-height: 1.15;
+    gap: 0.25rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1.2;
   }
   .pc__icons li {
     color: var(--color-text);
@@ -408,18 +402,17 @@ const wholeLife = [
     gap: 0.2rem;
   }
   .pc__ages p + p {
-    border-left: 2px solid var(--pc-gold);
+    border-left: 1px solid var(--pc-gold-light);
   }
   .pc__kicker {
     font-size: 0.75rem;
-    font-weight: 800;
-    letter-spacing: 0.1em;
-    color: var(--pc-gold);
-    filter: brightness(0.85);
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: var(--color-text-muted);
   }
   .pc__age {
-    font-size: 1.625rem;
-    font-weight: 900;
+    font-size: 1.75rem;
+    font-weight: 800;
     line-height: 1.05;
     letter-spacing: -0.01em;
     white-space: nowrap;
@@ -427,14 +420,20 @@ const wholeLife = [
   .pc__band--icons {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.5rem;
-    padding: 0.55rem 0.5rem;
+    gap: 0.25rem;
+    padding: 0.7rem 0.5rem;
   }
   .pc__band--icons li {
-    color: #ffffff;
+    font-size: 0.78rem;
+  }
+  .pc__two > span {
+    display: block;
+  }
+  .pc__band--icons li {
+    color: var(--color-primary);
   }
   .pc__band--icons .pc__icon {
-    color: var(--pc-gold-light);
+    color: var(--pc-gold);
   }
 
   /* Logos: one optical size per logo cell, never stretched. */
@@ -449,7 +448,7 @@ const wholeLife = [
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 2.4rem;
+    height: 2.6rem;
   }
   .pc__logos img {
     max-width: 100%;
@@ -464,7 +463,7 @@ const wholeLife = [
     max-height: 2.1rem;
   }
   .pc__logos li:nth-child(5) img {
-    max-height: 2.4rem;
+    max-height: 2.6rem;
   }
 
   .pc__band--uses {
@@ -475,8 +474,7 @@ const wholeLife = [
     white-space: nowrap;
   }
   .pc__dot {
-    color: #ffffff;
-    opacity: 0.6;
+    color: var(--pc-gold);
   }
   .pc__pair {
     white-space: nowrap;
@@ -516,7 +514,7 @@ const wholeLife = [
 
   /* Narrower cards (phones and tablets): two-column grids where three or
      four don't fit. */
-  @container (max-width: 31.99rem) {
+  @container (max-width: 31rem) {
     .pc__main {
       padding-inline: 0.75rem;
     }
@@ -540,8 +538,11 @@ const wholeLife = [
     }
     .pc__icons li {
       flex-direction: row;
-      justify-content: center;
-      gap: 0.35rem;
+      justify-content: flex-start;
+      gap: 0.4rem;
+    }
+    .pc__two > span {
+      display: inline;
     }
     .pc__band--icons {
       padding-block: 0.65rem;
@@ -557,7 +558,12 @@ const wholeLife = [
       gap: 0.4rem;
     }
     .pc__shop-side {
-      font-size: 0.75rem;
+      font-size: 0.8125rem;
+      max-width: 5.75rem;
+    }
+    .pc__band {
+      font-size: 0.875rem;
+      padding-inline: 0.5rem;
     }
     .pc__num {
       font-size: 2rem;
