@@ -17,14 +17,37 @@
 // prefers-reduced-motion nothing changes until the visitor presses Play.
 import HomeIcon from './HomeIcon.astro';
 import { rateExamples } from '@/lib/home/content';
+
+// Homepage hero promotional carousel V1.0 (Randy, December 2026): six
+// promotional cards (Randy's exact wording) replace the rate examples. Each
+// keeps one of the existing portraits (rateExamples[i].image, in order).
+const portraits = rateExamples.map((r) => r.image);
+const promos = ['experience', 'shopping', 'ages', 'health', 'companies', 'whole-life'] as const;
+const conditions = [
+  ['Cancer History', 'Congestive Heart Failure', 'COPD'],
+  ['Diabetes', 'Heart Disease', 'High Blood Pressure'],
+];
+// Existing carrier logo files (public/images/carriers/); no Aflac.
+const logos = [
+  { src: '/images/carriers/cvs-aetna-logo.png', alt: 'CVS Health Aetna', w: 325, h: 44 },
+  { src: '/images/carriers/wall/mutual-of-omaha.png', alt: 'Mutual of Omaha', w: 299, h: 112 },
+  { src: '/images/carriers/wall/transamerica.svg', alt: 'Transamerica', w: 147, h: 26 },
+  { src: '/images/carriers/wall/gerber-life.png', alt: 'Gerber Life', w: 211, h: 236 },
+  { src: '/images/carriers/wall/family-benefit-life.png', alt: 'Family Benefit Life', w: 480, h: 89 },
+  { src: '/images/carriers/wall/trinity-life.png', alt: 'Trinity Life', w: 480, h: 84 },
+];
+const check =
+  '<svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
 ---
 
-<div class="rate" data-rate data-interval="3000" role="group" aria-label="Rate examples" data-pagefind-ignore>
+<div class="rate" data-rate data-interval="6000" role="group" aria-label="Why choose Funeral Funds" data-pagefind-ignore>
   {/* Automatic changes are not announced (aria-live off); only the shown
      example is exposed to screen readers. */}
   <ul class="rate__list" role="list" aria-live="off">
     {
-      rateExamples.map((r, i) => (
+      promos.map((kind, i) => {
+        const r = { image: portraits[i] };
+        return (
         <li class:list={['rate__item', { 'is-active': i === 0 }]}>
           <div class="rate__photo">
             {r.image ? (
@@ -56,26 +79,83 @@ import { rateExamples } from '@/lib/home/content';
               </span>
             )}
           </div>
-          <div class="rate__body">
-            <p class="rate__label">Rate example</p>
-            <p class="rate__product">{r.product}</p>
-            <p class="rate__coverage">
-              <span class="rate__nw">
-                {r.amount} <span aria-hidden="true">•</span><span class="visually-hidden">,</span>
-              </span>{' '}
-              <span class="rate__nw">{r.context}</span>
-            </p>
-            <p class="rate__premium">
-              {r.premium}
-              <wbr /><span class="rate__per">/month</span>
-            </p>
-            <p class="rate__note">Example rates. Your rate may vary.</p>
+          <div class:list={['rate__body', 'promo', `promo--${kind}`]}>
+            {kind === 'experience' && (
+              <>
+                <p class="promo__big">Thousands</p>
+                <p class="promo__line">of Seniors</p>
+                <p class="promo__sub">Protected Since 2015</p>
+              </>
+            )}
+            {kind === 'shopping' && (
+              <>
+                <p class="promo__line">We Can Price Shop</p>
+                <p class="promo__big">20 to 30</p>
+                <p class="promo__line">Companies for You</p>
+                <p class="promo__tag">More Companies = More Options</p>
+              </>
+            )}
+            {kind === 'ages' && (
+              <>
+                <p class="promo__title">Coverage for All Generations</p>
+                <div class="promo__ages">
+                  <p><span class="promo__small">Most Plans</span><span class="promo__range"><span class="promo__ages-word">Ages</span> 50&nbsp;to&nbsp;85</span></p>
+                  <p><span class="promo__small">Some Plans</span><span class="promo__range"><span class="promo__ages-word">Ages</span> 18&nbsp;to&nbsp;89</span></p>
+                </div>
+              </>
+            )}
+            {kind === 'health' && (
+              <>
+                <p class="promo__title">Health Problems We Can Help You With</p>
+                <div class="promo__checks">
+                  {conditions.map((col) => (
+                    <ul role="list">
+                      {col.map((c) => (
+                        <li><span class="promo__check" set:html={check} />{c}</li>
+                      ))}
+                    </ul>
+                  ))}
+                </div>
+              </>
+            )}
+            {kind === 'companies' && (
+              <>
+                <p class="promo__title">We Work With A-Rated Companies</p>
+                <ul class="promo__logos" role="list">
+                  {logos.map((l) => (
+                    <li><img src={l.src} alt={l.alt} width={l.w} height={l.h} loading="lazy" decoding="async" /></li>
+                  ))}
+                </ul>
+                <p class="promo__more">And Many More</p>
+              </>
+            )}
+            {kind === 'whole-life' && (
+              <>
+                <p class="promo__title">Whole Life Insurance</p>
+                <p class="promo__tag">Permanent Protection</p>
+                <ul class="promo__uses" role="list">
+                  <li>
+                    <svg aria-hidden="true" focusable="false" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V10a6 6 0 0 1 12 0v11z"/><path d="M4 21h16M12 9v6M9.5 11.5h5"/></svg>
+                    Burial
+                  </li>
+                  <li>
+                    <svg aria-hidden="true" focusable="false" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v2.5M14 3v2.5M8 5.5h8"/><path d="M8.5 5.5C6 8 5.5 11 6.5 15c.6 2.4 1.5 4 2 5.5h7c.5-1.5 1.4-3.1 2-5.5 1-4 .5-7-2-9.5"/><path d="M7 21h10"/></svg>
+                    Cremation
+                  </li>
+                  <li>
+                    <svg aria-hidden="true" focusable="false" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-2.5-1.5L13 21l-2.5-1.5L8 21l-2-1.5z"/><path d="M9 8h6M9 11.5h6M9 15h4"/></svg>
+                    Final Expenses
+                  </li>
+                </ul>
+              </>
+            )}
           </div>
         </li>
-      ))
+        );
+      })
     }
   </ul>
-  <button class="rate__toggle" type="button" data-rate-toggle aria-label="Pause rate examples" hidden>
+  <button class="rate__toggle" type="button" data-rate-toggle aria-label="Pause highlights" hidden>
     <svg class="rate__icon-pause" aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z" /></svg>
     <svg class="rate__icon-play" aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z" /></svg>
   </button>
@@ -144,7 +224,7 @@ import { rateExamples } from '@/lib/home/content';
     const setPlaying = (on: boolean) => {
       playing = on;
       root.classList.toggle('is-paused', !on);
-      toggle.setAttribute('aria-label', on ? 'Pause rate examples' : 'Play rate examples');
+      toggle.setAttribute('aria-label', on ? 'Pause highlights' : 'Play highlights');
       run();
     };
 
@@ -363,6 +443,197 @@ import { rateExamples } from '@/lib/home/content';
     }
     .rate__premium {
       font-size: 2.25rem;
+    }
+  }
+  /* Promotional cards V1.0: same card, portrait and size; dark green type with gold accents. */
+  .promo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100%;
+    padding-right: var(--space-8);
+    color: var(--color-primary);
+    line-height: 1.15;
+  }
+  .promo p {
+    margin: 0;
+  }
+  .promo__big {
+    font-size: 2.5rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+  .promo__line {
+    font-size: 1.125rem;
+    font-weight: 800;
+  }
+  .promo__sub {
+    margin-top: var(--space-2) !important;
+    padding-top: var(--space-2);
+    border-top: 2px solid var(--home-gold, #b68a35);
+    align-self: flex-start;
+    font-size: 1rem;
+    font-weight: 700;
+  }
+  .promo__tag {
+    margin-top: var(--space-2) !important;
+    align-self: flex-start;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    background: #f7f3e8;
+    border: 1px solid var(--home-gold, #b68a35);
+    font-size: 0.8125rem;
+    font-weight: 700;
+  }
+  .promo--shopping .promo__big {
+    margin-block: 0.1rem;
+  }
+  .promo__title {
+    font-size: 1.0625rem;
+    font-weight: 800;
+    padding-bottom: var(--space-2);
+    margin-bottom: var(--space-2) !important;
+    border-bottom: 2px solid var(--home-gold, #b68a35);
+    align-self: flex-start;
+  }
+  .promo__ages {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .promo__ages p {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+  .promo__ages p + p {
+    border-left: 2px solid var(--home-gold, #b68a35);
+    padding-left: var(--space-3);
+  }
+  .promo__small {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+  }
+  .promo__range {
+    font-size: 1.375rem;
+    font-weight: 900;
+    line-height: 1.05;
+  }
+  .promo__ages-word {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+  .promo__checks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
+  }
+  .promo__checks ul,
+  .promo__logos,
+  .promo__uses {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .promo__checks li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.35rem;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .promo__checks li + li {
+    margin-top: 0.3rem;
+  }
+  .promo__check {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    margin-top: 0.05rem;
+    border-radius: 50%;
+    background: var(--color-primary);
+    color: #e3c27a;
+  }
+  .promo--companies .promo__title {
+    margin-bottom: var(--space-1) !important;
+    padding-bottom: var(--space-1);
+  }
+  .promo__logos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.35rem var(--space-3);
+    align-items: center;
+  }
+  .promo__logos li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 2rem;
+  }
+  .promo__logos img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+  .promo__more {
+    margin-top: var(--space-1) !important;
+    font-size: 0.8125rem;
+    font-weight: 800;
+    font-style: italic;
+    color: var(--home-gold, #b68a35);
+    filter: brightness(0.8);
+  }
+  .promo__uses {
+    display: flex;
+    gap: var(--space-4);
+    margin-top: var(--space-3);
+  }
+  .promo__uses li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    text-align: center;
+  }
+  .promo__uses svg {
+    color: var(--home-gold, #b68a35);
+  }
+  .promo--whole-life .promo__title {
+    margin-bottom: 0 !important;
+  }
+  @media (max-width: 29.99rem) {
+    .promo {
+      padding-right: var(--space-6);
+    }
+    .promo__big {
+      font-size: 2.125rem;
+    }
+    .promo__title {
+      font-size: 0.9375rem;
+    }
+    .promo__checks {
+      gap: var(--space-2);
+    }
+    .promo__checks li {
+      font-size: 0.75rem;
+    }
+    .promo__range {
+      font-size: 1.125rem;
+    }
+    .promo__uses {
+      gap: var(--space-3);
     }
   }
 </style>
