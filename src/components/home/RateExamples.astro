@@ -1,81 +1,119 @@
 ---
-// Hero rate examples: one example at a time, shown like part of the ad —
-// a representative person (a decorative portrait, not a customer; alt="")
-// and three lines: the product, the amount with its context, and the
-// monthly premium (see rateExamples in src/lib/home/content.ts). Not
-// testimonials: no names, ages, genders or stories. Each example ends with
-// the same small fine-print disclosure under its premium, so the portrait
-// runs the card's full height.
-//
-// Every example is in the HTML and they share one grid cell, so the card
-// keeps the height of the tallest and nothing shifts when they change.
-// Without JavaScript the first example simply stays visible. With it, the
-// examples change every 3 seconds, pausing while the pointer or keyboard
-// focus is on the card or the tab is hidden. One small Pause/Play button is
-// the visible control: WCAG 2.2.2 requires a way to pause content that changes
-// on its own, and hover/focus pausing alone doesn't cover touch screens. With
-// prefers-reduced-motion nothing changes until the visitor presses Play.
-import HomeIcon from './HomeIcon.astro';
-import { rateExamples } from '@/lib/home/content';
+// Homepage hero promotional carousel V1.2 (Randy, December 2026; replaces
+// the rate examples, V1.0 and V1.1): six promotional cards with Randy's exact
+// wording, no portraits. All cards share one grid cell, so the card keeps the
+// height of the tallest and nothing shifts when they change. Without
+// JavaScript the first card stays visible. With it, the cards change every 6
+// seconds, pausing while the pointer or keyboard focus is on the card or the
+// tab is hidden; the Pause/Play button covers touch screens (WCAG 2.2.2).
+// With prefers-reduced-motion nothing changes until the visitor presses Play.
+const check = '<svg class="pc__ck" aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+const icon = {'couple': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-3.3 2.5-6 5.5-6s5.5 2.7 5.5 6"/><path d="M13.4 14.4A5 5 0 0 1 21 18.8V20"/></svg>', 'family': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="6.5" r="2.5"/><circle cx="17" cy="6.5" r="2.5"/><circle cx="12" cy="12.5" r="2"/><path d="M3 20v-3.5A4 4 0 0 1 7 12.5h0M21 20v-3.5a4 4 0 0 0-4-4h0"/><path d="M9 20v-1.5a3 3 0 0 1 6 0V20"/></svg>', 'wallet': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a1 1 0 0 1-1-1z"/><path d="M4 7l11-3v3"/><path d="M16 13.5h4"/><circle cx="16.5" cy="13.5" r=".6" fill="currentColor"/></svg>', 'calendar': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M9 14.5l2 2 4-4"/></svg>', 'price': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></svg>', 'shield': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>', 'gift': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="9" width="17" height="11" rx="1.5"/><path d="M12 9v11M3.5 13h17"/><path d="M12 9c-1.5-3-5-4-5-1.5S10 9 12 9zM12 9c1.5-3 5-4 5-1.5S14 9 12 9z"/></svg>', 'clip': '<svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4.5" width="14" height="16.5" rx="2"/><path d="M9 4.5V3h6v1.5"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg>'} as Record<string, string>;
+const experience = [
+  'Independent Insurance Broker',
+  'Licensed in Most States',
+  'Final Expense Specialists',
+  'Personalized Insurance Solutions',
+  'Multiple Insurance Companies',
+  'Personal Service by Phone',
+];
+const compare = [
+  ['Compare Prices', 'price'],
+  ['Compare Coverage', 'shield'],
+  ['Compare Benefits', 'gift'],
+  ['Compare Eligibility', 'clip'],
+];
+const generations = [
+  ['Individuals & Couples', 'couple'],
+  ['Parents & Grandparents', 'family'],
+  ['Fixed or Limited Incomes', 'wallet'],
+  ['Flexible Payment Dates', 'calendar'],
+];
+// Alphabetical, read top to bottom within each column.
+const conditions = [
+  'Anxiety', 'Arthritis', 'Cancer History', 'Congestive Heart Failure', 'COPD',
+  'Diabetes', 'Heart Attacks', 'Heart Disease', 'High Blood Pressure', 'High Cholesterol',
+  'Kidney Disease', 'Liver Disease', 'Obesity', 'Pacemakers', 'Stroke History',
+];
+// Existing logo files (public/images/carriers/) of companies with a carrier
+// relationship on record; no Aflac, Americo or CICA.
+const logos = [
+  { src: '/images/carriers/cvs-aetna-logo.png', alt: 'CVS Health Aetna', w: 325, h: 44 },
+  { src: '/images/carriers/wall/mutual-of-omaha.png', alt: 'Mutual of Omaha', w: 299, h: 112 },
+  { src: '/images/carriers/wall/transamerica.svg', alt: 'Transamerica', w: 147, h: 26 },
+  { src: '/images/carriers/wall/foresters.svg', alt: 'Foresters Financial', w: 144, h: 55 },
+  { src: '/images/carriers/wall/gerber-life.png', alt: 'Gerber Life', w: 211, h: 236 },
+  { src: '/images/carriers/wall/lincoln-heritage.svg', alt: 'Lincoln Heritage Funeral Advantage', w: 373, h: 59 },
+  { src: '/images/carriers/wall/family-benefit-life.png', alt: 'Family Benefit Life', w: 480, h: 89 },
+  { src: '/images/carriers/wall/trinity-life.png', alt: 'Trinity Life', w: 480, h: 84 },
+];
+const wholeLife = [
+  'Payments Never Increase',
+  'Coverage Never Decreases',
+  'Policy Never Expires',
+  'Affordable Monthly Payments',
+  'No Medical Exam Options',
+  'First-Day Coverage Options',
+  'Cash Value Accumulation',
+  'Flexible Payment Terms',
+];
 ---
 
-<div class="rate" data-rate data-interval="3000" role="group" aria-label="Rate examples" data-pagefind-ignore>
-  {/* Automatic changes are not announced (aria-live off); only the shown
-     example is exposed to screen readers. */}
+<div class="rate" data-rate data-interval="6000" role="group" aria-label="Why choose Funeral Funds" data-pagefind-ignore>
+  {/* Automatic changes are not announced (aria-live off); only the shown card is exposed to screen readers. */}
   <ul class="rate__list" role="list" aria-live="off">
-    {
-      rateExamples.map((r, i) => (
-        <li class:list={['rate__item', { 'is-active': i === 0 }]}>
-          <div class="rate__photo">
-            {r.image ? (
-              <picture>
-                <source
-                  type="image/avif"
-                  srcset={`/images/rate-examples/${r.image.name}-640.avif 640w, /images/rate-examples/${r.image.name}-960.avif 960w`}
-                  sizes="360px"
-                />
-                <source
-                  type="image/webp"
-                  srcset={`/images/rate-examples/${r.image.name}-640.webp 640w, /images/rate-examples/${r.image.name}-960.webp 960w`}
-                  sizes="360px"
-                />
-                <img
-                  src={`/images/rate-examples/${r.image.name}.jpg`}
-                  alt=""
-                  width="960"
-                  height="540"
-                  loading={i === 0 ? 'eager' : 'lazy'}
-                  fetchpriority="low"
-                  decoding="async"
-                  style={`--focus: ${r.image.focus}`}
-                />
-              </picture>
-            ) : (
-              <span class="rate__placeholder" aria-hidden="true">
-                <HomeIcon name="person" size={44} />
-              </span>
-            )}
-          </div>
-          <div class="rate__body">
-            <p class="rate__label">Rate example</p>
-            <p class="rate__product">{r.product}</p>
-            <p class="rate__coverage">
-              <span class="rate__nw">
-                {r.amount} <span aria-hidden="true">•</span><span class="visually-hidden">,</span>
-              </span>{' '}
-              <span class="rate__nw">{r.context}</span>
-            </p>
-            <p class="rate__premium">
-              {r.premium}
-              <wbr /><span class="rate__per">/month</span>
-            </p>
-            <p class="rate__note">Example rates. Your rate may vary.</p>
-          </div>
-        </li>
-      ))
-    }
+    <li class="rate__item pc pc--experience is-active">
+      <p class="pc__head">Thousands of Seniors Protected Since 2015</p>
+      <ul class="pc__checks pc__checks--2" role="list">
+        {experience.map((t) => <li><Fragment set:html={check} />{t}</li>)}
+      </ul>
+      <p class="pc__close">Real Experience. Real People. Real Protection.</p>
+    </li>
+    <li class="rate__item pc pc--shopping">
+      <p class="pc__head">We Help People Get the Lowest Rates</p>
+      <p class="pc__shop">We Can Price Shop <span class="pc__num">20 to 30</span> Insurance Companies</p>
+      <ul class="pc__icons" role="list">
+        {compare.map(([t, k]) => <li><span class="pc__icon" set:html={icon[k]} />{t}</li>)}
+      </ul>
+      <p class="pc__close">More Companies = More Options</p>
+    </li>
+    <li class="rate__item pc pc--ages">
+      <p class="pc__head">We Have Coverage Options for All Generations</p>
+      <div class="pc__ages">
+        <p><span class="pc__kicker">MOST PLANS</span><span class="pc__age">Ages 50 to 85</span></p>
+        <p><span class="pc__kicker">SOME PLANS</span><span class="pc__age">Ages 18 to 89</span></p>
+      </div>
+      <ul class="pc__gen" role="list">
+        {generations.map(([t, k]) => <li><span class="pc__icon" set:html={icon[k]} />{t}</li>)}
+      </ul>
+    </li>
+    <li class="rate__item pc pc--health">
+      <p class="pc__head">Health Problems We Can Help You With</p>
+      <ul class="pc__checks pc__checks--cols" role="list">
+        {conditions.map((t) => <li><Fragment set:html={check} />{t}</li>)}
+      </ul>
+      <p class="pc__close">Health Problems Don&apos;t Always Mean No</p>
+    </li>
+    <li class="rate__item pc pc--companies">
+      <p class="pc__head">We Work With A-Rated Companies</p>
+      <ul class="pc__logos" role="list">
+        {logos.map((l) => <li><img src={l.src} alt={l.alt} width={l.w} height={l.h} loading="lazy" fetchpriority="low" decoding="async" /></li>)}
+      </ul>
+      <p class="pc__close">And Many More</p>
+    </li>
+    <li class="rate__item pc pc--whole">
+      <p class="pc__head">Whole Life Insurance Delivers Permanent Protection</p>
+      <ul class="pc__checks pc__checks--2 pc__checks--4rows" role="list">
+        {wholeLife.map((t) => <li><Fragment set:html={check} />{t}</li>)}
+      </ul>
+      <p class="pc__close pc__close--uses">
+        <span class="pc__pair">Burial <span class="pc__dot" aria-hidden="true">•</span> Cremation</span>
+        <span class="pc__dot" aria-hidden="true">•</span>
+        <span class="pc__pair">Funeral Expenses <span class="pc__dot" aria-hidden="true">•</span> Final Expenses</span>
+      </p>
+    </li>
   </ul>
-  <button class="rate__toggle" type="button" data-rate-toggle aria-label="Pause rate examples" hidden>
+  <button class="rate__toggle" type="button" data-rate-toggle aria-label="Pause highlights" hidden>
     <svg class="rate__icon-pause" aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z" /></svg>
     <svg class="rate__icon-play" aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z" /></svg>
   </button>
@@ -110,7 +148,7 @@ import { rateExamples } from '@/lib/home/content';
     // is still downloading (slow connections), the current example stays up
     // and the rotation continues as soon as it arrives. A photo that failed to
     // load is skipped, so the carousel can't get stuck on it.
-    const photo = (item: HTMLElement) => item.querySelector<HTMLImageElement>('.rate__photo img');
+    const photo = (item: HTMLElement) => item.querySelector<HTMLImageElement>('img');
     const loaded = (img: HTMLImageElement | null) => !img || (img.complete && img.naturalWidth > 0);
     const failed = (img: HTMLImageElement | null) => !!img && img.complete && img.naturalWidth === 0;
     let waiting: HTMLImageElement | null = null;
@@ -144,7 +182,7 @@ import { rateExamples } from '@/lib/home/content';
     const setPlaying = (on: boolean) => {
       playing = on;
       root.classList.toggle('is-paused', !on);
-      toggle.setAttribute('aria-label', on ? 'Pause rate examples' : 'Play rate examples');
+      toggle.setAttribute('aria-label', on ? 'Pause highlights' : 'Play highlights');
       run();
     };
 
@@ -164,28 +202,56 @@ import { rateExamples } from '@/lib/home/content';
 </script>
 
 <style>
+  /* Outer size is fixed to the original rate-example card (measured on
+     production before this change): 158.22px tall from 48rem, 154.02px from
+     30rem, 152.67px on phones, 172.67px at 360px and 168.81px at 320px; the
+     width comes from the unchanged hero (28rem max). Content never grows it. */
   .rate {
     --color-focus: var(--color-text);
     --color-focus-inner: #ffffff;
+    --pc-gold: #b68a35;
+    --rate-h: 152.67px;
     position: relative;
     width: 100%;
     background: #ffffff;
     border-radius: var(--home-radius);
-    color: var(--color-text);
+    color: var(--color-primary);
     box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
+    container-type: inline-size;
   }
-
-  /* All examples share one grid cell; only the active one is shown. */
+  @media (max-width: 24.3rem) {
+    .rate {
+      --rate-h: 172.67px;
+    }
+  }
+  @media (max-width: 21.25rem) {
+    .rate {
+      --rate-h: 168.81px;
+    }
+  }
+  @media (min-width: 30rem) {
+    .rate {
+      --rate-h: 154.02px;
+    }
+  }
+  @media (min-width: 48rem) {
+    .rate {
+      --rate-h: 158.22px;
+    }
+  }
   .rate__list {
     list-style: none;
     margin: 0;
     padding: 0;
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    height: var(--rate-h);
+    overflow: hidden;
+    border-radius: inherit;
   }
   .rate__item {
     grid-area: 1 / 1;
-    display: grid;
-    grid-template-columns: 6.5rem minmax(0, 1fr);
     transition:
       opacity 0.5s ease,
       visibility 0.5s;
@@ -194,109 +260,234 @@ import { rateExamples } from '@/lib/home/content';
     visibility: hidden;
     opacity: 0;
   }
+  /* As with the original portraits: the hidden cards' images (the carrier
+     logos) are not rendered until the page's load event (the script adds
+     .is-ready), so they never compete with the hero photo. */
+  .rate:not(.is-ready) .rate__item:not(.is-active) img {
+    display: none;
+  }
   @media (prefers-reduced-motion: reduce) {
     .rate__item {
       transition: none;
     }
   }
 
-  /* Person photo: a full-height portrait panel on the card's left edge. The
-     16:9 photo fills the panel's height and is cropped at the sides; each
-     example's object-position (inline) centers the face. */
-  .rate__photo {
-    position: relative;
-    overflow: hidden;
-    border-radius: var(--home-radius) 0 0 var(--home-radius);
-    background: var(--home-stone);
-    container-type: size;
+  /* Card: one centered column, evenly spaced inside the fixed height. */
+  .pc {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    min-height: 0;
+    min-width: 0;
+    padding: 0.5rem 0.875rem;
+    text-align: center;
+    line-height: 1.2;
   }
-  /* The 16:9 photo is drawn at the panel's full height (177.78cqh wide) and
-     shifted so the face's center (--focus, 0–1 across the photo) lands in
-     the middle of the panel, clamped so the photo always covers it. */
-  .rate__photo img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: clamp(calc(100cqw - 177.78cqh), calc(50cqw - var(--focus, 0.5) * 177.78cqh), 0px) 50%;
+  .pc p,
+  .pc ul {
+    margin: 0;
   }
-  /* The hidden examples' photos are not rendered until the page has loaded
-     (the script adds .is-ready), so their lazy loading waits and the hero
-     photo, the page's largest image, downloads first (all the portraits
-     also load at low priority). Without JavaScript only the first example is
-     ever shown. */
-  .rate:not(.is-ready) .rate__item:not(.is-active) .rate__photo img {
-    display: none;
+  .pc ul {
+    list-style: none;
+    padding: 0;
   }
-  .rate__placeholder {
-    position: absolute;
-    inset: 0;
+  /* Headline: side room only for the corner Pause button. */
+  .pc__head {
+    padding-inline: 1.75rem;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.005em;
+    text-wrap: balance;
+  }
+  /* Closing line: dark green with short gold rules on each side. */
+  .pc__close {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--color-text-muted);
-  }
-
-  /* Room for the corner Pause button is kept beside the label only. */
-  .rate__body {
-    padding: var(--space-4) var(--space-4) var(--space-4) var(--space-4);
-  }
-  .rate__body p {
-    margin: 0;
-  }
-  .rate__label {
-    padding-right: var(--space-8);
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--color-text-muted);
-  }
-  .rate__product {
-    margin-top: var(--space-1) !important;
-    font-size: 1rem;
-    font-weight: 800;
-    letter-spacing: 0.03em;
-    line-height: 1.25;
-    text-transform: uppercase;
+    gap: 0.5rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
     color: var(--color-primary);
   }
-  .rate__coverage {
-    font-size: 1.0625rem;
-    font-weight: 600;
-    line-height: 1.35;
-    color: var(--color-text);
+  .pc__close::before,
+  .pc__close::after {
+    content: '';
+    flex: none;
+    width: 1.25rem;
+    height: 1px;
+    background: var(--pc-gold);
   }
-  /* If the amount line must wrap, it breaks only after the bullet. */
-  .rate__nw {
+  .pc__close--uses {
+    gap: 0.3rem;
+    flex-wrap: wrap;
+  }
+  .pc__close--uses::before,
+  .pc__close--uses::after {
+    display: none;
+  }
+  .pc__pair {
     white-space: nowrap;
   }
-  .rate__premium {
-    margin-top: var(--space-1) !important;
-    font-size: 2rem;
-    font-weight: 800;
-    line-height: 1.05;
-    letter-spacing: -0.01em;
-    color: var(--color-text);
-  }
-  .rate__per {
-    font-size: 1rem;
-    font-weight: 700;
-    letter-spacing: 0;
-    color: var(--color-text-muted);
-  }
-  /* The disclosure: subordinate fine print directly under the premium. */
-  .rate__note {
-    margin-top: var(--space-1) !important;
-    font-size: 0.6875rem;
-    font-weight: 400;
-    line-height: 1.3;
-    color: var(--color-text-muted);
+  .pc__dot {
+    color: var(--pc-gold);
   }
 
-  /* The one control: a small, quiet Pause/Play button in the corner (a full
-     44px target; the visible icon is small). */
+  /* Checklists: left-aligned entries in a centered group, gold checks. */
+  .pc__checks {
+    display: grid;
+    gap: 0.1rem 0.875rem;
+    justify-content: center;
+    text-align: left;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--color-text);
+  }
+  .pc__checks li {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    white-space: nowrap;
+  }
+  .pc__checks :global(.pc__ck) {
+    flex: none;
+    width: 11px;
+    height: 11px;
+    color: var(--pc-gold);
+  }
+  .pc__checks--2 {
+    grid-template-columns: auto auto;
+    grid-template-rows: repeat(3, auto);
+    grid-auto-flow: column;
+  }
+  .pc__checks--4rows {
+    grid-template-rows: repeat(4, auto);
+  }
+  .pc__checks--cols {
+    grid-template-columns: repeat(3, auto);
+    grid-template-rows: repeat(5, auto);
+    grid-auto-flow: column;
+    gap: 0 0.875rem;
+    font-size: 0.75rem;
+  }
+
+  /* Price shopping: the number is the focal point. */
+  .pc__shop {
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--color-text);
+    text-wrap: balance;
+  }
+  .pc__num {
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    color: var(--color-primary);
+    vertical-align: -0.12em;
+    padding-inline: 0.15rem;
+  }
+  .pc__icons {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 0.1rem 1.5rem;
+    justify-content: center;
+  }
+  .pc__icons li,
+  .pc__gen li {
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--color-text);
+    white-space: nowrap;
+  }
+  .pc__icon {
+    display: inline-flex;
+    flex: none;
+    color: var(--pc-gold);
+  }
+  .pc__icon :global(svg) {
+    width: 14px;
+    height: 14px;
+  }
+
+  /* Ages: two ranges side by side with a thin gold divider. */
+  .pc__ages {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+  .pc__ages p {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+  .pc__ages p + p {
+    border-left: 1px solid var(--pc-gold);
+  }
+  .pc__kicker {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: var(--color-text-muted);
+  }
+  .pc__age {
+    font-size: 1.375rem;
+    font-weight: 800;
+    line-height: 1.05;
+    white-space: nowrap;
+  }
+  .pc__gen {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0 0.4rem;
+    width: 100%;
+  }
+  .pc__gen li {
+    flex-direction: column;
+    gap: 0.1rem;
+    white-space: normal;
+    line-height: 1.15;
+  }
+
+  /* Logos: one optical size per cell, never stretched. */
+  .pc__logos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.25rem 1rem;
+    align-items: center;
+    width: 100%;
+  }
+  .pc__logos li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 1.75rem;
+  }
+  .pc__logos img {
+    max-width: 100%;
+    max-height: 1.3rem;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+  .pc__logos li:nth-child(2) img,
+  .pc__logos li:nth-child(4) img {
+    max-height: 1.6rem;
+  }
+  .pc__logos li:nth-child(5) img {
+    max-height: 1.75rem;
+  }
+  .pc__logos li:nth-child(6) img {
+    max-height: 1.5rem;
+  }
+
+  /* Pause/Play: the original small corner button (full 44px target). */
   .rate__toggle {
     position: absolute;
     top: 0;
@@ -328,41 +519,76 @@ import { rateExamples } from '@/lib/home/content';
     display: block;
   }
 
-  /* Narrow phones: a slimmer photo, less padding and slightly smaller
-     product and amount lines, so each stays on one line where it can. */
-  @media (max-width: 29.99rem) {
-    .rate__coverage {
-      font-size: 1rem;
+  /* Phone-width cards (under 448px): tighter type and grids. */
+  @container (max-width: 27.9rem) {
+    .pc {
+      padding-inline: 0.625rem;
     }
-    .rate__item {
-      grid-template-columns: 5rem minmax(0, 1fr);
+    .pc__head {
+      font-size: 0.875rem;
     }
-    .rate__body {
-      padding-right: var(--space-3);
+    .pc__checks {
+      font-size: 0.6875rem;
+      column-gap: 0.6rem;
+      width: 100%;
+    }
+    .pc__checks--2 {
+      grid-template-columns: repeat(2, minmax(0, max-content));
+    }
+    .pc__checks--cols {
+      grid-template-columns: repeat(3, minmax(0, max-content));
+      font-size: 0.6875rem;
+      column-gap: 0.5rem;
+    }
+    .pc__checks li {
+      align-items: flex-start;
+      white-space: normal;
+      line-height: 1.15;
+    }
+    .pc__checks :global(.pc__ck) {
+      margin-top: 0.1em;
+    }
+    .pc__close {
+      font-size: 0.75rem;
+    }
+    .pc__icons {
+      column-gap: 1rem;
+      row-gap: 0.15rem;
+    }
+    .pc__icons li,
+    .pc__gen li {
+      font-size: 0.6875rem;
+    }
+    .pc__shop {
+      font-size: 0.8125rem;
+    }
+    .pc__num {
+      font-size: 1.5rem;
+    }
+    .pc__age {
+      font-size: 1.125rem;
+    }
+    .pc__logos {
+      column-gap: 0.6rem;
     }
   }
-  /* Very narrow phones (320px): a smaller photo and premium. */
-  @media (max-width: 22rem) {
-    .rate__item {
-      grid-template-columns: 4.5rem minmax(0, 1fr);
+  /* The narrowest phones (cards under 22.5rem): tighter vertical rhythm. */
+  @container (max-width: 22.4rem) {
+    .pc {
+      padding-block: 0.3rem;
     }
-    .rate__product {
-      font-size: 0.9375rem;
-      letter-spacing: 0.01em;
+    .pc__head {
+      font-size: 0.8125rem;
+      line-height: 1.15;
     }
-    .rate__premium {
-      font-size: 1.75rem;
+    .pc__checks {
+      row-gap: 0;
     }
-  }
-  @media (min-width: 48rem) {
-    .rate__item {
-      grid-template-columns: 8rem minmax(0, 1fr);
+    .pc__checks li {
+      line-height: 1.1;
     }
-    .rate__body {
-      padding: var(--space-4) var(--space-6);
-    }
-    .rate__premium {
-      font-size: 2.25rem;
+    .pc__close {
+      font-size: 0.6875rem;
     }
   }
 </style>
