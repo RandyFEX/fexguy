@@ -75,26 +75,65 @@ const disclaimer = footerDisclaimer(notes);
     gap: var(--space-4) var(--space-6);
     grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr));
   }
-  /* Footer book link V1.0: four even columns on desktop (address, phone, legal links, book). */
+  /* Footer book promotion V1.1: four columns on desktop (address, phone, legal links, book);
+     the book card's column is wider so its text and button fit without crowding. */
   @media (min-width: 64rem) {
     .site-footer__cols {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr) minmax(0, 0.8fr) minmax(0, 1.4fr);
     }
   }
+  /* Footer book promotion V1.1: dark green card, thin gold border, angled cover, gold CTA. */
   .site-footer__cols :global(a.site-footer__book) {
     display: flex;
     align-items: center;
-    gap: var(--space-3);
-    padding-block: 0;
-    color: inherit;
-    line-height: 1.3;
+    gap: var(--space-4);
+    padding: var(--space-4) var(--space-4) var(--space-4) var(--space-6);
+    max-width: 22rem;
+    background: var(--color-primary);
+    border: 1px solid #d4aa5a;
+    border-radius: var(--radius);
+    color: #fff;
+    text-decoration: none;
+    line-height: 1.2;
   }
-  .site-footer__cols :global(.site-footer__book img) {
+  .site-footer__cols :global(.site-footer__book-cover) {
     flex: none;
-    width: 3.5rem;
+    width: 4.25rem;
     height: auto;
-    border-radius: 3px;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+    border-radius: 2px;
+    transform: rotate(-5deg);
+    box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.12);
+  }
+  .site-footer__cols :global(.site-footer__book-text) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2);
+    min-width: 0;
+  }
+  .site-footer__cols :global(.site-footer__book-label) {
+    color: #d4aa5a;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+  .site-footer__cols :global(.site-footer__book-head) {
+    color: #fff;
+    font-size: 1.0625rem;
+    font-weight: 800;
+  }
+  .site-footer__cols :global(.site-footer__book-cta) {
+    display: inline-block;
+    padding: 0.4rem 0.75rem;
+    background: #d4aa5a;
+    color: var(--color-primary);
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .site-footer__cols :global(a.site-footer__book:hover .site-footer__book-cta) {
+    filter: brightness(1.08);
   }
   .site-footer__cols :global(p) {
     margin: 0;
