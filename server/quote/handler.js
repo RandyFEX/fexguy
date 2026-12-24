@@ -20,7 +20,7 @@
 // it is. Personal data never goes into logs, URLs or analytics.
 
 import { createHmac, randomUUID } from 'node:crypto';
-import { CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSION_GET_RATES, CONSENT_VERSIONS, QUESTIONNAIRE_CONSENT_TEXT, QUESTIONNAIRE_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS, SMS_CONSENT_WINDOW_SECONDS, SMS_ACCESS_CONSENT_SOURCE, SMS_ACCESS_CONSENT_TEXT, SMS_ACCESS_PRESENTATION_VERSION } from './consent.js';
+import { CONTACT_CONSENT_TEXT, CONTACT_CONSENT_VERSION, CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSION_GET_RATES, CONSENT_VERSIONS, QUESTIONNAIRE_CONSENT_TEXT, QUESTIONNAIRE_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS, SMS_CONSENT_WINDOW_SECONDS, SMS_ACCESS_CONSENT_SOURCE, SMS_ACCESS_CONSENT_TEXT, SMS_ACCESS_PRESENTATION_VERSION } from './consent.js';
 import { firstNameOf, isValidName } from './name.js';
 import { toE164US } from './phone.js';
 import { APPLICATION_TAG, COVERAGE_FIELD_KEY, FUNNEL_URL_FIELD_KEY, PREMIUM_FIELD_KEY, RATE_FIELD_COVERAGE, crmContact, crmSource, displayedCoverage, funnelSource, funnelUrl, sendApplicationToCrm, sendCoverageToCrm, sendLeadToCrm } from './crm.js';
@@ -34,7 +34,7 @@ import { applicationLines, parseApplication } from './application.js';
 import { STATE_ABBR, commentRates, commentsSummary } from './comments.js';
 import { deliverLeadToDbga } from './dbga.js';
 import { PROPOSAL_TEXTING, proposalApplicant, proposalOffered, renderProposal } from './proposal.js';
-import { applicationHealth, deferLeadToDialer, deliverLeadToDialer, dialerConfigured, dialerEligible, queueDialerUpdate, queueSmsConsent, releaseDeferredLead } from './dialer.js';
+import { applicationHealth, deferLeadToDialer, deliverLeadToDialer, dialerConfigured, dialerPayload, postToDialer, dialerEligible, queueDialerUpdate, queueSmsConsent, releaseDeferredLead } from './dialer.js';
 
 /** Direct preview access (preview/local only): the one fixed sample record and its quote. */
 export const PREVIEW_SAMPLE_LEAD = '00000000-0000-4000-8000-000000000000';
@@ -70,6 +70,8 @@ const SOURCE_KEYS = ['page', 'landingPage', 'trafficSource', 'referrer', 'utmSou
 const ENTRY_LABELS = { 'article-sidebar': 'Article sidebar', direct: 'Direct funnel entry', campaign: 'Campaign' };
 // V3.7: the funnel's own phone number (Randy's advertising number on /free-quote/).
 const FUNNEL_PHONE = '888-656-4648';
+// Contact Randy form: the site's main number (Phone rule; 888-656-4648 is only for the funnel and ad pages).
+const CONTACT_PHONE = '888-862-9456';
 
 /** @param {number} status @param {Record<string, unknown>} body @param {Record<string, string>} [headers] */
 function json(status, body, headers = {}) {
@@ -347,6 +349,111 @@ export async function handleQuote(request, env, deps) {
       const leadConversion = !test && !/^\s*test\b/i.test(firstName) && (await store.once(leadId, 'conversion'));
       await store.event(leadId, { at: iso, type: 'lead-accepted', conversion: leadConversion });
       return json(200, { status: 'verified', lead: leadId, quote, testMode: test, leadConversion, expiresAt: exp }, { 'Set-Cookie': setCookie(sign(key, { sid, lid: leadId, exp })) });
+    }
+
+    // Contact Randy form V1.2 (Randy, December 2026; /about/): First Name, Last Name, Email Address and Mobile
+    // Number (the quote contact step's fields), STEP 1: REQUEST RANDY CONTACT ME. The lead is saved at once and
+    // delivered to the Funeral Funds Dialer (source "Website - Policy Review" from the policy review ad, otherwise
+    // "Website - Contact Randy"); with the SMS box unchecked it is held for the 5-second consent window, exactly like
+    // the quote form, and `contact-sms` records the decision on the same lead. No quote, no Agent CRM (its quote tag
+    // starts the rate text workflow), no DBGA (needs state and gender), no conversion, no quote session.
+    case 'contact': {
+      const givenName = clean(body.givenName, 30).replace(/\s+/g, ' ');
+      const lastName = clean(body.lastName, 30).replace(/\s+/g, ' ');
+      if (!isValidName(givenName)) return json(400, { status: 'bad-request', field: 'first', message: 'Please enter your first name.' });
+      if (!isValidName(lastName)) return json(400, { status: 'bad-request', field: 'last', message: 'Please enter your last name.' });
+      const phone = toE164US(body.phone);
+      if (!phone) return json(400, { status: 'bad-request', field: 'phone', message: 'Please enter a valid 10-digit US mobile number.' });
+      const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : '';
+      if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json(400, { status: 'bad-request', field: 'email', message: 'Please enter a valid email address.' });
+      if (body.consentVersion !== CONTACT_CONSENT_VERSION) return bad('Please reload the page and try again.');
+      const smsGiven = body.smsConsent === true;
+      if (smsGiven && body.smsConsentVersion !== SMS_CONSENT_VERSION) return bad('Please reload the page and try again.');
+      const smsWindow = !smsGiven && body.smsWindow === true;
+      const phoneHash = hash(`phone:${phone}`);
+      const over = test ? 0 : await store.limit([
+        { key: `ip:h:${ipHash}:${Math.floor(now / HOUR)}`, limit: SUBMIT_LIMITS.ipHour, windowMs: HOUR },
+        { key: `ip:d:${ipHash}:${Math.floor(now / DAY)}`, limit: SUBMIT_LIMITS.ipDay, windowMs: DAY },
+        { key: `ph:h:${phoneHash}:${Math.floor(now / HOUR)}`, limit: SUBMIT_LIMITS.phoneHour, windowMs: HOUR },
+        { key: `ph:d:${phoneHash}:${Math.floor(now / DAY)}`, limit: SUBMIT_LIMITS.phoneDay, windowMs: DAY },
+      ]);
+      if (over) return json(429, { status: 'rate-limited', message: `Too many requests. Please try again later or call ${CONTACT_PHONE}.` }, { 'Retry-After': '3600' });
+      const source = parseSource(body.source);
+      const policyReview = source.leadIntent === 'policy-review';
+      const fields = {
+        mode: test ? 'test' : 'direct',
+        ...(ownerTest ? { ownerTest: true } : {}),
+        firstName: `${givenName} ${lastName}`,
+        givenName,
+        lastName,
+        phone,
+        email,
+        submittedAt: iso,
+        contactRequest: policyReview ? 'policy-review' : 'general',
+        consent: {
+          given: true,
+          method: CONSENT_METHOD,
+          action: 'clicked REQUEST RANDY CONTACT ME (disclosure shown under the button)',
+          at: iso,
+          version: CONTACT_CONSENT_VERSION,
+          text: CONTACT_CONSENT_TEXT,
+          sms: { given: smsGiven, method: 'checkbox', at: smsGiven ? iso : null, version: SMS_CONSENT_VERSION, text: SMS_CONSENT_TEXT, presentation: SMS_PRESENTATION_VERSION },
+        },
+        verification: { status: 'not-required', phoneVerified: false, provider: 'none', verifiedAt: null },
+        source,
+        funnel: 'contact',
+        entryUrl: 'https://funeralfunds.com/about/',
+        client: { ip: clientIp(request), userAgent: clean(request.headers.get('user-agent'), 400) },
+      };
+      // A retry after a failed delivery re-sends the same lead (never a duplicate).
+      const retryId = typeof body.retry === 'string' && /^[0-9a-f-]{36}$/.test(body.retry) ? body.retry : null;
+      const previous = retryId ? await store.getLead(retryId) : null;
+      const reuse = previous && previous.funnel === 'contact' && previous.phone === phone && previous.accepted !== true;
+      const leadId = reuse ? retryId : randomUUID();
+      const record = reuse
+        ? { ...previous, ...fields, firstSubmittedAt: previous.firstSubmittedAt ?? previous.submittedAt, attempts: (previous.attempts ?? 1) + 1 }
+        : { leadId, ...fields, attempts: 1, crm: { delivered: false, skipped: 'contact-form' } };
+      await store.putLead(leadId, record);
+      if (!reuse) await store.indexPhone(phoneHash, leadId);
+      await store.event(leadId, { at: iso, type: reuse ? 'contact-resubmitted' : 'contact-submitted', form: 'contact-randy', attempt: record.attempts });
+      if (!test || (dialerConfigured(env) && dialerEligible(record, true))) {
+        if (smsWindow) await deferLeadToDialer(env, store, record, null, iso, test, SMS_DEFER_MS, deps.fetchImpl).catch(() => null);
+        else await deliverLeadToDialer(env, store, record, null, iso, test, deps.fetchImpl).catch(() => null);
+      }
+      const dialerHas = ['delivered', 'duplicate'].includes(record.dialer?.status) || record.dialer?.queued === true;
+      if (test || dialerHas) record.accepted = true;
+      await store.putLead(leadId, record);
+      if (!record.accepted)
+        return json(502, { status: 'delivery-failed', lead: leadId, message: `We could not send your request just now. Please try again, or call ${CONTACT_PHONE}.` });
+      return json(200, { status: 'ok', lead: leadId, token: hash(`contact:${leadId}`), testMode: test, dialer: record.dialer?.status ?? (record.dialer?.queued ? 'queued' : null) });
+    }
+    // The optional STEP 2 box after REQUEST RANDY CONTACT ME: recorded on the same lead (never a new one).
+    case 'contact-sms': {
+      const leadId = typeof body.lead === 'string' && /^[0-9a-f-]{36}$/.test(body.lead) ? body.lead : '';
+      if (!leadId || typeof body.token !== 'string' || body.token !== hash(`contact:${leadId}`) || typeof body.given !== 'boolean') return bad();
+      const record = await store.getLead(leadId);
+      if (!record?.consent?.sms || record.funnel !== 'contact') return bad();
+      if (body.given && record.consent.sms.given !== true) {
+        record.consent.sms = { ...record.consent.sms, given: true, at: iso, timing: `checked within the ${SMS_CONSENT_WINDOW_SECONDS}-second consent window after REQUEST RANDY CONTACT ME` };
+        await store.putLead(leadId, record);
+        await store.event(leadId, { at: iso, type: 'sms-consent-given', window: true }).catch(() => {});
+      }
+      // Speed to lead: the held lead goes to the dialer now, with the decision (the recovery run retries a failure).
+      let released = false;
+      const item = record.dialer?.status === 'deferred' ? await store.outboxGet(leadId).catch(() => null) : null;
+      if (item?.kind === 'lead' && item.deferred && !((item.attempts ?? 0) > 0)) {
+        const payload = dialerPayload(record, null);
+        const r = await postToDialer(env, payload, leadId, deps.fetchImpl).catch(() => ({ status: 'failed' }));
+        if (r.status === 'delivered' || r.status === 'duplicate') {
+          await store.outboxSave({ ...item, payload, attempts: 1, status: r.status, lastAttemptAt: iso, deliveredAt: iso }, 'done').catch(() => {});
+          record.dialer = { ...r, at: iso, attempts: 1, auto: true };
+          await store.putLead(leadId, record);
+          await store.event(leadId, { at: iso, type: `dialer-${r.status}`, http: /** @type {any} */ (r).http ?? null }).catch(() => {});
+          released = true;
+        } else released = await releaseDeferredLead(store, record).catch(() => false);
+      }
+      if (body.given) await queueSmsConsent(env, store, record, test).catch(() => false);
+      return json(200, { status: 'ok', given: record.consent.sms.given === true, released, dialer: record.dialer?.status ?? null });
     }
 
     case 'session': {

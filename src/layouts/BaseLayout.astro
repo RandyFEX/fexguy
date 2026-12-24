@@ -84,6 +84,8 @@ const { layout = 'default', stickyCall = true, preFooter = true, bodyClass, phon
       import '@/scripts/tracking';
       import '@/scripts/quote-form';
       import '@/scripts/lead-form';
+      // Contact Randy form V1.2 (/about/): loaded only where the form is.
+      if (document.querySelector('[data-contact-randy]')) import('@/scripts/contact-randy');
     </script>
     <script>
       import '@/scripts/scroll-tables';

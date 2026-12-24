@@ -26,6 +26,8 @@ source: "live"
 
 <figure class="randy-portrait"><img fetchpriority="high" decoding="async" loading="eager" width="500" height="500" src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png" alt="Randy VanderVaate"></figure>
 
+<div data-contact-randy></div>
+
 <h2><strong>Services I Provide</strong></h2>
 
 <p>Final Expense Life Insurance<br>Term Life Insurance<br>Mortgage Protection Life Insurance</p>

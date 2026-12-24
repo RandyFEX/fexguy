@@ -62,8 +62,11 @@ export function dialerPayload(record, displayed = null) {
     state: STATE_ABBR[record.state] ?? record.state,
     // Facebook (/get-rates/) or Website (/free-quote/); Policy Review CTA V1.0: "Website - Policy Review"
     // (dialer workflows match sources by substring, so "Website" routing still applies).
-    source: src.leadIntent === 'policy-review' ? `${funnelSource(record)} - Policy Review` : funnelSource(record),
+    source: src.leadIntent === 'policy-review' ? `${funnelSource(record)} - Policy Review` : record.funnel === 'contact' ? 'Website - Contact Randy' : funnelSource(record),
     leadIntent: src.leadIntent,
+    // Contact Randy form V1.2 (/about/): what was requested (kept by the dialer with the original submission).
+    contactRequest: record.funnel === 'contact' ? (src.leadIntent === 'policy-review' ? 'REQUEST: FREE POLICY REVIEW (already has life insurance)' : 'General contact request (About page form)') : undefined,
+    originArticle: src.originUrl,
     campaign: src.utmCampaign,
     utm_source: src.utmSource,
     utm_medium: src.utmMedium,

@@ -61,7 +61,33 @@ export function rememberPolicyReviewEntry(): string {
   save({ type: 'article-sidebar', title, url: `${location.origin}${location.pathname}`, intent: 'policy-review', at: new Date().toISOString() });
   const q = new URLSearchParams({ entry: 'policy-review', origin: location.pathname });
   for (const [k, v] of new URLSearchParams(location.search)) if (UTM_RE.test(k) && v) q.set(k, v.slice(0, 200));
-  return `/free-quote/?${q}`;
+  return `/about/?${q}#contact-randy`;
+}
+
+/** Contact Randy form V1.2 (/about/), once on load: the policy review ad's record (or the article from the URL), else a
+ *  direct visit; the entry/origin parameters are removed from the address bar. */
+export function readContactEntry(): QuoteEntry {
+  const params = new URLSearchParams(location.search);
+  const origin = params.get('origin') ?? '';
+  const stored = load();
+  const now = new Date().toISOString();
+  let entry: QuoteEntry;
+  if (params.get('entry') === 'policy-review') {
+    entry = stored?.intent === 'policy-review' && (!PATH_RE.test(origin) || pathOf(stored.url) === origin)
+      ? stored
+      : { type: 'article-sidebar', ...(PATH_RE.test(origin) ? { url: `${location.origin}${origin}` } : {}), intent: 'policy-review', at: now };
+    save(entry);
+    params.delete('entry');
+    params.delete('origin');
+    const rest = params.toString();
+    try {
+      history.replaceState(history.state, '', `${location.pathname}${rest ? `?${rest}` : ''}${location.hash}`);
+    } catch {}
+  } else {
+    // A direct About page visit is a general contact request, whatever this tab did before.
+    entry = { type: 'direct', at: now };
+  }
+  return entry;
 }
 
 /** The funnel page, once on load: the visit's entry record and the gender to preselect. */
