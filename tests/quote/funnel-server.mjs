@@ -34,7 +34,7 @@ const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
 // ownerTest: a password (OWNER_TEST_PASSWORD) is configured and /test/ is served, as on
 // production with FUNNEL_TEST_PASSWORD (tests/quote/owner-test.browser.mjs).
 export const OWNER_TEST_PASSWORD = 'local test password only';
-export async function startFunnelServer({ production = false, videoIntro = false, datasets = null, ownerTest = false, comparison = null } = {}) {
+export async function startFunnelServer({ production = false, videoIntro = false, datasets = null, ownerTest = false, comparison = null, dialer = false } = {}) {
   // V3.3: a fake Agent CRM for production runs (srv.crm.down = true makes it fail).
   // V1.4: it also keeps the contact's Comments field (fieldKey contact.comments).
   const crm = { down: false, calls: [], comments: '' };
@@ -43,6 +43,8 @@ export async function startFunnelServer({ production = false, videoIntro = false
     const method = init.method ?? 'POST';
     crm.calls.push({ url: u, method, body: init.body ? JSON.parse(init.body) : null });
     if (crm.down) return Response.json({ message: 'unavailable' }, { status: 503 });
+    // Contact Randy form test: a fake Funeral Funds Dialer intake (dialer: true).
+    if (u.startsWith('https://dialer.test/')) return Response.json({ ok: true, id: `dl-${crm.calls.length}` }, { status: 202 });
     if (u.endsWith('/contacts/upsert')) return Response.json({ new: true, contact: { id: 'fake-contact' } });
     if (method === 'GET' && u.includes('/customFields')) return Response.json({ customFields: [{ id: 'cf-other', fieldKey: 'contact.age' }, { id: 'cf-comments', fieldKey: 'contact.comments' }] });
     if (method === 'GET' && u.endsWith('/contacts/fake-contact')) return Response.json({ contact: { id: 'fake-contact', customFields: [{ id: 'cf-comments', value: crm.comments }] } });
@@ -61,7 +63,7 @@ export async function startFunnelServer({ production = false, videoIntro = false
       qs.push({ id: `aetna-${sec.slice(-1).toLowerCase()}${i}`, carrierId: 'aetna', section: sec, number: String(i), text: `TEST ONLY ${sec} question ${i}?`, yes: { rule }, no: { classification: 'none', explanation: 'No effect.' }, search: { direct: [concept], related: [] } });
   await redis.store.set('hqs:questions:preview', JSON.stringify({ format: 1, target: 'preview', publishedAt: 't', total: qs.length, complete: false, questions: qs }));
   const engine = createEngine(datasets ?? loadDatasets());
-  const env = { HEALTH_SEARCH_SECRET: 'x'.repeat(40), QUOTE_SESSION_SECRET: 'y'.repeat(40), ...(production ? { VERCEL_ENV: 'production', AGENT_CRM_TOKEN: 'fake-token', AGENT_CRM_LOCATION_ID: 'fake-location' } : {}), ...(ownerTest ? { FUNNEL_TEST_PASSWORD: OWNER_TEST_PASSWORD } : {}) };
+  const env = { HEALTH_SEARCH_SECRET: 'x'.repeat(40), QUOTE_SESSION_SECRET: 'y'.repeat(40), ...(production ? { VERCEL_ENV: 'production', AGENT_CRM_TOKEN: 'fake-token', AGENT_CRM_LOCATION_ID: 'fake-location' } : {}), ...(ownerTest ? { FUNNEL_TEST_PASSWORD: OWNER_TEST_PASSWORD } : {}), ...(dialer ? { FFD_LEAD_INTAKE_URL: 'https://dialer.test/api/leads/intake', FFD_LEAD_INTAKE_SIGNING_SECRET: 'z'.repeat(40) } : {}) };
   const store = quoteStore(redis.store, env);
   const testStore = quoteStore(redis.store, env, { ns: TEST_NAMESPACE, leadTtlMs: TEST_LEAD_TTL_MS });
   const getEngine = async () => ({ engine, publishedAt: 'local' });

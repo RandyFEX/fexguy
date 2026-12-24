@@ -22,9 +22,11 @@ source: "live"
 
 <p>As an independent life insurance broker, I compare coverage from multiple A-rated insurance companies to find my clients the lowest-cost coverage they qualify for.</p>
 
-<p>MY LICENSE NUMBERS<br>MY MEDIA, FEATURED PUBLICATIONS &amp; ARTICLES</p>
+<p><a href="/licenses/" target="_blank" rel="noopener">MY LICENSE NUMBERS</a><br><a href="/randy-vandervaate/" target="_blank" rel="noopener">MY MEDIA, FEATURED PUBLICATIONS &amp; ARTICLES</a></p>
 
 <figure class="randy-portrait"><img fetchpriority="high" decoding="async" loading="eager" width="500" height="500" src="/wp-content/uploads/2025/11/RANDY-CIRCLE-IMAGE-SMALL.png" alt="Randy VanderVaate"></figure>
+
+<div data-contact-randy></div>
 
 <h2><strong>Services I Provide</strong></h2>
 
