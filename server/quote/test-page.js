@@ -100,8 +100,9 @@ const hubPage = (env = /** @type {Record<string, string | undefined>} */ ({}), r
     'Funnel Test Mode',
     `<h1>Funnel Test Mode</h1>
 <p>This browser is in test mode for ${TEST_DAYS} days. Choose a quote funnel:</p>
-<a class="go" href="/test/get-rates/">Test /get-rates/ (approved V2.7 sequence)</a>
-<a class="go" href="/free-quote/">Test /free-quote/</a>
+<a class="go" href="/free-quote/">Test Live Website Quote Funnel (/free-quote/)</a>
+<a class="go" href="/get-rates/">Test Live Facebook Quote Funnel (/get-rates/)</a>
+<a class="go" href="/test/get-rates/">Test V2.7 Inbound Pricing Funnel (/test/get-rates/)</a>
 <a class="go" href="/apply/">Test /apply/ without a quote (direct visit)</a>
 <p class="note">To test the application from a quote: open /get-rates/ or /free-quote/, get the three rates, then tap APPLY NOW - 10 EASY QUESTIONS. After SUBMIT MY ANSWERS the page shows the Agent CRM update it would make (nothing is sent).</p>
 <p class="note">These buttons open the real, current funnel pages with the live rates. While this browser is in test mode:</p>
