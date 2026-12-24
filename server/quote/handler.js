@@ -202,8 +202,8 @@ export async function handleQuote(request, env, deps) {
       if (!quote) return bad();
       // V3.8: no checkbox. Clicking SEE MY RATES under the disclosure is the
       // consent; the page must have shown the current disclosure version.
-      // Inbound V2.7 owner test page (/test/get-rates/): its v13 disclosure is accepted only in owner test mode.
-      const consentVersion = ownerTest && body.consentVersion === CONSENT_VERSION_GET_RATES && parseFunnel(body.funnel) === 'get-rates' ? CONSENT_VERSION_GET_RATES : CONSENT_VERSION;
+      // Inbound V2.7 (/get-rates/ and the owner test page /test/get-rates/): the page shows the v13 disclosure.
+      const consentVersion = body.consentVersion === CONSENT_VERSION_GET_RATES && parseFunnel(body.funnel) === 'get-rates' ? CONSENT_VERSION_GET_RATES : CONSENT_VERSION;
       if (body.consentVersion !== consentVersion) return bad('Please reload the page and try again.');
       // V13.4: SMS consent only from the optional checkbox, and only with the wording this page showed.
       const smsGiven = body.smsConsent === true;
