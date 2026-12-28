@@ -28,12 +28,24 @@ function init(root: HTMLElement) {
   const done = root.querySelector<HTMLElement>('[data-cr-done]')!;
   const WINDOW_MS = Math.max(0, Number(root.dataset.smsWindow ?? 5)) * 1000;
   const entry = readContactEntry();
+  // Future Follow-Up Request V2.0 (/future/): one of the fourteen interval buttons must be selected (one click).
+  const future = root.dataset.form === 'future';
+  const picks = [...root.querySelectorAll<HTMLButtonElement>('[data-fu-pick]')];
+  const pickError = root.querySelector<HTMLElement>('#cr-followUp-error');
+  let followUp = '';
+  for (const b of picks)
+    b.addEventListener('click', () => {
+      followUp = b.dataset.fuPick ?? '';
+      for (const o of picks) o.setAttribute('aria-pressed', o === b ? 'true' : 'false');
+      if (pickError) { pickError.textContent = ''; pickError.hidden = true; }
+      updateArrow();
+    });
   // Arriving from the policy review ad: the form in view.
   if (location.hash === '#contact-randy') requestAnimationFrame(() => root.scrollIntoView({ block: 'start' }));
 
   const clean = (v: string) => v.trim().replace(/\s+/g, ' ');
   const phoneOk = (v: string) => toE164US(v) !== null;
-  const valid = () => isValidName(clean(first.value)) && isValidName(clean(last.value)) && phoneOk(phone.value) && email.value.trim() !== '' && email.checkValidity();
+  const valid = () => isValidName(clean(first.value)) && isValidName(clean(last.value)) && phoneOk(phone.value) && email.value.trim() !== '' && email.checkValidity() && (!future || followUp !== '');
   const fieldError = (input: HTMLInputElement, msg: string) => {
     const p = root.querySelector<HTMLElement>(`#${input.id}-error`)!;
     p.textContent = msg;
@@ -87,7 +99,7 @@ function init(root: HTMLElement) {
   let submitting = false;
   let windowDone: ((given: boolean) => void) | null = null;
   let retryLead = '';
-  const updateArrow = () => { if (!windowDone && !submitting) setArrow(valid() ? 'cta' : 'none'); };
+  function updateArrow() { if (!windowDone && !submitting) setArrow(valid() ? 'cta' : 'none'); }
   form.addEventListener('input', updateArrow);
   form.addEventListener('change', updateArrow);
 
@@ -143,6 +155,10 @@ function init(root: HTMLElement) {
     if (!okLast) return last.focus();
     if (!okEmail) return email.focus();
     if (!okPhone) return phone.focus();
+    if (future && !followUp) {
+      if (pickError) { pickError.textContent = 'Please choose when you would like me to follow up.'; pickError.hidden = false; }
+      return picks[0]?.focus();
+    }
     submitting = true;
     submit.disabled = true;
     setStatus('Sending your request…');
@@ -153,6 +169,7 @@ function init(root: HTMLElement) {
       action: 'contact', givenName, lastName, email: mail, phone: phone.value.trim(),
       consentVersion: root.dataset.consentVersion, smsConsent: smsBox.checked, smsConsentVersion: root.dataset.smsConsentVersion,
       ...(smsWindow ? { smsWindow: true } : {}), source: source(), ...(retryLead ? { retry: retryLead } : {}),
+      ...(future ? { form: 'future', followUp } : {}),
     });
     submitting = false;
     submit.disabled = false;
@@ -177,6 +194,8 @@ function init(root: HTMLElement) {
       const rec = api({ action: 'contact-sms', lead: body.lead, token: body.token, given }).catch(() => null);
       await Promise.race([rec, new Promise((r) => setTimeout(r, 2500))]);
     }
+    const dateEl = done.querySelector<HTMLElement>('[data-fu-date]');
+    if (dateEl) dateEl.textContent = String(body.followUp?.dateLabel ?? '');
     form.hidden = true;
     done.hidden = false;
     done.focus({ preventScroll: true });
