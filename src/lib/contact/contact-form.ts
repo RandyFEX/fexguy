@@ -4,7 +4,8 @@
 // Number), its two-step split button (STEP 1: CLICK HERE / REQUEST RANDY CONTACT ME, green; STEP 2: CHECK HERE /
 // the optional TEXT ME box, unchecked), its curved arrow and its consent text (only the button name adapted).
 // Script: src/scripts/contact-randy.ts. Server: POST /api/quote/ actions contact and contact-sms.
-import { CONTACT_CONSENT_DISCLOSURE, CONTACT_CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_CONSENT_VERSION, SMS_CONSENT_WINDOW_SECONDS, SMS_DISCLOSURE_TEXT } from '../../../server/quote/consent.js';
+import { FOLLOW_UP_INTERVALS } from '../../../server/quote/followup.js';
+import { CONTACT_CONSENT_DISCLOSURE, CONTACT_CONSENT_VERSION, FUTURE_CONSENT_DISCLOSURE, FUTURE_CONSENT_VERSION, SMS_CONSENT_LABEL, SMS_CONSENT_VERSION, SMS_CONSENT_WINDOW_SECONDS, SMS_DISCLOSURE_TEXT } from '../../../server/quote/consent.js';
 
 const field = (id: string, label: string, attrs: string) =>
   `<div class="cr-field"><label class="cr-label" for="cr-${id}">${label}</label><input class="cr-input" id="cr-${id}" ${attrs} required aria-describedby="cr-${id}-error" /><p class="cr-error" id="cr-${id}-error" hidden></p></div>`;
@@ -61,13 +62,37 @@ const CSS = `
 .cr a.cr__call:hover{filter:brightness(.9);color:var(--color-on-cta)}
 `.replace(/\n/g, '');
 
-export function contactFormHtml(): string {
+// Future Follow-Up Request V2.0 (Randy, December 2026): /future/ uses this form with the fourteen follow-up buttons
+// under the fields, the orange STEP 1 (REQUEST FOLLOW-UP, as on the /get-rates/ quote funnel) and its own disclosure.
+const FUTURE_CSS = `
+.cr.cr--future{margin:0}
+.cr--future .qf-split__left{background:var(--color-cta);color:var(--color-on-cta)}
+.cr--future .fu{margin:0 0 var(--space-4);padding:0;border:0;min-width:0}
+.cr--future .fu__legend{display:block;width:100%;margin:0 0 var(--space-2);padding:0;text-align:center;font-weight:900;font-size:1.1875rem;color:var(--color-primary)}
+.cr--future .fu__row{display:flex;flex-wrap:wrap;justify-content:center;gap:.375rem}
+.cr--future .fu__row+.fu__row{margin-top:.5rem}
+.cr--future .fu__btn{flex:0 0 calc((100% - 3 * .375rem) / 4);min-width:0;min-height:2.75rem;margin:0;padding:0;border:1px solid rgba(23,63,53,.35);border-radius:.375rem;color:#173f35;font:inherit;font-weight:800;font-size:clamp(.75rem,3.6vw,.9375rem);line-height:1;white-space:nowrap;cursor:pointer}
+.cr--future .fu__btn[data-kind='day']{background:#d4dfd5}
+.cr--future .fu__btn[data-kind='week']{background:#eaddc4}
+.cr--future .fu__btn:hover{filter:brightness(.95)}
+.cr--future .fu__btn[aria-pressed='true']{background:#173f35;border-color:#173f35;color:#fff}
+.cr--future .fu__btn:focus-visible{outline:3px solid var(--color-focus,#173f35);outline-offset:2px}
+@media (min-width:36rem){.cr--future .fu__btn{flex-basis:calc((100% - 6 * .375rem) / 7);font-size:.9375rem}}
+`.replace(/\n/g, '');
+
+const intervalRow = (kind: 'day' | 'week') =>
+  `<div class="fu__row">` +
+  FOLLOW_UP_INTERVALS.filter((x) => x.kind === kind).map((x) => `<button type="button" class="fu__btn" data-kind="${kind}" data-fu-pick="${x.id}" aria-pressed="false">${x.label}</button>`).join('') +
+  `</div>`;
+
+export function contactFormHtml(opts: { variant?: 'future' } = {}): string {
+  const future = opts.variant === 'future';
   return (
-    `<section class="cr" id="contact-randy" aria-labelledby="cr-title" data-contact-randy data-consent-version="${CONTACT_CONSENT_VERSION}" data-sms-consent-version="${SMS_CONSENT_VERSION}" data-sms-window="${SMS_CONSENT_WINDOW_SECONDS}" data-pagefind-ignore>` +
-    `<style>${CSS}</style>` +
-    `<h2 class="cr__head" id="cr-title">REACH OUT TO RANDY</h2>` +
+    `<section class="cr${future ? ' cr--future' : ''}" id="${future ? 'future-follow-up' : 'contact-randy'}" aria-labelledby="${future ? 'future-title' : 'cr-title'}" data-contact-randy${future ? ' data-form="future"' : ''} data-consent-version="${future ? FUTURE_CONSENT_VERSION : CONTACT_CONSENT_VERSION}" data-sms-consent-version="${SMS_CONSENT_VERSION}" data-sms-window="${SMS_CONSENT_WINDOW_SECONDS}" data-pagefind-ignore>` +
+    `<style>${CSS}${future ? FUTURE_CSS : ''}</style>` +
+    (future ? '' : `<h2 class="cr__head" id="cr-title">REACH OUT TO RANDY</h2>`) +
     `<div class="cr__body">` +
-    `<p class="cr__sub">Ask questions, request a policy review, or get help finding affordable burial insurance.</p>` +
+    (future ? '' : `<p class="cr__sub">Ask questions, request a policy review, or get help finding affordable burial insurance.</p>`) +
     `<form class="cr__form" novalidate data-cr-form>` +
     `<div class="cr-grid">` +
     field('first', 'First Name', 'name="firstName" type="text" autocomplete="given-name" maxlength="30"') +
@@ -75,17 +100,21 @@ export function contactFormHtml(): string {
     field('email', 'Email Address', 'name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="254"') +
     field('phone', 'Mobile Number', 'name="phone" type="tel" inputmode="tel" autocomplete="tel-national"') +
     `</div>` +
+    (future ? `<fieldset class="fu" aria-describedby="cr-followUp-error"><legend class="fu__legend">When Would You Like Me to Follow Up?</legend>${intervalRow('day')}${intervalRow('week')}<p class="cr-error" id="cr-followUp-error" hidden></p></fieldset>` : '') +
     `<div class="qf-cgroup" data-cr-cgroup><div class="qf-split">` +
-    `<button class="qf-split__sec qf-split__left" type="submit" aria-describedby="cr-disclosure" data-cr-submit><span class="qf-split__step">STEP 1: CLICK HERE</span><span class="qf-split__main">REQUEST RANDY CONTACT ME</span></button>` +
+    `<button class="qf-split__sec qf-split__left" type="submit" aria-describedby="cr-disclosure" data-cr-submit><span class="qf-split__step">STEP 1: CLICK HERE</span><span class="qf-split__main">${future ? 'REQUEST FOLLOW-UP' : 'REQUEST RANDY CONTACT ME'}</span></button>` +
     `<label class="qf-split__sec qf-split__right" for="cr-sms"><span class="qf-split__step">STEP 2: CHECK HERE</span><span class="qf-split__main qf-split__row"><input type="checkbox" id="cr-sms" name="smsConsent" aria-describedby="cr-sms-label cr-sms-disclosure" data-cr-sms /><span>TEXT ME</span></span></label>` +
-    `<p class="qf-split__disc" data-cr-sms-para><span id="cr-sms-label">${SMS_CONSENT_LABEL}</span> <span id="cr-sms-disclosure">${SMS_DISCLOSURE_TEXT}</span> | <span id="cr-disclosure">${CONTACT_CONSENT_DISCLOSURE}</span></p>` +
+    `<p class="qf-split__disc" data-cr-sms-para><span id="cr-sms-label">${SMS_CONSENT_LABEL}</span> <span id="cr-sms-disclosure">${SMS_DISCLOSURE_TEXT}</span> | <span id="cr-disclosure">${future ? FUTURE_CONSENT_DISCLOSURE : CONTACT_CONSENT_DISCLOSURE}</span></p>` +
     `<p class="qf-split__disc qf-split__links"><a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a> | <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use<span class="visually-hidden"> (opens in a new tab)</span></a></p>` +
     `</div>` +
     `<svg class="qf-arrow" data-cr-arrow aria-hidden="true" focusable="false"><defs><marker id="cr-arrow-head" viewBox="0 0 12 12" refX="7" refY="6" markerWidth="4" markerHeight="4" markerUnits="strokeWidth" orient="auto"><path d="M0 0 12 6 0 12 3 6z" fill="#d32f2f" stroke="#fff" stroke-width="1" /></marker></defs><path class="qf-arrow__halo" data-cr-arrow-halo d="" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" /><path class="qf-arrow__path" data-cr-arrow-path d="" fill="none" stroke="#d32f2f" stroke-width="7" stroke-linecap="round" marker-end="url(#cr-arrow-head)" /></svg>` +
     `</div>` +
     `<p class="cr-status" role="status" aria-live="polite" tabindex="-1" data-cr-status></p>` +
     `</form>` +
-    `<div class="cr__done" data-cr-done hidden tabindex="-1"><p class="cr__thanks">Thank you! Randy will contact you shortly.</p><p class="cr__call-lead">Prefer to talk now?</p><a class="cr__call" href="tel:8888629456">Call 888-862-9456</a></div>` +
+    (future
+      ? `<div class="cr__done" data-cr-done hidden tabindex="-1"><p class="cr__thanks">Thank you! Randy will follow up with you on <span data-fu-date></span>.</p>`
+      : `<div class="cr__done" data-cr-done hidden tabindex="-1"><p class="cr__thanks">Thank you! Randy will contact you shortly.</p>`) +
+    `<p class="cr__call-lead">Prefer to talk now?</p><a class="cr__call" href="tel:8888629456">Call 888-862-9456</a></div>` +
     `</div></section>`
   );
 }

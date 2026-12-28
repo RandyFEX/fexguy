@@ -2834,6 +2834,17 @@ schedules the cleanup.
 - /a-z-companies/ omits CICA Life and Aflac, although both review pages are
   kept (/cica-life-burial-insurance-review/, /aflac-burial-insurance-review/).
 
+## Production deployment completion (Randy, December 2026, permanent rule)
+
+- A successful merge or build does not constitute a completed production deployment.
+- For every authorized production deployment, verify that the actual production custom domain (funeralfunds.com, and
+  dialer.funeralfunds.com for Dialer work) serves the intended deployment and commit.
+- Never report LIVE IN PRODUCTION based solely on a merged pull request, a successful build or a preview deployment.
+- If production promotion fails or remains pending, explicitly report NOT LIVE and the actual blocker.
+- FFD_LEAD_INTAKE_URL (Vercel, preview and production) is https://dialer.funeralfunds.com/api/leads/intake, the Dialer's
+  production custom domain. Never point it at a Dialer branch or deployment URL: until December 2026 it named a frozen
+  branch preview, so website leads were processed by an old Dialer build while newer builds served the domain.
+
 ## Before committing
 
 Run `npm run check` and `npm run build`. Both must pass with 0 errors.
