@@ -99,6 +99,8 @@ export default defineConfig({
           // /apply/ is the 10 Easy Questions application page (noindex; Randy, November 2026).
           path !== '/apply/' &&
           path !== '/help/' &&
+          // /future/ is the Future Follow-Up Request page (noindex, direct link only; Randy, December 2026).
+          path !== '/future/' &&
           // /randy/ is Randy's digital business card (noindex, direct link and QR only).
           !path.startsWith('/randy/') &&
           path !== '/health-question-search-preview/' &&

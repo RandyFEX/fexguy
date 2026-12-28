@@ -20,7 +20,8 @@
 // it is. Personal data never goes into logs, URLs or analytics.
 
 import { createHmac, randomUUID } from 'node:crypto';
-import { CONTACT_CONSENT_TEXT, CONTACT_CONSENT_VERSION, CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSION_GET_RATES, CONSENT_VERSIONS, QUESTIONNAIRE_CONSENT_TEXT, QUESTIONNAIRE_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS, SMS_CONSENT_WINDOW_SECONDS, SMS_ACCESS_CONSENT_SOURCE, SMS_ACCESS_CONSENT_TEXT, SMS_ACCESS_PRESENTATION_VERSION } from './consent.js';
+import { followUpFor } from './followup.js';
+import { CONTACT_CONSENT_TEXT, CONTACT_CONSENT_VERSION, FUTURE_CONSENT_TEXT, FUTURE_CONSENT_VERSION, CONSENT_METHOD, CONSENT_VERSION, CONSENT_VERSION_GET_RATES, CONSENT_VERSIONS, QUESTIONNAIRE_CONSENT_TEXT, QUESTIONNAIRE_CONSENT_VERSION, PROPOSAL_CONSENT_TEXT, PROPOSAL_CONSENT_VERSION, SMS_CONSENT_TEXT, SMS_CONSENT_VERSION, SMS_PRESENTATION_VERSION, SMS_PRESENTATION_VERSIONS, SMS_CONSENT_WINDOW_SECONDS, SMS_ACCESS_CONSENT_SOURCE, SMS_ACCESS_CONSENT_TEXT, SMS_ACCESS_PRESENTATION_VERSION } from './consent.js';
 import { firstNameOf, isValidName } from './name.js';
 import { toE164US } from './phone.js';
 import { APPLICATION_TAG, COVERAGE_FIELD_KEY, FUNNEL_URL_FIELD_KEY, PREMIUM_FIELD_KEY, RATE_FIELD_COVERAGE, crmContact, crmSource, displayedCoverage, funnelSource, funnelUrl, sendApplicationToCrm, sendCoverageToCrm, sendLeadToCrm } from './crm.js';
@@ -366,7 +367,11 @@ export async function handleQuote(request, env, deps) {
       if (!phone) return json(400, { status: 'bad-request', field: 'phone', message: 'Please enter a valid 10-digit US mobile number.' });
       const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : '';
       if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json(400, { status: 'bad-request', field: 'email', message: 'Please enter a valid email address.' });
-      if (body.consentVersion !== CONTACT_CONSENT_VERSION) return bad('Please reload the page and try again.');
+      // Future Follow-Up Request V2.0 (/future/): the same form with the prospect's chosen interval (required).
+      const future = body.form === 'future';
+      const followUp = future ? followUpFor(typeof body.followUp === 'string' ? body.followUp : '', now) : null;
+      if (future && !followUp) return json(400, { status: 'bad-request', field: 'followUp', message: 'Please choose when you would like Randy to follow up.' });
+      if (body.consentVersion !== (future ? FUTURE_CONSENT_VERSION : CONTACT_CONSENT_VERSION)) return bad('Please reload the page and try again.');
       const smsGiven = body.smsConsent === true;
       if (smsGiven && body.smsConsentVersion !== SMS_CONSENT_VERSION) return bad('Please reload the page and try again.');
       const smsWindow = !smsGiven && body.smsWindow === true;
@@ -389,20 +394,21 @@ export async function handleQuote(request, env, deps) {
         phone,
         email,
         submittedAt: iso,
-        contactRequest: policyReview ? 'policy-review' : 'general',
+        contactRequest: future ? 'future-follow-up' : policyReview ? 'policy-review' : 'general',
+        ...(followUp ? { followUp: { ...followUp, requestedAt: iso, requestedBy: 'prospect' } } : {}),
         consent: {
           given: true,
           method: CONSENT_METHOD,
-          action: 'clicked REQUEST RANDY CONTACT ME (disclosure shown under the button)',
+          action: future ? 'clicked REQUEST FOLLOW-UP (disclosure shown under the button)' : 'clicked REQUEST RANDY CONTACT ME (disclosure shown under the button)',
           at: iso,
-          version: CONTACT_CONSENT_VERSION,
-          text: CONTACT_CONSENT_TEXT,
+          version: future ? FUTURE_CONSENT_VERSION : CONTACT_CONSENT_VERSION,
+          text: future ? FUTURE_CONSENT_TEXT : CONTACT_CONSENT_TEXT,
           sms: { given: smsGiven, method: 'checkbox', at: smsGiven ? iso : null, version: SMS_CONSENT_VERSION, text: SMS_CONSENT_TEXT, presentation: SMS_PRESENTATION_VERSION },
         },
         verification: { status: 'not-required', phoneVerified: false, provider: 'none', verifiedAt: null },
         source,
         funnel: 'contact',
-        entryUrl: 'https://funeralfunds.com/about/',
+        entryUrl: future ? 'https://funeralfunds.com/future/' : 'https://funeralfunds.com/about/',
         client: { ip: clientIp(request), userAgent: clean(request.headers.get('user-agent'), 400) },
       };
       // A retry after a failed delivery re-sends the same lead (never a duplicate).
@@ -415,7 +421,7 @@ export async function handleQuote(request, env, deps) {
         : { leadId, ...fields, attempts: 1, crm: { delivered: false, skipped: 'contact-form' } };
       await store.putLead(leadId, record);
       if (!reuse) await store.indexPhone(phoneHash, leadId);
-      await store.event(leadId, { at: iso, type: reuse ? 'contact-resubmitted' : 'contact-submitted', form: 'contact-randy', attempt: record.attempts });
+      await store.event(leadId, { at: iso, type: reuse ? 'contact-resubmitted' : 'contact-submitted', form: future ? 'future' : 'contact-randy', attempt: record.attempts, ...(followUp ? { followUp: followUp.interval } : {}) });
       if (!test || (dialerConfigured(env) && dialerEligible(record, true))) {
         if (smsWindow) await deferLeadToDialer(env, store, record, null, iso, test, SMS_DEFER_MS, deps.fetchImpl).catch(() => null);
         else await deliverLeadToDialer(env, store, record, null, iso, test, deps.fetchImpl).catch(() => null);
@@ -425,7 +431,7 @@ export async function handleQuote(request, env, deps) {
       await store.putLead(leadId, record);
       if (!record.accepted)
         return json(502, { status: 'delivery-failed', lead: leadId, message: `We could not send your request just now. Please try again, or call ${CONTACT_PHONE}.` });
-      return json(200, { status: 'ok', lead: leadId, token: hash(`contact:${leadId}`), testMode: test, dialer: record.dialer?.status ?? (record.dialer?.queued ? 'queued' : null) });
+      return json(200, { status: 'ok', lead: leadId, token: hash(`contact:${leadId}`), testMode: test, dialer: record.dialer?.status ?? (record.dialer?.queued ? 'queued' : null), ...(record.followUp ? { followUp: { label: record.followUp.label, date: record.followUp.date, dateLabel: record.followUp.dateLabel } } : {}) });
     }
     // The optional STEP 2 box after REQUEST RANDY CONTACT ME: recorded on the same lead (never a new one).
     case 'contact-sms': {
